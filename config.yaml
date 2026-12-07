@@ -1,0 +1,236 @@
+# SynBio Daily — Configuration
+site:
+  title: "SynBio Daily"
+  subtitle: "매일 아침 합성생물학 논문 & 뉴스 브리핑"
+  description: "Automated daily synthetic biology paper & industry news digest summarized in Korean by Gemini 4 Hydrogen."
+  timezone: "Asia/Seoul"
+  # Set to your GitHub Pages URL (or override via SITE_BASE_URL env var)
+  base_url: "https://kfri-cjw.github.io/synbio-daily"
+  max_archive_days_in_nav: 30
+  rss_max_items: 50
+
+llm:
+  model: "gemini-4-hydrogen"
+  # Gemini 4 supports: LOW, MEDIUM, HIGH, XHIGH (do not use MINIMAL or thinking_budget)
+  thinking_level: "LOW"
+  batch_size: 12
+  max_output_tokens: 16384
+  temperature: 0.2
+
+limits:
+  lookback_days: 3            # Look back 3 days so weekend/timezone delays are never missed (dedup handles repeats)
+  max_papers_per_day: 15      # Top papers kept after relevance scoring
+  max_news_per_day: 10        # Top news items kept after relevance scoring
+  seen_retention_days: 90     # How long to keep URL/DOI entries in data/seen.json
+
+# 6 Core Categories for Synthetic Biology
+categories:
+  - id: "protein-bio-ai"
+    label: "Protein & Bio-AI"
+    ko_label: "단백질 설계 · Bio-AI"
+    color: "#6366f1"
+  - id: "genome-crispr"
+    label: "Genome & CRISPR"
+    ko_label: "유전체 편집 · 회로"
+    color: "#10b981"
+  - id: "metabolic-eng"
+    label: "Metabolic Engineering"
+    ko_label: "대사공학 · 바이오파운드리"
+    color: "#f59e0b"
+  - id: "cell-free-tools"
+    label: "Cell-Free & Tools"
+    ko_label: "무세포 · DNA 합성 · 자동화"
+    color: "#06b6d4"
+  - id: "therapeutics-app"
+    label: "Therapeutics & Bio-App"
+    ko_label: "치료제 · 진단 · 소재 응용"
+    color: "#ec4899"
+  - id: "industry-policy"
+    label: "Industry & Policy"
+    ko_label: "산업 · 투자 · 정책"
+    color: "#8b5cf6"
+
+# Relevance keywords & weights used to score and filter items across general feeds
+keywords:
+  exclude_phrases:
+    - "cell-free dna"
+    - "cell-free rna"
+    - "cfdna"
+    - "cfrna"
+    - "liquid biopsy"
+    - "ascites reinfusion"
+    - "cell-free culture filtrate"
+    - "cell-free filtrate"
+    - "author correction:"
+    - "publisher correction:"
+    - "corrigendum:"
+    - "erratum:"
+    - "retraction note:"
+  high_priority:  # +4 pts each
+    - "synthetic biology"
+    - "biofoundry"
+    - "cell-free system"
+    - "cell-free synthesis"
+    - "cell-free protein"
+    - "cell-free expression"
+    - "cell-free transcription"
+    - "cell-free biosensor"
+    - "cell-free metabolic"
+    - "txtl"
+    - "de novo protein"
+    - "protein design"
+    - "metabolic engineering"
+    - "genetic circuit"
+    - "gene circuit"
+    - "synthetic genome"
+    - "minimal cell"
+    - "engineered living material"
+    - "base editing"
+    - "prime editing"
+    - "biosensor"
+    - "directed evolution"
+    - "dna synthesis"
+    - "enzymatic dna"
+    - "biomanufacturing"
+    - "precision fermentation"
+    - "synthetic cell"
+    - "xenobiology"
+    - "genetic code expansion"
+    - "non-canonical amino acid"
+    - "biocomputing"
+    - "rna switch"
+    - "riboswitch"
+    - "optogenetics"
+  medium_priority:  # +2 pts each
+    - "crispr"
+    - "cas9"
+    - "cas12"
+    - "cas13"
+    - "gene editing"
+    - "genome engineering"
+    - "protein engineering"
+    - "enzyme engineering"
+    - "protein language model"
+    - "alphafold"
+    - "rfdiffusion"
+    - "esm3"
+    - "esm-3"
+    - "generative biology"
+    - "ai protein"
+    - "biocatalysis"
+    - "pathway engineering"
+    - "microbial chassis"
+    - "e. coli"
+    - "saccharomyces cerevisiae"
+    - "yeast engineering"
+    - "car-t"
+    - "cell therapy"
+    - "mrna"
+    - "lipid nanoparticle"
+    - "phage engineering"
+    - "microbiome engineering"
+    - "chassis"
+    - "promoter engineering"
+    - "transcriptional regulation"
+    - "bioreactor"
+    - "strain engineering"
+    - "lab automation"
+    - "self-driving lab"
+    - "biosecurity"
+    - "biotech"
+
+sources:
+  biorxiv:
+    enabled: true
+    # Direct synthetic biology category always included (+5 bonus)
+    direct_categories:
+      - "synthetic biology"
+    # Secondary categories scanned with keyword filtering
+    keyword_categories:
+      - "bioengineering"
+      - "biochemistry"
+      - "bioinformatics"
+      - "biophysics"
+      - "genomics"
+      - "microbiology"
+      - "molecular biology"
+      - "systems biology"
+    max_pages: 4  # 100 items per page from bioRxiv API
+
+  europepmc:
+    enabled: true
+    page_size: 40
+    # Dedicated synthetic biology / bioengineering journals (fetched directly)
+    journals:
+      - "ACS Synth Biol"
+      - "Metab Eng"
+      - "Nat Chem Biol"
+      - "Nat Biotechnol"
+      - "Trends Biotechnol"
+      - "Curr Opin Biotechnol"
+    # Flagship journals receive an extra ranking bonus when matched by topic_query
+    flagship_bonus_journals:
+      - "Nature"
+      - "Science"
+      - "Cell"
+      - "Nat Methods"
+      - "Nat Commun"
+      - "Nucleic Acids Res"
+      - "ACS Synth Biol"
+      - "Metab Eng"
+      - "Nat Chem Biol"
+      - "Nat Biotechnol"
+    # Broad synthetic biology topic query across all indexed journals
+    topic_query: '(TITLE_ABS:"synthetic biology" OR TITLE_ABS:"metabolic engineering" OR TITLE_ABS:"de novo protein" OR TITLE_ABS:"protein design" OR TITLE_ABS:"genetic circuit" OR TITLE_ABS:"cell-free protein" OR TITLE_ABS:"cell-free synthesis" OR TITLE_ABS:"cell-free expression" OR TITLE_ABS:"cell-free system" OR TITLE_ABS:"biofoundry" OR TITLE_ABS:"directed evolution" OR TITLE_ABS:"prime editing" OR TITLE_ABS:"base editing")'
+
+  arxiv:
+    enabled: true
+    categories:
+      - "q-bio.BM"
+      - "q-bio.MN"
+      - "q-bio.QM"
+    max_results: 35
+
+  nature_synbio_rss:
+    enabled: true
+    name: "Nature — Synthetic Biology"
+    url: "https://www.nature.com/subjects/synthetic-biology.rss"
+    always_relevant: true
+
+  news_feeds:
+    - name: "SynBioBeta (via Google News)"
+      url: "https://news.google.com/rss/search?q=site:synbiobeta.com+when:7d&hl=en-US&gl=US&ceid=US:en"
+      always_relevant: true
+      priority_bonus: 4
+    - name: "Google News — Synthetic Biology"
+      url: "https://news.google.com/rss/search?q=(%22synthetic+biology%22+OR+%22biofoundry%22+OR+%22cell-free+system%22+OR+%22cell-free+synthesis%22+OR+%22biomanufacturing%22)+when:3d&hl=en-US&gl=US&ceid=US:en"
+      always_relevant: true
+      priority_bonus: 3
+    - name: "Google News — Bio-AI & CRISPR"
+      url: "https://news.google.com/rss/search?q=(%22protein+design%22+OR+%22CRISPR%22+OR+%22metabolic+engineering%22)+biotech+when:3d&hl=en-US&gl=US&ceid=US:en"
+      always_relevant: false
+      priority_bonus: 2
+    - name: "GEN (Genetic Engineering & Biotech News)"
+      url: "https://www.genengnews.com/feed/"
+      always_relevant: false
+      priority_bonus: 2
+    - name: "Labiotech.eu"
+      url: "https://www.labiotech.eu/feed/"
+      always_relevant: false
+      priority_bonus: 2
+    - name: "MIT Biological Engineering"
+      url: "https://news.mit.edu/rss/topic/biological-engineering"
+      always_relevant: true
+      priority_bonus: 3
+    - name: "STAT News"
+      url: "https://www.statnews.com/feed/"
+      always_relevant: false
+      priority_bonus: 1
+    - name: "Science News"
+      url: "https://www.science.org/rss/news_current.xml"
+      always_relevant: false
+      priority_bonus: 1
+    - name: "ScienceDaily — Biotechnology"
+      url: "https://www.sciencedaily.com/rss/plants_animals/biotechnology.xml"
+      always_relevant: false
+      priority_bonus: 1

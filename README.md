@@ -1,0 +1,76 @@
+# 🧬 SynBio Daily
+
+매일 아침 **합성생물학(Synthetic Biology) 최신 논문 & 업계 뉴스**를 자동 수집하고, **`gemini-4-hydrogen`** 모델로 한국어 요약·분류한 뒤 **GitHub Pages(정적 HTML) + RSS 피드**로 발행하는 자동화 파이프라인입니다.
+
+---
+
+## 주요 기능
+
+- **다중 소스 자동 수집**
+  - **논문**: bioRxiv (`synthetic biology` 및 유관 카테고리), Europe PMC / PubMed (*ACS Synthetic Biology*, *Metabolic Engineering*, *Nature Chemical Biology*, *Nature Biotechnology*, *Nature/Science/Cell/NAR* 키워드 매칭), Nature Synthetic Biology RSS, arXiv (`q-bio.BM/MN/QM`)
+  - **뉴스**: SynBioBeta (Google News), GEN, Labiotech.eu, MIT Biological Engineering, STAT News, Science News, ScienceDaily, Google News 합성생물학/Bio-AI 쿼리
+- **중복 제거 & 관련도 스코어링**
+  - `data/seen.json`으로 DOI 및 제목 지문 기반 중복 방지
+  - 6대 핵심 분야(단백질 설계·Bio-AI, 유전체 편집·CRISPR, 대사공학·바이오파운드리, 무세포·DNA 합성·자동화, 치료제·진단·소재, 산업·투자·정책) 키워드 가중치 선별
+- **`gemini-4-hydrogen` 한국어 요약 (`google-genai >= 2.34.0`)**
+  - 1M 컨텍스트 배치 호출 + `thinking_level="LOW"`로 속도·비용 최적화
+  - 오늘의 핵심 3줄 브리핑 + Top 3 Picks + 항목별 한국어 제목/요약/Why it matters/카테고리/중요도
+  - `GEMINI_API_KEY` 미설정 또는 API 오류 시 원문 기반 자동 fallback
+- **GitHub Pages 정적 웹 뷰어 (`docs/`)**
+  - `docs/index.html` (최신호), `docs/archive/YYYY-MM-DD.html` (날짜별 아카이브), `docs/feed.xml` (RSS 2.0)
+  - 논문/뉴스/북마크 탭, 6대 카테고리 필터, 실시간 키워드 검색, 다크모드, 원문 Abstract 펼치기
+
+---
+
+## 빠른 시작 (로컬 테스트)
+
+```bash
+cd synbio-daily
+uv venv .venv && uv pip install --python .venv/bin/python -r requirements.txt
+
+# 1) API 키 없이 원문 기반 테스트 (data/seen.json 저장 생략)
+PYTHONPATH=src .venv/bin/python -m synbio_daily --no-llm --no-save-seen
+
+# 2) Gemini 4 Hydrogen 한국어 요약 테스트
+export GEMINI_API_KEY="your-google-ai-studio-key"
+PYTHONPATH=src .venv/bin/python -m synbio_daily --no-save-seen
+
+# 3) 로컬 브라우저 미리보기
+python3 -m http.server 8000 --directory docs
+# -> http://localhost:8000 접속
+```
+
+디자인(HTML 템플릿)만 수정했을 때는 API를 다시 호출하지 않고 저장된 스냅샷(`data/digests/*.json`)에서 HTML/RSS만 즉시 다시 빌드할 수 있습니다:
+
+```bash
+PYTHONPATH=src .venv/bin/python -m synbio_daily --rebuild-only
+```
+
+---
+
+## GitHub Pages 자동 배포 설정 (3단계)
+
+1. **Public GitHub 레포지토리 생성 후 푸시**
+   ```bash
+   git init
+   git add .
+   git commit -m "feat: initial SynBio Daily setup"
+   gh repo create synbio-daily --public --source=. --push
+   ```
+2. **GitHub Pages 활성화**
+   - 레포지토리 `Settings` → `Pages`
+   - **Build and deployment** → Source: `Deploy from a branch`
+   - Branch: `main` / Folder: `/docs` → `Save`
+   - 1~2분 후 `https://<내-GitHub-아이디>.github.io/synbio-daily/` 에서 열립니다.
+3. **`GEMINI_API_KEY` 등록 (한국어 요약 활성화)**
+   - [Google AI Studio](https://aistudio.google.com/)에서 Gemini API 키 발급
+   - 레포지토리 `Settings` → `Secrets and variables` → `Actions` → `New repository secret`
+   - Name: `GEMINI_API_KEY` / Secret: 발급받은 키 붙여넣기
+   - `Actions` 탭 → **Daily SynBio Digest** → `Run workflow`로 즉시 테스트 가능!
+   - 이후 매일 한국시간 오전 7시(`cron: "0 22 * * *"`)에 자동 업데이트됩니다.
+
+---
+
+## 커스터마이징
+
+- 수집 소스, 키워드 가중치, 하루 최대 논문/뉴스 편수, 모델/추론 강도(`thinking_level`)는 모두 [`config.yaml`](config.yaml)에서 수정할 수 있습니다.

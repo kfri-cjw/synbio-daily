@@ -1,0 +1,69 @@
+name: Daily SynBio Digest
+
+on:
+  schedule:
+    # Run daily at 22:00 UTC = 07:00 KST (Asia/Seoul)
+    - cron: "0 22 * * *"
+  workflow_dispatch:
+    inputs:
+      days:
+        description: "Lookback window in days (0 = use config.yaml default)"
+        required: false
+        default: "0"
+      no_llm:
+        description: "Skip Gemini API summarization (true/false)"
+        required: false
+        default: "false"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: synbio-daily-publish
+  cancel-in-progress: false
+
+jobs:
+  build-and-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.12
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Fetch papers & news, summarize with Gemini 4 Hydrogen, and build site
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+          PYTHONPATH: src
+        run: |
+          ARGS=""
+          if [ "${{ github.event.inputs.days }}" != "" ] && [ "${{ github.event.inputs.days }}" != "0" ]; then
+            ARGS="$ARGS --days ${{ github.event.inputs.days }}"
+          fi
+          if [ "${{ github.event.inputs.no_llm }}" = "true" ]; then
+            ARGS="$ARGS --no-llm"
+          fi
+          python -m synbio_daily $ARGS
+
+      - name: Commit & push updated digest to GitHub Pages (docs/)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/ docs/
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          DATE_KST=$(TZ=Asia/Seoul date +%Y-%m-%d)
+          git commit -m "chore(digest): update SynBio Daily for ${DATE_KST}"
+          git push

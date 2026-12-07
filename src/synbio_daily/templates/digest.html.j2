@@ -1,0 +1,898 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>{{ site.title }} · {{ digest.date }}</title>
+  <meta name="description" content="{{ site.description }}" />
+  <link rel="alternate" type="application/rss+xml" title="{{ site.title }} RSS" href="{{ root_prefix }}feed.xml" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --bg-elev: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-faint: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+      --hero-grad: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --radius: 14px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-elev: #111827;
+      --bg-subtle: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-faint: #94a3b8;
+      --border: #1f2937;
+      --accent: #2dd4bf;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --accent-text: #5eead4;
+      --hero-grad: linear-gradient(135deg, #0f172a 0%, #0d3b38 100%);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--hero-grad);
+      color: #5eead4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .brand-sub {
+      font-weight: 500;
+      font-size: 0.8rem;
+      color: var(--text-faint);
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .brand-sub { display: inline; }
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-select, .nav-btn {
+      background: var(--bg-subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.42rem 0.7rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .nav-select:hover, .nav-btn:hover {
+      border-color: var(--accent);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem;
+    }
+
+    /* Hero Briefing */
+    .hero {
+      background: var(--hero-grad);
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 1.6rem 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.8rem;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .hero-pill.accent {
+      background: rgba(45, 212, 191, 0.2);
+      border-color: rgba(94, 234, 212, 0.35);
+      color: #99f6e4;
+    }
+    .hero h1 {
+      margin: 0 0 0.85rem;
+      font-size: 1.5rem;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .exec-list {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.45rem;
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+    .exec-list li::marker { color: #5eead4; }
+
+    /* Top Picks */
+    .picks-wrap {
+      margin-top: 1.25rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .picks-heading {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #99f6e4;
+      margin: 0 0 0.65rem;
+    }
+    .picks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.7rem;
+    }
+    .pick-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+      display: block;
+    }
+    .pick-card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.13);
+    }
+    .pick-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .pick-reason {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 0.85rem;
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .tabs {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 0.25rem;
+      border-radius: 10px;
+      gap: 0.2rem;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--bg-elev);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .search-sort {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 220px;
+    }
+    .search-input {
+      flex: 1;
+      max-width: 300px;
+      padding: 0.48rem 0.8rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.86rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+
+    .cat-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .cat-chip {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 0.3rem 0.72rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s ease;
+    }
+    .cat-chip:hover { border-color: var(--accent); color: var(--text); }
+    .cat-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+    .cat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Status bar */
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      color: var(--text-faint);
+      margin-bottom: 0.75rem;
+      padding: 0 0.2rem;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      gap: 1rem;
+    }
+    .card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.35rem;
+      box-shadow: var(--shadow);
+      transition: box-shadow 0.18s ease, border-color 0.18s ease;
+      scroll-margin-top: 76px;
+    }
+    .card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.55rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge-kind {
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .badge-kind.paper {
+      background: rgba(99, 102, 241, 0.12);
+      color: #4f46e5;
+    }
+    [data-theme="dark"] .badge-kind.paper { color: #a5b4fc; }
+    .badge-kind.news {
+      background: rgba(245, 158, 11, 0.14);
+      color: #b45309;
+    }
+    [data-theme="dark"] .badge-kind.news { color: #fcd34d; }
+
+    .badge-cat {
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .badge-source {
+      color: var(--text-faint);
+      font-weight: 600;
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+    .imp-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #d97706;
+      background: rgba(245, 158, 11, 0.12);
+      padding: 0.16rem 0.5rem;
+      border-radius: 6px;
+    }
+    [data-theme="dark"] .imp-badge { color: #fbbf24; }
+    .bookmark-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-faint);
+      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      transition: all 0.15s ease;
+    }
+    .bookmark-btn:hover { border-color: #f59e0b; color: #f59e0b; }
+    .bookmark-btn.saved {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: #f59e0b;
+      color: #f59e0b;
+    }
+
+    .card-ko-title {
+      margin: 0 0 0.25rem;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.4;
+      letter-spacing: -0.015em;
+    }
+    .card-ko-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .card-orig-title {
+      margin: 0 0 0.75rem;
+      font-size: 0.86rem;
+      color: var(--text-faint);
+      line-height: 1.45;
+    }
+    .card-orig-title a:hover { color: var(--accent); }
+
+    .card-summary {
+      margin: 0 0 0.7rem;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    .why-box {
+      background: var(--bg-subtle);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 0.52rem 0.8rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0.8rem;
+    }
+    .why-box strong { color: var(--accent-text); }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-top: 0.55rem;
+      border-top: 1px dashed var(--border);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.16rem 0.52rem;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .tag:hover { border-color: var(--accent); color: var(--accent-text); }
+    .ext-link {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-text);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .ext-link:hover { text-decoration: underline; }
+
+    details.raw-details {
+      margin-top: 0.65rem;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+    details.raw-details summary {
+      cursor: pointer;
+      color: var(--text-faint);
+      font-weight: 600;
+      user-select: none;
+    }
+    details.raw-details summary:hover { color: var(--accent-text); }
+    .raw-body {
+      margin-top: 0.5rem;
+      padding: 0.7rem 0.85rem;
+      border-radius: 9px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      line-height: 1.55;
+    }
+    .raw-meta {
+      font-size: 0.78rem;
+      color: var(--text-faint);
+      margin-bottom: 0.45rem;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 1.25rem;
+      background: var(--bg-elev);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-faint);
+    }
+
+    footer.site-footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-faint);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    footer.site-footer a { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="{{ root_prefix }}index.html">
+        <span class="brand-icon">🧬</span>
+        <span>{{ site.title }}</span>
+        <span class="brand-sub">{{ site.subtitle }}</span>
+      </a>
+      <div class="nav-controls">
+        {% if archive_dates %}
+        <select id="archiveSelect" class="nav-select" aria-label="날짜별 아카이브 선택">
+          {% for d in archive_dates %}
+          <option value="{{ d }}" {% if d == digest.date %}selected{% endif %}>
+            {{ d }}{% if loop.first %} (최신){% endif %}
+          </option>
+          {% endfor %}
+        </select>
+        {% endif %}
+        <a class="nav-btn" href="{{ root_prefix }}feed.xml" title="RSS 피드 구독">RSS</a>
+        <button id="themeToggle" class="nav-btn" type="button" title="다크모드 전환">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="hero-pill accent">📅 {{ digest.date }}</span>
+        <span class="hero-pill">📄 논문 {{ digest.papers | length }}편</span>
+        <span class="hero-pill">📰 뉴스 {{ digest.news | length }}건</span>
+        {% if digest.model_used %}
+        <span class="hero-pill">✨ {{ digest.model_used }}</span>
+        {% endif %}
+      </div>
+      <h1>오늘의 합성생물학 브리핑</h1>
+      {% if digest.executive_summary %}
+      <ul class="exec-list">
+        {% for bullet in digest.executive_summary %}
+        <li>{{ bullet }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+
+      {% if digest.top_picks %}
+      <div class="picks-wrap">
+        <div class="picks-heading">Today's Top Picks</div>
+        <div class="picks-grid">
+          {% for pick in digest.top_picks %}
+          <a class="pick-card" href="#item-{{ pick.item_id | dom_id }}">
+            <div class="pick-title">{{ loop.index }}. {{ pick.title }}</div>
+            <div class="pick-reason">{{ pick.reason }}</div>
+          </a>
+          {% endfor %}
+        </div>
+      </div>
+      {% endif %}
+    </section>
+
+    <section class="toolbar" aria-label="필터 및 검색">
+      <div class="toolbar-row">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-kind="all" type="button">전체 ({{ digest.total_count }})</button>
+          <button class="tab-btn" data-kind="paper" type="button">논문 ({{ digest.papers | length }})</button>
+          <button class="tab-btn" data-kind="news" type="button">뉴스 ({{ digest.news | length }})</button>
+          <button class="tab-btn" data-kind="saved" type="button">북마크 (<span id="savedCount">0</span>)</button>
+        </div>
+        <div class="search-sort">
+          <input id="searchInput" class="search-input" type="search" placeholder="키워드·저널·태그 검색..." />
+          <select id="sortSelect" class="nav-select" aria-label="정렬 기준">
+            <option value="importance">중요도순</option>
+            <option value="date">최신순</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cat-chips">
+        <button class="cat-chip active" data-cat="all" type="button">모든 분야</button>
+        {% for cat in categories %}
+        {% set cnt = category_counts.get(cat.id, 0) %}
+        {% if cnt > 0 %}
+        <button class="cat-chip" data-cat="{{ cat.id }}" type="button">
+          <span class="cat-dot" style="background: {{ cat.color }}"></span>
+          {{ cat.ko_label }} ({{ cnt }})
+        </button>
+        {% endif %}
+        {% endfor %}
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <span id="visibleCount">총 {{ digest.total_count }}건 표시 중</span>
+      <span>업데이트: {{ digest.generated_at[:16].replace("T", " ") }}</span>
+    </div>
+
+    <section id="cardsContainer" class="cards">
+      {% for item in items %}
+      {% set cat = category_map.get(item.category) %}
+      <article
+        class="card"
+        id="item-{{ item.id | dom_id }}"
+        data-id="{{ item.id }}"
+        data-kind="{{ item.kind }}"
+        data-cat="{{ item.category }}"
+        data-importance="{{ item.importance }}"
+        data-score="{{ item.relevance_score }}"
+        data-date="{{ item.published_date }}"
+        data-search="{{ (item.ko_title ~ ' ' ~ item.title ~ ' ' ~ item.ko_summary ~ ' ' ~ item.abstract ~ ' ' ~ item.source ~ ' ' ~ (item.tags | join(' '))) | lower }}"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind {{ item.kind }}">{{ "PAPER" if item.kind == "paper" else "NEWS" }}</span>
+            {% if cat %}
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: {{ cat.color }}"></span>
+              {{ cat.label }}
+            </span>
+            {% endif %}
+            <span class="badge-source">{{ item.source }} · {{ item.published_date }}</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 {{ item.importance }}/5">★ {{ item.importance }}</span>
+            <button class="bookmark-btn" type="button" data-bookmark="{{ item.id }}" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">
+            {{ item.ko_title or item.title }}
+          </a>
+        </h2>
+
+        {% if item.ko_title and item.ko_title != item.title %}
+        <div class="card-orig-title">
+          <a href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.title }}</a>
+        </div>
+        {% endif %}
+
+        {% if item.ko_summary %}
+        <p class="card-summary">{{ item.ko_summary }}</p>
+        {% elif item.abstract %}
+        <p class="card-summary">{{ item.abstract[:380] }}{% if item.abstract | length > 380 %}…{% endif %}</p>
+        {% endif %}
+
+        {% if item.why_it_matters %}
+        <div class="why-box">
+          <strong>Why it matters:</strong> {{ item.why_it_matters }}
+        </div>
+        {% endif %}
+
+        {% if item.abstract or item.authors or item.doi %}
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            {% if item.authors %}
+            <div class="raw-meta"><strong>Authors:</strong> {{ item.authors }}</div>
+            {% endif %}
+            {% if item.doi %}
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/{{ item.doi }}" target="_blank" rel="noopener noreferrer">{{ item.doi }}</a></div>
+            {% endif %}
+            {% if item.abstract %}
+            <div>{{ item.abstract }}</div>
+            {% endif %}
+          </div>
+        </details>
+        {% endif %}
+
+        <div class="card-footer">
+          <div class="tags">
+            {% for tag in item.tags %}
+            <button class="tag" type="button" data-tag="{{ tag }}">#{{ tag }}</button>
+            {% endfor %}
+          </div>
+          <a class="ext-link" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      {% endfor %}
+    </section>
+
+    <div id="emptyState" class="empty-state" style="display: none;">
+      선택한 필터 조건에 맞는 항목이 없습니다. 필터를 초기화해 보세요.
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <strong>{{ site.title }}</strong> · bioRxiv, Europe PMC, Nature, arXiv &amp; Biotech RSS 자동 수집
+      </div>
+      <div>
+        <a href="{{ root_prefix }}feed.xml">RSS Feed</a> ·
+        <a href="{{ root_prefix }}index.html">최신 브리핑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const ROOT_PREFIX = {{ root_prefix | tojson }};
+      const LATEST_DATE = {{ latest_date | tojson }};
+      const STORAGE_BOOKMARKS = "synbio_daily_bookmarks_v1";
+      const STORAGE_THEME = "synbio_daily_theme_v1";
+
+      // Theme init
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById("themeToggle");
+      function applyTheme(t) {
+        htmlEl.setAttribute("data-theme", t);
+        if (themeBtn) themeBtn.textContent = t === "dark" ? "☀️" : "🌙";
+      }
+      const savedTheme = localStorage.getItem(STORAGE_THEME) ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      applyTheme(savedTheme);
+      themeBtn?.addEventListener("click", () => {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem(STORAGE_THEME, next);
+        applyTheme(next);
+      });
+
+      // Archive dropdown navigation
+      const archiveSelect = document.getElementById("archiveSelect");
+      archiveSelect?.addEventListener("change", (e) => {
+        const chosen = e.target.value;
+        if (chosen === LATEST_DATE) {
+          window.location.href = ROOT_PREFIX + "index.html";
+        } else {
+          window.location.href = ROOT_PREFIX + "archive/" + chosen + ".html";
+        }
+      });
+
+      // Bookmarks
+      function loadBookmarks() {
+        try {
+          return new Set(JSON.parse(localStorage.getItem(STORAGE_BOOKMARKS) || "[]"));
+        } catch {
+          return new Set();
+        }
+      }
+      function saveBookmarks(set) {
+        localStorage.setItem(STORAGE_BOOKMARKS, JSON.stringify([...set]));
+      }
+
+      const bookmarks = loadBookmarks();
+      const cardsContainer = document.getElementById("cardsContainer");
+      const allCards = Array.from(cardsContainer.querySelectorAll(".card"));
+      const savedCountEl = document.getElementById("savedCount");
+
+      function syncBookmarksUI() {
+        let onPageSaved = 0;
+        allCards.forEach((card) => {
+          const id = card.dataset.id;
+          const btn = card.querySelector(".bookmark-btn");
+          const isSaved = bookmarks.has(id);
+          if (isSaved) onPageSaved++;
+          if (btn) {
+            btn.classList.toggle("saved", isSaved);
+            btn.textContent = isSaved ? "★" : "☆";
+          }
+        });
+        if (savedCountEl) savedCountEl.textContent = String(onPageSaved);
+      }
+
+      cardsContainer.addEventListener("click", (e) => {
+        const bmBtn = e.target.closest(".bookmark-btn");
+        if (bmBtn) {
+          const id = bmBtn.dataset.bookmark;
+          if (bookmarks.has(id)) bookmarks.delete(id);
+          else bookmarks.add(id);
+          saveBookmarks(bookmarks);
+          syncBookmarksUI();
+          if (state.kind === "saved") render();
+          return;
+        }
+        const tagBtn = e.target.closest(".tag");
+        if (tagBtn) {
+          searchInput.value = tagBtn.dataset.tag;
+          state.query = tagBtn.dataset.tag.toLowerCase();
+          render();
+        }
+      });
+
+      // Filtering & sorting state
+      const state = { kind: "all", cat: "all", query: "", sort: "importance" };
+      const searchInput = document.getElementById("searchInput");
+      const sortSelect = document.getElementById("sortSelect");
+      const visibleCountEl = document.getElementById("visibleCount");
+      const emptyStateEl = document.getElementById("emptyState");
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.kind = btn.dataset.kind;
+          render();
+        });
+      });
+
+      document.querySelectorAll(".cat-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".cat-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          state.cat = chip.dataset.cat;
+          render();
+        });
+      });
+
+      searchInput?.addEventListener("input", (e) => {
+        state.query = e.target.value.trim().toLowerCase();
+        render();
+      });
+
+      sortSelect?.addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        render();
+      });
+
+      function render() {
+        const sorted = [...allCards].sort((a, b) => {
+          if (state.sort === "date") {
+            return b.dataset.date.localeCompare(a.dataset.date) ||
+              Number(b.dataset.importance) - Number(a.dataset.importance);
+          }
+          return (
+            Number(b.dataset.importance) - Number(a.dataset.importance) ||
+            Number(b.dataset.score) - Number(a.dataset.score) ||
+            b.dataset.date.localeCompare(a.dataset.date)
+          );
+        });
+
+        let visible = 0;
+        sorted.forEach((card) => {
+          cardsContainer.appendChild(card);
+          const matchKind =
+            state.kind === "all" ||
+            (state.kind === "saved" ? bookmarks.has(card.dataset.id) : card.dataset.kind === state.kind);
+          const matchCat = state.cat === "all" || card.dataset.cat === state.cat;
+          const matchQuery = !state.query || card.dataset.search.includes(state.query);
+          const show = matchKind && matchCat && matchQuery;
+          card.style.display = show ? "" : "none";
+          if (show) visible++;
+        });
+
+        visibleCountEl.textContent = `총 ${visible}건 표시 중`;
+        emptyStateEl.style.display = visible === 0 ? "" : "none";
+      }
+
+      syncBookmarksUI();
+      render();
+    })();
+  </script>
+</body>
+</html>

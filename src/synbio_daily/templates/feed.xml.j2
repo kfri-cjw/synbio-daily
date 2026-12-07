@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>{{ site.title }}</title>
+    <link>{{ site.base_url }}/</link>
+    <description>{{ site.description }}</description>
+    <language>ko</language>
+    <lastBuildDate>{{ build_rfc2822 }}</lastBuildDate>
+    <atom:link href="{{ site.base_url }}/feed.xml" rel="self" type="application/rss+xml" />
+    {% for entry in entries %}
+    <item>
+      <title>[{{ "논문" if entry.item.kind == "paper" else "뉴스" }}] {{ entry.item.ko_title or entry.item.title }}</title>
+      <link>{{ entry.item.url }}</link>
+      <guid isPermaLink="false">{{ entry.digest_date }}:{{ entry.item.id }}</guid>
+      <pubDate>{{ entry.pub_rfc2822 }}</pubDate>
+      <category>{{ entry.category_label }}</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> {{ entry.item.source | cdata_safe }} ({{ entry.item.published_date }})</p>
+        {% if entry.item.ko_title and entry.item.ko_title != entry.item.title %}
+        <p><em>{{ entry.item.title | cdata_safe }}</em></p>
+        {% endif %}
+        <p>{{ (entry.item.ko_summary or entry.item.abstract) | cdata_safe }}</p>
+        {% if entry.item.why_it_matters %}
+        <p><strong>Why it matters:</strong> {{ entry.item.why_it_matters | cdata_safe }}</p>
+        {% endif %}
+        <p><a href="{{ site.base_url }}/archive/{{ entry.digest_date }}.html">SynBio Daily {{ entry.digest_date }} 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    {% endfor %}
+  </channel>
+</rss>
