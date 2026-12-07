@@ -1,9 +1,11 @@
-"""Paper fetchers: bioRxiv API, Europe PMC API, Nature Portfolio RSS, arXiv q-bio & Bio-AI, plus DOI abstract enrichment."""
+"""Paper fetchers: NCBI PubMed E-utilities, bioRxiv API, Europe PMC API, Nature Portfolio RSS, arXiv q-bio & Bio-AI, plus DOI abstract enrichment."""
 
 from __future__ import annotations
 
 import logging
 import re
+import time
+import xml.etree.ElementTree as ET
 from datetime import date, timedelta
 
 import feedparser
@@ -27,6 +29,185 @@ def _format_authors(raw_authors: str | list[str], max_authors: int = 4) -> str:
     if len(parts) <= max_authors:
         return ", ".join(parts)
     return ", ".join(parts[:max_authors]) + f" et al. (+{len(parts) - max_authors})"
+
+
+_MONTH_MAP = {
+    "jan": 1, "feb": 2, "mar": 3, "apr": 4, "may": 5, "jun": 6,
+    "jul": 7, "aug": 8, "sep": 9, "oct": 10, "nov": 11, "dec": 12,
+}
+
+
+def _parse_pubmed_date(article_el: ET.Element, fallback: date) -> str:
+    """Extract YYYY-MM-DD publication or PubMed Entrez date from a PubmedArticle XML node."""
+    # Prefer PubMed Entrez date (PubStatus="entrez") or electronic ArticleDate if available
+    for path in (
+        ".//PubmedData/History/PubMedPubDate[@PubStatus='entrez']",
+        ".//MedlineCitation/Article/ArticleDate",
+        ".//MedlineCitation/Article/Journal/JournalIssue/PubDate",
+    ):
+        el = article_el.find(path)
+        if el is None:
+            continue
+        y_raw = (el.findtext("Year") or "").strip()
+        if not y_raw.isdigit():
+            continue
+        year = int(y_raw)
+        m_raw = (el.findtext("Month") or "1").strip()
+        month = int(m_raw) if m_raw.isdigit() else _MONTH_MAP.get(m_raw[:3].lower(), 1)
+        d_raw = (el.findtext("Day") or "1").strip()
+        day = int(d_raw) if d_raw.isdigit() else 1
+        month = max(1, min(12, month))
+        try:
+            return date(year, month, max(1, day)).isoformat()
+        except ValueError:
+            return date(year, month, min(28, max(1, day))).isoformat()
+    return fallback.isoformat()
+
+
+def parse_pubmed_xml(
+    xml_text: str,
+    pmid_bonus: dict[str, float],
+    fallback_date: date,
+) -> list[FeedItem]:
+    """Parse NCBI PubMed efetch XML response into FeedItem records."""
+    try:
+        root = ET.fromstring(xml_text)
+    except ET.ParseError as exc:
+        logger.warning("Failed to parse PubMed efetch XML: %s", exc)
+        return []
+
+    items: list[FeedItem] = []
+    for art in root.findall(".//PubmedArticle"):
+        pmid = (art.findtext(".//MedlineCitation/PMID") or "").strip()
+        title_el = art.find(".//MedlineCitation/Article/ArticleTitle")
+        if not pmid or title_el is None:
+            continue
+
+        title = clean_html("".join(title_el.itertext()), max_chars=400).rstrip(".")
+        if not title:
+            continue
+
+        # Join structured or plain AbstractText blocks cleanly
+        abs_parts: list[str] = []
+        for abs_el in art.findall(".//MedlineCitation/Article/Abstract/AbstractText"):
+            txt = clean_html("".join(abs_el.itertext()), max_chars=1800)
+            if not txt:
+                continue
+            label = (abs_el.attrib.get("Label") or "").strip()
+            abs_parts.append(f"{label}: {txt}" if label and label.upper() != "UNLABELLED" else txt)
+        abstract = clean_html(" ".join(abs_parts), max_chars=1800)
+
+        doi = ""
+        for aid in art.findall(".//PubmedData/ArticleIdList/ArticleId"):
+            if aid.attrib.get("IdType") == "doi" and aid.text:
+                doi = normalize_doi(aid.text)
+                break
+
+        journal = (
+            (art.findtext(".//MedlineCitation/Article/Journal/ISOAbbreviation") or "").strip()
+            or (art.findtext(".//MedlineCitation/Article/Journal/Title") or "").strip()
+            or "PubMed"
+        )
+
+        author_names: list[str] = []
+        for auth in art.findall(".//MedlineCitation/Article/AuthorList/Author"):
+            last = (auth.findtext("LastName") or "").strip()
+            initials = (auth.findtext("Initials") or "").strip()
+            collective = (auth.findtext("CollectiveName") or "").strip()
+            if last:
+                author_names.append(f"{last} {initials}".strip())
+            elif collective:
+                author_names.append(collective)
+
+        pubmed_url = f"https://pubmed.ncbi.nlm.nih.gov/{pmid}/"
+        pub_date = _parse_pubmed_date(art, fallback_date)
+
+        items.append(
+            FeedItem(
+                id=make_item_id(doi=doi, url=pubmed_url, title=title),
+                kind="paper",
+                title=title,
+                url=pubmed_url,
+                source=f"PubMed · {journal}",
+                published_date=pub_date,
+                authors=_format_authors(author_names),
+                doi=doi,
+                abstract=abstract,
+                relevance_score=pmid_bonus.get(pmid, 4.0),
+            )
+        )
+    return items
+
+
+def fetch_pubmed(
+    client: httpx.Client,
+    cfg: AppConfig,
+    start_date: date,
+    end_date: date,
+) -> list[FeedItem]:
+    """Fetch newly indexed PubMed papers directly via NCBI E-utilities (same engine as My NCBI alerts)."""
+    src_cfg = cfg.sources.pubmed
+    if not src_cfg.enabled or not src_cfg.queries:
+        return []
+
+    reldate = max(1, (end_date - start_date).days + 1)
+    pmid_bonus: dict[str, float] = {}
+    ordered_pmids: list[str] = []
+
+    for idx, q_cfg in enumerate(src_cfg.queries):
+        if idx > 0:
+            time.sleep(0.4)  # Stay well within NCBI's 3 req/sec guideline
+        try:
+            resp = client.get(
+                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/esearch.fcgi",
+                params={
+                    "db": "pubmed",
+                    "term": q_cfg.term,
+                    "reldate": str(reldate),
+                    "datetype": src_cfg.datetype,
+                    "retmax": str(src_cfg.max_results_per_query),
+                    "retmode": "json",
+                    "sort": "pub+date",
+                },
+                timeout=20.0,
+            )
+            resp.raise_for_status()
+            idlist = resp.json().get("esearchresult", {}).get("idlist") or []
+            for pmid in idlist:
+                if pmid not in pmid_bonus:
+                    ordered_pmids.append(pmid)
+                    pmid_bonus[pmid] = q_cfg.bonus
+                else:
+                    pmid_bonus[pmid] = max(pmid_bonus[pmid], q_cfg.bonus)
+        except Exception as exc:
+            logger.warning("PubMed esearch failed [%s]: %s", q_cfg.term[:40], exc)
+
+    if not ordered_pmids:
+        logger.info("PubMed fetched 0 candidate papers")
+        return []
+
+    items: list[FeedItem] = []
+    # Fetch full PubMed XML records in chunks of 50 PMIDs
+    for start in range(0, len(ordered_pmids), 50):
+        chunk = ordered_pmids[start : start + 50]
+        time.sleep(0.4)
+        try:
+            resp = client.get(
+                "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/efetch.fcgi",
+                params={
+                    "db": "pubmed",
+                    "id": ",".join(chunk),
+                    "retmode": "xml",
+                },
+                timeout=25.0,
+            )
+            resp.raise_for_status()
+            items.extend(parse_pubmed_xml(resp.text, pmid_bonus, end_date))
+        except Exception as exc:
+            logger.warning("PubMed efetch failed (chunk %d): %s", start, exc)
+
+    logger.info("PubMed E-utilities fetched %d candidate papers (%d PMIDs)", len(items), len(ordered_pmids))
+    return items
 
 
 def fetch_biorxiv(
@@ -507,6 +688,7 @@ def fetch_all_papers(cfg: AppConfig, start_date: date, end_date: date) -> list[F
     headers = {"User-Agent": USER_AGENT}
     items: list[FeedItem] = []
     with httpx.Client(headers=headers, follow_redirects=True) as client:
+        items.extend(fetch_pubmed(client, cfg, start_date, end_date))
         items.extend(fetch_biorxiv(client, cfg, start_date, end_date))
         items.extend(fetch_europepmc(client, cfg, start_date, end_date))
         items.extend(fetch_paper_rss_feeds(client, cfg, start_date, end_date))

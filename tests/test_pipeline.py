@@ -10,6 +10,7 @@ from unittest.mock import MagicMock, patch
 
 from synbio_daily.builder import build_site, save_digest_json
 from synbio_daily.config import load_config
+from synbio_daily.fetchers.papers import parse_pubmed_xml
 from synbio_daily.filter import load_seen, save_seen, score_and_select
 from synbio_daily.main import _merge_items
 from synbio_daily.models import DailyDigest, FeedItem
@@ -262,3 +263,50 @@ def test_same_day_merge_preserves_existing_and_dedups():
     merged = _merge_items([p1], [p1_dup, p2])
     assert [m.id for m in merged] == ["doi:10.1101/one", "doi:10.1101/two"]
     assert merged[0].ko_title == "기존 논문 1"
+
+
+def test_parse_pubmed_xml():
+    sample_xml = """<?xml version="1.0"?>
+    <PubmedArticleSet>
+      <PubmedArticle>
+        <MedlineCitation>
+          <PMID>43147257</PMID>
+          <Article>
+            <Journal>
+              <ISOAbbreviation>ACS Synth Biol</ISOAbbreviation>
+            </Journal>
+            <ArticleTitle>Synthetic biology engineering of <i>E. coli</i> chassis.</ArticleTitle>
+            <Abstract>
+              <AbstractText Label="BACKGROUND">Synthetic biology enables modular chassis design.</AbstractText>
+              <AbstractText Label="RESULTS">We achieved 5-fold higher yield.</AbstractText>
+            </Abstract>
+            <AuthorList>
+              <Author><LastName>Kim</LastName><Initials>JW</Initials></Author>
+              <Author><LastName>Lee</LastName><Initials>SH</Initials></Author>
+            </AuthorList>
+          </Article>
+        </MedlineCitation>
+        <PubmedData>
+          <History>
+            <PubMedPubDate PubStatus="entrez">
+              <Year>2026</Year><Month>12</Month><Day>07</Day>
+            </PubMedPubDate>
+          </History>
+          <ArticleIdList>
+            <ArticleId IdType="doi">10.1021/acssynbio.6c00001</ArticleId>
+          </ArticleIdList>
+        </PubmedData>
+      </PubmedArticle>
+    </PubmedArticleSet>
+    """
+    items = parse_pubmed_xml(sample_xml, {"43147257": 5.5}, fallback_date=date(2026, 12, 8))
+    assert len(items) == 1
+    it = items[0]
+    assert it.id == "doi:10.1021/acssynbio.6c00001"
+    assert it.url == "https://pubmed.ncbi.nlm.nih.gov/43147257/"
+    assert it.source == "PubMed · ACS Synth Biol"
+    assert it.published_date == "2026-12-07"
+    assert "E. coli" in it.title
+    assert "BACKGROUND:" in it.abstract and "5-fold higher yield" in it.abstract
+    assert it.authors == "Kim JW, Lee SH"
+    assert it.relevance_score == 5.5

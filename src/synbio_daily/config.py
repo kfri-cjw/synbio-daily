@@ -54,6 +54,18 @@ class KeywordsConfig(BaseModel):
     medium_priority: list[str] = Field(default_factory=list)
 
 
+class PubMedQueryConfig(BaseModel):
+    term: str
+    bonus: float = 4.0
+
+
+class PubMedSourceConfig(BaseModel):
+    enabled: bool = True
+    datetype: str = "edat"
+    max_results_per_query: int = 40
+    queries: list[PubMedQueryConfig] = Field(default_factory=list)
+
+
 class BioRxivSourceConfig(BaseModel):
     enabled: bool = True
     direct_categories: list[str] = Field(default_factory=lambda: ["synthetic biology"])
@@ -86,6 +98,7 @@ class RSSFeedConfig(BaseModel):
 
 
 class SourcesConfig(BaseModel):
+    pubmed: PubMedSourceConfig = Field(default_factory=PubMedSourceConfig)
     biorxiv: BioRxivSourceConfig = Field(default_factory=BioRxivSourceConfig)
     europepmc: EuropePMCSourceConfig = Field(default_factory=EuropePMCSourceConfig)
     arxiv: ArxivSourceConfig = Field(default_factory=ArxivSourceConfig)

@@ -187,6 +187,17 @@ keywords:
     - "미생물 균주"
 
 sources:
+  pubmed:
+    enabled: true
+    # Matches My NCBI alerts using Entrez Date (edat = date newly indexed in PubMed)
+    datetype: "edat"
+    max_results_per_query: 40
+    queries:
+      - term: '"synthetic biology" AND english[lang]'
+        bonus: 5.5
+      - term: '("metabolic engineering"[Title/Abstract] OR "de novo protein"[Title/Abstract] OR "protein design"[Title/Abstract] OR "genetic circuit"[Title/Abstract] OR "biofoundry"[Title/Abstract] OR "cell-free protein"[Title/Abstract] OR "cell-free synthesis"[Title/Abstract]) AND english[lang]'
+        bonus: 3.5
+
   biorxiv:
     enabled: true
     # Direct synthetic biology category always included (+6 bonus)

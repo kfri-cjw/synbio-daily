@@ -7,7 +7,7 @@
 ## 주요 기능
 
 - **다중 소스 자동 수집 & 자동 초록/본문 보강**
-  - **논문**: bioRxiv (`synthetic biology` 전수 + 유관 8개 분야 최대 1,200편 스캔), Europe PMC / PubMed (*ACS Synth Biol*, *Metab Eng*, *Nat Chem Biol*, *Nat Biotechnol*, *Trends Biotechnol* 등 + *Nature/Science/Cell/NAR* 키워드), Nature Portfolio RSS (*Synthetic Biology*, *Nature Biotechnology*, *Nature Chemical Biology*, *Nature Methods*), arXiv (`q-bio.BM/MN/QM` + `cs.LG/cs.AI` Bio-AI 쿼리)
+  - **논문**: **NCBI PubMed 공식 API (`edat` 등재일 기준 — My NCBI `'synthetic biology'` 알림과 동일, 직접 PubMed 링크 + 전체 초록)**, bioRxiv (`synthetic biology` 전수 + 유관 8개 분야 최대 1,200편 스캔), Europe PMC (*ACS Synth Biol*, *Metab Eng*, *Nat Chem Biol*, *Nat Biotechnol*, *Trends Biotechnol* 등 + *Nature/Science/Cell/NAR* 키워드), Nature Portfolio RSS (*Synthetic Biology*, *Nature Biotechnology*, *Nature Chemical Biology*, *Nature Methods*), arXiv (`q-bio.BM/MN/QM` + `cs.LG/cs.AI` Bio-AI 쿼리)
   - **뉴스**: SynBioBeta(Google News), MIT Technology Review Biotech, GEN, Labiotech.eu, MIT BioEng, Phys.org Biology, STAT News, Science News, ScienceDaily, **한국어 합성생물학/바이오파운드리 뉴스** (Google News KR · 바이오타임즈)
   - **보강 & 노이즈 제거**: 초록 없는 논문은 DOI로 Europe PMC·Crossref·페이지 메타에서 자동 보강, 임상 `cell-free DNA`·`Author Correction`·주가 찌라시(`Stocktwits`, `TradingView`, `[특징주]` 등) 자동 제외
 - **중복 제거 & 관련도 스코어링**
