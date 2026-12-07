@@ -23,6 +23,10 @@ limits:
   max_news_per_day: 10        # Top news items kept after relevance scoring
   seen_retention_days: 90     # How long to keep URL/DOI entries in data/seen.json
 
+enrichment:
+  enrich_paper_abstracts: true   # Fill missing abstracts (e.g. Nature RSS) via Europe PMC / Crossref / meta tags
+  enrich_news_snippets: true     # Fetch og:description / lead paragraphs for direct news articles lacking RSS text
+
 # 6 Core Categories for Synthetic Biology
 categories:
   - id: "protein-bio-ai"
@@ -50,7 +54,7 @@ categories:
     ko_label: "산업 · 투자 · 정책"
     color: "#8b5cf6"
 
-# Relevance keywords & weights used to score and filter items across general feeds
+# Relevance keywords, negative filters, and source blocklist
 keywords:
   exclude_phrases:
     - "cell-free dna"
@@ -66,7 +70,29 @@ keywords:
     - "corrigendum:"
     - "erratum:"
     - "retraction note:"
-  high_priority:  # +4 pts each
+    - "[특징주]"
+    - "특징주"
+    - "주가 급등"
+    - "주가 강세"
+    - "목표주가"
+  exclude_sources:
+    - "stocktwits"
+    - "tradingview"
+    - "yahoo finance"
+    - "seeking alpha"
+    - "benzinga"
+    - "marketbeat"
+    - "tipranks"
+    - "motley fool"
+    - "investorplace"
+    - "zacks"
+    - "gurufocus"
+    - "insider monkey"
+    - "simply wall st"
+    - "defense world"
+    - "etfdailynews"
+    - "naver blog"
+  high_priority:  # +4 pts each (+6 in title)
     - "synthetic biology"
     - "biofoundry"
     - "cell-free system"
@@ -101,7 +127,18 @@ keywords:
     - "rna switch"
     - "riboswitch"
     - "optogenetics"
-  medium_priority:  # +2 pts each
+    - "genome language model"
+    - "biological foundation model"
+    # Korean high-priority terms
+    - "합성생물학"
+    - "바이오파운드리"
+    - "단백질 설계"
+    - "대사공학"
+    - "무세포"
+    - "합성유전체"
+    - "인공세포"
+    - "정밀발효"
+  medium_priority:  # +2 pts each (+3 in title)
     - "crispr"
     - "cas9"
     - "cas12"
@@ -110,6 +147,7 @@ keywords:
     - "genome engineering"
     - "protein engineering"
     - "enzyme engineering"
+    - "enzyme design"
     - "protein language model"
     - "alphafold"
     - "rfdiffusion"
@@ -138,11 +176,20 @@ keywords:
     - "self-driving lab"
     - "biosecurity"
     - "biotech"
+    # Korean medium-priority terms
+    - "유전자편집"
+    - "유전자 편집"
+    - "유전자가위"
+    - "크리스퍼"
+    - "바이오제조"
+    - "단백질 공학"
+    - "효소 공학"
+    - "미생물 균주"
 
 sources:
   biorxiv:
     enabled: true
-    # Direct synthetic biology category always included (+5 bonus)
+    # Direct synthetic biology category always included (+6 bonus)
     direct_categories:
       - "synthetic biology"
     # Secondary categories scanned with keyword filtering
@@ -155,7 +202,7 @@ sources:
       - "microbiology"
       - "molecular biology"
       - "systems biology"
-    max_pages: 4  # 100 items per page from bioRxiv API
+    max_pages: 12  # Up to 1,200 preprints scanned per window so weekday spikes never truncate synbio
 
   europepmc:
     enabled: true
@@ -190,26 +237,49 @@ sources:
       - "q-bio.MN"
       - "q-bio.QM"
     max_results: 35
+    # Additional cs.LG / cs.AI query to catch protein design & bio foundation models
+    bioai_query: '(cat:cs.LG OR cat:cs.AI) AND (all:"protein design" OR all:"protein language model" OR all:"synthetic biology" OR all:"genome language model" OR all:"de novo protein" OR all:"biological foundation model" OR all:"enzyme design")'
+    bioai_max_results: 20
 
-  nature_synbio_rss:
-    enabled: true
-    name: "Nature — Synthetic Biology"
-    url: "https://www.nature.com/subjects/synthetic-biology.rss"
-    always_relevant: true
+  paper_rss_feeds:
+    - name: "Nature — Synthetic Biology"
+      url: "https://www.nature.com/subjects/synthetic-biology.rss"
+      always_relevant: true
+      priority_bonus: 6.5
+    - name: "Nature Biotechnology"
+      url: "https://www.nature.com/nbt.rss"
+      always_relevant: false
+      priority_bonus: 4.0
+    - name: "Nature Chemical Biology"
+      url: "https://www.nature.com/nchembio.rss"
+      always_relevant: false
+      priority_bonus: 4.0
+    - name: "Nature Methods"
+      url: "https://www.nature.com/nmeth.rss"
+      always_relevant: false
+      priority_bonus: 3.0
 
   news_feeds:
     - name: "SynBioBeta (via Google News)"
-      url: "https://news.google.com/rss/search?q=site:synbiobeta.com+when:7d&hl=en-US&gl=US&ceid=US:en"
+      url: "https://news.google.com/rss/search?q=%22SynBioBeta%22+when:7d&hl=en-US&gl=US&ceid=US:en"
       always_relevant: true
       priority_bonus: 4
     - name: "Google News — Synthetic Biology"
       url: "https://news.google.com/rss/search?q=(%22synthetic+biology%22+OR+%22biofoundry%22+OR+%22cell-free+system%22+OR+%22cell-free+synthesis%22+OR+%22biomanufacturing%22)+when:3d&hl=en-US&gl=US&ceid=US:en"
       always_relevant: true
-      priority_bonus: 3
+      priority_bonus: 1
     - name: "Google News — Bio-AI & CRISPR"
       url: "https://news.google.com/rss/search?q=(%22protein+design%22+OR+%22CRISPR%22+OR+%22metabolic+engineering%22)+biotech+when:3d&hl=en-US&gl=US&ceid=US:en"
       always_relevant: false
       priority_bonus: 2
+    - name: "Google News KR — 합성생물학 · 바이오파운드리"
+      url: "https://news.google.com/rss/search?q=%ED%95%A9%EC%84%B1%EC%83%9D%EB%AC%BC%ED%95%99+OR+%EB%B0%94%EC%9D%B4%EC%98%A4%ED%8C%8C%EC%9A%B4%EB%93%9C%EB%A6%AC+OR+%EC%9C%A0%EC%A0%84%EC%9E%90%ED%8E%B8%EC%A7%91+OR+%22%EB%8B%A8%EB%B0%B1%EC%A7%88+%EC%84%A4%EA%B3%84%22&hl=ko&gl=KR&ceid=KR:ko"
+      always_relevant: false
+      priority_bonus: 3
+    - name: "MIT Technology Review — Biotech"
+      url: "https://www.technologyreview.com/topic/biotechnology/feed"
+      always_relevant: false
+      priority_bonus: 3
     - name: "GEN (Genetic Engineering & Biotech News)"
       url: "https://www.genengnews.com/feed/"
       always_relevant: false
@@ -222,6 +292,14 @@ sources:
       url: "https://news.mit.edu/rss/topic/biological-engineering"
       always_relevant: true
       priority_bonus: 3
+    - name: "Phys.org — Biology News"
+      url: "https://phys.org/rss-feed/biology-news/"
+      always_relevant: false
+      priority_bonus: 1.5
+    - name: "바이오타임즈 (BioTimes KR)"
+      url: "https://www.biotimes.co.kr/rss/allArticle.xml"
+      always_relevant: false
+      priority_bonus: 2
     - name: "STAT News"
       url: "https://www.statnews.com/feed/"
       always_relevant: false

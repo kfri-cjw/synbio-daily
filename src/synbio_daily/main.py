@@ -11,7 +11,12 @@ from zoneinfo import ZoneInfo
 
 from .builder import build_site, save_digest_json
 from .config import load_config
-from .fetchers import fetch_all_news, fetch_all_papers
+from .fetchers import (
+    enrich_news_snippets,
+    enrich_paper_abstracts,
+    fetch_all_news,
+    fetch_all_papers,
+)
 from .fetchers.utils import title_fingerprint
 from .filter import load_seen, save_seen, score_and_select
 from .models import DailyDigest
@@ -139,6 +144,10 @@ def main(argv: list[str] | None = None) -> int:
 
     combined = [*papers, *news]
     logger.info("Selected %d papers and %d news items", len(papers), len(news))
+
+    # 2.5. Enrich missing abstracts / direct news snippets before summarization
+    enrich_paper_abstracts(papers, cfg)
+    enrich_news_snippets(news, cfg)
 
     # 3. Summarize with Gemini 4 Hydrogen (or fallback)
     model_used, exec_summary, top_picks = summarize_with_gemini(

@@ -28,6 +28,10 @@ def test_config_defaults():
     assert cfg.llm.model == "gemini-4-hydrogen"
     assert cfg.llm.thinking_level == "LOW"
     assert len(cfg.categories) == 6
+    assert cfg.sources.biorxiv.max_pages >= 12
+    assert "cs.LG" in cfg.sources.arxiv.bioai_query
+    assert len(cfg.sources.paper_rss_feeds) >= 4
+    assert "stocktwits" in cfg.keywords.exclude_sources
 
 
 def test_filter_scoring_and_dedup(tmp_path: Path):
@@ -73,15 +77,46 @@ def test_filter_scoring_and_dedup(tmp_path: Path):
             abstract="Serum cell-free DNA methylation biomarker for lung cancer.",
             relevance_score=4.0,
         ),
+        FeedItem(
+            id="url:stock-spam",
+            kind="news",
+            title="ARK Invest buys CRISPR biotech stock",
+            url="https://example.org/stock",
+            source="Stocktwits",
+            published_date="2026-12-08",
+            abstract="CRISPR stock surges.",
+            relevance_score=5.0,
+        ),
+        FeedItem(
+            id="url:kr-stock-spam",
+            kind="news",
+            title="[특징주] 합성생물학 관련주 장중 급등",
+            url="https://example.org/kr-stock",
+            source="바이오타임즈",
+            published_date="2026-12-08",
+            abstract="합성생물학 기대감에 강세.",
+            relevance_score=5.0,
+        ),
+        FeedItem(
+            id="url:kr-real-synbio",
+            kind="news",
+            title="국내 연구팀, AI 바이오파운드리로 고효율 효소 개발",
+            url="https://example.org/kr-synbio",
+            source="바이오스펙테이터",
+            published_date="2026-12-08",
+            abstract="합성생물학을 활용한 자동화 균주 개발 성과.",
+            relevance_score=2.0,
+        ),
     ]
 
     seen_path = tmp_path / "seen.json"
     selected = score_and_select(items, cfg, seen={}, max_items=10, min_score=2.0)
-    assert len(selected) == 1
-    assert selected[0].id == "doi:10.1101/2026.01.01"
+    ids = [s.id for s in selected]
+    assert ids == ["doi:10.1101/2026.01.01", "url:kr-real-synbio"]
     assert selected[0].relevance_score > 15.0
+    assert "바이오파운드리" in selected[1].matched_keywords
 
-    # After saving to seen.json, the same item should be filtered out
+    # After saving to seen.json, both items (including Korean title fingerprint) should be filtered out
     save_seen(seen_path, {}, selected, today=date(2026, 12, 8))
     seen_reloaded = load_seen(seen_path)
     second_pass = score_and_select(items, cfg, seen=seen_reloaded, max_items=10, min_score=2.0)

@@ -88,6 +88,9 @@ _FALLBACK_RULES: list[tuple[str, tuple[str, ...]]] = [
             "structure prediction",
             "binder",
             "antibody design",
+            "단백질 설계",
+            "단백질 공학",
+            "효소 공학",
         ),
     ),
     (
@@ -111,6 +114,11 @@ _FALLBACK_RULES: list[tuple[str, tuple[str, ...]]] = [
             "optogenetics",
             "transposase",
             "recombinase",
+            "유전자편집",
+            "유전자 편집",
+            "유전자가위",
+            "크리스퍼",
+            "합성유전체",
         ),
     ),
     (
@@ -130,13 +138,20 @@ _FALLBACK_RULES: list[tuple[str, tuple[str, ...]]] = [
             "biosynthesis",
             "biosynthetic",
             "bioproduction",
+            "대사공학",
+            "바이오파운드리",
+            "바이오제조",
+            "정밀발효",
         ),
     ),
     (
         "cell-free-tools",
         (
-            "cell-free",
-            "cell free",
+            "cell-free system",
+            "cell-free synthesis",
+            "cell-free protein",
+            "cell-free expression",
+            "cell-free transcription",
             "dna synthesis",
             "enzymatic dna",
             "biosensor",
@@ -149,6 +164,8 @@ _FALLBACK_RULES: list[tuple[str, tuple[str, ...]]] = [
             "biocomputing",
             "xenobiology",
             "genetic code expansion",
+            "무세포",
+            "인공세포",
         ),
     ),
     (
@@ -329,7 +346,7 @@ def summarize_with_gemini(
 
 [규칙]
 1. 각 항목의 `item_id`를 정확히 그대로 반환하세요.
-2. `ko_title`: 자연스러운 한국어 제목. CRISPR, RFdiffusion, biofoundry, cell-free 같은 핵심 영문 전문용어는 억지 번역하지 말고 그대로 병기하세요.
+2. `ko_title`: 자연스러운 한국어 제목(원문이 이미 한국어면 다듬기만 하고 중복 번역하지 마세요). CRISPR, RFdiffusion, biofoundry, cell-free 같은 핵심 영문 전문용어는 억지 번역하지 말고 그대로 병기하세요.
 3. `ko_summary`: 2~3문장 한국어 요약. 논문은 [연구 목적/방법/핵심 성과], 뉴스는 [핵심 사실/배경/의미]가 드러나게 작성하세요. 초록이 비어 있는 뉴스는 제목에 없는 내용을 지어내지 말고 간결히 1~2문장으로 정리하세요.
 4. `why_it_matters`: 합성생물학 관점에서 왜 주목할 만한지 한 문장.
 5. `category`: 반드시 아래 6개 ID 중 가장 적합한 하나를 선택하세요:

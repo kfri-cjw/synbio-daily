@@ -15,7 +15,7 @@ class SiteConfig(BaseModel):
     subtitle: str = "매일 아침 합성생물학 논문 & 뉴스 브리핑"
     description: str = "Daily synthetic biology paper & news digest."
     timezone: str = "Asia/Seoul"
-    base_url: str = "https://your-username.github.io/synbio-daily"
+    base_url: str = "https://kfri-cjw.github.io/synbio-daily"
     max_archive_days_in_nav: int = 30
     rss_max_items: int = 50
 
@@ -35,6 +35,11 @@ class LimitsConfig(BaseModel):
     seen_retention_days: int = 90
 
 
+class EnrichmentConfig(BaseModel):
+    enrich_paper_abstracts: bool = True
+    enrich_news_snippets: bool = True
+
+
 class CategoryConfig(BaseModel):
     id: str
     label: str
@@ -44,6 +49,7 @@ class CategoryConfig(BaseModel):
 
 class KeywordsConfig(BaseModel):
     exclude_phrases: list[str] = Field(default_factory=list)
+    exclude_sources: list[str] = Field(default_factory=list)
     high_priority: list[str] = Field(default_factory=list)
     medium_priority: list[str] = Field(default_factory=list)
 
@@ -52,7 +58,7 @@ class BioRxivSourceConfig(BaseModel):
     enabled: bool = True
     direct_categories: list[str] = Field(default_factory=lambda: ["synthetic biology"])
     keyword_categories: list[str] = Field(default_factory=list)
-    max_pages: int = 4
+    max_pages: int = 12
 
 
 class EuropePMCSourceConfig(BaseModel):
@@ -67,6 +73,8 @@ class ArxivSourceConfig(BaseModel):
     enabled: bool = True
     categories: list[str] = Field(default_factory=lambda: ["q-bio.BM", "q-bio.MN"])
     max_results: int = 35
+    bioai_query: str = ""
+    bioai_max_results: int = 20
 
 
 class RSSFeedConfig(BaseModel):
@@ -81,6 +89,8 @@ class SourcesConfig(BaseModel):
     biorxiv: BioRxivSourceConfig = Field(default_factory=BioRxivSourceConfig)
     europepmc: EuropePMCSourceConfig = Field(default_factory=EuropePMCSourceConfig)
     arxiv: ArxivSourceConfig = Field(default_factory=ArxivSourceConfig)
+    paper_rss_feeds: list[RSSFeedConfig] = Field(default_factory=list)
+    # Legacy single-feed fallback for backward compatibility
     nature_synbio_rss: RSSFeedConfig | None = None
     news_feeds: list[RSSFeedConfig] = Field(default_factory=list)
 
@@ -89,6 +99,7 @@ class AppConfig(BaseModel):
     site: SiteConfig = Field(default_factory=SiteConfig)
     llm: LLMConfig = Field(default_factory=LLMConfig)
     limits: LimitsConfig = Field(default_factory=LimitsConfig)
+    enrichment: EnrichmentConfig = Field(default_factory=EnrichmentConfig)
     categories: list[CategoryConfig] = Field(default_factory=list)
     keywords: KeywordsConfig = Field(default_factory=KeywordsConfig)
     sources: SourcesConfig = Field(default_factory=SourcesConfig)

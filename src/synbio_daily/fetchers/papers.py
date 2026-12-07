@@ -1,4 +1,4 @@
-"""Paper fetchers: bioRxiv API, Europe PMC API, Nature Synthetic Biology RSS, and arXiv API."""
+"""Paper fetchers: bioRxiv API, Europe PMC API, Nature Portfolio RSS, arXiv q-bio & Bio-AI, plus DOI abstract enrichment."""
 
 from __future__ import annotations
 
@@ -8,8 +8,9 @@ from datetime import date, timedelta
 
 import feedparser
 import httpx
+from bs4 import BeautifulSoup
 
-from ..config import AppConfig
+from ..config import AppConfig, RSSFeedConfig
 from ..models import FeedItem
 from .utils import USER_AGENT, clean_html, make_item_id, normalize_doi, parse_entry_date
 
@@ -34,7 +35,7 @@ def fetch_biorxiv(
     start_date: date,
     end_date: date,
 ) -> list[FeedItem]:
-    """Fetch recent preprints from the bioRxiv REST API."""
+    """Fetch recent preprints from the bioRxiv REST API (scans up to max_pages * 100 preprints)."""
     src_cfg = cfg.sources.biorxiv
     if not src_cfg.enabled:
         return []
@@ -46,6 +47,7 @@ def fetch_biorxiv(
     # Keep the latest version per DOI
     by_doi: dict[str, tuple[int, FeedItem]] = {}
     cursor = 0
+    pages_fetched = 0
 
     for page in range(src_cfg.max_pages):
         url = (
@@ -63,6 +65,7 @@ def fetch_biorxiv(
         collection = payload.get("collection") or []
         if not collection:
             break
+        pages_fetched += 1
 
         for row in collection:
             cat = (row.get("category") or "").strip().lower()
@@ -103,7 +106,7 @@ def fetch_biorxiv(
             break
 
     items = [pair[1] for pair in by_doi.values()]
-    logger.info("bioRxiv fetched %d candidate preprints", len(items))
+    logger.info("bioRxiv fetched %d candidate preprints (%d pages scanned)", len(items), pages_fetched)
     return items
 
 
@@ -198,15 +201,13 @@ def fetch_europepmc(
     return items
 
 
-def fetch_nature_synbio_rss(
+def _fetch_single_paper_rss(
     client: httpx.Client,
-    cfg: AppConfig,
+    rss_cfg: RSSFeedConfig,
     start_date: date,
     end_date: date,
 ) -> list[FeedItem]:
-    """Fetch curated Nature portfolio Synthetic Biology subject feed."""
-    rss_cfg = cfg.sources.nature_synbio_rss
-    if not rss_cfg or not rss_cfg.enabled:
+    if not rss_cfg.enabled:
         return []
 
     try:
@@ -214,14 +215,14 @@ def fetch_nature_synbio_rss(
         resp.raise_for_status()
         parsed = feedparser.parse(resp.text)
     except Exception as exc:
-        logger.warning("Nature SynBio RSS fetch failed: %s", exc)
+        logger.warning("Paper RSS fetch failed [%s]: %s", rss_cfg.name, exc)
         return []
 
     items: list[FeedItem] = []
-    # Nature subject RSS updates a bit slower than daily preprints; allow slightly wider window
+    # Portfolio RSS feeds publish weekly/biweekly batches; allow +4 days window (dedup handles repeats)
     cutoff = start_date - timedelta(days=4)
 
-    for entry in parsed.entries:
+    for entry in parsed.entries[:25]:
         pub = parse_entry_date(entry)
         if pub and pub < cutoff:
             continue
@@ -238,10 +239,16 @@ def fetch_nature_synbio_rss(
                 doi = f"10.1038/{m.group(1).lower()}"
 
         abstract = clean_html(entry.get("summary") or entry.get("description"), max_chars=1800)
+        # Nature RDF feeds sometimes put just "Journal, Published online: ..." in description; treat as empty
+        if re.match(r"^Nature[\w\s]*,\s*Published online:", abstract, re.I) and len(abstract) < 160:
+            abstract = ""
+
         source_name = entry.get("prism_publicationname") or rss_cfg.name
         authors = ""
         if entry.get("authors"):
             authors = _format_authors([a.get("name", "") for a in entry.get("authors", [])])
+
+        base_bonus = rss_cfg.priority_bonus if rss_cfg.always_relevant else max(0.0, rss_cfg.priority_bonus - 2.0)
 
         items.append(
             FeedItem(
@@ -254,33 +261,47 @@ def fetch_nature_synbio_rss(
                 authors=authors,
                 doi=doi,
                 abstract=abstract,
-                relevance_score=6.5,
+                relevance_score=base_bonus,
             )
         )
 
-    logger.info("Nature SynBio RSS fetched %d candidate papers", len(items))
+    logger.info("Paper RSS [%s] fetched %d candidates", rss_cfg.name, len(items))
     return items
 
 
-def fetch_arxiv(
+def fetch_paper_rss_feeds(
     client: httpx.Client,
     cfg: AppConfig,
     start_date: date,
     end_date: date,
 ) -> list[FeedItem]:
-    """Fetch recent quantitative biology / Bio-AI preprints from arXiv API."""
-    src_cfg = cfg.sources.arxiv
-    if not src_cfg.enabled or not src_cfg.categories:
-        return []
+    """Fetch curated journal/subject paper RSS feeds (Nature SynBio, Nat Biotechnol, Nat Chem Biol, etc.)."""
+    feeds = list(cfg.sources.paper_rss_feeds)
+    if not feeds and cfg.sources.nature_synbio_rss:
+        feeds.append(cfg.sources.nature_synbio_rss)
 
-    cat_query = " OR ".join(f"cat:{c}" for c in src_cfg.categories)
+    items: list[FeedItem] = []
+    for rss_cfg in feeds:
+        items.extend(_fetch_single_paper_rss(client, rss_cfg, start_date, end_date))
+    return items
+
+
+def _run_arxiv_query(
+    client: httpx.Client,
+    search_query: str,
+    max_results: int,
+    source_label: str,
+    start_date: date,
+    end_date: date,
+    base_bonus: float = 0.0,
+) -> list[FeedItem]:
     try:
         resp = client.get(
             "https://export.arxiv.org/api/query",
             params={
-                "search_query": cat_query,
+                "search_query": search_query,
                 "start": "0",
-                "max_results": str(src_cfg.max_results),
+                "max_results": str(max_results),
                 "sortBy": "submittedDate",
                 "sortOrder": "descending",
             },
@@ -289,7 +310,7 @@ def fetch_arxiv(
         resp.raise_for_status()
         parsed = feedparser.parse(resp.text)
     except Exception as exc:
-        logger.warning("arXiv fetch failed: %s", exc)
+        logger.warning("arXiv fetch failed [%s]: %s", source_label, exc)
         return []
 
     items: list[FeedItem] = []
@@ -319,17 +340,166 @@ def fetch_arxiv(
                 kind="paper",
                 title=title,
                 url=link,
-                source="arXiv · q-bio",
+                source=source_label,
                 published_date=(pub or end_date).isoformat(),
                 authors=authors,
                 doi=arxiv_id,
                 abstract=abstract,
-                relevance_score=0.0,
+                relevance_score=base_bonus,
             )
         )
 
-    logger.info("arXiv fetched %d candidate preprints", len(items))
+    logger.info("arXiv [%s] fetched %d candidate preprints", source_label, len(items))
     return items
+
+
+def fetch_arxiv(
+    client: httpx.Client,
+    cfg: AppConfig,
+    start_date: date,
+    end_date: date,
+) -> list[FeedItem]:
+    """Fetch recent q-bio and cs.LG/cs.AI Bio-AI preprints from arXiv API."""
+    src_cfg = cfg.sources.arxiv
+    if not src_cfg.enabled:
+        return []
+
+    items: list[FeedItem] = []
+    if src_cfg.categories:
+        cat_query = " OR ".join(f"cat:{c}" for c in src_cfg.categories)
+        items.extend(
+            _run_arxiv_query(
+                client,
+                search_query=cat_query,
+                max_results=src_cfg.max_results,
+                source_label="arXiv · q-bio",
+                start_date=start_date,
+                end_date=end_date,
+                base_bonus=0.0,
+            )
+        )
+
+    if src_cfg.bioai_query:
+        items.extend(
+            _run_arxiv_query(
+                client,
+                search_query=src_cfg.bioai_query,
+                max_results=src_cfg.bioai_max_results,
+                source_label="arXiv · Bio-AI",
+                start_date=start_date,
+                end_date=end_date,
+                base_bonus=2.0,
+            )
+        )
+
+    return items
+
+
+def _lookup_abstract_europepmc(client: httpx.Client, doi: str) -> tuple[str, str]:
+    """Return (abstract, authors) from Europe PMC for a given DOI."""
+    try:
+        resp = client.get(
+            "https://www.ebi.ac.uk/europepmc/webservices/rest/search",
+            params={"query": f'DOI:"{doi}"', "resultType": "core", "format": "json"},
+            timeout=10.0,
+        )
+        resp.raise_for_status()
+        results = resp.json().get("resultList", {}).get("result") or []
+        if results:
+            row = results[0]
+            abs_text = clean_html(row.get("abstractText"), max_chars=1800)
+            authors = _format_authors(row.get("authorString") or "")
+            return abs_text, authors
+    except Exception:
+        pass
+    return "", ""
+
+
+def _lookup_abstract_crossref(client: httpx.Client, doi: str) -> tuple[str, str]:
+    """Return (abstract, authors) from Crossref REST API for a given DOI."""
+    try:
+        resp = client.get(f"https://api.crossref.org/works/{doi}", timeout=10.0)
+        resp.raise_for_status()
+        msg = resp.json().get("message") or {}
+        abs_text = clean_html(msg.get("abstract"), max_chars=1800)
+        raw_authors = msg.get("author") or []
+        names = [
+            f"{a.get('given', '')} {a.get('family', '')}".strip()
+            for a in raw_authors
+            if a.get("family")
+        ]
+        return abs_text, _format_authors(names)
+    except Exception:
+        pass
+    return "", ""
+
+
+def _lookup_abstract_webpage(client: httpx.Client, url: str) -> str:
+    """Polite meta-tag / abstract-section extraction for publisher landing pages (e.g. Nature)."""
+    try:
+        resp = client.get(url, timeout=8.0)
+        if resp.status_code != 200 or "html" not in (resp.headers.get("content-type") or "").lower():
+            return ""
+        soup = BeautifulSoup(resp.text[:250_000], "html.parser")
+        # 1) Nature / Springer abstract container
+        abs_div = soup.find("div", id=re.compile(r"^Abs\d+-content$"))
+        if abs_div:
+            text = clean_html(str(abs_div), max_chars=1800)
+            if len(text) >= 120:
+                return text
+        # 2) Scholarly meta description tags
+        for attr, val in (
+            ("name", "dc.description"),
+            ("name", "citation_abstract"),
+            ("property", "og:description"),
+            ("name", "description"),
+        ):
+            tag = soup.find("meta", attrs={attr: re.compile(f"^{re.escape(val)}$", re.I)})
+            if tag and tag.get("content"):
+                text = clean_html(tag["content"], max_chars=1500)
+                if len(text) >= 100:
+                    return text
+    except Exception:
+        pass
+    return ""
+
+
+def enrich_paper_abstracts(papers: list[FeedItem], cfg: AppConfig) -> int:
+    """Fill missing/short abstracts on selected papers via Europe PMC -> Crossref -> meta tags."""
+    if not cfg.enrichment.enrich_paper_abstracts:
+        return 0
+
+    targets = [p for p in papers if len(p.abstract.strip()) < 160]
+    if not targets:
+        return 0
+
+    enriched = 0
+    headers = {"User-Agent": USER_AGENT}
+    with httpx.Client(headers=headers, follow_redirects=True) as client:
+        for paper in targets:
+            found_abs = ""
+            found_authors = ""
+            if paper.doi:
+                found_abs, found_authors = _lookup_abstract_europepmc(client, paper.doi)
+                if len(found_abs) < 120:
+                    cr_abs, cr_authors = _lookup_abstract_crossref(client, paper.doi)
+                    if len(cr_abs) > len(found_abs):
+                        found_abs = cr_abs
+                    if not found_authors and cr_authors:
+                        found_authors = cr_authors
+            if len(found_abs) < 120 and paper.url:
+                web_abs = _lookup_abstract_webpage(client, paper.url)
+                if len(web_abs) > len(found_abs):
+                    found_abs = web_abs
+
+            if found_authors and not paper.authors:
+                paper.authors = found_authors
+            if len(found_abs) > len(paper.abstract):
+                paper.abstract = found_abs
+                enriched += 1
+
+    logger.info("Enriched abstracts for %d/%d selected papers lacking RSS abstracts", enriched, len(targets))
+    return enriched
 
 
 def fetch_all_papers(cfg: AppConfig, start_date: date, end_date: date) -> list[FeedItem]:
@@ -339,6 +509,6 @@ def fetch_all_papers(cfg: AppConfig, start_date: date, end_date: date) -> list[F
     with httpx.Client(headers=headers, follow_redirects=True) as client:
         items.extend(fetch_biorxiv(client, cfg, start_date, end_date))
         items.extend(fetch_europepmc(client, cfg, start_date, end_date))
-        items.extend(fetch_nature_synbio_rss(client, cfg, start_date, end_date))
+        items.extend(fetch_paper_rss_feeds(client, cfg, start_date, end_date))
         items.extend(fetch_arxiv(client, cfg, start_date, end_date))
     return items

@@ -77,8 +77,8 @@ def make_item_id(doi: str = "", url: str = "", title: str = "") -> str:
 
 
 def title_fingerprint(title: str) -> str:
-    """Normalized alphanumeric fingerprint for cross-source title deduplication."""
-    return re.sub(r"[^a-z0-9]+", "", title.lower())
+    """Normalized Unicode fingerprint (ASCII + Hangul/etc.) for cross-source title dedup."""
+    return re.sub(r"[^\w]+", "", title.lower()).replace("_", "")
 
 
 def parse_entry_date(entry: dict) -> date | None:

@@ -1,4 +1,4 @@
-"""Deduplication, relevance scoring, and top-N selection."""
+"""Deduplication, negative/source filtering, relevance scoring, and top-N selection."""
 
 from __future__ import annotations
 
@@ -55,8 +55,12 @@ def _compile_patterns(keywords: list[str]) -> list[tuple[str, re.Pattern[str]]]:
         kw_clean = kw.strip()
         if not kw_clean:
             continue
-        # Word-boundary match to avoid spurious substring matches
-        pattern = re.compile(rf"(?<!\w){re.escape(kw_clean)}(?!\w)", re.IGNORECASE)
+        if kw_clean.isascii():
+            # Word-boundary match for English keywords to prevent substring noise
+            pattern = re.compile(rf"(?<!\w){re.escape(kw_clean)}(?!\w)", re.IGNORECASE)
+        else:
+            # Korean/non-ASCII terms attach particles directly (e.g., 합성생물학을)
+            pattern = re.compile(re.escape(kw_clean), re.IGNORECASE)
         compiled.append((kw_clean, pattern))
     return compiled
 
@@ -70,6 +74,7 @@ def score_and_select(
 ) -> list[FeedItem]:
     """Deduplicate items (against seen store and intra-batch) and pick top relevance items."""
     exclude_terms = [p.strip().lower() for p in cfg.keywords.exclude_phrases if p.strip()]
+    exclude_sources = [s.strip().lower() for s in cfg.keywords.exclude_sources if s.strip()]
     high_pats = _compile_patterns(cfg.keywords.high_priority)
     med_pats = _compile_patterns(cfg.keywords.medium_priority)
 
@@ -77,8 +82,13 @@ def score_and_select(
     seen_fps: set[str] = set()
 
     for item in items:
-        fp_key = f"fp:{title_fingerprint(item.title)[:48]}"
-        if item.id in seen or fp_key in seen:
+        source_lower = item.source.lower()
+        if any(ex_src in source_lower for ex_src in exclude_sources):
+            continue
+
+        fp = title_fingerprint(item.title)
+        fp_key = f"fp:{fp[:48]}" if fp else ""
+        if item.id in seen or (fp_key and fp_key in seen):
             continue
 
         # Score against title (1.5x weight) + abstract
@@ -86,7 +96,7 @@ def score_and_select(
         full_text = f"{item.title} {item.abstract}"
         full_lower = full_text.lower()
 
-        # Drop known off-topic false positives (e.g., clinical cfDNA, errata/corrections)
+        # Drop known off-topic false positives (e.g., clinical cfDNA, errata/corrections, stock spam)
         if any(ex in full_lower for ex in exclude_terms):
             continue
 
@@ -112,6 +122,10 @@ def score_and_select(
         if score < min_score:
             continue
 
+        # Prefer direct news outlets with rich RSS snippets over headline-only aggregators
+        if item.kind == "news" and len(item.abstract.strip()) >= 120:
+            score += 2.0
+
         item.relevance_score = round(score, 2)
         item.matched_keywords = list(dict.fromkeys(matched))[:8]
 
@@ -120,9 +134,10 @@ def score_and_select(
             if item.relevance_score > deduped_by_id[item.id].relevance_score:
                 deduped_by_id[item.id] = item
             continue
-        if fp_key in seen_fps:
+        if fp_key and fp_key in seen_fps:
             continue
-        seen_fps.add(fp_key)
+        if fp_key:
+            seen_fps.add(fp_key)
         deduped_by_id[item.id] = item
 
     ranked = sorted(

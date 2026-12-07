@@ -1,12 +1,15 @@
-"""News & industry RSS fetchers for SynBio Daily."""
+"""News & industry RSS fetchers and polite article snippet enrichment for SynBio Daily."""
 
 from __future__ import annotations
 
 import logging
+import re
+import time
 from datetime import date, timedelta
 
 import feedparser
 import httpx
+from bs4 import BeautifulSoup
 
 from ..config import AppConfig, RSSFeedConfig
 from ..models import FeedItem
@@ -36,7 +39,7 @@ def _parse_single_feed(
     cutoff = start_date - timedelta(days=2)
     items: list[FeedItem] = []
 
-    for entry in parsed.entries[:25]:
+    for entry in parsed.entries[:30]:
         pub = parse_entry_date(entry)
         if pub and pub < cutoff:
             continue
@@ -89,11 +92,82 @@ def _parse_single_feed(
     return items
 
 
+def _fetch_article_snippet(client: httpx.Client, url: str) -> str:
+    """Politely extract og:description/meta description and lead paragraphs from a direct article URL."""
+    if "news.google.com" in url:
+        return ""
+    try:
+        resp = client.get(url, timeout=6.0)
+        if resp.status_code != 200 or "html" not in (resp.headers.get("content-type") or "").lower():
+            return ""
+        soup = BeautifulSoup(resp.text[:180_000], "html.parser")
+
+        meta_desc = ""
+        for attr, val in (("property", "og:description"), ("name", "description")):
+            tag = soup.find("meta", attrs={attr: re.compile(f"^{re.escape(val)}$", re.I)})
+            if tag and tag.get("content"):
+                candidate = clean_html(tag["content"], max_chars=500)
+                if len(candidate) > len(meta_desc):
+                    meta_desc = candidate
+
+        # Collect first 2 substantial paragraphs from <article> or main body
+        container = soup.find("article") or soup
+        paras: list[str] = []
+        for p in container.find_all("p", limit=12):
+            txt = clean_html(str(p), max_chars=450)
+            if len(txt) < 65:
+                continue
+            low = txt.lower()
+            if any(skip in low for skip in ("cookie", "subscribe", "sign in", "javascript", "all rights reserved")):
+                continue
+            paras.append(txt)
+            if len(paras) >= 2:
+                break
+
+        combined = " ".join(paras)
+        if len(combined) >= 140:
+            return clean_html(combined, max_chars=950)
+        return meta_desc
+    except Exception:
+        return ""
+
+
+def enrich_news_snippets(news_items: list[FeedItem], cfg: AppConfig) -> int:
+    """Enrich selected direct-URL news items that have empty or very short RSS snippets."""
+    if not cfg.enrichment.enrich_news_snippets:
+        return 0
+
+    targets = [
+        n
+        for n in news_items
+        if len(n.abstract.strip()) < 100 and "news.google.com" not in n.url
+    ]
+    if not targets:
+        return 0
+
+    enriched = 0
+    headers = {"User-Agent": USER_AGENT}
+    with httpx.Client(headers=headers, follow_redirects=True) as client:
+        for item in targets:
+            snippet = _fetch_article_snippet(client, item.url)
+            if len(snippet) > len(item.abstract):
+                item.abstract = snippet
+                enriched += 1
+
+    logger.info("Enriched snippets for %d/%d direct news items", enriched, len(targets))
+    return enriched
+
+
 def fetch_all_news(cfg: AppConfig, start_date: date, end_date: date) -> list[FeedItem]:
     """Fetch candidate news articles from all configured RSS feeds."""
     headers = {"User-Agent": USER_AGENT}
     items: list[FeedItem] = []
+    seen_google = False
     with httpx.Client(headers=headers, follow_redirects=True) as client:
         for feed_cfg in cfg.sources.news_feeds:
+            if "news.google.com" in feed_cfg.url:
+                if seen_google:
+                    time.sleep(0.6)
+                seen_google = True
             items.extend(_parse_single_feed(client, feed_cfg, start_date, end_date))
     return items
