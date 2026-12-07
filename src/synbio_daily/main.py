@@ -19,7 +19,7 @@ from .fetchers import (
 )
 from .fetchers.utils import title_fingerprint
 from .filter import load_seen, save_seen, score_and_select
-from .models import DailyDigest
+from .models import DailyDigest, FeedItem
 from .summarizer import summarize_with_gemini
 
 logger = logging.getLogger("synbio_daily")
@@ -32,6 +32,22 @@ def _configure_logging(verbose: bool) -> None:
         format="%(asctime)s [%(levelname)s] %(name)s: %(message)s",
         datefmt="%H:%M:%S",
     )
+
+
+def _merge_items(existing: list[FeedItem], incoming: list[FeedItem]) -> list[FeedItem]:
+    """Merge incoming items into existing list without duplicates (preserving existing summaries)."""
+    merged = list(existing)
+    known_ids = {it.id for it in existing}
+    known_fps = {title_fingerprint(it.title)[:48] for it in existing if title_fingerprint(it.title)}
+    for item in incoming:
+        fp = title_fingerprint(item.title)[:48]
+        if item.id in known_ids or (fp and fp in known_fps):
+            continue
+        merged.append(item)
+        known_ids.add(item.id)
+        if fp:
+            known_fps.add(fp)
+    return merged
 
 
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -68,6 +84,11 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         help="Do not update data/seen.json (useful for repeated local tests)",
     )
     parser.add_argument(
+        "--fresh",
+        action="store_true",
+        help="Overwrite today's digest from scratch (ignores today's entries in seen.json and existing today snapshot)",
+    )
+    parser.add_argument(
         "--rebuild-only",
         action="store_true",
         help="Skip fetching/LLM and only rebuild docs/ HTML & RSS from data/digests/*.json",
@@ -101,17 +122,36 @@ def main(argv: list[str] | None = None) -> int:
     tz = ZoneInfo(cfg.site.timezone)
     now = datetime.now(tz)
     target_date = date.fromisoformat(args.date) if args.date else now.date()
+    target_iso = target_date.isoformat()
     lookback = args.days if args.days > 0 else cfg.limits.lookback_days
     start_date = target_date - timedelta(days=lookback)
 
     logger.info(
-        "Running SynBio Daily for %s (window: %s .. %s)",
-        target_date.isoformat(),
+        "Running SynBio Daily for %s (window: %s .. %s, fresh=%s)",
+        target_iso,
         start_date.isoformat(),
-        target_date.isoformat(),
+        target_iso,
+        args.fresh,
     )
 
     seen = load_seen(seen_path)
+    existing_today: DailyDigest | None = None
+    today_json = digests_dir / f"{target_iso}.json"
+
+    if args.fresh:
+        # Ignore entries first seen today so today's digest can be rebuilt cleanly from scratch
+        seen = {k: v for k, v in seen.items() if v != target_iso}
+    elif today_json.exists():
+        try:
+            existing_today = DailyDigest.model_validate_json(today_json.read_text(encoding="utf-8"))
+            logger.info(
+                "Found existing digest for %s (%d papers, %d news); new items will be merged.",
+                target_iso,
+                len(existing_today.papers),
+                len(existing_today.news),
+            )
+        except Exception as exc:
+            logger.warning("Could not load existing digest %s: %s", today_json, exc)
 
     # 1. Fetch candidates
     raw_papers = fetch_all_papers(cfg, start_date, target_date)
@@ -126,13 +166,13 @@ def main(argv: list[str] | None = None) -> int:
         min_score=2.0,
     )
 
-    # Prevent papers already chosen from re-appearing as duplicate entries in News
+    # Prevent papers already chosen (today or newly selected) from re-appearing as duplicate entries in News
     seen_for_news = dict(seen)
-    for p in papers:
-        seen_for_news[p.id] = target_date.isoformat()
+    for p in [*(existing_today.papers if existing_today else []), *papers]:
+        seen_for_news[p.id] = target_iso
         fp = title_fingerprint(p.title)
         if fp:
-            seen_for_news[f"fp:{fp[:48]}"] = target_date.isoformat()
+            seen_for_news[f"fp:{fp[:48]}"] = target_iso
 
     news = score_and_select(
         raw_news,
@@ -143,27 +183,47 @@ def main(argv: list[str] | None = None) -> int:
     )
 
     combined = [*papers, *news]
-    logger.info("Selected %d papers and %d news items", len(papers), len(news))
+    logger.info("Selected %d new papers and %d new news items", len(papers), len(news))
+
+    # If nothing new arrived on a repeated same-day run, preserve existing today's digest intact
+    if not combined and existing_today is not None:
+        logger.info("No new items to add to %s; rebuilding site from existing digest.", target_iso)
+        build_site(cfg, digests_dir, docs_dir)
+        return 0
 
     # 2.5. Enrich missing abstracts / direct news snippets before summarization
     enrich_paper_abstracts(papers, cfg)
     enrich_news_snippets(news, cfg)
 
-    # 3. Summarize with Gemini 4 Hydrogen (or fallback)
+    # 3. Summarize newly selected items with Gemini 4 Hydrogen (or fallback)
     model_used, exec_summary, top_picks = summarize_with_gemini(
         combined,
         cfg,
         use_llm=not args.no_llm,
     )
 
+    if existing_today is not None:
+        merged_papers = _merge_items(existing_today.papers, papers)
+        merged_news = _merge_items(existing_today.news, news)
+        # Keep the richer overview/top_picks between existing and incoming batches
+        if existing_today.total_count > len(combined) and existing_today.executive_summary:
+            exec_summary = existing_today.executive_summary
+            top_picks = existing_today.top_picks or top_picks
+            model_used = existing_today.model_used or model_used
+        final_papers = merged_papers
+        final_news = merged_news
+    else:
+        final_papers = papers
+        final_news = news
+
     digest = DailyDigest(
-        date=target_date.isoformat(),
+        date=target_iso,
         generated_at=now.isoformat(timespec="seconds"),
         model_used=model_used,
         executive_summary=exec_summary,
         top_picks=top_picks,
-        papers=papers,
-        news=news,
+        papers=final_papers,
+        news=final_news,
     )
 
     # 4. Save snapshot, update seen store, and build static HTML + RSS
@@ -174,18 +234,18 @@ def main(argv: list[str] | None = None) -> int:
         save_seen(
             seen_path,
             seen,
-            combined,
+            [*final_papers, *final_news],
             today=target_date,
             retention_days=cfg.limits.seen_retention_days,
         )
         logger.info("Updated seen store at %s", seen_path)
 
-    written = build_site(cfg, digests_dir, docs_dir)
+    build_site(cfg, digests_dir, docs_dir)
     logger.info(
         "Done! Open %s to preview today's digest (%d papers, %d news).",
         docs_dir / "index.html",
-        len(papers),
-        len(news),
+        len(final_papers),
+        len(final_news),
     )
     return 0
 

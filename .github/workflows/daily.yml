@@ -14,6 +14,10 @@ on:
         description: "Skip Gemini API summarization (true/false)"
         required: false
         default: "false"
+      fresh:
+        description: "Rebuild today's digest from scratch ignoring today's seen entries (true/false)"
+        required: false
+        default: "false"
 
 permissions:
   contents: write
@@ -52,6 +56,9 @@ jobs:
           fi
           if [ "${{ github.event.inputs.no_llm }}" = "true" ]; then
             ARGS="$ARGS --no-llm"
+          fi
+          if [ "${{ github.event.inputs.fresh }}" = "true" ]; then
+            ARGS="$ARGS --fresh"
           fi
           python -m synbio_daily $ARGS
 

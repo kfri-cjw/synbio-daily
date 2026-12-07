@@ -7,20 +7,20 @@ site:
   # Set to your GitHub Pages URL (or override via SITE_BASE_URL env var)
   base_url: "https://kfri-cjw.github.io/synbio-daily"
   max_archive_days_in_nav: 30
-  rss_max_items: 50
+  rss_max_items: 80
 
 llm:
   model: "gemini-4-hydrogen"
   # Gemini 4 supports: LOW, MEDIUM, HIGH, XHIGH (do not use MINIMAL or thinking_budget)
   thinking_level: "LOW"
-  batch_size: 12
+  batch_size: 15
   max_output_tokens: 16384
   temperature: 0.2
 
 limits:
-  lookback_days: 3            # Look back 3 days so weekend/timezone delays are never missed (dedup handles repeats)
-  max_papers_per_day: 15      # Top papers kept after relevance scoring
-  max_news_per_day: 10        # Top news items kept after relevance scoring
+  lookback_days: 5            # 5-day window covers weekend/indexing delays (seen.json prevents repeats)
+  max_papers_per_day: 30      # Generous daily paper list
+  max_news_per_day: 20        # Generous daily news list
   seen_retention_days: 90     # How long to keep URL/DOI entries in data/seen.json
 
 enrichment:
@@ -206,7 +206,7 @@ sources:
 
   europepmc:
     enabled: true
-    page_size: 40
+    page_size: 60
     # Dedicated synthetic biology / bioengineering journals (fetched directly)
     journals:
       - "ACS Synth Biol"
@@ -215,6 +215,9 @@ sources:
       - "Nat Biotechnol"
       - "Trends Biotechnol"
       - "Curr Opin Biotechnol"
+      - "Microb Cell Fact"
+      - "Biotechnol Bioeng"
+      - "Synth Biol (Oxf)"
     # Flagship journals receive an extra ranking bonus when matched by topic_query
     flagship_bonus_journals:
       - "Nature"
@@ -228,7 +231,7 @@ sources:
       - "Nat Chem Biol"
       - "Nat Biotechnol"
     # Broad synthetic biology topic query across all indexed journals
-    topic_query: '(TITLE_ABS:"synthetic biology" OR TITLE_ABS:"metabolic engineering" OR TITLE_ABS:"de novo protein" OR TITLE_ABS:"protein design" OR TITLE_ABS:"genetic circuit" OR TITLE_ABS:"cell-free protein" OR TITLE_ABS:"cell-free synthesis" OR TITLE_ABS:"cell-free expression" OR TITLE_ABS:"cell-free system" OR TITLE_ABS:"biofoundry" OR TITLE_ABS:"directed evolution" OR TITLE_ABS:"prime editing" OR TITLE_ABS:"base editing")'
+    topic_query: '(TITLE_ABS:"synthetic biology" OR TITLE_ABS:"metabolic engineering" OR TITLE_ABS:"de novo protein" OR TITLE_ABS:"protein design" OR TITLE_ABS:"protein engineering" OR TITLE_ABS:"enzyme engineering" OR TITLE_ABS:"genetic circuit" OR TITLE_ABS:"cell-free protein" OR TITLE_ABS:"cell-free synthesis" OR TITLE_ABS:"cell-free expression" OR TITLE_ABS:"cell-free system" OR TITLE_ABS:"biofoundry" OR TITLE_ABS:"directed evolution" OR TITLE_ABS:"prime editing" OR TITLE_ABS:"base editing" OR TITLE_ABS:"biosensor" OR TITLE_ABS:"biomanufacturing" OR TITLE_ABS:"CRISPR")'
 
   arxiv:
     enabled: true
@@ -236,10 +239,10 @@ sources:
       - "q-bio.BM"
       - "q-bio.MN"
       - "q-bio.QM"
-    max_results: 35
+    max_results: 50
     # Additional cs.LG / cs.AI query to catch protein design & bio foundation models
     bioai_query: '(cat:cs.LG OR cat:cs.AI) AND (all:"protein design" OR all:"protein language model" OR all:"synthetic biology" OR all:"genome language model" OR all:"de novo protein" OR all:"biological foundation model" OR all:"enzyme design")'
-    bioai_max_results: 20
+    bioai_max_results: 35
 
   paper_rss_feeds:
     - name: "Nature — Synthetic Biology"

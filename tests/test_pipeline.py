@@ -11,6 +11,7 @@ from unittest.mock import MagicMock, patch
 from synbio_daily.builder import build_site, save_digest_json
 from synbio_daily.config import load_config
 from synbio_daily.filter import load_seen, save_seen, score_and_select
+from synbio_daily.main import _merge_items
 from synbio_daily.models import DailyDigest, FeedItem
 from synbio_daily.summarizer import (
     BatchSummaryResponse,
@@ -229,3 +230,35 @@ def test_build_site_outputs_valid_html_and_rss(tmp_path: Path):
     items = root.findall("./channel/item")
     assert len(items) == 1
     assert "특수문자" in (items[0].findtext("title") or "")
+
+
+def test_same_day_merge_preserves_existing_and_dedups():
+    p1 = FeedItem(
+        id="doi:10.1101/one",
+        kind="paper",
+        title="Existing Paper One",
+        url="https://example.org/1",
+        source="bioRxiv",
+        published_date="2026-12-08",
+        ko_title="기존 논문 1",
+        summarized_by_llm=True,
+    )
+    p1_dup = FeedItem(
+        id="url:dup-title",
+        kind="paper",
+        title="Existing Paper One!",
+        url="https://example.org/1-dup",
+        source="Other",
+        published_date="2026-12-08",
+    )
+    p2 = FeedItem(
+        id="doi:10.1101/two",
+        kind="paper",
+        title="New Paper Two",
+        url="https://example.org/2",
+        source="ACS Synth Biol",
+        published_date="2026-12-08",
+    )
+    merged = _merge_items([p1], [p1_dup, p2])
+    assert [m.id for m in merged] == ["doi:10.1101/one", "doi:10.1101/two"]
+    assert merged[0].ko_title == "기존 논문 1"
