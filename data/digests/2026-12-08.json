@@ -1,27 +1,27 @@
 {
   "date": "2026-12-08",
-  "generated_at": "2026-12-08T08:34:07+09:00",
+  "generated_at": "2026-12-08T08:58:40+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "표적 모티프 제약이 없는 소형 유전체 편집기 TasR의 식물 내 편집 효율을 50배 높인 공학화 연구와, 실험 기반 인공 다중서열정렬(aMSA)로 AlphaFold2의 고아 단백질 구조 예측 한계를 돌파한 AI·단백질 공학 성과가 주목받았습니다.",
-    "미국 백악관의 신규 바이오경제(Bioeconomy) 우선순위 발표를 비롯해 인도의 바이오제조 허브 도약 선언, 제약사들의 저비용 생산 거점 선호 등 글로벌 바이오산업·정책 지형이 빠르게 재편되고 있습니다.",
-    "보스턴대 덴스모어 교수의 '생물학 프로그래밍' IEEE 펠로우 선정과 저산소 종양 표적 공학 박테리아 등 합성생물학의 공학적 기반 확장과 치료제 응용 소식도 이어졌습니다."
+    "De novo 단백질 설계가 제1원리 기반의 시스템 통합 프레임워크로 진화하며 표적 단백질 분해제(TPD)와 방사성의약품 등 치료제 개발을 가속화하고 있습니다.",
+    "우주 미세중력 환경 활용, CO2 전기촉매 연계 사료 생산, 비멸균 호염성 균주 유전체 편집 등 극한 환경과 저탄소 공정을 겨냥한 바이오제조 기술이 고도화되고 있습니다.",
+    "국내에서는 생명연의 친환경 화장품 원료 기술 독일 이전과 프로티나의 AI 바이오파운드리 첫 수주 등 합성생물학 기술의 상업적·글로벌 성과가 본격화되고 있습니다."
   ],
   "top_picks": [
     {
-      "item_id": "doi:10.64898/2026.11.23.768706",
-      "title": "식물에서 표적 모티프 비의존적 편집 효율을 높인 공학화 TasR 유전체 편집기",
-      "reason": "PAM/TAM 모티프 제약이 없는 소형 TIGR-Tas 시스템의 낮은 효율 한계를 극복해 식물 내 편집 효율을 약 50배 끌어올린 차세대 유전체 편집 도구 개발 성과입니다."
+      "item_id": "doi:10.1038/s41467-026-80023-8",
+      "title": "De novo 단백질 설계를 통한 차세대 합성생물학 가속화",
+      "reason": "제1원리 기반의 De novo 단백질 설계를 입력·처리·작동기 계층으로 통합해 차세대 합성생물학의 청사진을 제시한 핵심 리뷰입니다."
     },
     {
-      "item_id": "doi:10.1101/2023.11.22.568372",
-      "title": "심층 돌연변이 스캐닝과 DHFR 재구성 선별을 통한 AlphaFold2의 한계 극복",
-      "reason": "심층 돌연변이 스캐닝과 DHFR 재구성 선별을 결합한 Sibs-Seq 기법으로 인공 MSA를 구축해 AlphaFold2의 진화적 정보 의존 한계를 극복한 혁신적 방법론입니다."
+      "item_id": "doi:10.1016/j.tibtech.2026.11.008",
+      "title": "동물 건강 및 성장 촉진을 위한 저탄소 바이오제조 기반 맞춤형 기능성 사료 생산",
+      "reason": "전기촉매 CO2 환원과 미생물 바이오제조를 결합해 기존 농업 대비 시공간 생산성을 수백 배 높인 저탄소 사료 생산의 혁신 사례입니다."
     },
     {
-      "item_id": "url:eb7dedcfc9b4d8",
-      "title": "미국 백악관, 새로운 바이오경제(Bioeconomy) 우선순위 발표",
-      "reason": "미국 백악관이 새로운 바이오경제 우선순위를 공식 발표하며 국가 차원의 합성생물학 및 바이오제조 육성 전략 방향을 제시한 주요 정책 뉴스입니다."
+      "item_id": "url:35f9957e75128e",
+      "title": "생명연, 친환경 화장품 원료 생산 '합성생물학 기술' 독일 이전",
+      "reason": "국내 연구진의 미생물 기반 친환경 화장품 원료 생산 기술이 독일 기업에 이전되며 K-합성생물학의 글로벌 상업화 가능성을 입증했습니다."
     }
   ],
   "papers": [
@@ -104,6 +104,856 @@
         "항생제 내성"
       ],
       "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80023-8",
+      "kind": "paper",
+      "title": "Powering next-generation synthetic biology by de novo protein design",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145113/",
+      "source": "PubMed · Nat Commun",
+      "published_date": "2026-12-06",
+      "authors": "Li Z, Ma D, Ledesma-Amaro R, Chen J et al. (+2)",
+      "doi": "10.1038/s41467-026-80023-8",
+      "abstract": "Synthetic biology is moving beyond the repurposing and reconfiguration of natural components toward the design and construction of programmable biological systems from first principles. De novo protein design supports this transition by enabling proteins with defined structures and functions. Here, we propose a hierarchical framework in which designed proteins function across input, processing, actuator, and infrastructure layers, mediating molecular recognition, signal processing, cellular control, and spatial organization. This framework organizes designed proteins by system-level role and connectivity, clarifying their integration into cellular information processing and architecture. We review advances, design principles, and challenges in reliability, validation, and system-level integration.",
+      "relevance_score": 23.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "de novo protein",
+        "protein design"
+      ],
+      "ko_title": "De novo 단백질 설계를 통한 차세대 합성생물학 가속화",
+      "ko_summary": "합성생물학이 자연계 부품의 재조합을 넘어 제1원리(first principles) 기반의 프로그래밍 가능한 생물학적 시스템 구축으로 진화하고 있습니다. 본 리뷰는 De novo 단백질 설계가 입력(input), 처리(processing), 작동기(actuator), 인프라(infrastructure) 계층에서 분자 인식과 신호 처리를 수행하는 계층적 프레임워크를 제안합니다. 설계된 단백질의 시스템 수준 통합과 신뢰성 검증을 위한 최신 발전 및 과제를 체계적으로 정리했습니다.",
+      "why_it_matters": "단백질 설계를 단순한 단일 분자 개발이 아닌 세포 내 정보 처리 시스템의 핵심 부품으로 통합하는 새로운 설계 프레임워크를 제시합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "De novo protein design",
+        "Synthetic biology",
+        "System integration"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acsomega.6c04796",
+      "kind": "paper",
+      "title": "Metabolic Engineering of Yarrowia lipolytica to Enhance Erythritol Biosynthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43135648/",
+      "source": "PubMed · ACS Omega",
+      "published_date": "2026-12-04",
+      "authors": "Sun X, Li Z, Ye Q, Ding C et al. (+10)",
+      "doi": "10.1021/acsomega.6c04796",
+      "abstract": "Erythritol is a four-carbon polyol found in fruits and fermented foods. As a natural sweetener, it is one of the most promising sugar substitutes in functional foods. Microbial fermentation by the yeast Yarrowia lipolytica offers sustainable, safe, and efficient industrial production of erythritol. In this study, we used a diploid industrial erythritol-producing strain of Y. lipolytica named YP060-3 as the chassis cell. To overcome the incomplete genetic manipulation system and low gene-editing efficiency of YP060-3, we first established an efficient genetic manipulation system for YP060-3 based on CRISPR-Cas9 gene-editing technology. Systematic optimization of gene editing in YP060-3 was performed across multiple dimensions: increasing sgRNA quantity, optimizing plasmid concentration, and modifying the 5' GT bases of sgRNAs. This enabled successful knockout of the KU70 gene in YP060-3. Concurrently, fermentation conditions were optimized to determine the optimal concentration of glucose and metal ions for erythritol production in YP060-3. Subsequently, systematic metabolic engineering modifications were conducted in order to improve the production of erythritol. First, the erythritol degradation pathway and competitive metabolic bypass were effectively blocked by knocking out the erythritol dehydrogenase gene (EYD1) and the mannitol synthesis gene (MDH2). Second, based on a multimodular metabolic engineering strategy, overexpression of key genes in each module revealed the hexose transport protein gene (YHT3) and ribose-5-phosphate isomerase gene (RPI) as highly effective for enhancing erythritol titer. Third, rational design and protein engineering of the rate-limiting enzyme erythrose reductase ER25 resulted in the mutant ER25K42R, with significantly enhanced…",
+      "relevance_score": 21.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "crispr",
+        "cas9",
+        "gene editing",
+        "protein engineering",
+        "chassis"
+      ],
+      "ko_title": "에리스리톨 생합성 증진을 위한 Yarrowia lipolytica 대사공학",
+      "ko_summary": "천연 감미료인 에리스리톨의 산업적 생산을 위해 이배체 효모 균주(Y. lipolytica YP060-3)에 특화된 고효율 CRISPR-Cas9 유전자 편집 시스템을 구축했습니다. sgRNA 양과 플라스미드 농도 등을 최적화해 KU70 유전자 녹아웃에 성공했으며, 발효 조건 최적화와 함께 에리스리톨 분해 경로(EYD1) 및 경쟁 경로(MDH2)를 차단했습니다. 이를 통해 산업용 비모델 효모 균주의 유전자 조작 한계를 극복하고 에리스리톨 생산성을 크게 높였습니다.",
+      "why_it_matters": "유전자 조작이 까다로운 산업용 이배체 Y. lipolytica 균주에 적용 가능한 고효율 CRISPR-Cas9 편집 프로토콜과 대사공학 전략을 입증했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Yarrowia lipolytica",
+        "Erythritol",
+        "CRISPR-Cas9",
+        "Metabolic engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1186/s12934-026-03150-3",
+      "kind": "paper",
+      "title": "PolyFab: an efficient in vitro pathway assembly tool for natural product synthesis in Saccharomyces cerevisiae",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133478/",
+      "source": "PubMed · Microb Cell Fact",
+      "published_date": "2026-12-04",
+      "authors": "Zhang S, Chen J, Yang Y, Wu H",
+      "doi": "10.1186/s12934-026-03150-3",
+      "abstract": "Saccharomyces cerevisiae is a widely used industrial chassis for the heterologous biosynthesis of natural products. However, achieving high-level expression of heterologous genes and developing efficient metabolic engineering strategies remain major challenges. Here, based on the polycistronic expression system and the Golden Gate assembly, we have developed an efficient in vitro synthetic pathway assembly method named PolyFab. PolyFab enables the seamless and efficient ligation of multiple transcriptional units (TU) in vitro. When combined with the CRISPR/Cas9 gene editing system, these TUs can be integrated into the yeast genome seamlessly with high efficiency. By using PolyFab, we have accomplished the de novo synthesis of the important flavonoid compound apigenin in yeast and carried out overall metabolic engineering optimization of the yeast chassis. Eventually, through shake flask fermentation, the engineered strain produced 165.49 mg/L of apigenin. This work provides an effective tool for rapid pathway construction and multi-gene integration in yeast, facilitating the microbial production of complex natural products.",
+      "relevance_score": 20.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "crispr",
+        "cas9",
+        "gene editing",
+        "saccharomyces cerevisiae",
+        "chassis"
+      ],
+      "ko_title": "PolyFab: 효모(Saccharomyces cerevisiae) 내 천연물 합성을 위한 고효율 시험관 내 경로 조립 도구",
+      "ko_summary": "효모에서 복잡한 이종 유전자 대사 경로를 빠르고 효율적으로 구축하기 위해 폴리시스트론 발현 시스템과 Golden Gate assembly를 결합한 'PolyFab'을 개발했습니다. PolyFab은 시험관 내에서 다수의 전사 단위(TU)를 매끄럽게 연결한 뒤 CRISPR/Cas9을 통해 효모 유전체에 고효율로 통합할 수 있게 합니다. 이를 활용해 플라보노이드 화합물인 아피게닌(apigenin)의 de novo 합성에 성공했으며, 165.49 mg/L의 생산량을 달성했습니다.",
+      "why_it_matters": "다중 유전자 통합과 경로 최적화가 필요한 효모 기반 천연물 바이오생산의 개발 속도를 크게 단축할 수 있는 실용적 도구입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "PolyFab",
+        "Saccharomyces cerevisiae",
+        "Golden Gate assembly",
+        "Natural products"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.006",
+      "kind": "paper",
+      "title": "Gravity-responsive metabolism improves space biomanufacturing in Saccharomyces cerevisiae",
+      "url": "https://doi.org/10.1016/j.tibtech.2026.11.006",
+      "source": "Trends Biotechnol",
+      "published_date": "2026-12-03",
+      "authors": "Lyman OJ, Tsai HY, Dhakal D, Hsieh ML et al. (+6)",
+      "doi": "10.1016/j.tibtech.2026.11.006",
+      "abstract": "Microbial biomanufacturing could support long-duration space missions, yet the performance of engineered pathways under reduced gravity remains poorly understood. Here, we establish an environment-aware engineering framework by comparing simulated Martian, lunar, and microgravity conditions with true spaceflight using engineered and wild-type Saccharomyces cerevisiae. Simulated reduced gravity impaired growth and β-carotene production, whereas real microgravity aboard the International Space Station sustained engineered biosynthesis, highlighting limitations of ground-based models. Transcriptomic and metabolite analyses identified gravity-responsive regulatory modules, including mitogen-activated protein kinase signaling, sterol/lipid metabolism, and zinc homeostasis. Leveraging these insights, PKH1 overexpression enhanced β-carotene production, while zinc limitation increased β-carotene production by up to fourfold and naringenin by twofold. These findings establish an environment-aware metabolic engineering framework and suggest practical strategies for optimizing microbial production under spaceflight and other nonstandard conditions.",
+      "relevance_score": 18.0,
+      "matched_keywords": [
+        "metabolic engineering",
+        "biomanufacturing",
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "중력 반응 대사를 활용한 우주 바이오제조(Saccharomyces cerevisiae) 효율 향상",
+      "ko_summary": "장기 우주 임무를 위한 미생물 바이오제조 가능성을 평가하기 위해 지상 모의 저중력 환경과 국제우주정거장(ISS) 실제 미세중력 환경에서의 효모 대사 특성을 비교했습니다. 지상 모델과 달리 실제 우주 비행 환경에서는 공학적으로 설계된 베타카로틴 생합성이 유지되었으며, 전사체 및 대사체 분석을 통해 MAPK 신호전달, 지질 대사, 아연 항상성 등 중력 반응 조절 모듈을 규명했습니다. 이를 바탕으로 PKH1 과발현 및 아연 제한 전략을 적용해 베타카로틴 생산량을 최대 4배, 나린제닌을 2배 증가시켰습니다.",
+      "why_it_matters": "우주 등 비표준 극한 환경에서도 안정적인 생산성을 유지할 수 있는 환경 인지형(environment-aware) 대사공학 프레임워크를 제시했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Space biomanufacturing",
+        "Microgravity",
+        "Saccharomyces cerevisiae"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41597-026-08099-x",
+      "kind": "paper",
+      "title": "PREFER: An Ontology for the PREcision FERmentation Community",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132797/",
+      "source": "PubMed · Sci Data",
+      "published_date": "2026-12-03",
+      "authors": "Amigó T, Tan SZK, Phanthanourak AL, Schulz S et al. (+11)",
+      "doi": "10.1038/s41597-026-08099-x",
+      "abstract": "Precision fermentation relies on microbial cell factories to produce sustainable food, pharmaceuticals, chemicals, and biofuels. Specialized laboratories such as biofoundries are advancing these processes using high-throughput bioreactor platforms, which generate vast datasets. However, the lack of community standards limits data accessibility and interoperability, preventing integration across platforms. In order to address this, we introduce PREFER, an open-source ontology designed to establish a unified standard for bioprocess data. Built in alignment with the widely adopted Basic Formal Ontology (BFO) and connecting with several other community ontologies, PREFER ensures consistency and cross-domain compatibility and covers the whole precision fermentation process. Integrating PREFER into high-throughput bioprocess development workflows enables structured metadata that supports automated cross-platform execution and high-fidelity data capture. Furthermore, PREFER's standardization has the potential to bridge disparate data silos, generating machine-actionable datasets critical for training predictive, robust machine learning models in synthetic biology. This work provides the foundation for scalable, interoperable bioprocess systems and supports the transition toward more data-driven bioproduction.",
+      "relevance_score": 17.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "precision fermentation",
+        "bioreactor"
+      ],
+      "ko_title": "PREFER: 정밀 발효(Precision Fermentation) 커뮤니티를 위한 표준 온톨로지",
+      "ko_summary": "바이오파운드리 등 고처리량 생물공정 플랫폼에서 생성되는 방대한 정밀 발효 데이터의 상호운용성 부족 문제를 해결하기 위해 오픈소스 온톨로지 'PREFER'를 개발했습니다. 기본 형식 온톨로지(BFO)와 연계해 정밀 발효 전 공정을 포괄하는 통합 메타데이터 표준을 제공합니다. 이를 통해 플랫폼 간 자동화 실행을 지원하고, 합성생물학의 머신러닝 모델 학습에 필수적인 고품질·기계 판독 가능 데이터셋 구축 기반을 마련했습니다.",
+      "why_it_matters": "바이오파운드리와 AI 기반 생물공정 개발을 연결하는 데 필수적인 데이터 표준화 및 상호운용성 문제를 해결하는 핵심 인프라입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "PREFER",
+        "Precision fermentation",
+        "Ontology",
+        "Biofoundry"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00688",
+      "kind": "paper",
+      "title": "Synthetic Biology Strategies for Engineering Microbial Cell Factories toward Efficient p-Coumaric Acid Biosynthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124421/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-02",
+      "authors": "Fan Y, Weng C, Zeng R, Dai C et al. (+3)",
+      "doi": "10.1021/acssynbio.6c00688",
+      "abstract": "p-Coumaric acid (p-CA) is a high-value phenolic acid with applications in food preservation, pharmaceuticals, cosmetics, and the production of plant-derived aromatic compounds. Microbial cell factories provide a sustainable alternative to plant extraction and chemical synthesis. In this review, recent advances in synthetic biology strategies for microbial p-CA biosynthesis are systematically summarized. The natural biosynthetic pathways and major heterologous routes are first introduced, followed by a review of key enzyme engineering strategies. Furthermore, metabolic engineering approaches for increasing precursor availability, enhancing metabolic flux, attenuating competing branches, blocking degradation pathways, and optimizing cofactor and transporter systems are discussed. Emerging model-guided and machine learning-assisted strategies for rational strain optimization are also highlighted. Finally, progress in chassis reinforcement, substrate expansion, and fermentation process optimization is summarized, and future opportunities for constructing robust, efficient, and industrially applicable p-CA-producing microbial cell factories are discussed.",
+      "relevance_score": 17.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "metabolic engineering",
+        "enzyme engineering",
+        "chassis"
+      ],
+      "ko_title": "효율적인 p-쿠마르산 생합성을 위한 미생물 세포공장 구축 합성생물학 전략",
+      "ko_summary": "식품, 의약품, 화장품 등에 널리 쓰이는 고부가가치 페놀산인 p-쿠마르산(p-CA)의 미생물 기반 생산을 위한 최신 합성생물학 전략을 종합 리뷰했습니다. 주요 생합성 경로와 효소 공학부터 전구체 공급 증대, 경쟁 경로 차단, 보조인자 및 수송체 최적화 기법을 다룹니다. 또한 모델 기반 및 머신러닝(ML) 보조 균주 최적화와 산업적 스케일업을 위한 발효 공정 개선 방향을 제시했습니다.",
+      "why_it_matters": "식물 유래 고부가가치 방향족 화합물의 미생물 대량생산을 위한 최신 대사공학 및 AI/ML 활용 전략을 일목요연하게 정리했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "p-Coumaric acid",
+        "Microbial cell factory",
+        "Metabolic engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.005",
+      "kind": "paper",
+      "title": "Multimodal AI for scalable precision fermentation of alternative proteins",
+      "url": "https://doi.org/10.1016/j.tibtech.2026.11.005",
+      "source": "Trends Biotechnol",
+      "published_date": "2026-12-04",
+      "authors": "Sengupta P, Selle K, Shirwaiker RA.",
+      "doi": "10.1016/j.tibtech.2026.11.005",
+      "abstract": "Alternative protein adoption is constrained by disparities in taste, texture, functionality, and cost relative to animal-derived products. Precision fermentation (PF) enables animal protein production, but economically viable scale-up is hindered by metabolic heterogeneity, strain instability, protein degradation, and reactive process control. This review examines AI/ machine learning (ML) integration across protein and strain engineering, bioprocess monitoring, and data generation to meet the distinctive requirements of PF for food. In related biomanufacturing systems, ML-guided engineering has improved protein expression and stability and identified stress-tolerance gene targets. We explain how multimodal sensing, digital twins, and physics-informed models can link process conditions to cellular stress, yield, and protein quality. Implementation requires overcoming PF- and food-specific data scarcity, limited standardization and interoperability, and insufficient cross-scale validation.",
+      "relevance_score": 17.0,
+      "matched_keywords": [
+        "biomanufacturing",
+        "precision fermentation",
+        "strain engineering"
+      ],
+      "ko_title": "대체 단백질의 스케일업 가능한 정밀 발효를 위한 멀티모달 AI",
+      "ko_summary": "대체 단백질 정밀 발효의 상업적 스케일업을 가로막는 대사 이질성, 균주 불안정성, 공정 제어 한계를 극복하기 위한 AI/ML 통합 전략을 조망했습니다. 단백질 및 균주 공학부터 멀티모달 센싱, 디지털 트윈, 물리 정보 기반 모델(physics-informed models)을 통해 공정 조건과 세포 스트레스 및 단백질 품질을 연결하는 방안을 설명합니다. 성공적인 현장 적용을 위해서는 식품 특화 데이터 부족과 표준화 미비 문제를 해결해야 함을 강조했습니다.",
+      "why_it_matters": "대체 단백질 정밀 발효의 경제성과 스케일업 한계를 돌파하기 위한 멀티모달 AI 및 디지털 트윈 적용 로드맵을 제시합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Multimodal AI",
+        "Precision fermentation",
+        "Alternative protein",
+        "Digital twin"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.10.019",
+      "kind": "paper",
+      "title": "A universal CRISPR-associated transposon genome editing platform enables efficient engineering of Halomonas bluephagenesis for bioproduction",
+      "url": "https://doi.org/10.1016/j.tibtech.2026.10.019",
+      "source": "Trends Biotechnol",
+      "published_date": "2026-12-03",
+      "authors": "Cheng P, Sun J, Yang F, Wang K et al. (+7)",
+      "doi": "10.1016/j.tibtech.2026.10.019",
+      "abstract": "Extremophilic Halomonas bluephagenesis is a promising chassis for open, unsterile biomanufacturing, but its broader application has been constrained by the lack of efficient and flexible genome engineering tools. Here, we established a versatile CRISPR-associated transposon (VchCAST) system in H. bluephagenesis. The system enables multiplex DNA integration using multispacer CRISPR RNA arrays and, when combined with recombinase, large genomic fragment deletions, which greatly expands the genome engineering capacity of H. bluephagenesis. Using this platform, we rapidly identified bottleneck genes for 3-hydroxypropionate (3-HP) synthesis and integrated multiple pathway copies, achieving 106.26 g/l 3-HP. The platform also facilitated rapid engineering of strains for poly(3-hydroxybutyrate-co-4-hydroxybutyrate) and poly(3-hydroxybutyrate-co-lactate), with the lactate molar ratio increased from 12 to 25% in 100 l fed-batch fermentation. Overall, this work establishes VchCAST as a plug-and-play multiplex genome engineering platform for the rapid construction of customized cell factories, making this nonmodel chassis more practical and powerful for industrial biomanufacturing.",
+      "relevance_score": 16.0,
+      "matched_keywords": [
+        "biomanufacturing",
+        "crispr",
+        "genome engineering",
+        "chassis"
+      ],
+      "ko_title": "비멸균 바이오제조를 위한 Halomonas bluephagenesis 범용 CRISPR 연관 트랜스포존 유전체 편집 플랫폼",
+      "ko_summary": "개방형 비멸균 발효가 가능한 호염성 균주 Halomonas bluephagenesis에 범용 CRISPR 연관 트랜스포존(VchCAST) 시스템을 구축했습니다. 다중 스페이서 crRNA 어레이를 이용한 다중 DNA 삽입과 재조합효소 결합을 통한 대규모 유전체 결실이 가능해져 균주 엔지니어링 역량을 크게 확장했습니다. 이를 활용해 3-하이드록시프로피온산(3-HP) 106.26 g/L를 생산하고, 100L 유가식 발효에서 바이오플라스틱(PHB4B, PHBL) 공중합체 조성을 성공적으로 조절했습니다.",
+      "why_it_matters": "산업적 잠재력이 큰 비모델 극한 미생물 샤시(H. bluephagenesis)를 위한 플러그 앤 플레이 방식의 다중 유전체 편집 도구를 확립했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-associated transposon",
+        "Halomonas bluephagenesis",
+        "Biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.008",
+      "kind": "paper",
+      "title": "Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139702/",
+      "source": "PubMed · Trends Biotechnol",
+      "published_date": "2026-12-04",
+      "authors": "Shi Z, Cui K, Wu D, Xu X et al. (+16)",
+      "doi": "10.1016/j.tibtech.2026.11.008",
+      "abstract": "Rising demand for sustainable and functional feed is outpacing the capacity of conventional agriculture, which is constrained by resource inputs and productivity. We report a CO2-to-nutraceutical-rich microbial feed platform coupling electrocatalytic CO2 reduction with microbial biomanufacturing. A two-step electrocatalytic process using nanostructured copper catalysts produced acetate from CO2 at 55% Faradaic efficiency and 600 mA cm-2. We reprogrammed the generally recognized as safe yeast Yarrowia lipolytica via multidimensional metabolic engineering to produce resveratrol from acetate, generating strains with tunable resveratrol-to-biomass ratios and uncovering genetic determinants governing heterologous resveratrol biosynthesis. The optimized strain reached 11.68 g/l resveratrol and 117.80 g/l biomass, with 359- to 106-fold higher spatiotemporal productivities than traditional agriculture. Multilevel organoid-mouse-poultry tests demonstrated the practical applicability of resveratrol-rich microbial feed in maintaining health and promoting growth. These results highlight synthetic microorganisms' potential to deliver customized nutrition, offering a sustainable pathway toward next-generation feed systems and a circular bioeconomy.",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "biomanufacturing"
+      ],
+      "ko_title": "동물 건강 및 성장 촉진을 위한 저탄소 바이오제조 기반 맞춤형 기능성 사료 생산",
+      "ko_summary": "전기촉매 CO2 환원 기술과 미생물 바이오제조를 결합한 CO2 기반 기능성 사료 생산 플랫폼을 개발했습니다. 나노구조 구리 촉매로 CO2로부터 아세테이트를 생산(패러데이 효율 55%)한 뒤, 이를 기질로 레스베라트롤을 고생산(11.68 g/L, 바이오매스 117.80 g/L)하도록 재설계한 Yarrowia lipolytica 효모를 배양했습니다. 기존 농업 대비 시공간 생산성을 106~359배 높였으며, 오가노이드·마우스·가금류 실험을 통해 사료로서의 효능을 입증했습니다.",
+      "why_it_matters": "CO2 포집과 합성생물학을 연계해 지속 가능한 순환 바이오경제 및 차세대 기능성 사료 생산의 산업적 가능성을 보여주었습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "CO2 bioconversion",
+        "Yarrowia lipolytica",
+        "Resveratrol",
+        "Functional feed"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119476",
+      "kind": "paper",
+      "title": "An engineered signal-amplified biosensor platform for ultrasensitive detection of SOS-inducing genotoxicants",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43138677/",
+      "source": "PubMed · Biosens Bioelectron",
+      "published_date": "2026-12-04",
+      "authors": "Li J, Su Y, Chen Z, Xiong Y et al. (+4)",
+      "doi": "10.1016/j.bios.2026.119476",
+      "abstract": "The rapid and sensitive detection of SOS-inducing genotoxic substances in the environment and food is crucial for public health. However, conventional whole-cell biosensors for DNA-damage are often limited by insufficient signal output and low sensitivity. To overcome these limitations, this study developed an ultrasensitive biosensor platform through systematic screening of SOS-related genes and multi-level synthetic biology design. Crucially, we discovered that incorporating the full-length RecN protein as a translational fusion significantly boosted the sensor's signal output. By coupling this optimized recN sensing module with a downstream RepL-mediated amplification strategy, we engineered a high-gain biosensing system. The optimized high-precision fluorescent sensor lowered the limit of detection (LOD) for a SOS-inducing genotoxicant, Ciprofloxacin (CIP), to the picomolar level (48 pM), exhibiting a sensitivity far exceeding the classic SOS/umu test. Furthermore, the sensor demonstrated high matrix tolerance, enabling reliable monitoring of SOS-inducing pollutants in various complex matrices such as surface water, wastewater, and milk. By introducing the concept of Equivalence Quantity (EQ), the integrated SOS-mediated toxic risk of mixed pollutants in actual wastewater was successfully quantified. To facilitate applications, the high-precision biosensor was transformed into two portable detection platforms via cell encapsulation (portable fluorescent beads-based sensing platform) and a colorimetric method (visual sensing platform). By integrating a cascade amplification system with diverse application platforms, this work provides an ultrasensitive, low-cost, easy-to-operate, and highly robust multifunctional \"toolbox\" for the detection of SOS-inducing…",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "biosensor"
+      ],
+      "ko_title": "SOS 유발 유전독성 물질의 초고감도 검출을 위한 신호 증폭형 바이오센서 플랫폼",
+      "ko_summary": "기존 전세포(whole-cell) DNA 손상 바이오센서의 낮은 신호 출력과 민감도 한계를 극복하기 위해 다계층 합성생물학 설계를 적용했습니다. 전장 RecN 단백질 융합을 통해 신호 출력을 극대화하고, 하류에 RepL 매개 증폭 시스템을 결합해 고이득 바이오센서를 구축했습니다. 그 결과 시프로플록사신(CIP) 검출 한계를 피코몰 수준(48 pM)까지 낮췄으며, 하수·우유 등 복잡한 시료에서도 높은 기질 내성과 정확한 독성 정량 성능을 입증했습니다.",
+      "why_it_matters": "환경 및 식품 내 유전독성 오염물질을 피코몰 수준으로 정밀하게 현장 모니터링할 수 있는 고감도 합성생물학 센서 기술을 확보했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Biosensor",
+        "Genotoxicant",
+        "Signal amplification",
+        "Synthetic biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.64898/2026.11.22.768393",
+      "kind": "paper",
+      "title": "Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43134394/",
+      "source": "PubMed · bioRxiv",
+      "published_date": "2026-12-04",
+      "authors": "Bandi CK, Bidstrup EJ, Colina D, Bunyatov MI et al. (+4)",
+      "doi": "10.64898/2026.11.22.768393",
+      "abstract": "Targeted protein degradation is a powerful strategy for manipulating protein abundance and function, but developing protein-based degraders typically requires laborious screening and optimization of target-specific binders. Recent advances in de novo protein design offer a promising route to accelerate degrader development, although computationally designed binders often exhibit variable binding activity and require extensive experimental validation. Here, we developed a rapid screening platform that couples cell-free protein synthesis (CFPS) with enzyme-linked immunosorbent assays (ELISA) to identify functional miniprotein binders directly from computational designs. Using β-catenin as a model target, we screened 93 de novo designed minibinders for expression and binding activity in less than three days, identifying six candidates with half-maximal effective concentrations below 500 nM. Two lead minibinders exhibited binding affinities of 299 and 335 nM and, without further affinity maturation, were fused to an engineered E3 ubiquitin ligase to generate functional protein degraders. These constructs reduced cytosolic β-catenin levels by approximately 80% and 60%, respectively, and suppressed β-catenin-dependent transcriptional activity in mammalian cells. These findings demonstrate that moderate-affinity, computationally designed minibinders can support effective targeted protein degradation without iterative binder optimization. More broadly, our integrated design and screening workflow provides a rapid and accessible approach for converting de novo protein binders into functional intracellular degraders.",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "cell-free protein",
+        "de novo protein",
+        "protein design"
+      ],
+      "ko_title": "표적 단백질 분해제(TPD) 구축을 위한 de novo 설계 미니바인더의 무세포(cell-free) 신속 발굴",
+      "ko_summary": "계산적으로 설계된 de novo 단백질 바인더의 결합 활성을 빠르게 검증하기 위해 무세포 단백질 합성(CFPS)과 ELISA를 결합한 신속 스크리닝 플랫폼을 개발했습니다. β-카테닌을 표적으로 93개의 미니바인더를 3일 이내에 스크리닝하여 EC50 500 nM 미만의 후보 6종을 발굴했습니다. 선도 바인더(친화도 299, 335 nM)를 추가 친화도 성숙 없이 E3 유비퀴틴 리가아제와 융합한 결과, 포유류 세포 내 β-카테닌 수준을 약 60~80% 감소시키는 표적 단백질 분해제 제작에 성공했습니다.",
+      "why_it_matters": "De novo 단백질 설계와 무세포(cell-free) 스크리닝을 결합해 표적 단백질 분해제(TPD) 개발 주기를 획기적으로 단축할 수 있음을 입증했습니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-free protein synthesis",
+        "De novo minibinder",
+        "Targeted protein degradation"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109124",
+      "kind": "paper",
+      "title": "Yeast mitochondrial engineering for biomanufacturing: Pathway compatibility, physiological constraints, and design principles",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132174/",
+      "source": "PubMed · Biotechnol Adv",
+      "published_date": "2026-12-03",
+      "authors": "Fan C, Yang H, Xia Y, Shen W et al. (+2)",
+      "doi": "10.1016/j.biotechadv.2026.109124",
+      "abstract": "Organelle engineering offers a strategic approach to spatially organize metabolic pathways for improved biosynthesis efficiency in yeast. Among intracellular compartments, mitochondria harbor central metabolic pathways and cofactor pools, making them attractive platforms for synthetic biology. However, their central roles in energy metabolism and cellular homeostasis impose important constraints on pathway integration. This review synthesizes recent progress in yeast mitochondrial engineering, encompassing the development of mitochondrial targeting sequences, metabolic applications, and emerging strategies for manipulating mitochondria. The efficacy of mitochondrial engineering depends on the compatibility between pathway configuration and the mitochondrial environment. Pathway-induced physiological burdens and incompletely characterized metabolite transport remain major barriers to robust application. Improved computational tools, systematic quantitative evaluation of engineering outcomes, alongside deeper mechanistic understanding of mitochondrial biology may help address these gaps, guiding selective localization of metabolic modules. Future efforts should evaluate biosynthetic performance together with mitochondrial functional fitness to facilitate more reliable deployment of mitochondria in yeast biomanufacturing.",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "biomanufacturing"
+      ],
+      "ko_title": "바이오제조를 위한 효모 미토콘드리아 공학: 경로 호환성, 생리적 제약 및 설계 원리",
+      "ko_summary": "효모 내 대사 경로의 공간적 구획화를 통해 생합성 효율을 높이는 미토콘드리아 공학의 최신 동향과 설계 원리를 리뷰했습니다. 미토콘드리아 표적화 서열 개발과 대사 응용 사례를 다루는 한편, 에너지 대사 및 세포 항상성 유지에 따른 생리적 부담과 대사산물 수송 규명 부족 등 주요 한계를 짚었습니다. 향후 계산 도구 개선과 정량적 평가를 통해 생합성 성능과 미토콘드리아 기능적 적합성을 함께 고려해야 함을 제언했습니다.",
+      "why_it_matters": "세포소기관 구획화(organelle engineering)를 통한 효모 바이오제조 고도화 시 반드시 고려해야 할 생리적 제약과 설계 지침을 제공합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Mitochondrial engineering",
+        "Yeast",
+        "Organelle engineering",
+        "Biomanufacturing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.2967/jnumed.126.273422",
+      "kind": "paper",
+      "title": "HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132515/",
+      "source": "PubMed · J Nucl Med",
+      "published_date": "2026-12-03",
+      "authors": "Rathbun LA, Houson HA, Mahmood U, Lapi SE et al. (+1)",
+      "doi": "10.2967/jnumed.126.273422",
+      "abstract": "Radiopharmaceutical therapies have become central to precision oncology but remain limited by the size, pharmacokinetics, and development timelines of traditional molecular scaffolds. Recent advances in de novo protein design offer a potential strategy to rapidly generate customizable protein binders optimized for imaging and therapeutic applications. However, the feasibility of translating such designs into functional in vivo theranostics remains largely untested. Methods: We used a protein design platform to create small de novo binders (50-75 amino acids) targeting a clinically relevant tumor-associated antigen (human epidermal growth factor receptor 2). Candidate binders were screened using enzyme-linked immunosorbent assay and biolayer interferometry, followed by biophysical characterization, radiolabeling with 64Cu, and evaluation in cell-based assays and murine xenograft models using PET imaging. Results: From an initial design campaign, 3 binders demonstrated target-specific binding in vitro, with 1 candidate, V4n0, selected for further study. V4n0 is a 6.4-kDa de novo-designed protein exhibiting nanomolar affinity, high thermal stability, and efficient recombinant expression. When conjugated to NOTA and radiolabeled with 64Cu, V4n0 demonstrated specific binding to target-positive cells and rapid tumor accumulation in vivo, with favorable tumor-to-blood contrast relative to negative controls. Conclusion: These findings establish the feasibility of de novo protein design as a viable and rapid approach for generating functional radiopharmaceuticals. Although further development will be required for clinical translation, this study demonstrates that computationally designed proteins can be translated from computer-generated models to in vivo imaging agents within…",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "de novo protein",
+        "protein design"
+      ],
+      "ko_title": "De novo 단백질 설계를 통한 HER2 표적 방사성의약품 개발",
+      "ko_summary": "전통적 항체 스캐폴드의 크기와 약동학적 한계를 극복하기 위해 de novo 단백질 설계 플랫폼으로 HER2 표적 소형 바인더(50~75 아미노산)를 개발했습니다. 발굴된 6.4 kDa 크기의 후보 단백질 'V4n0'는 나노몰 수준의 친화도와 높은 열안정성을 보였으며, 64Cu 방사성 동위원소 표지 후 마우스 종양 모델 PET 영상에서 우수한 종양 축적 및 혈액 대비 높은 대조비를 입증했습니다.",
+      "why_it_matters": "De novo 설계된 초소형 단백질이 실제 생체 내(in vivo) 정밀 종양 영상 및 방사성 테라노스틱스(theranostics) 의약품으로 활용 가능함을 입증했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "De novo protein design",
+        "Radiopharmaceutical",
+        "HER2",
+        "Theranostics"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00810",
+      "kind": "paper",
+      "title": "Integrating Synergistic Mutagenesis and Targeted Metabolic Engineering with Process Control for the Hyper-Production of Pyrroloquinoline Quinone in Hyphomicrobium denitrificans",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124406/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-02",
+      "authors": "Wang J, Zhu W, Shen Y, Ma W et al. (+7)",
+      "doi": "10.1021/acssynbio.6c00810",
+      "abstract": "Pyrroloquinoline quinone (PQQ), a redox-active quinone cofactor with diverse physiological functions, has attracted increasing attention owing to its expanding applications in pharmaceuticals, agriculture, and electrochemical sensing. Microbial fermentation provides a sustainable and scalable approach for PQQ production. In this study, an elite mutant strain, WX17A, was obtained through combined mutagenesis and adaptive laboratory evolution. To further improve PQQ biosynthesis, key fermentation conditions were systematically optimized, and response surface methodology was subsequently employed to optimize the supplementation of exogenous amino acids, metal ions, and hydrogen peroxide. Targeted metabolic engineering further identified PqqC and PqqE as key engineering targets in the PQQ biosynthetic pathway. Rational overexpression of these genes increased the PQQ titer to 134.77 mg/L. Finally, a fed-batch fermentation strategy coupled with two-stage regulation of pH and dissolved oxygen was established in a 5 L bioreactor, resulting in a final PQQ titer of 385.83 mg/L. Overall, the integration of strain improvement, fermentation optimization, metabolic engineering, and process control substantially enhanced PQQ production, providing a promising basis for the development of efficient and scalable PQQ biomanufacturing.",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "biomanufacturing",
+        "bioreactor"
+      ],
+      "ko_title": "Hyphomicrobium denitrificans에서 시너지 돌연변이 유발과 표적 대사공학, 공정 제어를 통합한 피롤로퀴놀린 퀴논(PQQ) 초고생산",
+      "ko_summary": "의약 및 농업용으로 주목받는 산화환원 보조인자 PQQ의 대량생산을 위해 돌연변이 유발과 적응 진화로 우수 균주(WX17A)를 선별하고 발효 조건을 최적화했습니다. 이어 생합성 핵심 유전자 PqqC와 PqqE를 과발현해 생산량을 134.77 mg/L로 높였으며, 5L 생물반응기에서 pH 및 용존산소 2단계 제어 유가식 발효를 적용해 최종 385.83 mg/L의 PQQ를 생산했습니다.",
+      "why_it_matters": "균주 개량, 표적 대사공학, 정밀 발효 공정 제어를 통합해 고부가가치 보조인자 PQQ의 산업적 대량생산 기반을 마련했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Pyrroloquinoline quinone",
+        "Metabolic engineering",
+        "Fed-batch fermentation"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00380",
+      "kind": "paper",
+      "title": "A Droplet Microfluidic-Based Platform for Enhanced DNA Delivery in Non-Model Organisms",
+      "url": "https://doi.org/10.1021/acssynbio.6c00380",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-05",
+      "authors": "Stibelman A, Tran A, Chappell J, Shamoo Y.",
+      "doi": "10.1021/acssynbio.6c00380",
+      "abstract": "Expanding genetic engineering beyond model microorganisms is critical to unlocking novel applications in biotechnology, yet the low efficiency of DNA delivery methods, like conjugation, remain a major bottleneck in non-model and environmental microbes. Here, we present an automated, high-throughput droplet microfluidic platform that enhances conjugation by encapsulating donor and recipient microbes in picoliter-scale water-in-oil microdroplets, stabilizing cell-cell contact and DNA transfer. Optimization of incubation time, donor to recipient ratio, and plasmid type yielded over a 100-fold increase in conjugation efficiency compared to conventional methods and enabled delivery of complex DNA libraries in low reaction volumes, demonstrating scalability for pooled plasmid library delivery. We further utilized a synthetic biology circuit for donor removal within microdroplets without antibiotic selection, eliminating the need for host-specific selection markers or engineered auxotrophs. When applied to a soil microbial community, this platform improved community-level conjugation, preserving microbial diversity and enabling the identification of genetically accessible chassis. Collectively, this platform establishes a scalable, generalizable solution for high-throughput DNA delivery in previously inaccessible microbial hosts.",
+      "relevance_score": 14.0,
+      "matched_keywords": [
+        "synthetic biology",
+        "chassis"
+      ],
+      "ko_title": "비모델 미생물의 DNA 전달 효율 향상을 위한 액적 미세유체(Droplet Microfluidic) 기반 플랫폼",
+      "ko_summary": "비모델 및 환경 미생물 유전자 조작의 최대 난제인 낮은 DNA 전달(접합) 효율을 해결하기 위해 자동화된 고처리량 액적 미세유체 플랫폼을 개발했습니다. 피코리터 규모의 미세액적 내에 공여균과 수용균을 함께 캡슐화해 세포 간 접촉을 안정화함으로써, 기존 방식 대비 접합 효율을 100배 이상 높이고 복합 DNA 라이브러리 전달에 성공했습니다. 또한 항생제 선별 없이 액적 내에서 공여균을 제거하는 합성생물학 회로를 적용해 토양 미생물 군집의 다양성을 유지한 채 유전자 접근성이 높은 신규 샤시 균주를 발굴했습니다.",
+      "why_it_matters": "유전자 전달이 어려웠던 비모델·환경 미생물을 대상으로 고처리량 라이브러리 스크리닝과 신규 샤시 발굴을 가능케 하는 범용 플랫폼입니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Droplet microfluidics",
+        "Non-model organisms",
+        "DNA delivery",
+        "Conjugation"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00722",
+      "kind": "paper",
+      "title": "Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis",
+      "url": "https://doi.org/10.1021/acssynbio.6c00722",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-03",
+      "authors": "Ling M, Tian R, Wu Y, Liu Y et al. (+1)",
+      "doi": "10.1021/acssynbio.6c00722",
+      "abstract": "Chitin oligosaccharides (CTOSs) are valuable functional oligosaccharides with broad applications in nutraceuticals and pharmaceuticals. In previous work, we achieved the first de novo synthesis of structurally defined CTOSs in Bacillus subtilis by combinatorial pathway engineering. However, further titer improvement is constrained by strong metabolic competition from endogenous pathways. In this study, we further improved CTOSs titer via dynamic regulation of B. subtilis. Specifically, an autonomous bifunctional dynamic regulation tool was developed in B. subtilis by integrating the Lux quorum sensing (QS) system and recombinase. The Lux QS-mediated upregulation function and the QS- and recombinase-mediated downregulation function were systematically verified and characterized. We applied this dynamic control network to regulate the biosynthesis of CTOSs in B. subtilis and achieved a balance between cell growth and product synthesis. This allowed CTOSs biosynthesis to reach 3 g/L in shake-flask cultures, the highest reported to date for B. subtilis. To our knowledge, this is the first report of the autonomous bifunctional dynamic tool based on QS and recombinase in B. subtilis. The engineering strategy described herein may be useful for the production of other value-added biochemicals, and the versatile recombinase-based DNA manipulation toolbox validated in this study is expected to facilitate future synthetic biology research in B. subtilis.",
+      "relevance_score": 14.0,
+      "matched_keywords": [
+        "synthetic biology",
+        "pathway engineering"
+      ],
+      "ko_title": "Bacillus subtilis에서 키틴 올리고당 생산 향상을 위한 정족수 감지 및 재조합효소 기반 이중기능 동적 제어 네트워크",
+      "ko_summary": "기능성 올리고당인 키틴 올리고당(CTOSs)의 Bacillus subtilis 내 생합성 수율을 높이기 위해 Lux 정족수 감지(QS) 시스템과 재조합효소(recombinase)를 결합한 자율적 이중기능 동적 제어 도구를 개발했습니다. 이를 통해 세포 성장과 제품 합성 간의 균형을 맞추어, 쉐이크 플라스크 배양에서 B. subtilis 기준 역대 최고치인 3 g/L의 CTOSs 생산량을 달성했습니다.",
+      "why_it_matters": "내재 대사 경로와의 경쟁으로 인한 수율 한계를 정족수 감지 및 재조합효소 기반의 동적 제어 회로로 극복한 유용한 대사공학 전략을 제시합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Bacillus subtilis",
+        "Quorum Sensing",
+        "Recombinase",
+        "Dynamic Control"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s00203-026-05347-x",
+      "kind": "paper",
+      "title": "Secondary metabolites of Gordonia: from genome mining to biotechnological applications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147257/",
+      "source": "PubMed · Arch Microbiol",
+      "published_date": "2026-12-07",
+      "authors": "Fan W, Lu Z, Li C, Wang T et al. (+3)",
+      "doi": "10.1007/s00203-026-05347-x",
+      "abstract": "Gordonia is a metabolically versatile genus of actinobacteria with substantial potential for specialized-metabolite biosynthesis and environmental biotechnology. Genome sequencing and comparative genomic analyses have revealed a large and diverse repertoire of biosynthetic gene clusters (BGCs), yet only a limited fraction of this predicted biosynthetic potential has been linked to chemically characterized metabolites. This review summarizes current knowledge of secondary metabolites produced by Gordonia, with emphasis on biosurfactants, carotenoids, steroids, polyketides, and peptide-related bioactive compounds, and examines the genomic basis of this metabolic diversity, including pan-genome resources, major BGC classes, and genome-mining strategies. Particular attention is given to approaches for activating cryptic BGCs, including OSMAC, co-cultivation, elicitation, heterologous expression, and synthetic biology. Finally, current limitations in genetic engineering, metabolite production, biosafety, and process development are discussed, and future directions for developing Gordonia as a platform for natural-product discovery and sustainable biomanufacturing are proposed.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "biomanufacturing"
+      ],
+      "ko_title": "Gordonia의 이차 대사산물: 게놈 마이닝에서 생명공학적 응용까지",
+      "ko_summary": "방선균의 일종인 Gordonia 속이 생산하는 생물계면활성제, 카로티노이드, 폴리케타이드 등 다양한 이차 대사산물과 생합성 유전자 클러스터(BGC)의 유전체적 기반을 정리한 리뷰 논문입니다. 잠재된(cryptic) BGC를 활성화하기 위한 OSMAC, 공배양, 이종 발현 및 합성생물학 접근법을 다루며, 지속 가능한 바이오제조 플랫폼으로서의 발전 방향을 제시합니다.",
+      "why_it_matters": "미개척 방선균 자원인 Gordonia의 게놈 마이닝과 합성생물학적 BGC 활성화 전략을 통해 신규 천연물 발굴 가능성을 넓혀줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Gordonia",
+        "Genome Mining",
+        "BGC",
+        "Secondary Metabolites"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00462",
+      "kind": "paper",
+      "title": "Metabolic Engineering of Chromosomally Integrated Bacillus licheniformis for the Efficient Biosynthesis of Pseudouridine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124385/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-02",
+      "authors": "Tian H, Han L, Zhou Y, Li X et al. (+5)",
+      "doi": "10.1021/acssynbio.6c00462",
+      "abstract": "Pseudouridine (Ψ) is extensively applied in the medical domain, particularly for mRNA vaccines. However, the production titers of the existing engineered strains remain insufficient to meet market demands. In this study, a multilevel metabolic engineering strategy was implemented to achieve high-level Ψ production in Bacillus licheniformis. First, heterologous ΨMP glycosidase was introduced and engineered, resulting in Ψ production of 1.8 g/L. Subsequently, yqfW and yfnB with strong dephosphorylation for ΨMP were overexpressed, elevating Ψ production by 179.3%. Furthermore, carbon flux was redirected toward intracellular ribose-5-phosphate supply via attenuated pgi expression, increasing Ψ production to 12.1 g/L. Finally, scale-up cultivation in a 5 L bioreactor achieved a Ψ titer of 38.6 g/L, with molar conversion rates of 96.5% from uracil and 31.5% from glucose. These results represent the highest Ψ production level reported in Bacillus species to date, providing a robust foundation for the biosynthesis and industrial application of pyrimidine nucleosides.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "mrna",
+        "bioreactor"
+      ],
+      "ko_title": "슈도우리딘의 효율적 생합성을 위한 염색체 통합 Bacillus licheniformis의 대사공학",
+      "ko_summary": "mRNA 백신 등에 널리 쓰이는 슈도우리딘(Ψ)의 대량 생산을 위해 Bacillus licheniformis를 다단계 대사공학으로 개량했습니다. 이종 ΨMP 글리코시다아제 도입, 탈인산화 효소(yqfW, yfnB) 과발현, 그리고 pgi 발현 억제를 통한 탄소 흐름 재분배를 거쳐 5 L 생물반응기에서 Bacillus 종 기준 역대 최고치인 38.6 g/L의 생산량을 달성했습니다.",
+      "why_it_matters": "mRNA 백신 핵심 원료인 슈도우리딘의 산업적 바이오생산 기반을 크게 앞당긴 고수율 균주 개발 성과입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Pseudouridine",
+        "Bacillus licheniformis",
+        "Metabolic Engineering",
+        "mRNA Vaccine"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00624",
+      "kind": "paper",
+      "title": "Multiparameter Optimization Extends the Lifetime of Cell-Free Protein Synthesis in a High-Throughput Format",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124355/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-02",
+      "authors": "Bozkurt EU, Zanchet B, Nikel PI, Volke DC",
+      "doi": "10.1021/acssynbio.6c00624",
+      "abstract": "Cell-free protein synthesis (CFPS) is a powerful platform for synthetic biology, yet the factors governing reaction longevity remain poorly understood despite their importance for high-throughput applications. Here, the three principal determinants of CFPS performanceDNA template design, reaction composition, and lysate genotypewere systematically optimized to extend reaction lifetime in a 384-well plate format. Different energy regeneration systems were evaluated through real-time pH monitoring and metabolomic analyses to identify the metabolic constraints limiting prolonged protein synthesis. Lysates prepared from engineered Escherichia coli BL21(DE3) strains were further examined to assess the contributions of DNA, RNA, and amino acid stabilization. Systematic optimization of amino acid, nucleoside triphosphate, polyethylene glycol, and lysate concentrations identified DNA template stability and amino acid preservation as the primary factors sustaining CFPS activity. Combining these improvements yielded reactions that remained productive for >14 h and produced 567 ± 64 μg mL-1 active deGFP. These findings establish practical strategies for extending CFPS lifetime and improving high-throughput cell-free platforms.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "cell-free protein"
+      ],
+      "ko_title": "고처리량 포맷에서 무세포 단백질 합성(CFPS)의 수명을 연장하는 다중 매개변수 최적화",
+      "ko_summary": "384-웰 플레이트 기반 고처리량 무세포 단백질 합성(CFPS)의 반응 수명을 연장하기 위해 DNA 주형 설계, 반응 조성, 용해물(lysate) 유전자형을 체계적으로 최적화했습니다. 실시간 pH 모니터링과 대사체 분석을 통해 DNA 주형 안정성과 아미노산 보존이 핵심 요인임을 규명했으며, 이를 조합해 14시간 이상 활성을 유지하며 567 μg/mL의 deGFP를 생산하는 데 성공했습니다.",
+      "why_it_matters": "고처리량 스크리닝에 필수적인 무세포 시스템의 반응 지속 시간과 단백질 수율을 실질적으로 끌어올린 최적화 가이드라인을 제공합니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free Protein Synthesis",
+        "High-Throughput",
+        "Optimization"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/pbi.70809",
+      "kind": "paper",
+      "title": "CRISPR-Associated Transposases Enable Programmable DNA Integration in Plants",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145721/",
+      "source": "PubMed · Plant Biotechnol J",
+      "published_date": "2026-12-07",
+      "authors": "Wang Y, Muchenje KT, Papikian A, Legendre MG et al. (+2)",
+      "doi": "10.1111/pbi.70809",
+      "abstract": "Programmable DNA integration is a major challenge in plant genome engineering. CRISPR-associated transposases (CAST) catalyze efficient RNA-guided DNA integration without double-strand breaks, yet their activity has not been established in plants. Here, we reconstituted and optimized a Type I-F system from Pseudoalteromonas (PseCAST) for programmable DNA integration in plant cells. We established targeted episomal integration in Arabidopsis thaliana protoplasts and chromosomal integration at a transgenic locus in Nicotiana benthamiana leaves. The evolved PseCAST, evoCAST, achieved 2.7% integration efficiency, a sixfold improvement over wild-type PseCAST, with 92% of integration events occurring on-target. Compared with Cas9-based approaches, evoCAST yielded a higher proportion of indel-free junction reads. evoCAST also enabled integration at six endogenous genomic loci, demonstrating programmable targeting across multiple chromosomal sites. A cofactor screen identified the plant chromatin-associated factor AtHMGB2 as an enhancer of evoCAST activity, increasing integration efficiency to 3.1% at an endogenous locus. Together, these results establish CAST-mediated DNA integration in plants and provide a foundation for developing programmable insertion tools for plant biotechnology.",
+      "relevance_score": 12.5,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "genome engineering"
+      ],
+      "ko_title": "식물에서 프로그램 가능한 DNA 통합을 가능하게 하는 CRISPR 연관 트랜스포사아제(CAST)",
+      "ko_summary": "이중 가닥 절단(DSB) 없이 RNA 가이드 방식으로 DNA를 삽입하는 Type I-F CRISPR 연관 트랜스포사아제(PseCAST)를 식물 세포에서 재구성하고 진화시켜(evoCAST) 최적화했습니다. 애기장대 원형질체와 담배 잎에서 최대 3.1%의 효율과 92%의 표적 특이적 통합을 달성했으며, 식물 염색질 인자 AtHMGB2가 활성을 높임을 확인했습니다.",
+      "why_it_matters": "식물 유전체 공학의 난제였던 대규모 프로그램 가능 DNA 삽입을 Cas9 절단 없이 구현할 수 있는 새로운 도구를 확립했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CAST",
+        "Plant Genome Engineering",
+        "CRISPR",
+        "DNA Integration"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/adma.75991",
+      "kind": "paper",
+      "title": "A Cascade-Amplification DNA/ZIF-8 Nanocomplex for Multi-Synergistic Photodynamic Therapy via Integrated Gene Editing and Oxygen Modulation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43136247/",
+      "source": "PubMed · Adv Mater",
+      "published_date": "2026-12-04",
+      "authors": "Song N, Tian G, Zhang L, Li H et al. (+4)",
+      "doi": "10.1002/adma.75991",
+      "abstract": "Photodynamic therapy (PDT) is frequently constrained by the robust antioxidant defenses and hypoxic microenvironment of solid tumors. We report the rational design of a cascade-amplification nanocomplex, assembled on zeolitic imidazolate framework-8 (ZIF-8) nanoparticles, for the codelivery of Cas9 ribonucleoprotein (RNP), hemin, and chlorin e6 (Ce6). This platform achieves a multi-synergistic therapeutic effect by synchronizing CRISPR-mediated gene editing with self-sustaining oxygen modulation. The mechanism follows a programmed cascade wherein Cas9 RNP-mediated disruption of nuclear factor E2-related factor 2 (Nrf2)-the master regulator of antioxidant responses-sensitizes the intracellular environment by suppressing reactive oxygen species (ROS) scavenging. Concurrently, acidic lysosomal degradation of ZIF-8 triggers the release of Zn2+, which stimulates NADPH oxidase 1 (NOX1) and interferes with the mitochondrial electron transport chain to generate endogenous superoxide anions. This superoxide is subsequently converted to H2O2 and further catalyzed into O2 by an in situ formed G-quadruplex/hemin DNAzyme. By simultaneously amplifying ROS production and inhibiting its elimination, this dual-regulation strategy overcomes the oxygen-dependent limitations of traditional PDT. The nanocomplex demonstrates profound pro-apoptotic activity and superior antitumor efficacy in pancreatic cancer models, providing a chemical strategy for maximizing the potency of light-activated therapeutics.",
+      "relevance_score": 12.5,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing"
+      ],
+      "ko_title": "유전자 편집과 산소 조절을 통합한 다중 시너지 광역학 치료용 연쇄 증폭 DNA/ZIF-8 나노복합체",
+      "ko_summary": "고형암의 항산화 방어와 저산소 미세환경을 극복하기 위해 ZIF-8 나노입자에 Cas9 RNP, 헤민, Ce6를 동시 탑재한 연쇄 증폭 나노복합체를 설계했습니다. Cas9 RNP로 항산화 조절인자 Nrf2를 파괴하고, ZIF-8 분해로 방출된 Zn2+와 DNAzyme이 내인성 산소와 활성산소(ROS) 생성을 촉진해 췌장암 등에서 뛰어난 항암 효과를 보였습니다.",
+      "why_it_matters": "CRISPR 유전자 편집과 기능성 DNAzyme 나노소재를 결합해 종양 미세환경을 동시에 공략하는 정밀 치료 전략을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR-Cas9",
+        "Nanocomplex",
+        "Photodynamic Therapy",
+        "DNAzyme"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109126",
+      "kind": "paper",
+      "title": "Development of Bacillus subtilis chassis strains: addressing challenges and future perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43132173/",
+      "source": "PubMed · Biotechnol Adv",
+      "published_date": "2026-12-03",
+      "authors": "Chen Q, Ji X, Du G, Chen J et al. (+2)",
+      "doi": "10.1016/j.biotechadv.2026.109126",
+      "abstract": "As biomanufacturing moves towards more sustainable production, Bacillus subtilis remains an important chassis because of its well-characterized genetics, product-specific safety record, protein-secretion capacity, and industrial fermentation experience. This review synthesizes enabling technologies for B. subtilis chassis development and examines how they have been applied to protein and chemical production. We survey advances in multi-omics resources, gene-expression control, genome editing, and high-throughput screening, and then evaluate engineering strategies targeting gene expression, secretion, protein folding and degradation, pathway catalysis, growth-production balance, and cofactor and energy supply. Representative studies illustrate both the performance gains achieved and the influence of product, strain background, and cultivation conditions on engineering outcomes. Building on this foundation, we assess the current contributions and future potential of data resources, mechanistic and hybrid models, artificial intelligence, and automation for predictive design and iterative optimization. Finally, we discuss how integrated strain and process engineering, scale-down testing, and reactor modeling can support scale-up and industrial application. Together, these perspectives connect established chassis-engineering strategies with emerging data- and intelligence-assisted approaches while identifying the experimental and process evidence needed for their broader use.",
+      "relevance_score": 12.5,
+      "matched_keywords": [
+        "biomanufacturing",
+        "chassis"
+      ],
+      "ko_title": "Bacillus subtilis 섀시 균주 개발: 과제 해결 및 미래 전망",
+      "ko_summary": "지속 가능한 바이오제조의 핵심 섀시인 Bacillus subtilis의 유전자 발현 제어, 단백질 분비, 유전체 편집, 고처리량 스크리닝 기술을 종합적으로 고찰한 리뷰입니다. 다중오믹스 데이터와 기계론적·하이브리드 모델, AI 및 자동화를 결합한 예측 설계와 산업적 스케일업 전략을 제시합니다.",
+      "why_it_matters": "산업용 섀시 미생물인 B. subtilis의 최신 엔지니어링 전략과 AI·자동화 기반의 차세대 균주 개발 방향을 한눈에 조망할 수 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Bacillus subtilis",
+        "Chassis",
+        "Biomanufacturing",
+        "AI"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.jafc.6c10401",
+      "kind": "paper",
+      "title": "Metabolic Engineering of E. coli Enables the Biosynthesis of Non-Natural Phenolic Malonylglucosides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43125291/",
+      "source": "PubMed · J Agric Food Chem",
+      "published_date": "2026-12-02",
+      "authors": "Wulanjati MP, Shania E, Eshiemogie S, Rastogi S et al. (+3)",
+      "doi": "10.1021/acs.jafc.6c10401",
+      "abstract": "Glycosylation and subsequent acylation enhance the stability, solubility, and bioactivity of phenolic compounds, increasing their value for pharmaceutical and nutraceutical applications. However, naturally occurring glycosylated and acylated phenolics are typically present at low levels, limiting their availability. Here, we engineered Escherichia coli coexpressing the promiscuous enzymes Vitis vinifera glycosyltransferase (VvUGT72B27) and Fragaria × ananassa malonyltransferase (FaMAT4) for the production of phenolic malonylglucosides. Intracellular malonyl-CoA, an essential precursor for MAT, was enhanced by a malonate assimilation strategy, introducing malonate transport protein (MatC) and malonyl-CoA synthetase B (MatB). The resulting whole-cell biotransformation system effectively converted thymol, guaiacol, eugenol, and vanillin into novel malonylated glucosides. Notably, guaiacol malonylglucoside was obtained at 0.7 g/L, and structural analysis confirmed regioselective malonylation at the 6'-OH position of the glucosyl moiety. These findings expand the biosynthetic repertoire of structurally diverse malonylated natural products and provide new opportunities for applications in pharmaceuticals and nutraceuticals.",
+      "relevance_score": 12.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "e. coli"
+      ],
+      "ko_title": "대장균 대사공학을 통한 비천연 페놀성 말로닐글루코사이드 생합성",
+      "ko_summary": "포도와 딸기 유래의 글리코실트랜스퍼라아제(VvUGT72B27) 및 말로닐트랜스퍼라아제(FaMAT4)를 대장균에 동시 발현하고, 말로네이트 동화 경로(MatC, MatB)를 도입해 말로닐-CoA 전구체 공급을 강화했습니다. 이를 통해 티몰, 구아이아콜, 유제놀, 바닐린 등을 신규 말로닐화 배당체로 전환했으며, 구아이아콜 말로닐글루코사이드를 0.7 g/L 수준으로 생산했습니다.",
+      "why_it_matters": "자연계에 미량으로 존재하는 고부가가치 배당체 유도체들을 미생물 전세포 생물전환으로 효율적으로 합성할 수 있음을 입증했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "E. coli",
+        "Glycosylation",
+        "Malonylglucosides",
+        "Biotransformation"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00423",
+      "kind": "paper",
+      "title": "Chimeric Ribosomal RNA Assembly Modules Allow Engineering and Expansion of Ribosome Function",
+      "url": "https://doi.org/10.1021/acssynbio.6c00423",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-05",
+      "authors": "Krüger A, Watkins AM, Kim Y, DeFoe A et al. (+1)",
+      "doi": "10.1021/acssynbio.6c00423",
+      "abstract": "Engineering the ribosomal RNA (rRNA) sequence is essential for both probing the fundamental mechanisms of protein biosynthesis and expanding the scope of synthetic biology. However, efforts to modify rRNA are often hampered by an incomplete understanding of its complex sequence-function relationships. Here, we use an in vitro ribosome synthesis, assembly, and translation system to investigate whether preserving rRNA secondary structure can guide rRNA engineering. Specifically, we explore the exchange of entire rRNA assembly modules from phylogenetically diverse bacteria into chimeric Escherichia coli ribosomes. We identify several regions, including the 16S rRNA head domain, the 23S rRNA domain V, and helices H37-39, H42-44, and H68-71, that support translation activity when exchanged. Surprisingly, an engineered ribosome containing 230 combined mutations across the 16S and 23S rRNAs retains 65 ± 7% activity as compared to a wild-type ribosome. We further demonstrate the versatility of this structural preservation approach by extending 16S rRNA h44 and 23S rRNA H68 with fluorescent RNA aptamers, successfully integrating new-to-nature functions. We anticipate that this framework will accelerate the study of rRNA sequence-function landscapes and facilitate the evolution of ribosomes with expanded capabilities.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "리보솜 기능의 공학 및 확장을 가능하게 하는 키메라 리보솜 RNA 조립 모듈",
+      "ko_summary": "시험관 내(in vitro) 리보솜 합성·조립·번역 시스템을 이용해 이차 구조를 보존하면서 다양한 세균의 rRNA 조립 모듈을 대장균 리보솜으로 교환하는 연구를 수행했습니다. 16S 및 23S rRNA에 총 230개의 돌연변이를 도입한 키메라 리보솜도 야생형 대비 65%의 번역 활성을 유지했으며, 형광 RNA 앱타머를 접목해 새로운 기능을 부여하는 데 성공했습니다.",
+      "why_it_matters": "복잡한 서열-기능 관계로 어려웠던 rRNA 공학에서 '이차 구조 보존 모듈 치환'이라는 효과적인 설계 원칙을 제시했습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Ribosome Engineering",
+        "rRNA",
+        "In Vitro Translation",
+        "Aptamer"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02405-9",
+      "kind": "paper",
+      "title": "Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome",
+      "url": "https://doi.org/10.1038/s41589-026-02405-9",
+      "source": "Nat Chem Biol",
+      "published_date": "2026-12-04",
+      "authors": "Barin E, Darge N, Nambiar DR, Becker T et al. (+3)",
+      "doi": "10.1038/s41589-026-02405-9",
+      "abstract": "Human ribosomes consist of four ribosomal RNAs (rRNAs) and 80 ribosomal proteins (r-proteins). While the rRNAs catalyze peptide-bond formation, the roles of individual r-proteins in mature ribosomes remain poorly defined because genetic depletion disrupts ribosome biogenesis. Here we develop a targeted proteolysis system to acutely and reversibly remove individual r-proteins. Unlike siRNA knockdown of an r-protein, which alters 29% of the proteome, our approach selectively depletes only the targeted r-protein. Applying this to several r-proteins reveals diverse outcomes; RPL29 removal does not affect ribosome structure or global translation, whereas RPL24 loss impairs subunit joining and activates ribosome biogenesis. Cryo-electron microscopy analysis of Δr-protein ribosomes at 2.93-Å resolution confirms the presence of translationally active ribosomes lacking a single r-protein. The reversible nature of the system also allows for studying r-protein exchange on mature ribosomes. Together, this study provides a framework for dissecting the functions of individual components in macromolecular complexes. A workflow investigates the roles of ribosomal proteins by using CRISPR gene editing followed by rapid targeted proteolysis to produce a ribosome lacking an r-protein. The resulting ribosome is studied using quantitative proteomics, cryo-electron microscopy and tests of translation efficiency and selectivity.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "crispr",
+        "gene editing"
+      ],
+      "ko_title": "리보솜 단백질의 급속 분해를 통한 리보솜 내 r-단백질 역할 규명",
+      "ko_summary": "성숙한 리보솜에서 개별 리보솜 단백질(r-protein)의 역할을 규명하기 위해 CRISPR 편집과 표적 단백질 분해(targeted proteolysis)를 결합한 급성·가역적 제거 시스템을 개발했습니다. 기존 siRNA 방식과 달리 표적 r-단백질만 선택적으로 제거해 RPL29와 RPL24의 상이한 기능적 영향을 밝혔으며, 2.93-Å 해상도의 Cryo-EM으로 단일 단백질이 결손된 활성 리보솜 구조를 확인했습니다.",
+      "why_it_matters": "거대분자 복합체인 리보솜의 개별 구성 요소 기능을 생합성 교란 없이 정밀하게 해부할 수 있는 범용적 연구 프레임워크를 제공합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Ribosome",
+        "Targeted Proteolysis",
+        "Cryo-EM",
+        "CRISPR"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/smtd.71282",
+      "kind": "paper",
+      "title": "Label-Free Electrochemical Microfluidic Aptamer-Based Multiplexed Biosensor Array for the Simultaneous Detection of Δ9-THC and CBD in Saliva",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145816/",
+      "source": "PubMed · Small Methods",
+      "published_date": "2026-12-07",
+      "authors": "Kékedy-Nagy L, Deng Z, Shih SCC",
+      "doi": "10.1002/smtd.71282",
+      "abstract": "We present for the first time the design of a label-free electrochemical microfluidic multiplexed aptamer-based biosensor for on-site point-of-care accurate cannabis intoxication detection using truncated aptamers. The aptamers displayed high affinity and specificity towards their target molecules even in 10% untreated complex biological matrices. The integration of microfluidics with electrochemical analysis has resulted in the development of a single miniaturized detection system that allows for the precise control of sample volume (∼100 µL) with simultaneous cannabinoid detection (Δ9-THC and CBD) capability in a cost- and time-effective (∼1 min) manner in all tested biological fluids, regardless of the ratio, with a sub-nanomolar limit of detection (LODcalc). The developed multiplex aptasensor platform paves the way for rapid on-site simultaneous cannabinoid detection, providing a new strategy for cannabis intoxication.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "타액 내 Δ9-THC 및 CBD 동시 검출을 위한 비표지 전기화학 미세유체 앱타머 기반 다중 바이오센서 어레이",
+      "ko_summary": "절단형(truncated) 앱타머를 활용해 현장에서 타액 내 대마 성분인 Δ9-THC와 CBD를 동시에 정밀 검출할 수 있는 비표지 전기화학 미세유체 바이오센서를 개발했습니다. 10% 미처리 복합 생체 시료에서도 높은 특이도를 보였으며, 약 100 µL의 시료로 1분 이내에 서브 나노몰(sub-nanomolar) 수준의 검출 한계를 달성했습니다.",
+      "why_it_matters": "미세유체와 고특이성 앱타머를 결합해 복잡한 전처리 없이 1분 만에 다중 물질을 현장 진단하는 실용적 바이오센서 플랫폼을 제시했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Aptamer",
+        "Biosensor",
+        "Microfluidics",
+        "Point-of-Care"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/synbio/ysag014",
+      "kind": "paper",
+      "title": "CyanoSource: a biofoundry-based plasmid vector and gene knockout collection for the model cyanobacterium Synechocystis sp. PCC 6803",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142013/",
+      "source": "PubMed · Synth Biol (Oxf)",
+      "published_date": "2026-12-05",
+      "authors": "Nenninger A, Mejías R, Donovan S, Vegh P et al. (+10)",
+      "doi": "10.1093/synbio/ysag014",
+      "abstract": "Generating gene knockout mutants is critical for understanding the function of genes and developing strains for biotechnology applications. Standardized gene knockout libraries facilitate robust and replicable studies between laboratories and provide strains to laboratories lacking expertise in knockout generation. We have developed a biofoundry-based pipeline to automate the construction of a gene knockout library of the model cyanobacterium Synechocystis sp. PCC 6803, which we have called CyanoSource (https://cyanosource.ac.uk). The CyanoSource collection consists of barcoded MoClo-compatible plasmid vectors and single-gene deletion mutants generated by homologous recombination-mediated transformation. Where possible, the complete coding sequence of each gene has been replaced with a kanamycin resistance positive selection cassette and a sacB negative selection cassette. The vectors used for generating each deletion can be modified as required for site-specific re-engineering. Here, we outline the software tools and the development of automated wet-lab techniques used to generate the CyanoSource library. Our optimized method for assembling sequence-checked vectors showed a successful assembly efficiency of up to 85%. We next developed a high-throughput (96-well plate) foundry-assisted method for Synechocystis transformation that resulted in a 79% success rate in obtaining transformants and demonstrated that manual transformations can be significantly downsized. To date, we have generated 1488 plasmids and 585 partially segregated and segregated mutants. CyanoSource will provide an important new community resource for systematic analyses of unknown gene functions and gene regulatory networks, as well as a common standard for analysing Synechocystis mutants.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "biofoundry"
+      ],
+      "ko_title": "CyanoSource: 모델 남세균 Synechocystis sp. PCC 6803을 위한 바이오파운드리 기반 플라스미드 벡터 및 유전자 결실 라이브러리",
+      "ko_summary": "모델 남세균 Synechocystis sp. PCC 6803의 단일 유전자 결실 균주 및 바코드화된 MoClo 호환 플라스미드 벡터 라이브러리(CyanoSource)를 바이오파운드리 자동화 파이프라인으로 구축했습니다. 소프트웨어 도구와 96-웰 기반 자동화 형질전환 프로토콜을 통해 최대 85%의 벡터 조립 효율과 79%의 형질전환 성공률을 달성했습니다.",
+      "why_it_matters": "광합성 섀시인 남세균 연구의 표준화와 재현성을 높이는 대규모 바이오파운드리 기반 유전체 자원 및 자동화 워크플로우를 제공합니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Biofoundry",
+        "Cyanobacteria",
+        "Knockout Library",
+        "Automation"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.3389/fbioe.2026.1988527",
+      "kind": "paper",
+      "title": "Programmable tuning of receptor-based biosensor sensitivity via recombinase-mediated DNA excision",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140796/",
+      "source": "PubMed · Front Bioeng Biotechnol",
+      "published_date": "2026-12-05",
+      "authors": "Planell-Pozo R, Palau M, Macia J",
+      "doi": "10.3389/fbioe.2026.1988527",
+      "abstract": "INTRODUCTION: Receptor-based whole-cell biosensors convert molecular inputs into transcriptional outputs, but adjusting their sensitivity usually requires iterative redesign of promoters, ribosome-binding sites, receptor-expression levels, or plasmid architectures. Here, we investigated whether recombinase-mediated DNA excision could be used to preconfigure biosensor sensitivity before exposure to the target analyte. METHODS: Using a LuxR-based 3-oxo-C6-HSL-responsive circuit as a model system, we placed LuxR expression under the control of a transcriptional terminator flanked by Bxb1 recombination sites. Bxb1 expression was transiently induced with arabinose to generate programmed DNA-state distributions, after which arabinose was removed and the biosensor response to 3-oxo-C6-HSL was measured under inducer-free conditions. A direct arabinose-inducible LuxR circuit was used as a control to distinguish DNA-state programming from transient receptor induction. RESULTS: Arabinose-dependent Bxb1 induction generated distinct programmed sensor states that produced different 3-oxo-C6-HSL dose-response curves after removal of the programming inducer. Across the programmed configurations, the apparent E C 50 decreased by 7.8-fold, indicating that a single genetic architecture could be preconfigured to operate across different sensitivity regimes. In contrast, transient direct induction of LuxR did not produce a retained sensitivity shift after arabinose removal, whereas continuous arabinose induction altered the response. The Bxb1-programmed state persisted over one operational culture cycle but relaxed toward the basal state after further propagation. DISCUSSION: These results show that recombinase-mediated DNA-state modification can temporally decouple biosensor…",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "재조합효소 매개 DNA 절제를 통한 수용체 기반 바이오센서 민감도의 프로그램 가능 조절",
+      "ko_summary": "전사 종결자 양끝에 Bxb1 재조합효소 인식 부위를 배치한 LuxR 기반 바이오센서 회로를 설계해, 분석 물질 노출 전 일시적인 아라비노스 유도로 DNA 상태 분포를 사전 설정(preconfigure)했습니다. 이를 통해 프로모터나 RBS를 다시 설계하지 않고도 단일 유전자 구조 내에서 겉보기 EC50를 7.8배까지 조절할 수 있음을 입증했습니다.",
+      "why_it_matters": "재조합효소 기반의 DNA 상태 프로그래밍만으로 전세포 바이오센서의 민감도를 유연하게 튜닝할 수 있는 새로운 유전자 회로 설계법을 제시했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Biosensor",
+        "Recombinase",
+        "Genetic Circuit",
+        "Sensitivity Tuning"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136420",
+      "kind": "paper",
+      "title": "Clostridium-based co-culture systems for sustainable chemical production from syngas",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143207/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-05",
+      "authors": "Li X, Xue Z, Yu F",
+      "doi": "10.1016/j.biortech.2026.136420",
+      "abstract": "Acetogenic Clostridium has emerged as a promising platform for sustainable carbon recycling through syngas fermentation. However, the restricted metabolic capabilities of monocultures constrain carbon conversion efficiency and product diversity. Synthetic co-culture addresses these limitations by integrating complementary metabolisms to improve carbon conversion and expand product spectrum. This review summarizes recent advances in Clostridium-based co-culture systems for syngas bioconversion, covering metabolic interactions, consortium design principles, representative production of value-added chemicals, and engineering strategies for process optimization. Current challenges, including community stability, metabolic coordination, and scale-up production, are also discussed, together with emerging opportunities enabled by systems metabolic engineering, artificial intelligence, and hybrid bioprocesses. These advances provide a foundation for developing robust and scalable microbial consortia and highlight future directions toward industrial low-carbon biomanufacturing.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "biomanufacturing"
+      ],
+      "ko_title": "합성가스로부터 지속 가능한 화학물질 생산을 위한 Clostridium 기반 공배양 시스템",
+      "ko_summary": "합성가스(syngas) 발효를 통한 탄소 재활용 플랫폼으로 주목받는 아세트산 생성 Clostridium의 단일 배양 한계를 극복하기 위한 합성 공배양(co-culture) 시스템의 최신 동향을 정리한 리뷰입니다. 대사 상호작용, 컨소시엄 설계 원칙, 군집 안정성 및 스케일업 과제와 함께 시스템 대사공학·AI 기반의 해결책을 논의합니다.",
+      "why_it_matters": "저탄소 바이오제조를 위해 합성가스 전환 효율과 제품 다양성을 높이는 미생물 컨소시엄 설계 전략을 체계적으로 조망합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Clostridium",
+        "Co-culture",
+        "Syngas Fermentation",
+        "Microbial Consortium"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/biot.70346",
+      "kind": "paper",
+      "title": "Integrated Cordycepin Bioproduction in Komagataella phaffii Through Metabolic Engineering and a Glycerol-Pulse-Assisted Fed-Batch Strategy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43133762/",
+      "source": "PubMed · Biotechnol J",
+      "published_date": "2026-12-04",
+      "authors": "Zheng T, Yang Y, Jiang R, Li X et al. (+8)",
+      "doi": "10.1002/biot.70346",
+      "abstract": "Cordycepin is a high-value bioactive nucleoside whose microbial production is limited by metabolic constraints, fermentation-associated stress, and downstream processing. Here, an integrated production process was established in Komagataella phaffii. Guided by transcriptomic analysis, methanol assimilation and dissimilation were reinforced by overexpressing DAS1 and FDH, while precursor supply was enhanced by introducing a feedback-resistant BaPRS variant (L135I), generating strain LX08. Adaptive laboratory evolution yielded improved derivatives, while the genetically defined LX08 was selected for process optimization. Response surface methodology increased cordycepin production to 2.41 ± 0.01 g/L in shake flasks. To alleviate the combined stress associated with methanol induction and cordycepin accumulation, a glycerol-pulse-assisted fed-batch strategy was developed. Following 12 h of methanol induction, a 2 h glycerol pulse and a subsequent 1 h feeding pause were introduced before methanol re-induction. This strategy reduced cell mortality from 79.4% to 10.8% and enhanced CNS1 and CNS2 transcriptional responses after re-induction. The process achieved 12.97 ± 0.47 g/L cordycepin in a 5 L bioreactor, with a productivity of 0.077 ± 0.003 g/L h, 4.8-fold higher than that of the conventional glycerol-fed-batch/methanol-induction strategy. NKA-II resin purification yielded crystals with 98.2% HPLC peak-area purity, while residual biomass contained 45.96% ± 3.05% crude protein, indicating its valorization potential.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "bioreactor"
+      ],
+      "ko_title": "대사공학 및 글리세롤 펄스 보조 유가식 배양 전략을 통한 Komagataella phaffii에서의 코르디세핀 통합 바이오생산",
+      "ko_summary": "고부가가치 생리활성 뉴클레오사이드인 코르디세핀의 생산을 위해 Komagataella phaffii(Pichia pastoris)의 메탄올 동화 경로(DAS1, FDH)와 전구체 공급(BaPRS L135I)을 강화한 균주 LX08을 구축했습니다. 또한 메탄올 유도 중 글리세롤 펄스를 도입한 유가식 배양으로 세포 사멸률을 79.4%에서 10.8%로 낮추고, 5 L 생물반응기에서 12.97 g/L의 코르디세핀을 생산했습니다.",
+      "why_it_matters": "균주 대사공학과 발효 공정 스트레스 제어(글리세롤 펄스)를 결합해 효모 기반 뉴클레오사이드 생산성을 4.8배 끌어올린 통합 공정 사례입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Cordycepin",
+        "Komagataella phaffii",
+        "Fed-Batch",
+        "Metabolic Engineering"
+      ],
+      "importance": 3,
       "summarized_by_llm": true
     }
   ],
@@ -348,6 +1198,527 @@
         "Tumor Targeting",
         "Hypoxia",
         "Living Therapeutics"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:e9666a9957b753",
+      "kind": "news",
+      "title": "FAMU Awarded $10 Million to Advance Biomanufacturing and Military Health Research",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYldTaGtaMW5fRkZ4VmJwNVZGNXhVU3VGX2stdzFmQ0Z6OTZudnI0Z0VMYmdfaXR1ZE1ST1pGdGxhWFRZNUhFU1czV3o0UU00eWc1eDlhUE42MjZkUlhyLTNxYzZzRXA1VUtucHkwcDU1cldtM0RkOWM5VGFSOW5mVHFUQlRFRWhNLWw0LThJYjR4Q1ptd1NUSFJ4RGlUNGVTZHJ1Z0xrRTAwd2ZmZkt3UQ?oc=5",
+      "source": "Florida A&M University - FAMU",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "FAMU, 바이오제조 및 군사 보건 연구 발전을 위해 1,000만 달러 지원금 수주",
+      "ko_summary": "플로리다 A&M 대학교(FAMU)가 바이오제조(biomanufacturing)와 군사 보건 연구 역량을 강화하기 위해 1,000만 달러 규모의 연구비를 확보했습니다.",
+      "why_it_matters": "대학 기반 바이오제조 인프라와 국방·보건 응용 연구에 대한 투자가 확대되고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "Funding",
+        "Military Health"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:f4be6c237d9d3c",
+      "kind": "news",
+      "title": "Drugmakers skip biomanufacturing hubs amid cost-over-talent trade-off, JLL finds",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbFRxQmFsdThxWWFUWEZMd1I5UklITXVwc3Jjc0QxUUZtRG5HSVhha2ZlclZpNEFUM2E4SE5SNTY4S1hNNHVaNjRWV0VISW9YRjhCREhvZ1Q5SXRYZTNNQ1Z1ZmxORnJnWnpjWXg2YmFMWTg2MHFQdHdDVEVVVG5KVW1hTUx1M1MyWFRIb3Z4Z3E3Z29LRDlQcU10WjIyWHlRT2R5cnFBMmRiUDRFZHRGVW9raw?oc=5",
+      "source": "BioSpace",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "JLL 조사: 제약사들, 인재보다 비용 우선시하며 기존 바이오제조 허브 기피",
+      "ko_summary": "글로벌 부동산 서비스 기업 JLL의 조사에 따르면, 제약사들이 인재 확보보다 비용 절감을 우선시하면서 전통적인 바이오제조 허브 지역을 벗어나고 있는 것으로 나타났습니다.",
+      "why_it_matters": "바이오파운드리 및 바이오제조 시설의 입지 선정 전략이 비용 효율성 중심으로 재편되고 있음을 시사합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "Pharma",
+        "Cost"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:1c0ebd97b47f38",
+      "kind": "news",
+      "title": "A cell-free system produces more than two grams of naringenin per liter",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYlB3bmtBTWRCVmtCMmE4b0dsS2lObnVCZHhJYWgxY2JGNmc5NmE4OWprVGNYcF9OcUxGWXh4dVpsRWJrVVBzWl90LWZVdDUzdFFzYlFZNFNOaDlq?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "cell-free system"
+      ],
+      "ko_title": "Cell-free 시스템으로 리터당 2g 이상의 나린제닌(naringenin) 생산 달성",
+      "ko_summary": "무세포(cell-free) 합성 시스템을 활용해 플라보노이드 계열 화합물인 나린제닌을 리터당 2g 이상 고농도로 생산하는 데 성공했습니다.",
+      "why_it_matters": "무세포 대사공학 시스템이 고부가가치 천연물 생산에서 상업적 수준의 수율을 달성할 수 있음을 보여준 성과입니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free",
+        "Naringenin",
+        "Metabolic Engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b7c58b216374d5",
+      "kind": "news",
+      "title": "Raleigh-Durham tops US biomanufacturing as $60B floods in",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQYjFYaUZKNWJKNmJrVGFQajdfSkZSaXNiaXNrUXBQTTVkOTUxTUtQV09Qd1pzWWZ5OUZrSERIVVU0XzRNREYtSnkzWGFaUmRrM0haaE5zUnMxWGhJaVd2ZXY5TnpiMmtFdUxyajJ0WUFvZGhLSVZuQ0s3RDdzaXdfZUpzdU4xR2czVkJKdnI0U0NfNFRG?oc=5",
+      "source": "Dealroom",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "롤리-더럼, 600억 달러 투자 유입으로 미국 최고 바이오제조 허브로 부상",
+      "ko_summary": "미국 노스캐롤라이나주 롤리-더럼(Raleigh-Durham) 지역에 600억 달러 규모의 투자가 몰리며 미국 내 최고 수준의 바이오제조 중심지로 자리매김했습니다.",
+      "why_it_matters": "글로벌 바이오제조 클러스터의 자본 집중 현상과 지역적 성장 동향을 파악할 수 있는 지표입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "Investment",
+        "US Hub"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:723efa7595f81f",
+      "kind": "news",
+      "title": "Cell-free system makes antibacterial bacteriocin with correct fold and activity",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZG5YSzFDSTR4Z3Q3eW5LQUpUTF9MeWs5OWg4dVBRWTVEdGZNZkd5YWVsblZsTzFDM1BaWTFkcTJveXFuSTZvQWZELWFNQ3ZtLWxBVHBhSnVraWViM1lHZkg5S1FmWHFnMUlkWXhrcXRRNmpxSFZWYlcyUTRDRzgyaDl0WC1VSDFqY0ZxQTlBY2lud2ZyNHRnQlJFcy1sU1d6WmR4RHFETQ?oc=5",
+      "source": "Bioengineer.org",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "cell-free system"
+      ],
+      "ko_title": "Cell-free 시스템, 올바른 접힘과 활성을 지닌 항균 박테리오신(bacteriocin) 생산",
+      "ko_summary": "무세포(cell-free) 시스템을 이용하여 정확한 단백질 접힘(folding) 구조와 항균 활성을 유지한 박테리오신을 성공적으로 생산했습니다.",
+      "why_it_matters": "살아있는 세포에서 발현하기 까다로운 항균 펩타이드·단백질을 무세포 플랫폼으로 효율적으로 제조할 수 있음을 입증했습니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free",
+        "Bacteriocin",
+        "Protein Folding"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c6a75c63d439f9",
+      "kind": "news",
+      "title": "Cell-Free Synthesis Platform Produces Functional Bacteriocins to Bypass Biological Constraints of Living Cells",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOV1N5bmlSNUk0eWlyOTdlMXR3bVdlRXRiMzB2T2lIQkhBZjVNU0RtWUlrRDhIcEdQdEVUN3dTY1ZsVkFBMEFJcm1oSXVJTlZhSlNrMkJ4UnJzYkM2M1QwbThFcUlXNV9LWFhYYW5kWWliaVBvTldhQWJzQms2TDJRTFFsYzJMN3dsV09RSFdEeTFLenhRREtxczJpaU0yRWZjMkxSNTNVdlVmcF9hTURXWjFkcXdjcGUtRnh3OWNBU0JUeldTc2Z3NF9WbHI0ZEozYmlvOQ?oc=5",
+      "source": "GeneOnline",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "cell-free synthesis"
+      ],
+      "ko_title": "생세포의 생물학적 한계를 극복한 Cell-Free 합성 플랫폼, 기능성 박테리오신 생산",
+      "ko_summary": "기존 살아있는 세포 기반 발현 시스템의 독성 및 생물학적 제약을 우회하여 기능성 박테리오신을 생산하는 무세포(cell-free) 합성 플랫폼이 소개되었습니다.",
+      "why_it_matters": "숙주 세포에 독성을 띠는 항균 물질 생산에서 무세포 플랫폼이 갖는 구조적 강점을 잘 보여줍니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free",
+        "Bacteriocin",
+        "Synthetic Biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7e4938f58f2c0f",
+      "kind": "news",
+      "title": "챗지피티·클로드, 알파폴드의 단백질 설계 영역까지 넘본다",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE10dWJkREt2Sy0tOXhWSU5wbkhqNkJ4YnVYSl9EaVNDY3hMT01pMmY5OWJxcm50ai1vTmE0THpRbWRqU2pXMzNSS0h6ZGpaNjdXLWhiWjlyM3hGdDZZcVpRbWZ6WXRfQWc?oc=5",
+      "source": "교수신문",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "단백질 설계"
+      ],
+      "ko_title": "챗지피티·클로드, 알파폴드의 단백질 설계 영역까지 넘본다",
+      "ko_summary": "범용 대규모 언어 모델(LLM)인 챗지피티(ChatGPT)와 클로드(Claude)가 알파폴드(AlphaFold) 등 기존 전문 AI가 주도하던 단백질 설계 영역으로 활용 범위를 넓히고 있습니다.",
+      "why_it_matters": "범용 AI 모델이 단백질 공학 및 Bio-AI 워크플로우에 통합되며 연구 접근성을 높이고 있음을 시사합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Bio-AI",
+        "Protein Design",
+        "LLM",
+        "AlphaFold"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:9135c4c3d1cbda",
+      "kind": "news",
+      "title": "‘프로티나’ 재무 성적 저조…AI 바이오파운드리로 반전 시도",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9kYk1Ta2EtYU4yZHdwNDRRNU1CRGh4S1dZcFNNSFF6WGlfMnpGTE1GQWE4bXphRktCMHFKLUo5aUQ0UmJ2Q2lfRXFSdlpFLW8?oc=5",
+      "source": "딜사이트",
+      "published_date": "2026-12-06",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, 재무 성적 저조 속 ‘AI 바이오파운드리’로 반전 시도",
+      "ko_summary": "단백질 상호작용 분석 기업 프로티나가 저조한 재무 실적을 극복하기 위해 AI 바이오파운드리(AI biofoundry) 사업을 새로운 성장 동력으로 내세워 반전을 모색하고 있습니다.",
+      "why_it_matters": "국내 바이오 기업이 AI와 바이오파운드리를 결합한 신사업 모델로 수익성 개선에 나선 사례입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리",
+        "산업동향"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:dfeeb19d4c518d",
+      "kind": "news",
+      "title": "프로티나, 'AI 바이오파운드리' 첫 계약 수주… 국내 정상급 AI 연구기관과 체결",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5GbWlpd3h4ZlhJUndhdkpwQ25kdWI3TlV1M1ZqSERhMEdIcTRXZERYNzVIbWpOc3IyaS1PcmJTMWJsS3RuUzNQekw4blJ5VkhhT3Nob3NSd0JkbUh6Rm5ueVEwZV9NWDVWNlE?oc=5",
+      "source": "https://www.dhtimes.co.kr/",
+      "published_date": "2026-12-04",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, 'AI 바이오파운드리' 첫 계약 수주…국내 정상급 AI 연구기관과 체결",
+      "ko_summary": "프로티나가 국내 정상급 AI 연구기관과 계약을 체결하며 자사의 'AI 바이오파운드리' 사업 첫 수주를 달성했습니다.",
+      "why_it_matters": "국내에서도 AI 기반 설계와 바이오파운드리 검증을 연계한 상업적 협력 모델이 본격화되고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리",
+        "계약수주"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c58ea0bf2b20cb",
+      "kind": "news",
+      "title": "프로티나, 'AI 바이오파운드리' 첫 계약 \"수주\"",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE42WEJOMEdaWjJOZnR2bTZzNzJseXk0SVV1dEdWMmppbFBvaTZBbTFsRmpqT0xJaGdUeVgxX01Mb0dGemVXVDZJcmVRTHZPaFZVMGV4YVJfVQ?oc=5",
+      "source": "바이오스펙테이터",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, 'AI 바이오파운드리' 첫 계약 수주",
+      "ko_summary": "프로티나가 AI 바이오파운드리 사업의 첫 번째 계약을 수주했다고 발표했습니다.",
+      "why_it_matters": "국내 AI 바이오파운드리 서비스의 초기 시장 안착 여부를 가늠할 수 있는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:35f9957e75128e",
+      "kind": "news",
+      "title": "생명연, 친환경 화장품 원료 생산 '합성생물학 기술' 독일 이전",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uTjhGSlZsNElKUkc4VmpGcHp3SC01SHhjNk95dVByOVVndXl1RnRBRXJXeEk0c0FYQ1RQaW05eUN0SEdqdm56TEc3ajJCQQ?oc=5",
+      "source": "전자신문",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "생명연, 친환경 화장품 원료 생산 '합성생물학 기술' 독일 이전",
+      "ko_summary": "한국생명공학연구원(KRIBB)이 합성생물학을 활용해 친환경 화장품 원료를 생산하는 기술을 독일 기업에 이전했습니다.",
+      "why_it_matters": "국내 공공 연구기관의 합성생물학 기반 대사공학 기술이 글로벌 산업계로 수출된 의미 있는 사례입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "생명연",
+        "기술이전",
+        "친환경 소재",
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:3b1fd0c42937cb",
+      "kind": "news",
+      "title": "프로티나, AI 바이오파운드리 첫 계약 수주…‘설계·검증’ 선순환 구축",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBiWWxpcVhHSkpYc2tCNmhFcHJ1Tm5VbDFOdVJiUE5jc0hQQUFHcksxRlliS3JWN19fZjg4QVBFWU1nQVFQdjQzQzF5endzZ1lkbXZZYlAwTzAzOEhEYjI1UkpvaFZuU0xxdHZvaw?oc=5",
+      "source": "바이오타임즈",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 바이오파운드리 첫 계약 수주…‘설계·검증’ 선순환 구축",
+      "ko_summary": "프로티나가 AI 바이오파운드리 첫 계약을 수주하며 AI 기반 설계와 실험적 검증을 잇는 선순환 구조를 구축했습니다.",
+      "why_it_matters": "AI 설계와 초고속 검증을 결합한 DBTL(Design-Build-Test-Learn) 사이클의 상용화 진전을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리",
+        "DBTL"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:fd86e9773458f9",
+      "kind": "news",
+      "title": "프로티나, AI가 설계한 항체 검증 '바이오파운드리 사업' 첫 계약",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE16SGR3TFN3VUxscUdfX1pDS2NTZTFDaXpYRkozaTJjZUNhcVBBSDRtVV9HME1weWRBWS00X1M5VERxalBBbk9uN1IzSi1NSWsyQWNTaFdqcEVsMzJZSXdFazNGOWVLdmg4YmNR?oc=5",
+      "source": "히트뉴스",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI가 설계한 항체 검증 '바이오파운드리 사업' 첫 계약",
+      "ko_summary": "프로티나가 AI가 설계한 항체의 기능을 검증하는 바이오파운드리 사업의 첫 계약을 체결했습니다.",
+      "why_it_matters": "AI 항체 설계 분야에서 실험적 고속 검증(high-throughput validation) 수요가 실제 계약으로 이어지고 있음을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "프로티나",
+        "AI 항체",
+        "바이오파운드리"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:929295a7534dac",
+      "kind": "news",
+      "title": "프로티나, ‘AI 바이오파운드리’ 첫 계약 체결",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBDc3p6UkdrZ3dmenptMlJEbHNvYnZxZVljRGdOV2JMWkVYekh1YjlySVpqMkJsZlhCMXp4YUhGUGlpNHo5Vm9wd0MwdERnNUpRT2VWc0VKNkl4WlQ3b0VfQ3FaODkwcGZFenZUcg?oc=5",
+      "source": "팜뉴스",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, ‘AI 바이오파운드리’ 첫 계약 체결",
+      "ko_summary": "프로티나가 AI 바이오파운드리 사업과 관련한 첫 번째 계약을 체결했습니다.",
+      "why_it_matters": "국내 바이오파운드리 생태계 내 민간 기업의 상업화 첫걸음을 알리는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d36c23d047c6c2",
+      "kind": "news",
+      "title": "프로티나, ‘AI 바이오파운드리’ 첫 수주…사업화 6개월 만",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOeE8tdUpMNnhfUFM4Xzc1dDlDaHR0RVVxSldiVWNlaEpkU2djOXl3TkJBOFBKSVFROGRrU2tyeTExSXJ1MFNSbjl3WGlvMG1sSzNoc1NXbjZSSURiWU1Ud3ZwVS13WVlfX1B6VkM5OVF6c2RmS0hTa3FNTE5CYm01LWo4RHAxcHPSAZsBQVVfeXFMUGNJVjN2OU11bHM0LXdJLUhpVmxGOFNrWm5Mb3QyTjdldnJXc2M4OWRnVEF3QWJNajFhYmp0V3BXRHkwTEFuWTJYS1hUbllfMS16a0NFcVJxYjd5SFd1cVZsYndWb0xMZkxhc0ZHX3ZqYjFkY1BSQUx6ZHFWYXB0bHdBWWFfZUozU2tQVmxWWXJ3d3BLOERGcUxVZ2M?oc=5",
+      "source": "Chosunbiz",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, ‘AI 바이오파운드리’ 첫 수주…사업화 6개월 만",
+      "ko_summary": "프로티나가 AI 바이오파운드리 사업화를 추진한 지 6개월 만에 첫 수주 계약을 따냈습니다.",
+      "why_it_matters": "AI 바이오파운드리 비즈니스 모델이 단기간 내에 실제 시장 수요를 확보했음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI 바이오파운드리",
+        "사업화"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:44b3a87e3b7fca",
+      "kind": "news",
+      "title": "프로티나, AI 바이오파운드리 첫 수주…사업화 착수 6개월 만",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE4tRV9IR2E5QmtzY212LUdCSXRfcl9OY0hRWlVIbW1sdlJzUEVNWktrbDR2VVgtVnBuNWNmUDBvU0hVLU9SR21BNW1wekxQZ0Q2VmFrbkpTS1FGQUROT0pHV29lX0k?oc=5",
+      "source": "서울경제TV",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 바이오파운드리 첫 수주…사업화 착수 6개월 만",
+      "ko_summary": "프로티나가 AI 바이오파운드리 사업화 착수 6개월 만에 첫 수주에 성공했습니다. 서울경제TV 보도 기준, AI 기반 바이오파운드리 플랫폼의 상업적 계약이 본격화되고 있음을 보여줍니다.",
+      "why_it_matters": "국내 기업의 AI 바이오파운드리 기술이 실제 산업 수주로 이어지며 상용화 가능성을 입증했습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "AI 바이오파운드리",
+        "프로티나",
+        "상업화"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:e4284667d1e0a5",
+      "kind": "news",
+      "title": "프로티나, AI 바이오파운드리 첫 수주",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE5xX0h0elMzMzBya3NnUFhoNzFCUkJsOGhGX3duN1Y2RXRlcS1VOC1wX0VWWlJzSFVHWWVkUEdrNUF3YkhTNjdVNlp6UE1tUQ?oc=5",
+      "source": "전자신문",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 바이오파운드리 첫 수주",
+      "ko_summary": "프로티나가 AI 바이오파운드리 분야에서 첫 수주를 달성했다고 전자신문이 보도했습니다. AI와 자동화를 결합한 바이오파운드리 서비스의 초기 시장 진입 사례입니다.",
+      "why_it_matters": "국내 바이오파운드리 인프라의 민간 수주 사례로 산업 생태계 확장 신호로 볼 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "AI 바이오파운드리",
+        "프로티나",
+        "수주"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d2238f15e39bf5",
+      "kind": "news",
+      "title": "“나무 대신 대장균으로” 화장품 원료 생산…‘K-합성생물학’ 독일 수출 성공",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iUDZ3ei1vZjJrcXBVX0hYeW5VdEZPY05xc0h6LTI4UGtFdVJ0c3hvOFVaTGxZNDRlbmhMS21nNFp6M1c3YVJVNnIxV0RUbU96Z3k1TWpn?oc=5",
+      "source": "헤럴드경제",
+      "published_date": "2026-12-03",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "“나무 대신 대장균으로” 화장품 원료 생산…‘K-합성생물학’ 독일 수출 성공",
+      "ko_summary": "대장균을 활용해 나무 유래 화장품 원료를 대체 생산하는 국내 합성생물학 기술이 독일 수출에 성공했습니다. 헤럴드경제 보도에 따르면 미생물 기반 바이오제조 원료의 글로벌 시장 진출 사례입니다.",
+      "why_it_matters": "식물 추출 원료를 대장균 기반 합성생물학 공정으로 대체해 유럽 시장 수출까지 연결한 실용적 성과입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "대장균",
+        "화장품 원료",
+        "K-합성생물학",
+        "바이오제조"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7fe058070cdd60",
+      "kind": "news",
+      "title": "프로티나, AI 바이오파운드리 첫 계약…항체 검증 사업 본격화",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBLX0xWR1pmVTNrZFM0YzhhdWZaV1dQclU3Y2p1UzZ1S2xvTFVaa29fMWJQZzEyWDdadVJQYUhPQUtnVTlrRVRCSXNLWWFKcS1OQ2hVNmtmNHY4dw?oc=5",
+      "source": "한국경제",
+      "published_date": "2026-12-02",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 바이오파운드리 첫 계약…항체 검증 사업 본격화",
+      "ko_summary": "프로티나가 AI 바이오파운드리 첫 계약을 체결하며 항체 검증 사업을 본격화합니다. 한국경제 보도에 따르면 AI 기반 바이오파운드리 기술을 항체 검증 영역에 적용해 상업적 계약을 이끌어냈습니다.",
+      "why_it_matters": "AI 바이오파운드리가 항체 검증 등 구체적인 바이오의약품 개발 공정에 활용되기 시작했음을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI 바이오파운드리",
+        "항체 검증",
+        "프로티나"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:2dbf34f08d3239",
+      "kind": "news",
+      "title": "국내 합성생물학 시장 2030년 1조원···글로벌 비중은 축소",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1QejNfZHg1MlFIMlVOWEhSTGppcnJqWEVtdzhNS2FYWGV1ZzNaeHlBSnFLRTV2cGp3REtEQW4zMHVtQl9GNkdhRV9iZUg4VU52d1NPNldhZHpEaHRKVUtQdjQ5RW1YSVBOMjFJ?oc=5",
+      "source": "메디칼업저버",
+      "published_date": "2026-12-01",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "국내 합성생물학 시장 2030년 1조원···글로벌 비중은 축소",
+      "ko_summary": "국내 합성생물학 시장 규모가 2030년 1조 원 수준으로 성장할 전망이나, 글로벌 시장 내 비중은 오히려 축소될 것이라는 분석이 나왔습니다. 메디칼업저버 보도는 국내 시장의 절대적 성장에도 불구하고 글로벌 성장 속도에 비해 뒤처질 수 있음을 시사합니다.",
+      "why_it_matters": "국내 합성생물학 산업의 성장세와 함께 글로벌 경쟁력 확보를 위한 투자 및 정책적 지원 필요성을 점검하게 하는 지표입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학 시장",
+        "산업 전망",
+        "글로벌 경쟁력"
       ],
       "importance": 3,
       "summarized_by_llm": true
