@@ -5,7 +5,7 @@
     <link>https://kfri-cjw.github.io/synbio-daily/</link>
     <description>Automated daily synthetic biology paper &amp; industry news digest summarized in Korean by Gemini 4 Hydrogen.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 08 Dec 2026 22:40:50 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 06:37:21 +0000</lastBuildDate>
     <atom:link href="https://kfri-cjw.github.io/synbio-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
       <title>[논문] RNA 및 핵단백질 복합체의 드 노보(De novo) 설계</title>
@@ -60,6 +60,20 @@
         <p><em>Transcriptional pausing creates kinetic checkpoints for riboswitch regulation</em></p>
         <p>단일분자 형광 현미경을 이용해 전사 중인 glyQS T-box 리보스위치와 거대분자 리간드(tRNAGly) 간의 상호작용을 실시간으로 관찰했습니다. 연구진은 전사 일시 정지(transcriptional pausing)가 tRNA 결합을 안정화하고 비하전 3&#39; 말단 인식 시 RNA 중합효소의 전사 진행을 선택적으로 촉진하는 &#39;속도론적 체크포인트&#39; 역할을 함을 규명했습니다.</p>
         <p><strong>Why it matters:</strong> 방향성 있는 동시전사 폴딩과 전사 일시 정지가 리보스위치의 정교한 작동 원리임을 밝혀, 향후 합성 RNA 센서 및 유전자 회로 설계에 중요한 원리를 제공합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 진씨커, 고정밀 유전자가위 신물질 &#39;FnCas9-AF2&#39; 미국 물질특허 확보</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36813</link>
+      <guid isPermaLink="false">2026-12-09:url:7a00e1f9e6c54f</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-09)</p>
+        <p><em>진씨커, 고정밀 유전자가위 신물질 美 특허 확보…글로벌 기술이전 속도</em></p>
+        <p>진씨커가 혈액 내 극미량 암 유전자 변이를 탐지하는 자체 개발 고정밀 유전자가위 신물질 &#39;FnCas9-AF2&#39;의 미국 물질특허 등록결정을 받았습니다. 이번 특허는 분석 방법이 아닌 특정 아미노산을 치환해 DNA 표적 인식 정확도를 높인 개량 단백질 물질 자체에 대한 독점적 권리를 인정받았다는 점에서 의미가 있습니다.</p>
+        <p><strong>Why it matters:</strong> 기존 CRISPR-Cas9의 표적 정확도 한계를 개선한 개량 단백질의 물질특허를 확보함으로써 정밀 진단 및 글로벌 기술이전 경쟁력을 높였습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -148,6 +162,76 @@
       ]]></description>
     </item>
     <item>
+      <title>[논문] 최적화된 RNA 트랜스-스플라이싱 AAV 전달을 통한 듀센 근이영양증 생체 내 Prime editing 구현</title>
+      <link>https://doi.org/10.1016/j.ymthe.2026.12.004</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1016/j.ymthe.2026.12.004</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Mol Ther (2026-12-07)</p>
+        <p><em>Optimized RNA trans-splicing AAV delivery enables in vivo prime editing for Duchenne muscular dystrophy</em></p>
+        <p>아데노부속바이러스(AAV)의 탑재 용량 한계를 극복하고 생체 내 prime editing(PE)을 구현하기 위해 벡터 구조, pegRNA, PE 단백질을 체계적으로 최적화한 RNA 트랜스-스플라이싱 AAV 시스템(tsAAV-OptiPE)을 개발했습니다. 엑손 52가 결실된 인간화 듀센 근이영양증(DMD) 마우스 모델에 근육 내 투여한 결과, 엑손 51 스키핑(17%)을 유도해 근육 섬유의 24%에서 디스트로핀 발현을 복원했으며 표적 이탈 편집은 관찰되지 않았습니다.</p>
+        <p><strong>Why it matters:</strong> 단일 AAV 벡터의 크기 제약을 우회해 대형 유전자 편집 도구를 생체 내 치료에 직접 적용할 수 있는 실용적 해법을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 밀집된 연속 입체중심의 비대칭 조립을 가능하게 하는 광생물촉매 3성분 라디칼 커플링</title>
+      <link>https://doi.org/10.1038/s41557-026-02279-3</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1038/s41557-026-02279-3</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Nat Chem (2026-12-07)</p>
+        <p><em>Photobiocatalytic three-component radical coupling enables asymmetric assembly of congested contiguous stereocentres</em></p>
+        <p>방향성 진화로 개량된 피리독살 생물촉매(트레오닌 알돌라아제 변이체)와 전이금속 광감응제의 협력 촉매 작용을 통해 부분입체 및 거울상 선택적 3성분 라디칼 커플링 반응을 개발했습니다. 이를 통해 기존 합성법으로 접근하기 어려웠던 연속 3치환·4치환 입체중심을 정밀하게 제어하고, 세 가지 기질 파트너를 동시에 조합하는 콤비나토리얼 생물촉매 반응에서 98%의 성공률로 다양한 비정규 아미노산 유도체를 합성했습니다.</p>
+        <p><strong>Why it matters:</strong> 자연계에 존재하지 않는 다성분 라디칼 반응을 효소공학으로 구현해 고부가가치 비정규 아미노산 및 의약 중간체 합성 지평을 넓혔습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 비헴 철 효소 촉매 기반 거울상 선택적 및 위치분기형 C(sp3)–H 아미드화: 1,2- 및 1,3-디아민 유도체의 생물촉매 비대칭 합성</title>
+      <link>https://doi.org/10.1002/anie.1296422</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1002/anie.1296422</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Angew Chem Int Ed Engl (2026-12-07)</p>
+        <p><em>Nonheme Fe Enzyme-Catalyzed Enantioselective and Re-giodivergent C(sp&lt;sup&gt;3&lt;/sup&gt;)─H Amidation: Biocatalytic Asymmetric Synthesis of 1,2- and 1,3-Diamine Derivatives</em></p>
+        <p>식물 유래 비헴 철 효소인 ACCO를 방향성 진화로 개량해 벤질릭, 알릴릭 및 비활성 지방족 C(sp3)–H 결합의 위치·거울상 선택적 아미드화 반응을 구현했습니다. 진화된 효소 변이체들은 1,5- 또는 1,6-수소 원자 이동을 선택적으로 유도해 공통 전구체로부터 1,2- 및 1,3-디아민 유도체를 최대 4,500의 총 회전수(TTN)와 그램 단위 전세포 생물전환으로 합성하는 데 성공했습니다.</p>
+        <p><strong>Why it matters:</strong> 비활성 탄소-수소 결합의 선택적 기능화를 전세포 생물공정으로 스케일업할 수 있음을 보여주어 친환경 정밀화학 합성 가치를 높였습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 피코웰 RNA-seq을 이용한 GEMIN3의 VHL 분자 접착제 분해제 발굴</title>
+      <link>https://doi.org/10.1038/s41589-026-02381-0</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1038/s41589-026-02381-0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Nat Chem Biol (2026-12-04)</p>
+        <p><em>Discovery of a VHL molecular glue degrader of GEMIN3 by picowell RNA-seq</em></p>
+        <p>기존에 발굴이 어려웠던 VHL E3 유비퀴틴 연결효소 기반 분자 접착제 분해제(molecular glue degrader)를 찾기 위해, 초소형 미세유체 피코웰 장치에서 풀링된 화합물 스크리닝과 RNA-seq을 결합한 표적 비의존적 발굴 플랫폼을 구축했습니다. 이를 통해 생존 운동 신경세포 복합체 구성 요소인 GEMIN3를 특이적으로 분해하는 VHL 분자 접착제 dGEM3를 발굴하고, 삼중 복합체 동역학이 분해 효율에 미치는 영향을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 미세유체 피코웰과 전사체 분석을 결합해 난공불락으로 여겨지던 표적 단백질 분해제(TPD) 발굴을 확장 가능한 고속 플랫폼으로 구현했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Dream-Folding-Bench: 코딩 에이전트는 스스로 단백질을 접을 수 있는가?</title>
+      <link>https://arxiv.org/abs/2612.05675v1</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.48550/arxiv.2612.05675</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> arXiv · Bio-AI (2026-12-03)</p>
+        <p><em>Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?</em></p>
+        <p>범용 코딩 AI 에이전트가 보조 신경망 없이 제한된 시간 내에 아미노산 서열로부터 3차원 단백질 구조를 얼마나 신뢰성 있게 예측하는지 평가하는 표준 벤치마크 Dream-Folding-Bench를 공개했습니다. CASP16 표적을 대상으로 12개 최첨단 코딩 에이전트를 평가한 결과, 서열·구조 데이터베이스 접근이 허용된 경우 최고 에이전트(Fable 5.2)가 평균 GDT_TS 56.9를 기록해 상동 주형이 있는 표적에서는 AlphaFold 3에 근접했으나, 주형이 없는 표적에서는 성능이 절반 이하로 떨어졌습니다.</p>
+        <p><strong>Why it matters:</strong> 범용 AI 에이전트의 실제 단백질 구조 예측 역량과 한계를 정량적으로 검증해 향후 Bio-AI 에이전트 개발의 기준점을 마련했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[뉴스] 현대 의약품 분자 크기를 줄이는 데 AI 활용</title>
       <link>https://phys.org/news/2026-12-ai-molecules-modern-medicine.html</link>
       <guid isPermaLink="false">2026-12-09:url:f67be0457da08f</guid>
@@ -172,6 +256,34 @@
         <p><em>“유전자편집 식물은 특허 보호, 전통적 육종은 제한”... 유럽, 식물 바이오 특허심사 기준 유지</em></p>
         <p>유럽이 전통적 육종 방식에 대해서는 특허 보호를 제한하되, 유전자편집 기술이 적용된 식물에 대해서는 특허 보호를 허용하는 기존 식물 바이오 특허심사 기준을 유지하기로 했습니다.</p>
         <p><strong>Why it matters:</strong> 유전자편집 작물(GMO/GEO)에 대한 유럽의 지식재산권 보호 기조가 유지됨에 따라 그린바이오 및 식물 합성생물학 R&amp;D의 상업적 가치가 뒷받침됩니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 체내(In vivo) 유전자 편집, 첫 FDA 승인 결정 임박…혁신적 잠재력 주목</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxOSElBYVFIUmhVWEw1Ry13WDFKWGhOZTRXVGFSYW5hQW1SN0xQNlVUTHVmaW9IV0M1VE1MNzZKeXhTVjZIa0NRelowRGJyX2NxT3V0VXBXQk9SZUdLNTBQQjhkYmpuZm1QQ0U3c0ZWYzhQVXpvWUljbmstUDB6VDdONlFPeFV1eklMV3V5SGtnNDU2akRPT2pVTS1KVGx4UWhvZzFnQ2RqTTBRNFA0dDVJSWwtWER1UHRWR1lhTTVhVW5BSFpDZG1LcGRQTWh2dw?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:9dcffb358f1cda</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> BioSpace (2026-12-07)</p>
+        <p><em>In vivo gene editing nears first FDA decision with experts touting transformative potential</em></p>
+        <p>체내(in vivo) 유전자 편집 치료제가 사상 첫 FDA 승인 결정을 앞두고 있으며, 전문가들은 이 기술이 가져올 혁신적 잠재력에 주목하고 있습니다.</p>
+        <p><strong>Why it matters:</strong> 체내 직접 유전자 편집 기술의 첫 규제 승인 여부는 향후 합성생물학 기반 유전자 치료제 파이프라인 전반의 상업화 이정표가 될 것입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] AI가 제약 산업을 내부에서부터 장악하는 방식</title>
+      <link>https://www.technologyreview.com/2026/12/04/1150713/heres-how-ai-is-hijacking-the-drug-industry-from-the-inside/</link>
+      <guid isPermaLink="false">2026-12-09:url:7d9f8972434115</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> MIT Technology Review — Biotech (2026-12-04)</p>
+        <p><em>Here’s how AI is hijacking the drug industry from the inside</em></p>
+        <p>대규모 기업공개를 이룬 선도 AI 연구소 앤스로픽(Anthropic) 등 프론티어 AI 기업들이 신약 개발 및 제약 산업의 주도권을 어떻게 재편하고 있는지 분석한 기사입니다. AI 기술이 단순 보조 도구를 넘어 제약 산업의 핵심 의사결정과 연구개발 구조를 내부에서부터 변화시키고 있음을 조명합니다.</p>
+        <p><strong>Why it matters:</strong> Bio-AI 및 생성형 AI가 단백질 설계와 신약 발굴을 넘어 제약·바이오 산업의 비즈니스 모델 자체를 재구성하고 있음을 시사합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -218,6 +330,20 @@
       ]]></description>
     </item>
     <item>
+      <title>[논문] 향상된 구조 기술자와 ESM3 기반 의미 표현의 가중 통합 및 다중 스케일 시간 합성곱 신경망을 이용한 항암 펩타이드 예측</title>
+      <link>https://doi.org/10.1021/acssynbio.6c00600</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1021/acssynbio.6c00600</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> ACS Synth Biol (2026-12-08)</p>
+        <p><em>Predicting Anticancer Peptides by Weighted Integration of Enhanced Structural Descriptors and ESM3-Based Semantic Representations with Multi-Scale Temporal Convolutional Networks</em></p>
+        <p>본 연구는 부작용이 적은 차세대 항암제 후보인 항암 펩타이드(ACP)를 정밀하게 예측하기 위해 계산 모델 pAntiCPs-ESM3를 제안합니다. RECM 기반 2D 구조 행렬에서 추출한 기술자와 단백질 언어 모델 ESM3의 의미적 특징을 가중 통합하고, 다중 스케일 시간 합성곱 신경망(MsTCN)으로 학습시켜 94.43%의 높은 훈련 정확도를 달성했습니다.</p>
+        <p><strong>Why it matters:</strong> ESM3와 다중 스케일 딥러닝 아키텍처를 결합해 치료용 펩타이드 발굴의 초기 스크리닝 효율을 크게 높일 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[논문] 효모(Saccharomyces cerevisiae)에서 신규 인공 프로모터 개발 및 7-디하이드로콜레스테롤 생산 적용</title>
       <link>https://doi.org/10.1021/acssynbio.6c00351</link>
       <guid isPermaLink="false">2026-12-09:doi:10.1021/acssynbio.6c00351</guid>
@@ -246,6 +372,20 @@
       ]]></description>
     </item>
     <item>
+      <title>[뉴스] 미국 바이오제조(Biomanufacturing) 산업의 스케일업을 이끄는 기술들</title>
+      <link>https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbndpZkVseXlyaXF6R2o2Qk9UaGxhcmNWbWRrbjZEY3FhOUNuUnh5OHpCY0RPNXBBY2VxWUt6YUNGenBXZEtxOFNYVG51Sm5NWEJhTWNIRzNmdXFWMV9CY0p5eWR4aWd4Sk53ZXRLbXVVeFpkbjVBTTZ3?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:70a2bb305dcfe4</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Thomasnet (2026-12-07)</p>
+        <p><em>The Technologies Scaling Up the US Biomanufacturing Industry</em></p>
+        <p>미국 내 바이오제조(Biomanufacturing) 산업의 상업적 규모 확장을 뒷받침하는 주요 기술 동향을 다룬 기사입니다.</p>
+        <p><strong>Why it matters:</strong> 합성생물학 기반 연구 성과가 실제 산업 규모의 바이오생산 공정으로 전환되는 데 필요한 핵심 스케일업 기술을 짚어볼 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[논문] 스쿠알렌 과생산 효모 균주에서의 세포 표면 특성 변화 및 세포 파쇄 없는 스쿠알렌 회수</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43139278/</link>
       <guid isPermaLink="false">2026-12-09:doi:10.1016/j.jbiotec.2026.11.012</guid>
@@ -256,6 +396,20 @@
         <p><em>Altered cell-surface properties and squalene recovery without cell disruption in a squalene-overproducing strain of Saccharomyces cerevisiae</em></p>
         <p>HMG1 과발현과 ERG1 발현 억제를 통해 구축한 스쿠알렌 과생산 효모(UHSQ)에서 세포벽 단면적 약 20% 감소 및 혐기성 관련 유전자 발현 유도 등 생리적 변화를 규명했습니다. 특히 세포 내 스쿠알렌의 일부가 세포 표면 분획으로 이동하며, FKS1 유전자 결손 시 세포 파쇄 없이도 회수되는 스쿠알렌 양이 증가함을 확인했습니다.</p>
         <p><strong>Why it matters:</strong> 미생물 기반 스쿠알렌 생산 공정에서 비용이 많이 드는 세포 파쇄 단계를 줄일 수 있는 다운스트림 회수 최적화 전략을 제시합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] FTO 프로모터의 Prime editing을 통한 m6A 연관 전사체 안정성 재구성 및 소의 지방 생성 프로그램 강화</title>
+      <link>https://doi.org/10.1111/febs.70768</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1111/febs.70768</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> FEBS J (2026-12-08)</p>
+        <p><em>Prime editing of the FTO promoter remodels m&lt;sup&gt;6&lt;/sup&gt;A-associated transcript stability and enhances adipogenic programming in cattle</em></p>
+        <p>연구진은 소의 FTO 유전자 프로모터에서 전사 억제 인자로 작용하는 보존된 CUX1 결합 부위를 규명하고, epiPE3 시스템을 이용한 prime editing으로 외래 DNA 삽입 없이 해당 부위를 정밀 편집한 FTO-proΔR 소를 제작했습니다. 편집된 소에서는 FTO 발현 증가와 m6A 메틸화 감소를 통해 지방 생성 전사체(ZBTB7C, ZBTB16)가 안정화되었으며, 일상 건강 이상 없이 초기 성장 지표와 지질 대사 지표가 향상되었습니다.</p>
+        <p><strong>Why it matters:</strong> 외래 유전자 도입 없는 정밀 유전체 편집으로 가축의 경제적 형질과 대사 항상성을 동시에 개량할 수 있음을 입증했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -372,6 +526,220 @@
       ]]></description>
     </item>
     <item>
+      <title>[논문] 다중 면역 관문 검출을 위한 가변 이종금속 2D 금속-유기 골격체 증감 플라즈모닉 바이오센서</title>
+      <link>https://doi.org/10.1021/acs.analchem.6c06714</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1021/acs.analchem.6c06714</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Anal Chem (2026-12-08)</p>
+        <p><em>Tunable Bimetallic 2D Metal-Organic Framework Sensitized Plasmonic Biosensor for Multiplexed Immune Checkpoint Detection</em></p>
+        <p>면역항암제 반응 예측에 필수적인 PD-L1과 Siglec-15를 동시에 초고감도로 검출하기 위해, 광전자 특성을 조절할 수 있는 2차원 π-공액 이종금속 유기 골격체(2D-cMOFs) 기반 이중 채널 플라즈모닉 바이오센서를 개발했습니다. Zn/Co 노드와 포르피린 리간드의 시너지로 각각 0.91 pg/mL와 1.40 pg/mL의 낮은 검출 한계를 달성했으며, 폐암 및 대장암 환자 혈청 검증을 통해 항-PD-1 치료 반응과의 상관관계를 확인했습니다.</p>
+        <p><strong>Why it matters:</strong> 구조 편집이 가능한 2D-cMOFs 플랫폼을 활용해 정밀 의료용 다중 바이오마커 진단 센서를 맞춤형으로 설계할 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 인수공통 조류 인플루엔자 A(H5) 바이러스의 신속 정량 감시를 위한 단일클론항체 기반 고성능 시간분해 형광 면역크로마토그래피</title>
+      <link>https://doi.org/10.1177/10406387261510752</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1177/10406387261510752</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Vet Diagn Invest (2026-12-08)</p>
+        <p><em>High-performance time-resolved fluorescence immunochromatography based on monoclonal antibodies for rapid and quantitative surveillance of zoonotic avian influenza A(H5) virus</em></p>
+        <p>진화하는 H5형 조류 인플루엔자 바이러스의 현장 감시를 위해, 보존된 항원 부위를 표적하는 고친화도 단일클론항체(1B9, 2F2)를 적용한 시간분해 형광 면역크로마토그래피 스트립(TRFICS)을 구축했습니다. 이 센서는 15분 이내에 0.39 ng/mL 수준의 검출 한계로 정량 분석이 가능하며, 가금류 시료 평가에서 RT-qPCR과 100% 일치율 및 60일 이상의 저장 안정성을 보였습니다.</p>
+        <p><strong>Why it matters:</strong> 기존 측방유동검사의 감도 및 정량화 한계를 극복해 고병원성 바이러스 현장 조기 진단 역량을 크게 강화합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 인간 전장 유전체 CRISPR-Cas9 녹아웃 스크리닝을 통한 MASLD 마커 및 치료 표적 발굴</title>
+      <link>https://doi.org/10.1016/j.jhep.2026.11.034</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1016/j.jhep.2026.11.034</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Hepatol (2026-12-07)</p>
+        <p><em>Human genome-wide CRISPR-Cas9 knockout screen identifies candidate MASLD markers and therapeutic targets</em></p>
+        <p>대사이상 지방간 질환(MASLD)의 새로운 치료 표적을 찾기 위해 간세포주에서 전장 유전체 CRISPR 스크리닝(GeCKO)과 표적 스크리닝(TaCKO)을 수행하고 대규모 바이오뱅크(UKBB, AoU) 데이터로 검증했습니다. 연구 결과 PNPLA2, ABHD5 등의 결손은 지방증을 악화시킨 반면, SCAP, DGAT2, TAF2 등의 결손은 지방 생성을 억제해 지방증을 감소시킴을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 대규모 CRISPR 기능 유전체학 스크리닝과 임상 코호트 데이터를 결합해 대사 질환 신약 개발을 위한 검증된 유전적 표적을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 고감도 센서를 통해 세로토닌 수용체 1A의 표적 이탈 활성제로 규명된 항암제</title>
+      <link>https://doi.org/10.1021/acssynbio.6c00660</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1021/acssynbio.6c00660</guid>
+      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> ACS Synth Biol (2026-12-05)</p>
+        <p><em>High-Sensitivity Sensor Identifies Anticancer Drugs as Off-Target Activators of Serotonin Receptor 1A</em></p>
+        <p>약물의 부작용을 유발하는 표적 이탈(off-target) 작용을 효율적으로 스크리닝하기 위해, 효모 Gα 서브유닛(GPA1)과 결합력이 향상된 인간 세로토닌 수용체 1A(HTR1A) 키메라 센서를 공학적으로 설계해 동적 범위를 9배에서 44배로 높였습니다. 이를 이용해 2,701개 승인 약물을 스크리닝한 결과, 항암제인 렌바티닙과 안로티닙이 포유류 세포에서도 HTR1A를 활성화하는 약한 활성제임을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 구조 예측 기반 GPCR 키메라 설계로 효모 기반 전세포 바이오센서의 감도를 극대화해 인간 수용체 대상 약물 안전성 스크리닝 도구를 고도화했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] EasyNanoDuo: 이중 목적 단백질 설계를 위한 그래디언트 합의</title>
+      <link>https://arxiv.org/abs/2612.07752v1</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.48550/arxiv.2612.07752</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> arXiv · q-bio (2026-12-04)</p>
+        <p><em>EasyNanoDuo: gradient consensus for dual-objective protein design</em></p>
+        <p>표적 변이체에는 결합하면서 야생형은 회피해야 하는 등 상충하는 다중 목적을 동시에 최적화하기 위해, 각 목적 함수의 마스크된 그래디언트를 단일 업데이트로 병합하는 단백질 서열 설계 엔진 EasyNanoDuo를 개발했습니다. KRAS G12D 펩타이드-MHC 복합체 설계 과제에서 야생형 대비 높은 변이 선택성을 지닌 후보 서열을 도출했으며, AlphaFold 3 독립 검증에서도 이러한 선택적 분리가 재현되었습니다.</p>
+        <p><strong>Why it matters:</strong> 단순 가중합 방식의 한계를 넘어 두 가지 상충하는 설계 조건을 동시에 만족시키는 정밀 단백질 바인더 최적화 기법을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] GROVE: Rethinking Evaluation of Function-Conditioned Protein Design -- Target Specificity or Reference Overlap?</title>
+      <link>https://arxiv.org/abs/2612.05134v2</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.48550/arxiv.2612.05134</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> arXiv · Bio-AI (2026-12-03)</p>
+        <p>Function-conditioned protein design turns a functional specification, such as a natural-language description or a set of ontology terms, into a protein sequence meant to carry that function. Benchmarks report protein--text alignment beside foldability, novelty, and diversity, but broad coverage does not attribute a high alignment score to its cause: it may reflect genuine response to the target, resemblance to a protein already in the reference database, or broad compatibility with many specifications. On public PDFBench outputs, an exact-retrieval probe outscores the evaluated generators on alignment in both task settings, while unconditioned protein language models stay below the reference-similarity threshold yet rank their assigned specification near chance among same-task alternatives. Removing near-duplicates and establishing target specificity are therefore different requirements. We introduce GROVE, which reports a candidate-level diagnostic vector built from two complementary audits. Reference control asks whether a candidate favors its specification over a fixed control without closely matching a declared reference. Same-task target ranking asks whether its specification outranks every alternative in the task. Structural and annotation evidence is retained as separate supporting context. Under the PDFBench reference setting, conditioning a generator on InterPro annotations improves both audits together, and GROVE separates three cases that a single score conflates: exact retrieval, reference-distant but specification-insensitive generation, and a scorer-consistent signature of functional conditioning.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Permuted Evolutionary Tuning Improves Protein Language Modeling for Variant Effect Prediction</title>
+      <link>https://arxiv.org/abs/2612.04304v1</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.48550/arxiv.2612.04304</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> arXiv · Bio-AI (2026-12-02)</p>
+        <p>Understanding and predicting protein fitness is central to basic biology and protein design. In nature, protein fitness landscapes are probed by random mutations, genetic drift, and selection. Experimentally, deep mutational scanning maps local fitness landscapes under controlled conditions. Protein language models provide a computational route for estimating hidden regions of these landscapes. Masked-token objectives are well suited for modeling amino acid substitutions, whereas insertions and deletions are challenging to represent as they alter sequence length. We show that continued training of a protein language model with a new permuted homologous sequence-to-sequence denoising objective substantially improves zero-shot variant effect prediction on the ProteinGym benchmarks relative to baseline ProtT5. For substitutions, the Spearman correlation increased from 0.397 to 0.432, surpassing the strongest single-sequence model, ESM2 at 0.414. Gains were even more pronounced for indels, increasing from 0.215 to 0.491, falling short of the best predictor, PoET at 0.517, while outperforming it in 7 out of 11 subcategories.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Computational biology for plant immunity: from structure prediction and protein-protein interactions to bioengineered disease resistance</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43149525/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1111/nph.71772</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · New Phytol (2026-12-07)</p>
+        <p>Plant immunity relies on pattern recognition receptors (PRRs) and intracellular nucleotide-binding leucine-rich repeat receptors (NLRs) that detect pathogen-derived molecules and effectors to trigger disease resistance. Transferring these receptors into crops is effective but constrained by a limited receptor repertoire, rapid pathogen evolution and incomplete knowledge of required ancillary components. Engineering synthetic receptors with novel recognition specificities offers an alternative, yet progress has been hampered by insufficient structural insight into activation mechanisms. Advances in artificial intelligence (AI), particularly protein structure-prediction tools, are transforming how we understand and manipulate plant immunity. These tools enable rapid in silico modelling of immune receptors, effectors and their complexes, generating structural hypotheses that guide rational protein design. This Tansley review synthesises progress in three interconnected areas: AI-driven structure prediction, protein-protein interaction modelling and computational protein design for plant immunity. We discuss how these approaches enable discovery of cognate receptor-effector pairs, inference of activation mechanisms and rational bioengineering of receptors and their targets. Beyond mutagenesis of existing recognition surfaces, we discuss emerging strategies, including de novo synthetic binders for NLR integrated domains, molecular decoys as effector traps and PROTAC-inspired effector degradation. Finally, we outline community reporting standards and open-source tools to ensure reproducibility.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Sour jujube seed enhances Monacolin K accumulation in Monascus purpureus: Insights into stage-specific transcriptomic and metabolomic responses</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43149119/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1016/j.fm.2026.105375</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Food Microbiol (2026-12-07)</p>
+        <p>Plant-derived fermentation supplements can modulate secondary metabolism in Monascus, but the relationship between enhanced Monacolin K (MK) accumulation, fungal growth, and the associated molecular responses remains unclear. In this study, sour jujube seed (SJS) was evaluated as a functional fermentation supplement for Monascus purpureus M1, and the associated molecular responses were investigated using transcriptomics, untargeted metabolomics, and WGCNA. SJS supplementation increased MK production in a concentration-dependent manner, with 0.7 g/50 mL selected for subsequent analyses. On day 15, MK reached 330.90 mg/L, representing a 54.2% increase over the control, whereas biomass increased by 34.1%; MK production normalized to biomass was also consistently higher after SJS supplementation. Multi-omics analysis revealed pronounced stage-specific responses. The early response was dominated by broad transcriptional activation involving secondary metabolism, redox processes, aromatic amino acid metabolism, fatty acid biosynthesis and cofactor metabolism, whereas the later response shifted toward pyruvate and CoA metabolism, lipid remodeling and membrane transport. WGCNA and Spearman correlation analyses further identified genes and metabolites associated with MK accumulation. Overall, SJS-enhanced MK accumulation was associated with a transition from broad early metabolic activation to later adjustments in acyl-CoA precursor utilization, lipid and membrane metabolism, and selective transport. These findings provide a basis for the use of SJS as a plant-derived fermentation ingredient to improve functional Monascus products and inform future metabolic engineering.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Ganglioside GM3: A Review of Disease Associations and Targeted Therapeutic Strategies</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43145915/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.2174/0113895575518530261114070819</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Mini Rev Med Chem (2026-12-07)</p>
+        <p>Ganglioside GM3, a core sialylated glycosphingolipid located in cell membrane lipid rafts, participates in the regulation of multiple crucial biological processes, including signal transduction, metabolism, and immunity. Its abnormal expression and function are closely associated with various human diseases, contributing to tumor progression, metabolic disorders, inflammatory responses, neurodevelopmental abnormalities, and infectious diseases, and serving as potential diagnostic and prognostic biomarkers. Serving as a promising therapeutic target, GM3 has attracted extensive research attention, and multiple targeted intervention strategies, such as specific antibodies, glycoconjugate vaccines, optimized analogues and targeted delivery systems, as well as emerging metabolic engineering and gene therapy approaches, have shown encouraging preclinical and preliminary clinical effects. However, the clinical translation of GM3-targeted therapy is still restricted by functional duality, insufficient tissue specificity, and unclear long-term safety profiles. This review summarizes the biological functions and disease regulatory mechanisms of GM3, focuses on the latest progress and translational bottlenecks of GM3-based therapeutic strategies, and puts forward future research directions to promote the clinical transformation and application of GM3-targeted glycolipid therapeutics.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Macromolecular Nucleoside Prodrugs Prepared via Engineered Polymerase-Catalyzed Polymerization of Nucleoside Analogues</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43136015/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1021/jacs.6c14194</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · J Am Chem Soc (2026-12-04)</p>
+        <p>Nucleoside analogues are widely used as antimetabolite prodrugs in oncology and antiviral therapy, yet their clinical utility is constrained by the rate-limiting initial phosphorylation required for activation and the hydrophobicity that complicates delivery. Herein, we chemically convert nucleoside prodrugs into triphosphate monomers for enzymatic polymerization into chimeric DNA macromolecules that self-assemble into self-carrying nanoparticles. Wild-type DNA polymerase can only recognize triphosphate analogues with base modifications; through computationally chemistry-driven enzyme engineering, we generated a polymerase variant capable of efficiently incorporating sugar-modified analogues such as gemcitabine triphosphate. This design of nucleoside prodrugs inherently overcomes the solubility barrier while bypassing the kinase-dependent activation bottleneck: upon cellular internalization, the nanostructures are degraded by nucleases to directly release monophosphorylated nucleoside metabolites. To evaluate therapeutic efficacy, we selected two clinically representative analogues, floxuridine and gemcitabine, for in vivo testing in orthotopic pancreatic and liver cancer mouse models. The results revealed that floxuridine- and gemcitabine-embedded DNA nanomedicines exhibited significantly enhanced antitumor activity compared with parent drugs. The mechanism should involve accelerated intracellular activation and improved bioavailability. Importantly, this platform demonstrates potential generalizability across diverse nucleoside analogues, reconciling their hydrophobic nature with self-carrier delivery and offering a promising strategy for nucleoside prodrug therapy.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Evolutionary expression patterns in developing biofilms of uropathogenic Escherichia coli reveal embryo-like features</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43135732/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1093/evlett/qrag042</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Evol Lett (2026-12-04)</p>
+        <p>Developing biofilms of the gram-positive, soil-dwelling bacterium Bacillus subtilis exhibit expression patterns and evolutionary imprints similar to those observed in eukaryotic embryos. However, the universality of these evolutionary and developmental regularities has not yet been explored in other biofilm-forming bacteria, including pathogens. To broaden the perspective on ontogeny-phylogeny correlations in bacteria, we reconstructed phylotranscriptomic and phyloproteomic trajectories throughout the entire biofilm development of uropathogenic Escherichia coli UTI89. Here, we show that biofilm growth in E. coli UTI89 is associated with progressive expression of evolutionarily younger and more divergent genes over developmental time. These findings suggest that biofilm formation in gram-negative bacteria is not macroevolutionarily naïve and that evolutionary imprints are a pervasive feature of bacterial biofilm development. While these regularities apply to the developmental expression patterns of bulk biofilms, it remains unclear whether evolutionary stratification also occurs within the spatial regions of individual biofilms. To address this question, we analyzed expression profiles across concentric regions of E. coli UTI89 biofilms at 3 developmental stages. This analysis revealed that gene expression, functional patterns, and evolutionary imprints are shaped by both developmental timing and distance from the biofilm center. Together, these findings demonstrate that the growth of uropathogenic E. coli biofilms is governed by both temporal and spatial macroevolutionary logic, drawing intriguing parallels to organismal development in multicellular eukaryotic lineages.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Synergy and Complementarity: The Generative Basis of Chemical Organizations</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43137829/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1007/s11538-026-01796-z</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Bull Math Biol (2026-12-04)</p>
+        <p>Identifying structural features ensuring the persistence of a reaction network is fundamental for understanding the evolution and complexification of biological entities, from origins of life to metabolic engineering. By defining organizations as subsets of species that are closed and self-maintaining, Chemical Organization Theory (COT) shows that organizations enable filtering out the regions of the phase space where attractors can exist. This result and several variants of it open a promising path to study the constitutive, developmental, and adaptive aspects of metabolic and other kinds of complex reaction networks where traditional dynamical systems methods are intractable. Despite various theoretical explorations, current methods to compute the organizations are in general limited to dozens of species/reactions due to unclear combinatorial challenges. In this article we study the problem of generating organizations as non-redundant combinations of smaller components. We first analyze the combinatorial challenges leading to redundant combinations. Second, we identify the minimal building components for non-redundant combinations, called Elementary Reaction Closures (ERC), and characterize them as a hierarchy. Third, we show that all non-redundant generative processes of organizations can be made aggregating ERCs that hold either a synergetic or complementarity relationship. These two notions are novel and open very interesting routes to understand the internal composition of complex metabolisms. We next show that synergies and complementarities scale far more slowly than the structures used in previous combinatorial approaches. By computing these relationships for 438 biological reaction networks from the BioModels and BiGG databases, we obtain that ERCs grow…</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Concurrent neuronal activity gates persistent dendritic spine shrinkage during mGluR-induced long-term depression</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43134216/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.64898/2026.11.21.765465</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · bioRxiv (2026-12-04)</p>
+        <p>Synaptic plasticity is a fundamental mechanism underlying learning and memory. Most excitatory synapses reside on dendritic spines, which undergo both functional and structural changes. These two forms of plasticity are typically tightly coupled: spines enlarge during synaptic strengthening (long-term potentiation, LTP) and shrink during synaptic weakening (long-term depression, LTD). While this coupling is well established for NMDA receptor (NMDAR)-dependent LTD, there are conflicting reports concerning whether spine shrinkage is coupled with metabotropic glutamate receptor (mGluR)-dependent LTD. To investigate the source of these conflicting results, we induced mGluR-LTD with the mGluR1/5 agonist DHPG in organotypic rat hippocampal slice cultures and monitored changes in spine morphology and calcium transients in CA1 pyramidal neurons expressing DsRed2 and GCaMP6. We found that mGluR activation is accompanied by long-term spine shrinkage only under conditions of elevated hippocampal neuronal activity. This form of plasticity, mGluR-induced neuronal activity-dependent structural LTD (MIND-sLTD), requires mGluR1/5 activation and de novo protein synthesis, but not NMDAR signaling. Persistent structural changes occur only when neuronal activity coincides temporally with mGluR activation. MIND-sLTD also occurs at individual synapses: mGluR activation induces persistent single-spine shrinkage only when synchronized with two-photon glutamate uncaging, independently of NMDARs. These findings identify a novel form of structural plasticity and suggest a coincidence-detection mechanism that integrates mGluR signaling with synaptic activity to consolidate long-term spine remodeling.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Microbial extracellular polymeric substances for dye removal from textile wastewater: bibliometric, mechanistic review and emerging strategies</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43127117/</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1007/s10482-026-02474-9</guid>
+      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Antonie Van Leeuwenhoek (2026-12-02)</p>
+        <p>The textile industry generates substantial volumes of dye-laden wastewater containing complex chemical mixtures, high salinity, and toxic constituents, posing environmental and public health risks. Conventional treatment methods, including coagulation, adsorption, and advanced oxidation, often involve high operational costs, secondary pollution, and sustainability limitations. Microbial extracellular polymeric substances (EPS) offer a promising alternative owing to their diverse physicochemical properties and interactions with textile dyes and other contaminants. Their polymeric composition, comprising polysaccharides, proteins, and other extracellular components, enables dye removal through adsorption, electrostatic interactions, complexation, and bioflocculation, while supporting microbial aggregation, biofilm formation, and biodegradation. This review examines the sources, composition, functional properties, and mechanisms of EPS-mediated dye removal, emphasizing their integration into biological and hybrid systems for textile wastewater treatment. A bibliometric analysis of publications from 2016 to 2026 using VOSviewer identifies research trends and emerging themes. Applications in bioreactors, granular sludge systems, membrane bioreactors, immobilized platforms, and hybrid materials are discussed, alongside challenges to practical implementation. Despite promising laboratory-scale findings, industrial translation remains constrained by compositional variability, low production yields, inconsistent extraction protocols, stability concerns, and techno-economic limitations. Emerging strategies, including metabolic engineering, agro-waste valorization, hybrid material development, and circular bioeconomy approaches, offer opportunities to enhance EPS production and…</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] F0 CRISPR in a Week. Calibration and training methodology for mastering rapid biallelic knockout in zebrafish</title>
+      <link>https://doi.org/10.1242/dmm.053116</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1242/dmm.053116</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Dis Model Mech (2026-12-08)</p>
+        <p>CRISPR/Cas9 technology has revolutionised genome manipulation and the generation of genetically modified organisms. This technique can also be used to generate immediate biallelic gene knockout in zebrafish through straightforward injections at the one-cell stage. This so-called F0 CRISPR (crispant) strategy offers unique versatility for quickly assessing gene function, with a flexibility unmatched since the controversial morpholino era. While this novel approach is ideal for first-pass functional validation before generating time-consuming stable mutants, reliable implementation of F0 CRISPR approaches requires careful optimisation and rigorous training. Successfully adopting this methodology can be challenging for new laboratories and trainees at first. Here, we present a rapid and robust methodological framework to support the reliable introduction of F0 CRISPR approaches. Our data demonstrate that systematic optimisation and structured training are essential for reproducible phenotyping and experimental confidence. We further provide a list of validated reference genes with readily detectable knockout phenotypes for CRISPR training, calibration, and quality control. Together, this study provides a hands-on methodological resource to facilitate the accurate, reproducible, and widespread adoption of F0 CRISPR strategies in research and training environments.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] A Population-Based Mechanistic Process Model of In Vitro Transcription With Explicit Tracking of Intermediate Transcription Complexes</title>
+      <link>https://doi.org/10.1002/bit.70460</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1002/bit.70460</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Biotechnol Bioeng (2026-12-07)</p>
+        <p>In vitro transcription (IVT) is the core enzymatic synthesis step in mRNA manufacturing. Mechanistic modelling of IVT can support process development, optimization, and control. However, existing IVT process models primarily describe RNA formation using lumped rate expressions without dynamically tracking reaction intermediates. This limits the mechanistic description of distinct transcription stages and associated impurity formation pathways, such as abortive cycling. To the best of our knowledge, this work develops the first population-based deterministic IVT process model that explicitly tracks intermediate transcription complexes along the RNA sequence, thereby enabling representation of distinct mechanistic stages of transcription. The model is evaluated against multiple experimental concentration-time datasets of abortive and runoff RNA from the literature, spanning multiple RNA constructs, reaction conditions, and timescales. The proposed model shows overall good agreement with experimental runoff and abortive RNA profiles, capturing the branching between the abortive and productive pathways and the length distribution of abortive products. The model also demonstrates good predictive capability across experimental conditions not used for parameter estimation. For long RNA constructs, a reduced model employing a pooling approximation for the processive elongation stage substantially reduces the total number of dynamic states, enabling future application for producing mRNA and saRNA medicines.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[뉴스] CRISPR 기술의 다음 물결: 2027년 주목해야 할 10개 기업</title>
       <link>https://www.labiotech.eu/best-biotech/crispr-companies/</link>
       <guid isPermaLink="false">2026-12-09:url:85ab5b945d8786</guid>
@@ -428,6 +796,56 @@
       ]]></description>
     </item>
     <item>
+      <title>[뉴스] 아이진, 50억 원 조달해 &#39;체내 생성형(in-vivo) CAR-T&#39; 개발 추진</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36815</link>
+      <guid isPermaLink="false">2026-12-09:url:adacc62bac09a5</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-09)</p>
+        <p><em>아이진, 50억 조달해 ‘체내 생성형 CAR-T’ 개발···최대주주 지원</em></p>
+        <p>아이진이 최대주주인 한국비엠아이를 대상으로 약 50억 원 규모의 제3자배정 유상증자를 결정했습니다. 조달된 자금은 환자 체내에서 직접 항암 면역세포를 생성하는 차세대 유전자·세포치료제인 &#39;in-vivo CAR-T&#39; 연구개발비와 운영자금으로 투입될 계획입니다.</p>
+        <p><strong>Why it matters:</strong> 기존 체외(ex-vivo) CAR-T의 복잡한 제조 공정을 극복할 수 있는 체내 생성형 유전자·세포치료제 개발에 대한 국내 투자 동향을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] AI-designed whole genomes</title>
+      <link>https://www.nature.com/articles/s41592-026-03400-7</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1038/s41592-026-03400-7</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Nature — Synthetic Biology (2026-12-04)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Hydration–dehydration cycles drive compartment dynamics in minimal protocells</title>
+      <link>https://www.nature.com/articles/s41467-026-80039-0</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1038/s41467-026-80039-0</guid>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Nature — Synthetic Biology (2026-12-04)</p>
+        <p>Abstract Compartmentalization is a defining feature of cellular systems, yet how early compartments could undergo repeated cycles of growth, division, and content organization without complex chemistry remains unresolved. Here we study a minimal membrane-based system subjected to periodic hydration–dehydration cycles, mimicking fluctuating physical environments on the early Earth. We show that cyclic environmental conditions alone drive a sequence of reproducible compartment dynamics, including macromolecule encapsulation, membrane growth, division, and the generation of a highly crowded interior. These processes emerge from biophysical transformations of a single-component membrane and do not require any chemical reactions or metabolic activity. Importantly, compartments retain their structural integrity across multiple cycles without loss of individuality. Our results demonstrate that fluctuating physical conditions can be transduced by membrane biophysics into sustained, cell-like cycles, challenging the view that primordial cellular dynamics necessarily required chemically driven growth and division.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Programmable assembly of living materials via microbial consortia</title>
+      <link>https://www.nature.com/articles/s41563-026-02810-4</link>
+      <guid isPermaLink="false">2026-12-09:doi:10.1038/s41563-026-02810-4</guid>
+      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Nature — Synthetic Biology (2026-12-03)</p>
+        <p>Synthetic biology has made substantial progress in engineering single-species biofilms as living materials, yet controlling their macroscopic architecture and functional diversity remains a challenge. Here we present a modular platform that programmes microbial consortia to self-assemble into spatially organized, multifunctional living materials. We create discrete microbial niches by encapsulating microorganisms with stimulus-responsive polysaccharides. As these communities grow, their metabolic activity remodels the surrounding environment, triggering a phase transition that fuses the dispersed niches into a compartmentalized yet interconnected living assembly. We demonstrate the versatility of this framework by engineering materials capable of patterning, communication and division of labour. The functionality of the system can be expanded through integration with automation to serve as an evolutionary platform, or deployment as a living seed coating to enhance plant-based bioremediation and nitrogen fixation. Together, this approach bridges synthetic biology with materials science, offering a scalable and modular framework for tailoring next-generation living materials.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[뉴스] 미국의 중국 바이오텍 규제 및 일라이 릴리(Eli Lilly) 비만 치료제 임상 진전</title>
       <link>https://www.statnews.com/pharmalot/2026/12/08/us-china-biotech-restrictions-lilly-obesity-pill/?utm_campaign=rss</link>
       <guid isPermaLink="false">2026-12-09:url:40d29c76aa064c</guid>
@@ -480,6 +898,75 @@
         <p><em>Praj Industries&#39; Technology Scale-up Expertise Enables Global First with Successful Demonstration of Bio-based DMCO Fuel in US Navy Drone Flight</em></p>
         <p>Praj Industries가 자사의 기술 스케일업 역량을 바탕으로 미국 해군 드론 비행에서 바이오 기반 DMCO(Dimethylcyclooctane) 연료 시연에 세계 최초로 성공했습니다. 본문이 제공되지 않아 구체적인 생산 공정이나 비행 데이터는 확인되지 않았습니다.</p>
         <p><strong>Why it matters:</strong> 고에너지 밀도 바이오연료(DMCO)의 대량 생산 및 스케일업 기술이 실제 군용 항공 플랫폼에서 검증된 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 2035년 2-O-Methyl RNA gRNA 변형 시장 전망: 임상 CRISPR 전환이 연평균 13~18% 성장 견인</title>
+      <link>https://news.google.com/rss/articles/CBMizgFBVV95cUxPaE9XQ181c3hCaXRabXdXdHNmQkJfOWdpMG9hZzVvRUJ4MEtZSjhiUEM4ckpfRkRuS2lNbTBBQ3BjbWtkOEROd0kwNzRKZTZuMHlwZnhBcUFnd0ZSZWlyTkhQZ1R4SVUySUNHN1N1blBSbE11VW9WWDZaLVNXcUhpcjE3dHZGMzlONGlLSWJpaUhuaWJyWXIzVW1mbFRHZFFkMFZtMm93bk5NdkV2RXh0dUoxUjdGbmcyMEpZTlMwOEVHWWkwdlJWNXp0aVZadw?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:504c94af4dfbcf</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> IndexBox (2026-12-08)</p>
+        <p><em>2-O-Methyl RNA gRNA Modifications Market Forecast to 2035: Clinical CRISPR Translation Drives 13–18% CAGR</em></p>
+        <p>임상용 CRISPR 유전자 편집 치료제 개발이 가속화됨에 따라 2-O-Methyl RNA 가이드 RNA(gRNA) 변형 시장이 2035년까지 연평균 13~18% 성장할 것이라는 시장 전망 보고서입니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR 치료제의 임상 적용을 위해 gRNA의 안정성과 효율을 높이는 화학적 변형 기술 및 원부자재 수요가 빠르게 증가하고 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] Praj Industries, 미 해군 드론 비행에서 바이오 기반 DMCO 연료 세계 최초 적용</title>
+      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQOENDbjNPYU5NeEpESmFGbWRaQUpoMzZvM1NqOUVDNVNrVmdxazZleVlndlhuOENNMWxiNEFacXoyMFBLNUlWcHJfVDlkRlYwT3Qwa1MzQUpFcFRTbGl2WG8ybm1FbUxRM0dpaWpabkNVcV9VTWFjZ094NlZ2RE9sWG1XaEM0ek9lMHRMRXV5aUVGQjgxV1FFZEpCTUdxYUllUzVGeVNZcEUtUzI3aWx0YXJZcWhSTUFlUUtTYU4tMA?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:998a106ccfd3d8</guid>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> scanx.trade (2026-12-07)</p>
+        <p><em>Praj Industries achieves global first with bio-based DMCO fuel in US Navy drone flight</em></p>
+        <p>Praj Industries가 생산한 바이오 기반 DMCO(디메틸사이클로옥탄) 연료가 미 해군 드론 비행에 세계 최초로 성공적으로 적용되었습니다.</p>
+        <p><strong>Why it matters:</strong> 합성생물학 및 대사공학 기반의 바이오연료가 고성능이 요구되는 국방·항공 분야의 실제 운항 테스트를 통과하며 상용화 가능성을 입증했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] Viking의 비만 치료제 임상과 CRISPR 파이프라인 동향</title>
+      <link>https://news.google.com/rss/articles/CBMimAFBVV95cUxOd3JVVnJhZktVZ002aUYwM3gyZ1pBRE42dnVYUVlkSXY3SUdoS1pRX0VJVURDV0R3VS1mSVF5aXctZW9zY0ZINGFWMjZfVV94eWFYRXU2NWw0YWViSkpwXzJvbmxRYnZCYUdRRm9MS0ZadU9ycjZIb21HOGJnRVB3N3E3dVJtWExieTE3MURvX3FLQlRFOWlXdQ?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:d093847aef6b84</guid>
+      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Pluang (2026-12-06)</p>
+        <p><em>Viking’s obesity-drug trials and CRISPR’s pipel...</em></p>
+        <p>Viking Therapeutics의 비만 치료제 임상 시험 현황과 CRISPR 기반 유전자 편집 파이프라인 관련 주요 소식을 다룬 기사입니다.</p>
+        <p><strong>Why it matters:</strong> 대사질환 치료제와 CRISPR 유전자 편집 기술의 임상 개발 진척도를 함께 조망할 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 월경성 편두통 첫 전용 치료 노리는 애브비, 아큅타·유브렐비 3상 잇따라 성공</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36806</link>
+      <guid isPermaLink="false">2026-12-09:url:db2c61f1f59cf7</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-09)</p>
+        <p>애브비가 경구용 CGRP 수용체 길항제 아큅타(아토제판트)를 월경 전후 7일간 단기 복용하는 방식의 월경성 편두통 예방 임상 3상(LUNA) 전체 데이터를 유럽두통학술대회(EHC) 2026에서 공개했습니다. 1차 및 2차 평가지표를 모두 충족하며 월경성 편두통 전용 치료제 적응증 확대에 속도를 내고 있습니다.</p>
+        <p><strong>Why it matters:</strong> CGRP 표적 펩타이드 기반 저분자 치료제의 복용법 개선 및 적응증 확장 임상 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 셀트리온 옴리클로, 美 지역 보험사 처방집서 오리지널 밀어내…대체약 지정</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36814</link>
+      <guid isPermaLink="false">2026-12-09:url:f6e1cb82ce78ab</guid>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-09)</p>
+        <p><em>셀트리온 옴리클로, 美 지역 보험사 처방집서 오리지널 밀어내···대체약 지정</em></p>
+        <p>셀트리온의 알레르기 질환 치료제 바이오시밀러 ‘옴리클로’(성분명 오말리주맙)가 2027년 1월부터 미국 뉴욕주와 버몬트주 지역 건강보험사 처방집에 신규 등재됩니다. 오리지널 의약품인 노바티스의 ‘졸레어’가 환급 대상에서 제외되고 옴리클로가 대체 치료제로 지정되어 미국 시장 내 처방 확대가 기대됩니다.</p>
+        <p><strong>Why it matters:</strong> 항체 바이오시밀러가 미국 보험 시장에서 오리지널 의약품을 대체하며 상업적 경쟁력을 입증한 사례입니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -554,6 +1041,20 @@
       ]]></description>
     </item>
     <item>
+      <title>[뉴스] 유타주립대(USU) 공학도, 합성생물학 연구로 3개 상 수상</title>
+      <link>https://news.google.com/rss/articles/CBMipwFBVV95cUxPWVRNTmZHOUhPaFZGZXJ6bDNReXlNYVNuVzBQbjU4Nm5HTUNXeFpPb0REZndfUnVtSlpJb3lEeXVtMzhJcFY5a3prejNLWFh4N25EYVdIVW9ZUk96SEZOeGltUTAzR2UtWDZhNDFCWjlLQWdIallWaFNpemk3bXdrUGlmak1iUzRWYWhnRm1wU3FpWEFkQVpWMVdXOEdFU2J1RVNBWkNQQQ?oc=5</link>
+      <guid isPermaLink="false">2026-12-09:url:9ed7443dd464d4</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Utah State University (2026-12-08)</p>
+        <p><em>USU Engineering Student Wins Three Awards for Synthetic Biology Research</em></p>
+        <p>유타주립대학교(Utah State University)의 공학 전공 학생이 합성생물학 분야 연구 성과를 인정받아 3개의 상을 수상했다는 소식입니다.</p>
+        <p><strong>Why it matters:</strong> 차세대 합성생물학 연구 인력의 학술적 성과와 교육 저변 확대를 보여주는 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[논문] 식물 CRISPR 기반 유전자 편집의 글로벌 연구 동향 및 신흥 프론티어: 계량서지학적 분석(2015-2025)</title>
       <link>https://doi.org/10.1007/s10142-026-02157-8</link>
       <guid isPermaLink="false">2026-12-09:doi:10.1007/s10142-026-02157-8</guid>
@@ -593,536 +1094,6 @@
         <p>편두통 및 신경퇴행성 질환 치료제로 쓰이는 맥각 알칼로이드를 생산하는 식물-공생 진균(Periglandula) 간의 공생 관계와 진화를 고찰한 리뷰입니다. 숙주별 화학적 다양성과 생태적 의의를 정리하고, 향후 생명공학적 대량 생산을 위한 멀티오믹스 통합 전략을 제시합니다.</p>
         <p><strong>Why it matters:</strong> 공생 미생물 유래 고부가가치 천연물의 생합성 경로를 규명하고 이종 숙주 생산으로 확장하기 위한 기초 자료를 제공합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 알츠하이머병 모델에서 FMRP 및 4E-BP2 유전적 감소를 통한 기억력 결손 회복 연구</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43137111/</link>
-      <guid isPermaLink="false">2026-12-09:doi:10.1002/alz71965_006253</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Alzheimers Dement (2026-12-04)</p>
-        <p><em>Abstract Supplement: Basic Science and Pathogenesis</em></p>
-        <p>알츠하이머병(AD)에서 저하된 해마 내 mRNA 번역(단백질 합성)을 회복시키기 위해 번역 억제 인자인 FMRP와 4E-BP2의 유전적 감소 효과를 마우스 모델에서 평가했습니다. AβO 주입 및 APP/PS1 형질전환 마우스에서 단백질 합성과 공포 기억 회복 여부를 분석하여 AD 병리기전에서의 번역 조절 역할을 탐구했습니다.</p>
-        <p><strong>Why it matters:</strong> 신경퇴행성 질환의 핵심 병리인 단백질 합성 저하를 표적으로 하는 유전자 치료 및 번역 제어 전략의 기초 근거를 제공합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 뉴라미니다아제 억제를 통한 한약재 항바이러스 스크리닝용 CNF/AuNP 전기화학 바이오센서</title>
-      <link>https://doi.org/10.1039/d6ay02319c</link>
-      <guid isPermaLink="false">2026-12-09:doi:10.1039/d6ay02319c</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Anal Methods (2026-12-08)</p>
-        <p><em>CNF/AuNP electrochemical biosensor for TCM antiviral screening via neuraminidase inhibition</em></p>
-        <p>탄소 나노섬유/금 나노입자(CNF/AuNP) 나노복합체로 개질한 전기화학 효소 바이오센서를 개발해 인플루엔자 뉴라미니다아제(NA) 억제 성분을 신속하게 스크리닝했습니다. 복잡한 전처리 없이 한약재 단량체들의 억제 활성을 정량적으로 비교하여 바이칼린(IC50 &lt; 1 µg/mL) 등 고활성 항바이러스 선도물질을 효율적으로 발굴했습니다.</p>
-        <p><strong>Why it matters:</strong> 천연물 유래 항바이러스제 발굴을 위한 저비용·고속·고감도 전기화학 바이오센서 스크리닝 플랫폼을 제시했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 수질 독성 검출을 위한 분자 전자 셔틀 매개 전세포(Whole-Cell) 분자 바이오센서 기술</title>
-      <link>https://doi.org/10.1007/10_2026_371</link>
-      <guid isPermaLink="false">2026-12-09:doi:10.1007/10_2026_371</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Adv Biochem Eng Biotechnol (2026-12-08)</p>
-        <p><em>Whole-Cell Molecular Biosensor Technology Mediated by Molecular Electron Shuttle for the Detection of Water Toxicity</em></p>
-        <p>살아있는 세포를 생체 인식 요소로 활용하는 전세포 바이오센서에서 인공 및 미생물 유래 전자 셔틀이 생물전기화학 시스템(BES)의 전자 전달 효율과 수질 독성 검출 성능을 어떻게 향상시키는지 개관한 리뷰입니다. 관련 계측 기기 개발 동향과 함께 최근 주목받는 전자 셔틀 비의존적 검출 방식의 향후 과제도 다룹니다.</p>
-        <p><strong>Why it matters:</strong> 실시간 현장 수질 모니터링을 위한 미생물 기반 바이오센서의 전자 전달 최적화 원리와 상용화 방향을 이해하는 데 유용합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 프랑스 바이오텍 인벤티바(Inventiva), 주목받던 MASH 치료제 임상 데이터 &#39;신뢰할 수 있는 해석 불가&#39; 발표</title>
-      <link>https://www.statnews.com/2026/12/08/inventina-mash-lanifibranor-clnical-trial-failure/?utm_campaign=rss</link>
-      <guid isPermaLink="false">2026-12-09:url:7258434ea7c7e5</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> STAT News (2026-12-08)</p>
-        <p><em>STAT+: French biotech Inventiva says data on closely watched MASH treatment ‘cannot be reliably interpreted’</em></p>
-        <p>프랑스 바이오텍 인벤티바(Inventiva)가 대사이상 관련 지방간염(MASH) 치료제 임상시험에서 도출된 데이터를 신뢰성 있게 해석할 수 없다고 밝혔습니다. 이로 인해 해당 신약 개발 및 상용화 계획에 큰 차질이 빚어지게 되었습니다.</p>
-        <p><strong>Why it matters:</strong> 임상 데이터의 신뢰성 문제가 바이오텍의 파이프라인 및 기업 가치에 미치는 치명적인 리스크를 보여주는 사례입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 임상 단계에서 도약 중인 벨기에 바이오텍 6곳</title>
-      <link>https://www.labiotech.eu/best-biotech/biotech-companies-belgium/</link>
-      <guid isPermaLink="false">2026-12-09:url:fb867d963c3e1d</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Labiotech.eu (2026-12-02)</p>
-        <p><em>Six biotechs in Belgium making leaps in the clinic</em></p>
-        <p>바이오 산업에 큰 기여를 하고 있는 벨기에의 유망한 임상 단계 바이오텍 기업 6곳을 소개하는 기사입니다.</p>
-        <p><strong>Why it matters:</strong> 유럽 내 주요 바이오 클러스터인 벨기에의 임상 파이프라인 및 기술 트렌드를 엿볼 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] NASEM, NTP 발암물질 보고서 핸드북의 방법론 검토를 위한 웹세미나 개최 예정</title>
-      <link>https://news.google.com/rss/articles/CBMihwFBVV95cUxNWFlIZE5ZUnJsNEZnUmQ4d1I5SC0tSk5xZFJnd0VzTENSYWxDMzA3bXFwM05WckFBYXpvYnB4ekswbDhnRGxDanZNSURXT0Z0UE5WNXdOSG9YcmJockMxc2FvSXQwem5taWVTZWNEZjFUdkFELWR2dlpOYnBvT2xTclZORERDaEE?oc=5</link>
-      <guid isPermaLink="false">2026-12-09:url:e9ec2b609c73b2</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> JD Supra (2026-12-08)</p>
-        <p><em>NASEM Will Hold Webinar on New Report Reviewing Methods in NTP’s Report on Carcinogens Handbook</em></p>
-        <p>미국 국립과학공학의학원(NASEM)이 국가독성프로그램(NTP)의 발암물질 보고서(Report on Carcinogens) 핸드북에 포함된 평가 방법론을 검토하는 신규 보고서 관련 웹세미나를 개최할 예정입니다. 본문이나 초록이 제공되지 않아 구체적인 세부 일정 및 논의 내용은 확인되지 않았습니다.</p>
-        <p><strong>Why it matters:</strong> 합성생물학 기반 물질 및 대사산물의 독성·발암성 평가 기준과 규제 프레임워크 변화를 파악하는 데 참고가 됩니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 유기농 업계, &#39;생물학적(biological)&#39; 농산물에 대한 라벨링 규정 마련 촉구</title>
-      <link>https://news.google.com/rss/articles/CBMinAFBVV95cUxOTVQ2N0E3cnk4djNxSUZHaUJJNUFHVnBpS0ppcmZSZmNGRm9GWDhoQUNLOUNJUXRrTmNfem9aWkNYSENiYmI4aWUwZ3dsVGF5bXc1UVE1MlV3ZHFBc0dFOE1BVWxTeld1OU5BNElGSE1aZkRsSi1zTm01bGlEVkdDSFFFRFBKeGNEZ1ZvTmVieE5hbHZhalN0blJrMEU?oc=5</link>
-      <guid isPermaLink="false">2026-12-09:url:0d66fe7c425909</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Farmers Weekly (2026-12-08)</p>
-        <p><em>Organic sector seeks labelling rules for ‘biological’ farm products</em></p>
-        <p>유기농 산업계가 &#39;생물학적(biological)&#39; 농산물에 대한 명확한 라벨링 규정 도입을 요구하고 있습니다. 초록이 제공되지 않아 구체적인 요구 사항이나 규제 대상 범위는 확인되지 않았습니다.</p>
-        <p><strong>Why it matters:</strong> 미생물 비료, 생물농약 등 합성생물학 기반 농업 바이오제품의 시장 진입 및 소비자 표시 규제와 맞닿아 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] CRISPR Therapeutics AG (CRSP) 주가, 뉴스, 시세 및 히스토리</title>
-      <link>https://news.google.com/rss/articles/CBMiUkFVX3lxTE16T0VZMm56Vzg5bVJIS1ljbTRINEFDZy1icWlUUVpTNGVETkRZRHdZM1I0S3RpOFdQUUdSUDJDUVBaWWszS2dMNHZrbVFfU3I1c0E?oc=5</link>
-      <guid isPermaLink="false">2026-12-09:url:19aae8f5a6be50</guid>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Yahoo! Finance Canada (2026-12-08)</p>
-        <p><em>CRISPR Therapeutics AG (CRSP) Stock Price, News, Quote &amp; History</em></p>
-        <p>Yahoo! Finance Canada에 게시된 CRISPR Therapeutics AG(티커: CRSP)의 주가, 최신 뉴스 및 시세 정보 페이지입니다. 본문이 제공되지 않아 특정 임상 결과나 기업 발표 내용은 포함되지 않았습니다.</p>
-        <p><strong>Why it matters:</strong> 대표적인 유전자 편집 치료제 상장사인 CRISPR Therapeutics의 시장 동향과 투자 심리를 확인하는 기본 지표입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-09.html">SynBio Daily 2026-12-09 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] De novo 단백질 설계를 통한 차세대 합성생물학 가속화</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43145113/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1038/s41467-026-80023-8</guid>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Nat Commun (2026-12-06)</p>
-        <p><em>Powering next-generation synthetic biology by de novo protein design</em></p>
-        <p>합성생물학이 자연계 부품의 재조합을 넘어 제1원리(first principles) 기반의 프로그래밍 가능한 생물학적 시스템 구축으로 진화하고 있습니다. 본 리뷰는 De novo 단백질 설계가 입력(input), 처리(processing), 작동기(actuator), 인프라(infrastructure) 계층에서 분자 인식과 신호 처리를 수행하는 계층적 프레임워크를 제안합니다. 설계된 단백질의 시스템 수준 통합과 신뢰성 검증을 위한 최신 발전 및 과제를 체계적으로 정리했습니다.</p>
-        <p><strong>Why it matters:</strong> 단백질 설계를 단순한 단일 분자 개발이 아닌 세포 내 정보 처리 시스템의 핵심 부품으로 통합하는 새로운 설계 프레임워크를 제시합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 중력 반응 대사를 활용한 우주 바이오제조(Saccharomyces cerevisiae) 효율 향상</title>
-      <link>https://doi.org/10.1016/j.tibtech.2026.11.006</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.tibtech.2026.11.006</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Trends Biotechnol (2026-12-03)</p>
-        <p><em>Gravity-responsive metabolism improves space biomanufacturing in Saccharomyces cerevisiae</em></p>
-        <p>장기 우주 임무를 위한 미생물 바이오제조 가능성을 평가하기 위해 지상 모의 저중력 환경과 국제우주정거장(ISS) 실제 미세중력 환경에서의 효모 대사 특성을 비교했습니다. 지상 모델과 달리 실제 우주 비행 환경에서는 공학적으로 설계된 베타카로틴 생합성이 유지되었으며, 전사체 및 대사체 분석을 통해 MAPK 신호전달, 지질 대사, 아연 항상성 등 중력 반응 조절 모듈을 규명했습니다. 이를 바탕으로 PKH1 과발현 및 아연 제한 전략을 적용해 베타카로틴 생산량을 최대 4배, 나린제닌을 2배 증가시켰습니다.</p>
-        <p><strong>Why it matters:</strong> 우주 등 비표준 극한 환경에서도 안정적인 생산성을 유지할 수 있는 환경 인지형(environment-aware) 대사공학 프레임워크를 제시했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] PREFER: 정밀 발효(Precision Fermentation) 커뮤니티를 위한 표준 온톨로지</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43132797/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1038/s41597-026-08099-x</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Sci Data (2026-12-03)</p>
-        <p><em>PREFER: An Ontology for the PREcision FERmentation Community</em></p>
-        <p>바이오파운드리 등 고처리량 생물공정 플랫폼에서 생성되는 방대한 정밀 발효 데이터의 상호운용성 부족 문제를 해결하기 위해 오픈소스 온톨로지 &#39;PREFER&#39;를 개발했습니다. 기본 형식 온톨로지(BFO)와 연계해 정밀 발효 전 공정을 포괄하는 통합 메타데이터 표준을 제공합니다. 이를 통해 플랫폼 간 자동화 실행을 지원하고, 합성생물학의 머신러닝 모델 학습에 필수적인 고품질·기계 판독 가능 데이터셋 구축 기반을 마련했습니다.</p>
-        <p><strong>Why it matters:</strong> 바이오파운드리와 AI 기반 생물공정 개발을 연결하는 데 필수적인 데이터 표준화 및 상호운용성 문제를 해결하는 핵심 인프라입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 대체 단백질의 스케일업 가능한 정밀 발효를 위한 멀티모달 AI</title>
-      <link>https://doi.org/10.1016/j.tibtech.2026.11.005</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.tibtech.2026.11.005</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Trends Biotechnol (2026-12-04)</p>
-        <p><em>Multimodal AI for scalable precision fermentation of alternative proteins</em></p>
-        <p>대체 단백질 정밀 발효의 상업적 스케일업을 가로막는 대사 이질성, 균주 불안정성, 공정 제어 한계를 극복하기 위한 AI/ML 통합 전략을 조망했습니다. 단백질 및 균주 공학부터 멀티모달 센싱, 디지털 트윈, 물리 정보 기반 모델(physics-informed models)을 통해 공정 조건과 세포 스트레스 및 단백질 품질을 연결하는 방안을 설명합니다. 성공적인 현장 적용을 위해서는 식품 특화 데이터 부족과 표준화 미비 문제를 해결해야 함을 강조했습니다.</p>
-        <p><strong>Why it matters:</strong> 대체 단백질 정밀 발효의 경제성과 스케일업 한계를 돌파하기 위한 멀티모달 AI 및 디지털 트윈 적용 로드맵을 제시합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 비멸균 바이오제조를 위한 Halomonas bluephagenesis 범용 CRISPR 연관 트랜스포존 유전체 편집 플랫폼</title>
-      <link>https://doi.org/10.1016/j.tibtech.2026.10.019</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.tibtech.2026.10.019</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Trends Biotechnol (2026-12-03)</p>
-        <p><em>A universal CRISPR-associated transposon genome editing platform enables efficient engineering of Halomonas bluephagenesis for bioproduction</em></p>
-        <p>개방형 비멸균 발효가 가능한 호염성 균주 Halomonas bluephagenesis에 범용 CRISPR 연관 트랜스포존(VchCAST) 시스템을 구축했습니다. 다중 스페이서 crRNA 어레이를 이용한 다중 DNA 삽입과 재조합효소 결합을 통한 대규모 유전체 결실이 가능해져 균주 엔지니어링 역량을 크게 확장했습니다. 이를 활용해 3-하이드록시프로피온산(3-HP) 106.26 g/L를 생산하고, 100L 유가식 발효에서 바이오플라스틱(PHB4B, PHBL) 공중합체 조성을 성공적으로 조절했습니다.</p>
-        <p><strong>Why it matters:</strong> 산업적 잠재력이 큰 비모델 극한 미생물 샤시(H. bluephagenesis)를 위한 플러그 앤 플레이 방식의 다중 유전체 편집 도구를 확립했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 동물 건강 및 성장 촉진을 위한 저탄소 바이오제조 기반 맞춤형 기능성 사료 생산</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43139702/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.tibtech.2026.11.008</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Trends Biotechnol (2026-12-04)</p>
-        <p><em>Customizing functional feed through low-carbon biomanufacturing to promote animal health and growth</em></p>
-        <p>전기촉매 CO2 환원 기술과 미생물 바이오제조를 결합한 CO2 기반 기능성 사료 생산 플랫폼을 개발했습니다. 나노구조 구리 촉매로 CO2로부터 아세테이트를 생산(패러데이 효율 55%)한 뒤, 이를 기질로 레스베라트롤을 고생산(11.68 g/L, 바이오매스 117.80 g/L)하도록 재설계한 Yarrowia lipolytica 효모를 배양했습니다. 기존 농업 대비 시공간 생산성을 106~359배 높였으며, 오가노이드·마우스·가금류 실험을 통해 사료로서의 효능을 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> CO2 포집과 합성생물학을 연계해 지속 가능한 순환 바이오경제 및 차세대 기능성 사료 생산의 산업적 가능성을 보여주었습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 표적 단백질 분해제(TPD) 구축을 위한 de novo 설계 미니바인더의 무세포(cell-free) 신속 발굴</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43134394/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.64898/2026.11.22.768393</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · bioRxiv (2026-12-04)</p>
-        <p><em>Cell-free identification of de novo designed minibinders as building blocks for targeted protein degraders</em></p>
-        <p>계산적으로 설계된 de novo 단백질 바인더의 결합 활성을 빠르게 검증하기 위해 무세포 단백질 합성(CFPS)과 ELISA를 결합한 신속 스크리닝 플랫폼을 개발했습니다. β-카테닌을 표적으로 93개의 미니바인더를 3일 이내에 스크리닝하여 EC50 500 nM 미만의 후보 6종을 발굴했습니다. 선도 바인더(친화도 299, 335 nM)를 추가 친화도 성숙 없이 E3 유비퀴틴 리가아제와 융합한 결과, 포유류 세포 내 β-카테닌 수준을 약 60~80% 감소시키는 표적 단백질 분해제 제작에 성공했습니다.</p>
-        <p><strong>Why it matters:</strong> De novo 단백질 설계와 무세포(cell-free) 스크리닝을 결합해 표적 단백질 분해제(TPD) 개발 주기를 획기적으로 단축할 수 있음을 입증했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] De novo 단백질 설계를 통한 HER2 표적 방사성의약품 개발</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43132515/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.2967/jnumed.126.273422</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Nucl Med (2026-12-03)</p>
-        <p><em>HER2-Targeted Radiopharmaceutical Development by De Novo Protein Design</em></p>
-        <p>전통적 항체 스캐폴드의 크기와 약동학적 한계를 극복하기 위해 de novo 단백질 설계 플랫폼으로 HER2 표적 소형 바인더(50~75 아미노산)를 개발했습니다. 발굴된 6.4 kDa 크기의 후보 단백질 &#39;V4n0&#39;는 나노몰 수준의 친화도와 높은 열안정성을 보였으며, 64Cu 방사성 동위원소 표지 후 마우스 종양 모델 PET 영상에서 우수한 종양 축적 및 혈액 대비 높은 대조비를 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> De novo 설계된 초소형 단백질이 실제 생체 내(in vivo) 정밀 종양 영상 및 방사성 테라노스틱스(theranostics) 의약품으로 활용 가능함을 입증했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 비모델 미생물의 DNA 전달 효율 향상을 위한 액적 미세유체(Droplet Microfluidic) 기반 플랫폼</title>
-      <link>https://doi.org/10.1021/acssynbio.6c00380</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00380</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> ACS Synth Biol (2026-12-05)</p>
-        <p><em>A Droplet Microfluidic-Based Platform for Enhanced DNA Delivery in Non-Model Organisms</em></p>
-        <p>비모델 및 환경 미생물 유전자 조작의 최대 난제인 낮은 DNA 전달(접합) 효율을 해결하기 위해 자동화된 고처리량 액적 미세유체 플랫폼을 개발했습니다. 피코리터 규모의 미세액적 내에 공여균과 수용균을 함께 캡슐화해 세포 간 접촉을 안정화함으로써, 기존 방식 대비 접합 효율을 100배 이상 높이고 복합 DNA 라이브러리 전달에 성공했습니다. 또한 항생제 선별 없이 액적 내에서 공여균을 제거하는 합성생물학 회로를 적용해 토양 미생물 군집의 다양성을 유지한 채 유전자 접근성이 높은 신규 샤시 균주를 발굴했습니다.</p>
-        <p><strong>Why it matters:</strong> 유전자 전달이 어려웠던 비모델·환경 미생물을 대상으로 고처리량 라이브러리 스크리닝과 신규 샤시 발굴을 가능케 하는 범용 플랫폼입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 슈도우리딘의 효율적 생합성을 위한 염색체 통합 Bacillus licheniformis의 대사공학</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43124385/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00462</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-02)</p>
-        <p><em>Metabolic Engineering of Chromosomally Integrated Bacillus licheniformis for the Efficient Biosynthesis of Pseudouridine</em></p>
-        <p>mRNA 백신 등에 널리 쓰이는 슈도우리딘(Ψ)의 대량 생산을 위해 Bacillus licheniformis를 다단계 대사공학으로 개량했습니다. 이종 ΨMP 글리코시다아제 도입, 탈인산화 효소(yqfW, yfnB) 과발현, 그리고 pgi 발현 억제를 통한 탄소 흐름 재분배를 거쳐 5 L 생물반응기에서 Bacillus 종 기준 역대 최고치인 38.6 g/L의 생산량을 달성했습니다.</p>
-        <p><strong>Why it matters:</strong> mRNA 백신 핵심 원료인 슈도우리딘의 산업적 바이오생산 기반을 크게 앞당긴 고수율 균주 개발 성과입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 식물에서 프로그램 가능한 DNA 통합을 가능하게 하는 CRISPR 연관 트랜스포사아제(CAST)</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43145721/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1111/pbi.70809</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Plant Biotechnol J (2026-12-07)</p>
-        <p><em>CRISPR-Associated Transposases Enable Programmable DNA Integration in Plants</em></p>
-        <p>이중 가닥 절단(DSB) 없이 RNA 가이드 방식으로 DNA를 삽입하는 Type I-F CRISPR 연관 트랜스포사아제(PseCAST)를 식물 세포에서 재구성하고 진화시켜(evoCAST) 최적화했습니다. 애기장대 원형질체와 담배 잎에서 최대 3.1%의 효율과 92%의 표적 특이적 통합을 달성했으며, 식물 염색질 인자 AtHMGB2가 활성을 높임을 확인했습니다.</p>
-        <p><strong>Why it matters:</strong> 식물 유전체 공학의 난제였던 대규모 프로그램 가능 DNA 삽입을 Cas9 절단 없이 구현할 수 있는 새로운 도구를 확립했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 리보솜 기능의 공학 및 확장을 가능하게 하는 키메라 리보솜 RNA 조립 모듈</title>
-      <link>https://doi.org/10.1021/acssynbio.6c00423</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00423</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> ACS Synth Biol (2026-12-05)</p>
-        <p><em>Chimeric Ribosomal RNA Assembly Modules Allow Engineering and Expansion of Ribosome Function</em></p>
-        <p>시험관 내(in vitro) 리보솜 합성·조립·번역 시스템을 이용해 이차 구조를 보존하면서 다양한 세균의 rRNA 조립 모듈을 대장균 리보솜으로 교환하는 연구를 수행했습니다. 16S 및 23S rRNA에 총 230개의 돌연변이를 도입한 키메라 리보솜도 야생형 대비 65%의 번역 활성을 유지했으며, 형광 RNA 앱타머를 접목해 새로운 기능을 부여하는 데 성공했습니다.</p>
-        <p><strong>Why it matters:</strong> 복잡한 서열-기능 관계로 어려웠던 rRNA 공학에서 &#39;이차 구조 보존 모듈 치환&#39;이라는 효과적인 설계 원칙을 제시했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 리보솜 단백질의 급속 분해를 통한 리보솜 내 r-단백질 역할 규명</title>
-      <link>https://doi.org/10.1038/s41589-026-02405-9</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1038/s41589-026-02405-9</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Nat Chem Biol (2026-12-04)</p>
-        <p><em>Rapid degradation of ribosomal proteins determines the role of r-proteins on the ribosome</em></p>
-        <p>성숙한 리보솜에서 개별 리보솜 단백질(r-protein)의 역할을 규명하기 위해 CRISPR 편집과 표적 단백질 분해(targeted proteolysis)를 결합한 급성·가역적 제거 시스템을 개발했습니다. 기존 siRNA 방식과 달리 표적 r-단백질만 선택적으로 제거해 RPL29와 RPL24의 상이한 기능적 영향을 밝혔으며, 2.93-Å 해상도의 Cryo-EM으로 단일 단백질이 결손된 활성 리보솜 구조를 확인했습니다.</p>
-        <p><strong>Why it matters:</strong> 거대분자 복합체인 리보솜의 개별 구성 요소 기능을 생합성 교란 없이 정밀하게 해부할 수 있는 범용적 연구 프레임워크를 제공합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] Cell-free 시스템으로 리터당 2g 이상의 나린제닌(naringenin) 생산 달성</title>
-      <link>https://news.google.com/rss/articles/CBMiXEFVX3lxTE5NYlB3bmtBTWRCVmtCMmE4b0dsS2lObnVCZHhJYWgxY2JGNmc5NmE4OWprVGNYcF9OcUxGWXh4dVpsRWJrVVBzWl90LWZVdDUzdFFzYlFZNFNOaDlq?oc=5</link>
-      <guid isPermaLink="false">2026-12-08:url:1c0ebd97b47f38</guid>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> EurekAlert! (2026-12-07)</p>
-        <p><em>A cell-free system produces more than two grams of naringenin per liter</em></p>
-        <p>무세포(cell-free) 합성 시스템을 활용해 플라보노이드 계열 화합물인 나린제닌을 리터당 2g 이상 고농도로 생산하는 데 성공했습니다.</p>
-        <p><strong>Why it matters:</strong> 무세포 대사공학 시스템이 고부가가치 천연물 생산에서 상업적 수준의 수율을 달성할 수 있음을 보여준 성과입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 생명연, 친환경 화장품 원료 생산 &#39;합성생물학 기술&#39; 독일 이전</title>
-      <link>https://news.google.com/rss/articles/CBMiTkFVX3lxTE9uTjhGSlZsNElKUkc4VmpGcHp3SC01SHhjNk95dVByOVVndXl1RnRBRXJXeEk0c0FYQ1RQaW05eUN0SEdqdm56TEc3ajJCQQ?oc=5</link>
-      <guid isPermaLink="false">2026-12-08:url:35f9957e75128e</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 전자신문 (2026-12-03)</p>
-        <p>한국생명공학연구원(KRIBB)이 합성생물학을 활용해 친환경 화장품 원료를 생산하는 기술을 독일 기업에 이전했습니다.</p>
-        <p><strong>Why it matters:</strong> 국내 공공 연구기관의 합성생물학 기반 대사공학 기술이 글로벌 산업계로 수출된 의미 있는 사례입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] “나무 대신 대장균으로” 화장품 원료 생산…‘K-합성생물학’ 독일 수출 성공</title>
-      <link>https://news.google.com/rss/articles/CBMiVkFVX3lxTE9iUDZ3ei1vZjJrcXBVX0hYeW5VdEZPY05xc0h6LTI4UGtFdVJ0c3hvOFVaTGxZNDRlbmhMS21nNFp6M1c3YVJVNnIxV0RUbU96Z3k1TWpn?oc=5</link>
-      <guid isPermaLink="false">2026-12-08:url:d2238f15e39bf5</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 헤럴드경제 (2026-12-03)</p>
-        <p>대장균을 활용해 나무 유래 화장품 원료를 대체 생산하는 국내 합성생물학 기술이 독일 수출에 성공했습니다. 헤럴드경제 보도에 따르면 미생물 기반 바이오제조 원료의 글로벌 시장 진출 사례입니다.</p>
-        <p><strong>Why it matters:</strong> 식물 추출 원료를 대장균 기반 합성생물학 공정으로 대체해 유럽 시장 수출까지 연결한 실용적 성과입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 미국 백악관, 새로운 바이오경제(Bioeconomy) 우선순위 발표</title>
-      <link>https://news.google.com/rss/articles/CBMiX0FVX3lxTFBRdnNZSFlVOV95dHZNMU1wWEktZWswUzhmU3lWVHF5bDc4ZmpSSTFGMDU2b0t3WGx6RHZQMC16TjAtUUtwZ3NIOTJHVFBYSjcyVnpFWmpGcS11RC1KYUtv?oc=5</link>
-      <guid isPermaLink="false">2026-12-08:url:eb7dedcfc9b4d8</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Oklahoma Farm Report (2026-12-05)</p>
-        <p><em>White House Lays Out New Bioeconomy Priorities</em></p>
-        <p>미국 백악관이 새로운 바이오경제(Bioeconomy) 정책 우선순위를 발표했다. 국가 차원의 바이오산업 육성 및 기술 전략 방향을 제시한 조치다.</p>
-        <p><strong>Why it matters:</strong> 미국의 바이오경제 정책 우선순위는 글로벌 합성생물학·바이오제조 R&amp;D 투자와 규제 방향을 가늠하는 핵심 지표입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 식물에서 표적 모티프 비의존적 편집 효율을 높인 공학화 TasR 유전체 편집기</title>
-      <link>https://www.biorxiv.org/content/10.64898/2026.11.23.768706v2</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.64898/2026.11.23.768706</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> bioRxiv · Molecular Biology (2026-12-05)</p>
-        <p><em>Engineered TasR genome editors enhance target-motif-independent editing in plants</em></p>
-        <p>PAM/TAM 같은 엄격한 표적 모티프가 필요 없는 소형 RNA 가이드 DNA 엔도뉴클레아제 TIGR-Tas 시스템은 야생형 효소의 낮은 편집 효율이 한계였다. 연구진은 효모 기반 반복 라이브러리 스크리닝으로 ParTasR을 개량해 모티프 비의존성을 유지한 고활성 변이체 TasRe4와 TasRe9을 확보했다. 두 변이체는 식물체 내 특정 유전자좌에서 최대 약 23%의 편집 효율을 달성해 야생형 대비 약 50배 향상된 성능을 보였다.</p>
-        <p><strong>Why it matters:</strong> PAM 제약 없이 식물 유전체의 광범위한 부위를 정밀 편집할 수 있는 차세대 소형 유전체 편집 도구로 활용 가치가 큽니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 심층 돌연변이 스캐닝과 DHFR 재구성 선별을 통한 AlphaFold2의 한계 극복</title>
-      <link>https://www.biorxiv.org/content/10.1101/2023.11.22.568372v3</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1101/2023.11.22.568372</guid>
-      <pubDate>Sat, 05 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> bioRxiv · Molecular Biology (2026-12-05)</p>
-        <p><em>Overcoming Limitation of AlphaFold2 by Deep-mutational Scanning and DHFR-reconstitution Selection of Foldable Protein Sequences</em></p>
-        <p>AlphaFold2는 자연 상동 서열 기반 다중서열정렬(MSA)에 의존해 고아 단백질이나 항체 등 진화적 정보가 부족한 단백질 구조 예측에 한계가 있다. 연구진은 오류 유발 돌연변이 유도와 DHFR 재구성 선별, 고속 시퀀싱을 결합한 Sibs-Seq 기법으로 접힘 가능한 변이체의 인공 MSA(aMSA)를 생성했다. 이 aMSA를 AlphaFold2에 입력한 결과, 기존 자연 MSA로 예측하기 어려웠던 표적과 복합체 구조까지 높은 정확도로 예측하는 데 성공했다.</p>
-        <p><strong>Why it matters:</strong> 진화적 상동 서열이 부족한 신규 설계 단백질이나 항체 등의 구조 예측을 실험적 변이 라이브러리로 보완할 수 있는 실용적 해법입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 에리스리톨 생합성 증진을 위한 Yarrowia lipolytica 대사공학</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43135648/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acsomega.6c04796</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Omega (2026-12-04)</p>
-        <p><em>Metabolic Engineering of Yarrowia lipolytica to Enhance Erythritol Biosynthesis</em></p>
-        <p>천연 감미료인 에리스리톨의 산업적 생산을 위해 이배체 효모 균주(Y. lipolytica YP060-3)에 특화된 고효율 CRISPR-Cas9 유전자 편집 시스템을 구축했습니다. sgRNA 양과 플라스미드 농도 등을 최적화해 KU70 유전자 녹아웃에 성공했으며, 발효 조건 최적화와 함께 에리스리톨 분해 경로(EYD1) 및 경쟁 경로(MDH2)를 차단했습니다. 이를 통해 산업용 비모델 효모 균주의 유전자 조작 한계를 극복하고 에리스리톨 생산성을 크게 높였습니다.</p>
-        <p><strong>Why it matters:</strong> 유전자 조작이 까다로운 산업용 이배체 Y. lipolytica 균주에 적용 가능한 고효율 CRISPR-Cas9 편집 프로토콜과 대사공학 전략을 입증했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] PolyFab: 효모(Saccharomyces cerevisiae) 내 천연물 합성을 위한 고효율 시험관 내 경로 조립 도구</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43133478/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1186/s12934-026-03150-3</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Microb Cell Fact (2026-12-04)</p>
-        <p><em>PolyFab: an efficient in vitro pathway assembly tool for natural product synthesis in Saccharomyces cerevisiae</em></p>
-        <p>효모에서 복잡한 이종 유전자 대사 경로를 빠르고 효율적으로 구축하기 위해 폴리시스트론 발현 시스템과 Golden Gate assembly를 결합한 &#39;PolyFab&#39;을 개발했습니다. PolyFab은 시험관 내에서 다수의 전사 단위(TU)를 매끄럽게 연결한 뒤 CRISPR/Cas9을 통해 효모 유전체에 고효율로 통합할 수 있게 합니다. 이를 활용해 플라보노이드 화합물인 아피게닌(apigenin)의 de novo 합성에 성공했으며, 165.49 mg/L의 생산량을 달성했습니다.</p>
-        <p><strong>Why it matters:</strong> 다중 유전자 통합과 경로 최적화가 필요한 효모 기반 천연물 바이오생산의 개발 속도를 크게 단축할 수 있는 실용적 도구입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 효율적인 p-쿠마르산 생합성을 위한 미생물 세포공장 구축 합성생물학 전략</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43124421/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00688</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-02)</p>
-        <p><em>Synthetic Biology Strategies for Engineering Microbial Cell Factories toward Efficient p-Coumaric Acid Biosynthesis</em></p>
-        <p>식품, 의약품, 화장품 등에 널리 쓰이는 고부가가치 페놀산인 p-쿠마르산(p-CA)의 미생물 기반 생산을 위한 최신 합성생물학 전략을 종합 리뷰했습니다. 주요 생합성 경로와 효소 공학부터 전구체 공급 증대, 경쟁 경로 차단, 보조인자 및 수송체 최적화 기법을 다룹니다. 또한 모델 기반 및 머신러닝(ML) 보조 균주 최적화와 산업적 스케일업을 위한 발효 공정 개선 방향을 제시했습니다.</p>
-        <p><strong>Why it matters:</strong> 식물 유래 고부가가치 방향족 화합물의 미생물 대량생산을 위한 최신 대사공학 및 AI/ML 활용 전략을 일목요연하게 정리했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] SOS 유발 유전독성 물질의 초고감도 검출을 위한 신호 증폭형 바이오센서 플랫폼</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43138677/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.bios.2026.119476</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Biosens Bioelectron (2026-12-04)</p>
-        <p><em>An engineered signal-amplified biosensor platform for ultrasensitive detection of SOS-inducing genotoxicants</em></p>
-        <p>기존 전세포(whole-cell) DNA 손상 바이오센서의 낮은 신호 출력과 민감도 한계를 극복하기 위해 다계층 합성생물학 설계를 적용했습니다. 전장 RecN 단백질 융합을 통해 신호 출력을 극대화하고, 하류에 RepL 매개 증폭 시스템을 결합해 고이득 바이오센서를 구축했습니다. 그 결과 시프로플록사신(CIP) 검출 한계를 피코몰 수준(48 pM)까지 낮췄으며, 하수·우유 등 복잡한 시료에서도 높은 기질 내성과 정확한 독성 정량 성능을 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> 환경 및 식품 내 유전독성 오염물질을 피코몰 수준으로 정밀하게 현장 모니터링할 수 있는 고감도 합성생물학 센서 기술을 확보했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 바이오제조를 위한 효모 미토콘드리아 공학: 경로 호환성, 생리적 제약 및 설계 원리</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43132174/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.biotechadv.2026.109124</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Biotechnol Adv (2026-12-03)</p>
-        <p><em>Yeast mitochondrial engineering for biomanufacturing: Pathway compatibility, physiological constraints, and design principles</em></p>
-        <p>효모 내 대사 경로의 공간적 구획화를 통해 생합성 효율을 높이는 미토콘드리아 공학의 최신 동향과 설계 원리를 리뷰했습니다. 미토콘드리아 표적화 서열 개발과 대사 응용 사례를 다루는 한편, 에너지 대사 및 세포 항상성 유지에 따른 생리적 부담과 대사산물 수송 규명 부족 등 주요 한계를 짚었습니다. 향후 계산 도구 개선과 정량적 평가를 통해 생합성 성능과 미토콘드리아 기능적 적합성을 함께 고려해야 함을 제언했습니다.</p>
-        <p><strong>Why it matters:</strong> 세포소기관 구획화(organelle engineering)를 통한 효모 바이오제조 고도화 시 반드시 고려해야 할 생리적 제약과 설계 지침을 제공합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Hyphomicrobium denitrificans에서 시너지 돌연변이 유발과 표적 대사공학, 공정 제어를 통합한 피롤로퀴놀린 퀴논(PQQ) 초고생산</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43124406/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00810</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-02)</p>
-        <p><em>Integrating Synergistic Mutagenesis and Targeted Metabolic Engineering with Process Control for the Hyper-Production of Pyrroloquinoline Quinone in Hyphomicrobium denitrificans</em></p>
-        <p>의약 및 농업용으로 주목받는 산화환원 보조인자 PQQ의 대량생산을 위해 돌연변이 유발과 적응 진화로 우수 균주(WX17A)를 선별하고 발효 조건을 최적화했습니다. 이어 생합성 핵심 유전자 PqqC와 PqqE를 과발현해 생산량을 134.77 mg/L로 높였으며, 5L 생물반응기에서 pH 및 용존산소 2단계 제어 유가식 발효를 적용해 최종 385.83 mg/L의 PQQ를 생산했습니다.</p>
-        <p><strong>Why it matters:</strong> 균주 개량, 표적 대사공학, 정밀 발효 공정 제어를 통합해 고부가가치 보조인자 PQQ의 산업적 대량생산 기반을 마련했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Bacillus subtilis에서 키틴 올리고당 생산 향상을 위한 정족수 감지 및 재조합효소 기반 이중기능 동적 제어 네트워크</title>
-      <link>https://doi.org/10.1021/acssynbio.6c00722</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00722</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> ACS Synth Biol (2026-12-03)</p>
-        <p><em>Quorum Sensing and Recombinase Based Bifunctional Dynamic Control Network for Improved Chitin Oligosaccharides Production in Bacillus subtilis</em></p>
-        <p>기능성 올리고당인 키틴 올리고당(CTOSs)의 Bacillus subtilis 내 생합성 수율을 높이기 위해 Lux 정족수 감지(QS) 시스템과 재조합효소(recombinase)를 결합한 자율적 이중기능 동적 제어 도구를 개발했습니다. 이를 통해 세포 성장과 제품 합성 간의 균형을 맞추어, 쉐이크 플라스크 배양에서 B. subtilis 기준 역대 최고치인 3 g/L의 CTOSs 생산량을 달성했습니다.</p>
-        <p><strong>Why it matters:</strong> 내재 대사 경로와의 경쟁으로 인한 수율 한계를 정족수 감지 및 재조합효소 기반의 동적 제어 회로로 극복한 유용한 대사공학 전략을 제시합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 고처리량 포맷에서 무세포 단백질 합성(CFPS)의 수명을 연장하는 다중 매개변수 최적화</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43124355/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acssynbio.6c00624</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-02)</p>
-        <p><em>Multiparameter Optimization Extends the Lifetime of Cell-Free Protein Synthesis in a High-Throughput Format</em></p>
-        <p>384-웰 플레이트 기반 고처리량 무세포 단백질 합성(CFPS)의 반응 수명을 연장하기 위해 DNA 주형 설계, 반응 조성, 용해물(lysate) 유전자형을 체계적으로 최적화했습니다. 실시간 pH 모니터링과 대사체 분석을 통해 DNA 주형 안정성과 아미노산 보존이 핵심 요인임을 규명했으며, 이를 조합해 14시간 이상 활성을 유지하며 567 μg/mL의 deGFP를 생산하는 데 성공했습니다.</p>
-        <p><strong>Why it matters:</strong> 고처리량 스크리닝에 필수적인 무세포 시스템의 반응 지속 시간과 단백질 수율을 실질적으로 끌어올린 최적화 가이드라인을 제공합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 유전자 편집과 산소 조절을 통합한 다중 시너지 광역학 치료용 연쇄 증폭 DNA/ZIF-8 나노복합체</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43136247/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1002/adma.75991</guid>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Adv Mater (2026-12-04)</p>
-        <p><em>A Cascade-Amplification DNA/ZIF-8 Nanocomplex for Multi-Synergistic Photodynamic Therapy via Integrated Gene Editing and Oxygen Modulation</em></p>
-        <p>고형암의 항산화 방어와 저산소 미세환경을 극복하기 위해 ZIF-8 나노입자에 Cas9 RNP, 헤민, Ce6를 동시 탑재한 연쇄 증폭 나노복합체를 설계했습니다. Cas9 RNP로 항산화 조절인자 Nrf2를 파괴하고, ZIF-8 분해로 방출된 Zn2+와 DNAzyme이 내인성 산소와 활성산소(ROS) 생성을 촉진해 췌장암 등에서 뛰어난 항암 효과를 보였습니다.</p>
-        <p><strong>Why it matters:</strong> CRISPR 유전자 편집과 기능성 DNAzyme 나노소재를 결합해 종양 미세환경을 동시에 공략하는 정밀 치료 전략을 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Bacillus subtilis 섀시 균주 개발: 과제 해결 및 미래 전망</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43132173/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1016/j.biotechadv.2026.109126</guid>
-      <pubDate>Thu, 03 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Biotechnol Adv (2026-12-03)</p>
-        <p><em>Development of Bacillus subtilis chassis strains: addressing challenges and future perspectives</em></p>
-        <p>지속 가능한 바이오제조의 핵심 섀시인 Bacillus subtilis의 유전자 발현 제어, 단백질 분비, 유전체 편집, 고처리량 스크리닝 기술을 종합적으로 고찰한 리뷰입니다. 다중오믹스 데이터와 기계론적·하이브리드 모델, AI 및 자동화를 결합한 예측 설계와 산업적 스케일업 전략을 제시합니다.</p>
-        <p><strong>Why it matters:</strong> 산업용 섀시 미생물인 B. subtilis의 최신 엔지니어링 전략과 AI·자동화 기반의 차세대 균주 개발 방향을 한눈에 조망할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 대장균 대사공학을 통한 비천연 페놀성 말로닐글루코사이드 생합성</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43125291/</link>
-      <guid isPermaLink="false">2026-12-08:doi:10.1021/acs.jafc.6c10401</guid>
-      <pubDate>Wed, 02 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Agric Food Chem (2026-12-02)</p>
-        <p><em>Metabolic Engineering of E. coli Enables the Biosynthesis of Non-Natural Phenolic Malonylglucosides</em></p>
-        <p>포도와 딸기 유래의 글리코실트랜스퍼라아제(VvUGT72B27) 및 말로닐트랜스퍼라아제(FaMAT4)를 대장균에 동시 발현하고, 말로네이트 동화 경로(MatC, MatB)를 도입해 말로닐-CoA 전구체 공급을 강화했습니다. 이를 통해 티몰, 구아이아콜, 유제놀, 바닐린 등을 신규 말로닐화 배당체로 전환했으며, 구아이아콜 말로닐글루코사이드를 0.7 g/L 수준으로 생산했습니다.</p>
-        <p><strong>Why it matters:</strong> 자연계에 미량으로 존재하는 고부가가치 배당체 유도체들을 미생물 전세포 생물전환으로 효율적으로 합성할 수 있음을 입증했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-08.html">SynBio Daily 2026-12-08 브리핑에서 보기</a></p>
       ]]></description>
     </item>
   </channel>
