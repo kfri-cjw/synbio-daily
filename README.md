@@ -68,7 +68,7 @@ PYTHONPATH=src .venv/bin/python -m synbio_daily --rebuild-only
    - 레포지토리 `Settings` → `Secrets and variables` → `Actions` → `New repository secret`
    - Name: `GEMINI_API_KEY` / Secret: 발급받은 키 붙여넣기
    - `Actions` 탭 → **Daily SynBio Digest** → `Run workflow`로 즉시 테스트 가능!
-   - 이후 매일 한국시간 오전 7시(`cron: "0 22 * * *"`)에 자동 업데이트됩니다.
+   - 매일 한국시간 오전 7시 7분에 발행 작업을 예약합니다. 오전 8시 17분에 한 번 더 확인해 당일 다이제스트가 없으면 발행을 시도합니다.
 
 ---
 
