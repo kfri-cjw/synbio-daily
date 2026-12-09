@@ -5,9 +5,6 @@ on:
     # 07:07 KST, with a second attempt at 08:17 KST if today's digest is missing.
     - cron: "7 22 * * *"
     - cron: "17 23 * * *"
-  push:
-    branches: [main]
-    paths: [.github/workflows/daily.yml]
   workflow_dispatch:
     inputs:
       days:
