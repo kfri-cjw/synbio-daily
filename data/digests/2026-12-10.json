@@ -1,0 +1,1378 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T08:07:52+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "유전자 회로 및 편집 분야에서는 염색체 내 위치가 유전자 회로의 작동 역학을 재프로그래밍한다는 규명(Nat Commun)과 자가절단 리보자임을 활용한 색소체 외래 유전자 고발현 기술(PNAS) 등 정밀 제어 연구가 돋보입니다.",
+    "치료제 및 바이오센서 응용에서는 시알산(Neu5Ac)을 통한 CAR-T 등 치료용 T세포 적합성 향상(Nat Chem Biol), 범용 CD45 CAR-T(Blood Adv), AAV 기반 항-HIV 항체 요법 등 차세대 면역·유전자 치료 성과가 다수 발표되었습니다.",
+    "산업·정책 및 AI 분야에서는 미국의 BIOSECURE 법안, 중국 바이오제조 확대, 유럽 바이오텍 법안 등 글로벌 바이오 패권 경쟁이 심화되는 가운데 AI·로보틱스·합성생물학 융합을 통한 효소 및 항체 공학 가속화가 두드러집니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1038/s41467-026-78916-9",
+      "title": "염색체 내 위치가 유전자 회로의 기능을 재프로그래밍한다",
+      "reason": "박테리아 염색체 내 삽입 위치에 따른 유전자 발현 노이즈 변화가 단순 발현량 조절을 넘어 유전자 회로의 작동 모드 자체를 재프로그래밍함을 입증한 Nature Communications 논문입니다."
+    },
+    {
+      "item_id": "doi:10.1038/s41589-026-02396-7",
+      "title": "시알산(Sialic acid)이 세포 스트레스 반응을 통해 치료용 T 세포의 적합성을 향상시킨다",
+      "reason": "배양 배지에 시알산(Neu5Ac)을 첨가하는 간단한 전략으로 CAR-T, TCR-T, TIL 세포의 줄기세포성과 항종양 치료 효능을 크게 높인 Nature Chemical Biology 연구입니다."
+    },
+    {
+      "item_id": "url:d43ddb5d3b3c7d",
+      "title": "전략적 경쟁 무대가 된 생물학: 제네바 생물무기 검증, 중국 바이오제조 2배 확대, BIOSECURE 법안 마감",
+      "reason": "미국의 BIOSECURE 법안, 중국의 바이오제조 역량 2배 확대, 제네바 생물무기 검증 등 국가 간 전략적 경쟁 무대로 부상한 글로벌 바이오 안보 및 공급망 재편 흐름을 짚어주는 핵심 기사입니다."
+    }
+  ],
+  "papers": [
+    {
+      "id": "doi:10.3389/fbioe.2026.1920923",
+      "kind": "paper",
+      "title": "Genetic circuit design across species and contexts: progress and future directions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43156777/",
+      "source": "PubMed · Front Bioeng Biotechnol",
+      "published_date": "2026-12-09",
+      "authors": "Adams AJ, Young EM",
+      "doi": "10.3389/fbioe.2026.1920923",
+      "abstract": "Synthetic biology enables programmable control of microbial behavior. This has diverse applications across many sectors of the economy. For nearly a quarter century, synthetic biologists have reported ever more powerful and complex genetic systems in the model bacterium Escherichia coli. This has been driven by composable parts that perform as expected in well-defined laboratory conditions, which creates a positive feedback loop of increasing design complexity. While impressive, composability within one host does not by itself enable portability-predictably moving functional designs between host organisms and conditions. Yet, portability is essential for real-world applications. The lack of portability limits current practice - essentially circuits are re-engineered to suit each new host and context. However, a growing body of recent work has hinted that there may be generalizable rules for transferring parts and designs from E. coli to other bacteria. Thus, this review describes recent advances in the design and implementation of genetic circuits in diverse bacterial hosts and environmental conditions, highlighting key considerations for a new era of engineering portable genetic designs.",
+      "relevance_score": 17.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "genetic circuit",
+        "e. coli"
+      ],
+      "ko_title": "종과 환경 맥락을 초월한 유전자 회로 설계: 현황과 향후 방향",
+      "ko_summary": "대장균(E. coli)에서 개발된 합성 유전자 회로는 다른 박테리아 숙주나 환경으로 이식할 때 예측대로 작동하지 않는 이식성(portability) 한계를 겪어왔습니다. 본 리뷰는 다양한 박테리아 숙주와 환경 조건에서 유전자 회로를 설계·구현한 최신 연구를 조망하며, 부품과 설계를 타 종으로 일반화해 적용할 수 있는 핵심 고려사항을 제시합니다.",
+      "why_it_matters": "실험실 모델 균주를 넘어 실제 산업·환경용 비모델 미생물에 유전자 회로를 이식하려는 연구자에게 설계 일반화 기준을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Genetic Circuit",
+        "Portability",
+        "Non-model Bacteria",
+        "Review"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/bit.70465",
+      "kind": "paper",
+      "title": "Multi-Omics Guided Metabolic Engineering of Starmerella bombicola to Enhance Sophorolipids Production by Targeting Gluconeogenesis Pathway",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155918/",
+      "source": "PubMed · Biotechnol Bioeng",
+      "published_date": "2026-12-09",
+      "authors": "Shen Y, Wu J, Zhou X, Tang X et al. (+5)",
+      "doi": "10.1002/bit.70465",
+      "abstract": "Sophorolipids (SLs) are green glycolipid biosurfactants with wide applications in cosmetics, detergents, and agriculture, yet their industrial production remains constrained by low titers and a limited understanding of stage-specific regulation. To address these bottlenecks, we integrated oleic acid feeding optimization, time-resolved multi-omics analysis, and targeted metabolic engineering in Starmerella bombicola. First, continuous feeding at a low residual oleic acid concentration (~10 g/L) with a moderate foam layer improved gas-liquid mass transfer and achieved 115.8 g/L SLs. Then, transcriptomic and metabolomic profiling across three fermentation stages revealed that the growth-to-production transition involves sequential metabolic reprogramming, in which nitrogen limitation activated MAPK signaling and autophagy while suppressing ribosomal and glycolytic genes. Furthermore, during rapid SLs synthesis, central carbon metabolism and β-oxidation were coordinately upregulated, channeling acetyl-CoA toward gluconeogenesis. Notably, gluconeogenesis, particularly the PEPCK-catalyzed step, was identified as the rate-limiting node supplying glucose-6-phosphate for both NADPH generation and UDP-glucose synthesis. Accordingly, overexpression of PEPCK increased the SL titer by 18.2% in shake flasks and, upon scale-up in a 5-L bioreactor, by 19.7%, reaching 138.5 g/L with a space-time yield of 2.57 g/(L·h) and advancing the initiation of SL production by 12 h. Collectively, this work provides a practical fermentation process and demonstrates that targeting upstream precursor supply, rather than the biosynthetic gene cluster alone, is an effective strategy for industrial biosurfactant production.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "bioreactor"
+      ],
+      "ko_title": "멀티오믹스 기반 Starmerella bombicola 대사공학으로 소포로리피드 생산성 향상",
+      "ko_summary": "친환경 바이오계면활성제인 소포로리피드(SL)의 산업적 생산성을 높이기 위해 올레산 공급 최적화, 시계열 멀티오믹스 분석, 표적 대사공학을 통합 적용했습니다. 발효 단계별 전사체·대사체 분석을 통해 포도당신생합성(gluconeogenesis) 경로의 PEPCK 효소가 속도 제한 단계임을 규명했으며, PEPCK 과발현을 통해 5L 바이오리액터에서 138.5 g/L의 높은 생산량을 달성했습니다.",
+      "why_it_matters": "발효 단계별 멀티오믹스 분석으로 숨겨진 속도 제한 노드를 찾아내어 바이오계면활성제 생산 균주의 역가를 극대화한 모범 사례입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Metabolic Engineering",
+        "Multi-omics",
+        "Sophorolipids",
+        "Starmerella bombicola"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.critrevonc.2026.105757",
+      "kind": "paper",
+      "title": "Chimeric Antigen Receptor Therapy for Lung Cancer: A Review of Targets, Modes, and Host Characteristics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154310/",
+      "source": "PubMed · Crit Rev Oncol Hematol",
+      "published_date": "2026-12-08",
+      "authors": "Wen B, Li T, Wang J",
+      "doi": "10.1016/j.critrevonc.2026.105757",
+      "abstract": "OBJECTIVE: This review explores chimeric antigen receptor (CAR) cell therapy for lung cancer to clarify its mechanisms of action and clinical applications. METHODS: Following PRISMA guidelines, we conducted a systematic search of Embase, Cochrane Library, Web of Science, and PubMed from inception through March 6, 2026. The search utilized keywords such as lung cancer, CAR, therapeutic targets, cellular platforms, host factors, tumor microenvironment (TME), and immunotherapy. We included studies that reported on treatment targets, cellular platforms, mechanisms of action, host factors, or clinical outcomes associated with CAR therapy for lung cancer. RESULTS: The antitumor activity of CAR therapy in lung cancer is mediated through the formation of non-classical immune synapses, perforin- and granzyme-dependent pyroptosis, and reprogramming of the immunosuppressive TME. Over the past five years, several novel targets have been identified, including B7-H3, c-Met, CDH17, AXL, VEGFR2, and GD2. Antitumor efficacy has been demonstrated across multiple CAR platforms, including CAR-T, CAR-NK, CAR-Ms, CAR-γδT, CAR-iNKT, and CAR DCs. Treatment efficacy and the risk of adverse reactions are influenced by host characteristics, including age, disease stage, prior treatment history, and cytokine levels. CONCLUSION: CAR cell therapy holds promise for patients with advanced, recurrent, or drug-resistant lung cancer. However, its clinical translation remains constrained by a highly immunosuppressive TME, antigen heterogeneity, and limited CAR cell persistence. Next-generation CAR designs, advanced gene delivery and synthetic biology strategies, dual-targeting strategies, combination regimens, and nanomaterial-based approaches may overcome these challenges and improve clinical outcomes.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "car-t",
+        "cell therapy"
+      ],
+      "ko_title": "폐암 대상 키메라 항원 수용체(CAR) 치료제: 표적, 작용 방식 및 숙주 특성 리뷰",
+      "ko_summary": "본 체계적 문헌고찰은 폐암 치료를 위한 CAR 세포 치료제의 작용 기전과 임상 적용 현황을 분석했습니다. B7-H3, c-Met, GD2 등 신규 표적과 CAR-T, CAR-NK, CAR-M 등 다양한 세포 플랫폼의 항종양 효능을 비교하고, 환자 연령과 병기 등 숙주 요인이 치료 반응 및 부작용에 미치는 영향을 정리했습니다.",
+      "why_it_matters": "고형암인 폐암에서 다양한 합성 면역세포(CAR) 플랫폼의 최신 표적과 종양미세환경 극복 전략을 한눈에 파악할 수 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CAR-T",
+        "Lung Cancer",
+        "Cell Therapy",
+        "TME"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136440",
+      "kind": "paper",
+      "title": "Multi-level metabolic engineering and enzyme remodeling enables high-efficiency de novo biosynthesis of icariin in Yarrowia lipolytica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154351/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-08",
+      "authors": "Wang X, Chen Y, Zhang P, Yin BC et al. (+2)",
+      "doi": "10.1016/j.biortech.2026.136440",
+      "abstract": "Icariin (ICA), a pharmacologically active prenylated flavonoid glycoside from Epimedium, has broad pharmaceutical and functional food applications. Microbial de novo biosynthesis offers a sustainable alternative to plant extraction, yet low glycosyltransferase specificity, severe by-product generation, and endogenous product degradation greatly hinder high-yield ICA heterologous production. In this work, a multi-level metabolic engineering strategy was implemented in Yarrowia lipolytica for efficient de novo ICA biosynthesis from glucose. First, the baohuoside I (BI) synthetic pathway was reconstructed via heterologous expression of the flavonoid 3-O-rhamnosyltransferase EkF3RT and a UDP-rhamnose supply module. Xylose-induced temporal regulation of EkF3RT effectively reduced non-specific glycosylation and alleviated baohuoside II (BII) accumulation. Semi-rational enzyme design and molecular docking indicated that the H164M mutation remodels the EkF3RT substrate-binding microenvironment, suppressing non-specific catalysis toward 8-prenylkaempferol and remarkably improving BI titer and product selectivity. Subsequent screening identified Sb7GT as the optimal 7-O-glucosyltransferase for the final BI-to-ICA catalytic step. Furthermore, double deletion of the endogenous glycoside hydrolase genes EXG1 and BGL2 blocked endogenous ICA degradation and improved precursor utilization. The BI-producing strain Yl-bi05 achieved a record de novo titer of 174.37 mg/L BI, whereas the final strain Yl-ICA04 produced 48.10 mg/L ICA, both representing the highest de novo titers reported to date. This study establishes an efficient Y. lipolytica chassis for prenylated flavonoid glycoside production and provides a universal strategy for synthesizing complex plant secondary metabolites.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "enzyme design",
+        "chassis"
+      ],
+      "ko_title": "다층적 대사공학 및 효소 리모델링을 통한 Yarrowia lipolytica에서의 이카린(icariin) 고효율 생합성",
+      "ko_summary": "식물 유래 약리 성분인 이카린(ICA)을 포도당으로부터 미생물 기반 de novo 생합성하기 위해 Yarrowia lipolytica에서 다층적 대사공학을 수행했습니다. 시간차 발현 조절과 반합리적 효소 설계(EkF3RT H164M 변이)로 부산물 생성을 억제하고, 내재적 분해 효소(EXG1, BGL2) 결손을 통해 이카린 분해를 차단함으로써 생산성과 선택성을 크게 높였습니다.",
+      "why_it_matters": "효소 활성 부위 리모델링과 숙주 내 분해 경로 차단을 결합해 복잡한 식물 천연물 배당체의 미생물 생산 한계를 극복했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Yarrowia lipolytica",
+        "Icariin",
+        "Enzyme Engineering",
+        "Natural Products"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1073/pnas.2627256123",
+      "kind": "paper",
+      "title": "Boosting plastid transgene expression with a rare self-cleaving ribozyme as an RNA-stabilizing element",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159270/",
+      "source": "PubMed · Proc Natl Acad Sci U S A",
+      "published_date": "2026-12-09",
+      "authors": "Jiang C, Qiu Q, Xia K, Wang Y et al. (+6)",
+      "doi": "10.1073/pnas.2627256123",
+      "abstract": "Plastid mRNA maturation involves a complex series of RNA processing steps including trimming, intron splicing, editing, and intercistronic cleavage, which convert polycistronic precursors into monocistronic or oligocistronic transcripts. While native plastid intercistronic expression elements (IEEs) can facilitate this processing, their function typically depends on RNA-binding proteins such as pentatricopeptide repeat (PPR) proteins, which can lead to competition with native gene expression and potential growth penalties. In this work, we report that a hepatitis delta virus ribozyme (HDVR) can efficiently and precisely cleave transcript sequences within plastids, generating stem-loop structures in the 5'UTR of a green fluorescence protein (gfp) reporter gene, thereby protecting transcripts from exonucleases degradation. This strategy dramatically enhanced GFP accumulation, reaching up to 21.9% and 22.8% of total soluble protein (TSP) in monocistronic and dicistronic configurations, respectively. Notably, HDVR-mediated processing also significantly boosted GFP expression in nonphotosynthetic roots, accumulating to ~0.3% TSP. In sum, our findings establish HDVR as an efficient, protein-independent RNA processing element for plastid transgene expression, offering a versatile and competitive toolbox for synthetic biology and engineering of plastid genomes.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "mrna"
+      ],
+      "ko_title": "자가절단 리보자임을 RNA 안정화 요소로 활용해 색소체(plastid) 외래 유전자 발현 증대",
+      "ko_summary": "기존 색소체(plastid) 유전자 발현 요소는 숙주 RNA 결합 단백질에 의존해 생장 저하를 유발하는 단점이 있었습니다. 본 연구는 간염 델타 바이러스 리보자임(HDVR)이 색소체 내에서 전사체를 정밀하게 자가절단하고 5'UTR에 스템-루프 구조를 형성해 RNA 분해를 막음으로써, 총 가용성 단백질(TSP)의 약 22%에 달하는 높은 GFP 발현을 달성함을 입증했습니다.",
+      "why_it_matters": "숙주 단백질에 의존하지 않는 범용 RNA 가공 도구를 제시해 식물 색소체 유전체 공학의 발현 효율과 안정성을 크게 높였습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Plastid Engineering",
+        "Ribozyme",
+        "RNA Stability",
+        "Plant SynBio"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s12602-026-11324-z",
+      "kind": "paper",
+      "title": "Application of Probiotics and Engineered Strains in the Treatment of Tumors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158799/",
+      "source": "PubMed · Probiotics Antimicrob Proteins",
+      "published_date": "2026-12-09",
+      "authors": "Du R, Hou Y, Lao X",
+      "doi": "10.1007/s12602-026-11324-z",
+      "abstract": "Probiotics have evolved from their initial empirical application, through scientific definition and mechanism elucidation, to programmable in vivo drugs driven by synthetic biology. Traditional probiotics rely on the inherent characteristics of natural bacterial strains, which makes it difficult to meet the precise, controllable, and multifunctional synergistic treatment needs of complex diseases. Engineered probiotic chassis endows the chassis strain with intelligent functions of targeted recognition, signal integration, and on-demand release by introducing synthetic sensing and effector circuits. Especially in tumor treatment, engineered bacteria have achieved tumor targeted colonization, immune microenvironment remodeling, and programmed drug release, demonstrating systematic anti-tumor immune activation ability in various preclinical models and forming synergistic effects with immune checkpoint inhibitors. Multiple features of the solid tumor microenvironment (TME), including hypoxia and local immunosuppression, may collectively contribute to the preferential accumulation and persistence of engineered bacteria in tumors; At the level of immune regulation, engineered bacteria carrying genes encoding immunomodulatory factors or checkpoint-blocking nanobodies can mediate intratumoral delivery of these agents through various mechanisms, including secretion, synchronized lysis, pulsatile release, or externally controlled expression, thereby activating immune responses. In addition, engineered bacteria can also serve as in situ delivery carriers for tumor neoantigens, driving personalized vaccine. Engineered probiotics are shifting from 'passive supplementation' to 'active therapeutic delivery and immune modulation'. As a frontier in precision medicine and synthetic…",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "chassis"
+      ],
+      "ko_title": "종양 치료에서의 프로바이오틱스 및 공학적 균주(Engineered Strains) 응용",
+      "ko_summary": "합성생물학 기술이 접목되면서 프로바이오틱스는 단순 경험적 활용을 넘어 생체 내 프로그래밍 가능한 약물 전달체로 진화하고 있습니다. 본 리뷰는 합성 센서와 이펙터 회로를 탑재한 공학적 박테리아가 종양 미세환경(TME)에 선택적으로 집적해 면역 조절 인자나 나노바디를 정밀 방출하고, 면역관문억제제와 시너지 효과를 내는 최신 전임상 성과를 다룹니다.",
+      "why_it_matters": "살아있는 치료제(Living Therapeutics)로서 공학적 미생물이 고형암 면역치료의 정밀도를 어떻게 높이고 있는지 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Engineered Probiotics",
+        "Cancer Therapy",
+        "Living Therapeutics",
+        "TME"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41467-026-78916-9",
+      "kind": "paper",
+      "title": "Chromosomal location reprograms genetic circuit function",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155086/",
+      "source": "PubMed · Nat Commun",
+      "published_date": "2026-12-08",
+      "authors": "Alejaldre L, Miró-Bueno J, Hueso-Gil A, Grozinger L et al. (+3)",
+      "doi": "10.1038/s41467-026-78916-9",
+      "abstract": "Chromosomal position is known to influence gene expression, yet its impact on the function of genetic circuits remains largely unexplored. Here, we expand the scope of positional effects by showing that circuit function can be reprogrammed solely through spatial positioning. Using bacteria as a living chassis, we engineer 219 spatially distinct genetic circuits of four different types-three regulatory cascade circuits and a toggle switch. We show that spatial positioning can not only modulate circuit performance but also switch circuits between different dynamics, giving rise to new operational modes as circuit complexity increases. A mathematical model parameterized from experimental data predicts three distinct functional regimes for the toggle switch and links chromosomal position to switch stability through noise. This reprogramming is fundamentally mediated by changes in gene expression noise, moving beyond simple Boolean (on/off) or analog (more/less) interpretations of gene regulation and towards stochastic and probabilistic principles for cellular computation.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "genetic circuit",
+        "chassis"
+      ],
+      "ko_title": "염색체 내 위치가 유전자 회로의 기능을 재프로그래밍한다",
+      "ko_summary": "박테리아 염색체 내 서로 다른 위치에 219개의 유전자 회로(조절 캐스케이드 및 토글 스위치)를 구축해 공간적 위치가 회로 기능에 미치는 영향을 규명했습니다. 염색체 위치에 따른 유전자 발현 노이즈 변화가 단순한 발현량 조절을 넘어 회로의 작동 역학 자체를 전환시키고 새로운 작동 모드를 유도함을 실험과 수리 모델로 입증했습니다.",
+      "why_it_matters": "유전자 회로의 염색체 삽입 위치가 단순한 발현 세기 조절을 넘어 확률적 세포 연산의 핵심 설계 변수임을 밝혔습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Genetic Circuit",
+        "Chromosomal Position",
+        "Gene Expression Noise",
+        "Toggle Switch"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.carbpol.2026.126075",
+      "kind": "paper",
+      "title": "Advances in sphingan polysaccharides: Classification, biosynthesis, molecular weight regulation, and structural modification strategies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154767/",
+      "source": "PubMed · Carbohydr Polym",
+      "published_date": "2026-12-08",
+      "authors": "Zhang Z, Zheng H, Xu M, Li H et al. (+1)",
+      "doi": "10.1016/j.carbpol.2026.126075",
+      "abstract": "Sphingans, exopolysaccharides secreted by Sphingomonas spp., exhibit good thickening capacity, shear-thinning behavior, salt and heat tolerance, and biodegradability, making them promising for applications in the food, pharmaceutical, oil recovery, and cosmetic industries. Structurally, they have similar backbone as [→3)-β-D-Glc-(1 → 4)-β-D-GlcA-(1 → 4)-β-D-Glc-(1 → 4)-α-L-Rha-(1→] or [→3)-β-D-Glc-(1 → 4)-β-D-GlcA-(1 → 4)-β-D-Glc-(1 → 4)-β-L-Man-(1→], with minor differences in their side chains. This review covers sphingan diversity, structures and properties, biosynthetic gene clusters and pathways, genetic engineering strategies, and chemical modifications of side chains and backbones. It specifically treats molecular weight regulation as an independent axis and systematically compares degradation, mutagenesis breeding, fermentation, and metabolic engineering strategies across different sphingans, linking structural diversity and modifications to molecular weight, physicochemical properties, and application performance. Despite these advances, the field remains constrained by inadequate versatile high-yield chassis and genetic toolkits, as well as difficulties in decoupling polymerization, secretion and modification to achieve precise control of molecular weight and degree of substitution. Elucidating structure-property-function relationships, chain-length determination mechanisms, and quantitative links between molecular heterogeneity and performance remain central challenges. Future efforts may integrate machine learning, efficient gene editing, multi-omics/genome-scale models, and modular chassis for rational customization and industrialization.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "gene editing",
+        "chassis"
+      ],
+      "ko_title": "스핑간(Sphingan) 다당류 연구 동향: 분류, 생합성, 분자량 조절 및 구조 변형 전략",
+      "ko_summary": "Sphingomonas 속 미생물이 분비하는 스핑간 다당류는 우수한 점성과 내열성으로 식품·의약·화장품 분야에 유망하지만 정밀한 물성 제어가 어렵습니다. 본 리뷰는 스핑간의 생합성 유전자 클러스터, 대사공학 및 화학적 변형 전략을 정리하고, 특히 분자량 조절과 사슬 길이 결정 메커니즘 규명을 통한 물성 최적화 과제를 심층 분석합니다.",
+      "why_it_matters": "고부가가치 미생물 다당류의 분자량과 치환도를 정밀 제어하기 위한 균주 개량 및 대사공학의 현재 한계와 방향을 제시합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Sphingans",
+        "Polysaccharides",
+        "Biosynthesis",
+        "Molecular Weight"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1177/21679436261502206",
+      "kind": "paper",
+      "title": "SpeciefAI: Multispecies mRNA-Level Antibody Framework Generation Using Transformers",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158695/",
+      "source": "PubMed · Monoclon Antib Immunodiagn Immunother",
+      "published_date": "2026-12-09",
+      "authors": "Grabarczyk D, Kocikowski M, Parys M, Cohen SB et al. (+1)",
+      "doi": "10.1177/21679436261502206",
+      "abstract": "Encoding antibodies (Abs) and nanobodies (Nbs) as mRNA enables in vivo production of therapeutic proteins. However, this approach requires meeting two species-dependent requirements: The mRNA encoding must support efficient expression in the host species, and the encoded protein sequence must resemble the natural Ab repertoire of the recipient species to minimize immunogenicity. These requirements motivate species-conditioned generative models for joint mRNA and protein design. We propose SpeciefAI, a transformer-based model for multispecies Ab and Nb sequence harmonization by generating novel framework regions (FRs) tailored to input complementarity-determining regions (CDRs). Our model works directly in the mRNA space and is trained on data from six species, learning the correspondence between FRs and CDRs across them. Four of these species, human, mouse, dog, and alpaca, have held-out validation and test sets, with the majority of the evaluation being performed on the clinically relevant targets of humans and dogs. For those, the model is capable of generating sequences with a highly similar distribution to natural sequences and a mean absolute difference in codon adaptation index of 0.0148 and 0.0191 for humans and dogs, respectively. We show that the generated human sequences are highly human (0.95 T20 score) and canine sequences are highly canine (0.99 cT20 score). We furthermore demonstrate that we can generate diverse candidate sequences using our method.",
+      "relevance_score": 10.5,
+      "matched_keywords": [
+        "protein design",
+        "mrna"
+      ],
+      "ko_title": "SpeciefAI: 트랜스포머 기반 다종(Multispecies) mRNA 수준 항체 프레임워크 생성 모델",
+      "ko_summary": "항체 및 나노바디를 mRNA 형태로 전달하려면 숙주 종에 맞는 코돈 최적화와 면역원성을 낮추는 단백질 서열 인간화/종별화가 동시에 필요합니다. 연구진은 6개 종의 데이터로 학습해 입력된 CDR 서열에 맞는 프레임워크(FR)를 mRNA 수준에서 직접 생성하는 트랜스포머 모델 'SpeciefAI'를 개발했으며, 인간(0.95 T20 점수)과 개(0.99 cT20 점수)에서 자연 서열과 매우 유사한 mRNA 항체 서열을 생성했습니다.",
+      "why_it_matters": "mRNA 기반 항체 치료제 설계 시 단백질 구조와 코돈 최적화를 단일 생성형 AI 모델로 동시에 해결하는 새로운 접근법입니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Bio-AI",
+        "mRNA",
+        "Antibody Design",
+        "Transformer"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136441",
+      "kind": "paper",
+      "title": "High-level extracellular production of bioactive ginseng peptide GPA6 in Bacillus subtilis through combinatorial fine-tuning and genome engineering",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154354/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-08",
+      "authors": "Gao Y, Liu J, Wang X, Xing T et al. (+5)",
+      "doi": "10.1016/j.biortech.2026.136441",
+      "abstract": "Ginseng-derived bioactive peptides have attracted increasing attention owing to their diverse biological activities and potential applications in functional foods and therapeutics. Among them, the ginseng-derived peptide GPA6 exhibits particularly potent antioxidant activity, whereas its practical application remains constrained by its low natural abundance and inefficient production. Bacillus subtilis has been widely employed as a microbial cell factory for the secretory production of recombinant proteins and bioactive peptides. However, efficient extracellular production of bioactive peptides remains challenging, primarily due to the limited secretion capacity, hindering further applications. In this study, an efficient secretory expression platform for a SUMO fusion protein containing 20 tandem copies of GPA6 was established through a combinatorial fine-tuning strategy, genome engineering, and fed-batch fermentation. Promoter screening identified P333 as the promoter yielding the highest intracellular GPA6 fusion protein titer, while signal peptide screening identified LipA as the best candidate, achieving an extracellular titer of 420.1 mg/L. Further deletion of skfA and skfB, which are associated with cell lysis, increased the shake-flask titer to 488.8 mg/L. Fed-batch fermentation in a 5-L bioreactor further increased the extracellular fusion protein titer to 4.3 g/L. The purified tag-free tandem GPA6 exhibited free radical-scavenging activity in vitro. This work establishes an effective platform for the production of recombinant ginseng peptides and provides a practical reference for the efficient secretory expression of functional peptides and recombinant proteins in B. subtilis.",
+      "relevance_score": 10.5,
+      "matched_keywords": [
+        "genome engineering",
+        "bioreactor"
+      ],
+      "ko_title": "조합적 미세조정과 유전체 공학을 통한 Bacillus subtilis의 인삼 펩타이드 GPA6 고효율 세포외 생산",
+      "ko_summary": "항산화 활성이 뛰어난 인삼 유래 펩타이드 GPA6의 낮은 분비 효율을 극복하기 위해 Bacillus subtilis에서 20개 직렬 반복 SUMO 융합 단백질 발현 플랫폼을 구축했습니다. 프로모터(P333) 및 신호 펩타이드(LipA) 스크리닝과 세포 용해 관련 유전자(skfA, skfB) 결손을 결합해 5L 유가식 배양에서 4.3 g/L의 높은 세포외 분비 역가를 달성했습니다.",
+      "why_it_matters": "생리활성 펩타이드의 대량 생산을 위한 미생물 세포공장에서 프로모터·신호 펩타이드·숙주 유전체 공학의 체계적 결합 효과를 입증했습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Bacillus subtilis",
+        "Bioactive Peptide",
+        "Secretion",
+        "Genome Engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136442",
+      "kind": "paper",
+      "title": "Pathway engineering coupled with transcriptome-guided rational modification of Fusarium fujikuroi for high-yield production of gibberellin GA4 + 7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154343/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-08",
+      "authors": "Huang L, Gao J, Huang L, Xue M et al. (+4)",
+      "doi": "10.1016/j.biortech.2026.136442",
+      "abstract": "Gibberellin 4 and 7 mixtures (GA4 + 7) are essential plant hormones widely used in agriculture for their milder effects and versatile physiological roles compared to GA3. However, the low yield of GA4 + 7 in Fusarium fujikuroi, attributed to multiple metabolic steps and unclear bottlenecks, hindered its widespread application. In this study, a strategy combining pathway engineering with transcriptome-guided rational modification was employed in F. fujikuroi for high-yield production of GA4 + 7. First, the p450-3 gene was deleted to block the conversion of GA4/GA7 to GA1/GA3 and established an initial GA4 + 7 producing chassis. To drive more carbon flux toward GA4 + 7 biosynthesis, we identified and overexpressed the rate-limiting enzymes and enhanced the gibberellin specific biosynthetic pathway. Meanwhile, AcCoA supply was optimized by adding 7.5 g/L colza oil as an auxiliary carbon source, which increased GA4 + 7 production to 2.85 g/L. Transcriptomic analysis of the engineered strain H15 revealed that fatty acid metabolism reprogrammed global carbon flux, thereby guiding the systematic rational enhancement of the β-oxidation pathway. The ultimate strain H37 produced 3.51 g/L GA4 + 7 in a 5-L bioreactor, which represents the highest titer reported to date. This work established an efficient cell factory for GA4 + 7 production and provided a generalizable paradigm for the synthesis of complex terpenoid natural products.",
+      "relevance_score": 10.5,
+      "matched_keywords": [
+        "pathway engineering",
+        "chassis",
+        "bioreactor"
+      ],
+      "ko_title": "경로 공학과 전사체 기반 합리적 개량을 결합한 Fusarium fujikuroi의 지베렐린 GA4+7 고수율 생산",
+      "ko_summary": "농업용 식물 호르몬인 지베렐린 GA4+7의 생산성을 높이기 위해 Fusarium fujikuroi에서 p450-3 유전자를 결손시켜 부산물 전환을 차단하고 속도 제한 효소를 과발현했습니다. 또한 유채유(colza oil) 첨가와 전사체 분석을 통해 도출한 베타-산화 경로 강화를 적용해 5L 바이오리액터에서 역대 최고 수준인 3.51 g/L의 GA4+7을 생산했습니다.",
+      "why_it_matters": "전사체 분석으로 보조 탄소원 대사 재편을 포착해 곰팡이 숙주의 2차 대사산물 생산성을 극대화한 실용적 대사공학 사례입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Gibberellin",
+        "Fusarium fujikuroi",
+        "Transcriptomics",
+        "Pathway Engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02396-7",
+      "kind": "paper",
+      "title": "Sialic acid augments therapeutic T cell fitness through cellular stress response",
+      "url": "https://doi.org/10.1038/s41589-026-02396-7",
+      "source": "Nat Chem Biol",
+      "published_date": "2026-12-08",
+      "authors": "Shi Y, Hou Y, Cui LJ, Bashian EE et al. (+7)",
+      "doi": "10.1038/s41589-026-02396-7",
+      "abstract": "Hyperosmolarity is a hallmark of the tumor microenvironment that contributes to profound immune suppression, yet its impact on T cell differentiation remains underexplored. Here, through systematic osmolyte screening, we identify N-acetylneuraminic acid (Neu5Ac), the most abundant form of sialic acid in humans, as a unique osmotic regulator that simultaneously preserves T cell stemness while promoting proliferation. Mechanistically, Neu5Ac activates the tonicity-responsive transcription factor NFAT5-mediated osmosensing while scavenging reactive oxygen species. These dual stress-response pathways converge on AKT inhibition, leading to preservation of T cell stemness via activation of the master differentiation regulator FOXO1. In parallel, reduced reactive oxygen species levels improve redox homeostasis and mitochondrial fitness, thereby promoting T cell proliferation. Together, these findings reveal an underappreciated role of osmotic and oxidative stress in shaping T cell fate and establish Neu5Ac supplementation as a simple, translatable strategy to generate therapeutically relevant quantities of T cells with superior functional quality. CAR-T, TCR-T, and TIL cells cultured in conventional medium without Neu5Ac are shown as TCF1-negative, with low persistence and efficacy. By contrast, cells cultured with Neu5Ac are shown as TCF1-positive, with increased stemness, proliferation, persistence, and efficacy. Hyperosmolarity and reactive oxygen species scavenging contribute to the changes in cellular properties associated with Neu5Ac treatment.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "car-t"
+      ],
+      "ko_title": "시알산(Sialic acid)이 세포 스트레스 반응을 통해 치료용 T 세포의 적합성을 향상시킨다",
+      "ko_summary": "종양 미세환경의 고삼투압 스트레스가 T 세포 기능을 억제하는 기전을 규명하기 위해 삼투질 스크리닝을 수행한 결과, 시알산(Neu5Ac)이 T 세포의 줄기세포성(stemness)과 증식을 동시에 보존함을 발견했습니다. Neu5Ac는 NFAT5 활성화와 활성산소 제거를 통해 AKT를 억제하고 FOXO1을 활성화하며, 배양 배지에 첨가할 경우 CAR-T, TCR-T, TIL 세포의 TCF1 양성 비율과 치료 효능을 크게 높였습니다.",
+      "why_it_matters": "배양 배지에 시알산을 첨가하는 간단한 전략만으로 항암 면역세포 치료제(CAR-T 등)의 체내 지속성과 효능을 획기적으로 개선할 수 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CAR-T",
+        "Sialic Acid",
+        "T Cell Fitness",
+        "Immunotherapy"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acsami.6c22685",
+      "kind": "paper",
+      "title": "Hydrogen-Bonding-Directed Host-Guest Assembly Enables Efficient Electrochemiluminescence of Cu Nanoclusters for Biosensing",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159128/",
+      "source": "PubMed · ACS Appl Mater Interfaces",
+      "published_date": "2026-12-09",
+      "authors": "Liu H, Ji H, Sun Y, Chen M et al. (+3)",
+      "doi": "10.1021/acsami.6c22685",
+      "abstract": "Copper nanoclusters (Cu NCs) have emerged as promising low-cost electrochemiluminescence luminophores (ECLphores); however, their practical applications are often limited by structural instability and low emission efficiency. Herein, we report a hydrogen-bonding-directed host-guest assembly strategy for constructing highly efficient Cu NC-based ECLphores. By introducing arginine (Arg) as a secondary ligand, robust hydrogen-bond interactions are established between Arg and surface-bound 2,4-diaminotoluene (APT) ligands, leading to the formation of rigid Arg/APT-Cu NC host-guest assemblies. The hydrogen-bonding network enhances the structural rigidity of the Cu NCs, restricts intramolecular motions, and suppresses nonradiative energy dissipation. Meanwhile, Arg-mediated surface regulation lowers the oxidation potential of the Cu NCs, facilitating hole injection and promoting efficient electron-transfer reactions with coreactants for enhanced excited-state generation. The resulting Arg/APT-Cu NC assemblies exhibit a 52-fold enhancement in ECL intensity compared with APT-Cu NCs and display a distinct ECL generation pathway. Based on this highly efficient ECLphore, a \"signal-off\" ECL biosensor was developed for alkaline phosphatase detection, achieving a detection limit of 0.095 U/L and reliable performance in human serum analysis. This work demonstrates a hydrogen-bonding-mediated approach for regulating the stability and excited-state processes of Cu NCs, providing a versatile strategy for the design of high-performance ECL platforms for biomarker detection.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "수소결합 기반 호스트-게스트 조립을 통한 구리 나노클러스터의 고효율 전기화학발광 바이오센싱",
+      "ko_summary": "구리 나노클러스터(Cu NC) 기반 전기화학발광(ECL) 센서의 구조적 불안정성과 낮은 발광 효율을 개선하기 위해 아르기닌(Arg)을 보조 리간드로 도입한 수소결합 호스트-게스트 조립 전략을 개발했습니다. 형성된 견고한 네트워크는 비방사 에너지 손실을 억제해 기존 대비 52배 높은 ECL 강도를 구현했으며, 이를 바탕으로 인간 혈청 내 알칼리성 인산분해효소(ALP)를 0.095 U/L 수준까지 검출하는 바이오센서를 구축했습니다.",
+      "why_it_matters": "생체 분자(아르기닌)의 수소결합 조립을 이용해 저비용 나노소재 기반 임상 진단 바이오센서의 민감도를 대폭 끌어올렸습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Biosensor",
+        "Electrochemiluminescence",
+        "Cu Nanoclusters",
+        "Diagnostics"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/jimb/kuag034",
+      "kind": "paper",
+      "title": "Translational Biotechnology of Siderophores: Industrial Applications, Deployment Barriers, and Future Perspectives",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158561/",
+      "source": "PubMed · J Ind Microbiol Biotechnol",
+      "published_date": "2026-12-09",
+      "authors": "Ikegwuoha NPP, Cooper A, van Zyl L, Trindade M",
+      "doi": "10.1093/jimb/kuag034",
+      "abstract": "Siderophores are high-affinity metal-chelating molecules traditionally associated with microbial iron acquisition; however, their structural diversity, metal specificity, and biodegradability have positioned them as promising platforms for biotechnological innovation. This review examines the industrial and translational potential of siderophores by integrating academic research with the global patent landscape across agriculture, environmental bioremediation, medicine, and biosensing. Advances in microbial biotechnology and chemical biology have revealed diverse siderophore functions in metal mobilization, plant growth promotion, pathogen suppression, microbial competition, and targeted molecular delivery. Concurrently, patent activity demonstrates increasing industrial interest in siderophore-enabled technologies, including biofertilizers, phytoextraction systems, metal recovery processes, siderophore-antibiotic conjugates, anti-virulence therapeutics, diagnostic imaging agents, and biosensor platforms. Despite substantial mechanistic understanding, translational progress remains uneven across sectors. Agricultural and environmental applications are comparatively advanced, whereas medical and biosensing technologies continue to face challenges related to scalability, stability, validation, and regulatory approval. Importantly, the patent landscape reveals a persistent divergence between mechanistic insights from academic research and functional claims in applied technologies. This review reframes siderophores as multifunctional translational platforms at the interface of microbial biotechnology, industrial innovation, and sustainable technology development. Furthermore, it identifies key priorities for accelerating industrial deployment, including synthetic…",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "시데로포어(Siderophore)의 중개 생명공학: 산업적 응용, 상용화 장벽 및 향후 전망",
+      "ko_summary": "미생물의 철분 획득 분자인 시데로포어는 높은 금속 특이성과 생분해성 덕분에 바이오비료, 중금속 회수, 항생제 접합체, 바이오센서 등 다양한 산업 분야로 응용이 확대되고 있습니다. 본 리뷰는 학술 연구와 글로벌 특허 동향을 통합 분석해 농업·환경 분야 대비 의약·진단 분야에서 겪고 있는 확장성, 안정성, 규제 승인 등의 상용화 장벽을 짚어냅니다.",
+      "why_it_matters": "시데로포어 기반 합성생물학 기술의 학술적 성과와 실제 산업 특허·상용화 사이의 간극을 파악하는 데 유용한 전략적 자료입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Siderophores",
+        "Translational Biotech",
+        "Patent Landscape",
+        "Commercialization"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/femsle/fnag144",
+      "kind": "paper",
+      "title": "Neutral integration sites for stable gene expression in Methanococcus maripaludis JJ",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158536/",
+      "source": "PubMed · FEMS Microbiol Lett",
+      "published_date": "2026-12-09",
+      "authors": "de Dios Mateos E, Sova K, Bao J, Jouhten P et al. (+1)",
+      "doi": "10.1093/femsle/fnag144",
+      "abstract": "Methanogens are major producers of the potent greenhouse gas methane and key players in the global carbon cycle. Hydrogenotrophic methanogens are utilized for biomethanation and are promising host organisms for engineered biocatalytic CO2 conversions to value-added products, owing to their ability to fix CO2 via their energy metabolism. Methanococcus maripaludis strain JJ is currently the model methanogen where genetic manipulations can be most efficiently performed, facilitating studies of archaeal genetics, physiology and enzymology. Integrating multiple genes into the chromosome, however, requires the existence of neutral sites for stable genomic integration. Our aim was to identify sites that enable stable gene expression without altering the physiology of M. maripaludis. To this end, we integrated a β-glucuronidase (EC 3.2.1.31) reporter gene at different genomic loci using a CRISPR/Cas12a-based genome editing tool. We identified seven suitable genomic sites that were edited efficiently and did not alter the growth of M. maripaludis JJ on either formate or H2 and CO2 as substrates. The inserted reporter gene was reliably expressed at comparable levels for all sites. To support future metabolic engineering in M. maripaludis, we provide CRISPR/Cas12a plasmid and repair suicide vector maps for each site.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "crispr"
+      ],
+      "ko_title": "Methanococcus maripaludis JJ에서 안정적인 유전자 발현을 위한 중립적 유전체 삽입 부위 규명",
+      "ko_summary": "이산화탄소를 메탄이나 고부가가치 물질로 전환하는 모델 메탄생성균 Methanococcus maripaludis JJ에서 다중 유전자 도입을 위한 유전체 내 중립적 삽입 부위(neutral sites)를 탐색했습니다. CRISPR/Cas12a 유전자 편집 도구를 이용해 리포터 유전자를 삽입한 결과, 포름산 또는 수소/이산화탄소 배양 조건에서 생장 저해 없이 안정적이고 균일한 발현을 보이는 7개의 최적 부위와 관련 플라스미드 지도를 확보했습니다.",
+      "why_it_matters": "고세균(Archaea) 기반 탄소 포집·전환 대사공학 연구자들에게 즉시 활용 가능한 표준화된 CRISPR 유전자 삽입 부위 툴킷을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Methanococcus maripaludis",
+        "CRISPR/Cas12a",
+        "Neutral Sites",
+        "CO2 Conversion"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.jphotobiol.2026.113624",
+      "kind": "paper",
+      "title": "Engineering photoresponsive nanocarriers for controlled CRISPR-dCas9 delivery: Mechanisms, applications, and challenges",
+      "url": "https://doi.org/10.1016/j.jphotobiol.2026.113624",
+      "source": "J Photochem Photobiol B",
+      "published_date": "2026-12-07",
+      "authors": "Taha BA, Addie AJ, Haider AJ, Hussain AA et al. (+1)",
+      "doi": "10.1016/j.jphotobiol.2026.113624",
+      "abstract": "CRISPR-based technologies have revolutionized genome engineering and opened avenues for precise, programmable gene regulation. Among these technologies, nuclease-inactive Cas9 (dCas9) allows reversible transcriptional modulation by CRISPR activation (CRISPRa) and interference (CRISPRi) without generating DNA double-strand breaks. This review summarizes the development of genome-editing technologies, the mechanistic basis and classification of CRISPR-Cas systems, and the perspective on light-controlled gene regulation and therapy. The highlight is on photoresponsive nanocarriers for CRISPR-dCas9 delivery. Lipid-, polymer-, and hybrid-based platforms are critically compared, including their photochemical and photothermal mechanisms, physicochemical properties, and stimulus-triggered cargo release. Emerging applications in regenerative medicine and precision therapies such as near-infrared activation, magnetic guidance, and AI-assisted nanocarrier design are also discussed. Furthermore, the use of artificial intelligence and patient-specific digital twins is proposed as a possible way to optimize nanomedicine design, predict therapeutic responses, and achieve personalized treatment. It discusses current evidence as well as translational challenges, including limited tissue light penetration, phototoxicity, thermal damage, endosomal escape, off-target transcriptional effects, biodistribution, and manufacturing reproducibility. We also identify key performance criteria for assessing for cellular uptake, intracellular delivery, gene-regulation efficiency, transcriptional specificity, and biosafety. Finally, we identify emerging technologies and clinical translation priorities, such as standardized characterization, comparative platform evaluation, and systematic validation…",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "genome engineering"
+      ],
+      "ko_title": "제어된 CRISPR-dCas9 전달을 위한 광반응성 나노캐리어 공학: 메커니즘, 응용 및 과제",
+      "ko_summary": "이 리뷰 논문은 DNA 이중가닥 절단 없이 가역적인 전사 조절(CRISPRa/i)이 가능한 CRISPR-dCas9 시스템을 빛으로 정밀 제어하기 위한 광반응성 나노캐리어 기술을 종합적으로 다룹니다. 지질, 고분자 및 하이브리드 기반 플랫폼의 광화학·광열 메커니즘과 자극 반응형 방출 특성을 비교하고, 근적외선 활성화, 자기 유도 및 AI 기반 나노캐리어 설계의 최신 응용을 소개합니다. 또한 조직 투과 한계, 광독성, 엔도좀 탈출 및 오프타겟 효과 등 임상 중개를 위해 해결해야 할 과제들을 논의합니다.",
+      "why_it_matters": "빛을 이용한 시공간적 유전자 발현 제어는 합성생물학 기반 정밀 치료제 및 세포 회로 구동의 핵심 도구로 활용될 수 있습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-dCas9",
+        "Photoresponsive nanocarriers",
+        "Gene regulation",
+        "AI-assisted design"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssensors.6c04053",
+      "kind": "paper",
+      "title": "HiCaRI: A Bright and Photostable mStayGold-Based Calcium Ion Indicator",
+      "url": "https://doi.org/10.1021/acssensors.6c04053",
+      "source": "ACS Sens",
+      "published_date": "2026-12-09",
+      "authors": "Miyazaki I, Iwasaki K, Tsao KK, Terai T et al. (+3)",
+      "doi": "10.1021/acssensors.6c04053",
+      "abstract": "Genetically encoded calcium ion (Ca2+) indicators (GECIs) enable the visualization of Ca2+ dynamics in living systems but often suffer from limited photostability and brightness during prolonged imaging. To address this limitation, we sought to develop a photostable GECI using the exceptionally bright and photostable monomeric variant of StayGold (mStayGold(J)). Using systematic insertion-site screening and directed evolution, we first generated an insertion-tolerant monomeric StayGold variant, i-mSG v.1.0. We then introduced the Ca2+-binding protein comprising CaM and a peptide and performed iterative protein engineering to optimize chromophore maturation, brightness, Ca2+-dependent fluorescence response, and affinity. The final variant, designated HiCaRI (Highly intensiometric Ca2+ Responsive Indicator), exhibited a large inverse fluorescence response (ΔF/Fmin = -30) with an apparent Ca2+ dissociation constant of 155 nM. HiCaRI retains high brightness and improved photostability relative to previously reported GFP-based GECIs. In cultured neurons, the optimized variant consistently showed transient changes in Ca2+ concentration associated with spontaneous neuronal activity. These results establish mStayGold as a viable scaffold for engineering bright, photostable GECIs and demonstrate the potential of HiCaRI for prolonged monitoring of neuronal Ca2+ dynamics.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "directed evolution",
+        "protein engineering"
+      ],
+      "ko_title": "HiCaRI: 밝고 광안정성이 뛰어난 mStayGold 기반 칼슘 이온 지시약",
+      "ko_summary": "연구진은 기존 유전적 인코딩 칼슘 지시약(GECI)의 낮은 광안정성 한계를 극복하기 위해 밝고 광안정성이 뛰어난 단량체 StayGold 변이체(mStayGold(J))를 기반으로 새로운 칼슘 지시약 HiCaRI를 개발했습니다. 체계적인 삽입 부위 스크리닝과 방향성 진화(directed evolution)를 통해 최적화한 결과, 높은 밝기와 광안정성을 유지하면서도 큰 역형광 반응(ΔF/Fmin = -30)을 보였습니다. 배양된 신경세포에서 자발적인 신경 활동에 따른 칼슘 농도 변화를 장시간 안정적으로 시각화하는 데 성공했습니다.",
+      "why_it_matters": "단백질 공학을 통해 장시간 이미징이 가능한 고성능 바이오센서 스캐폴드를 확립하여 세포 내 동역학 연구의 정밀도를 높였습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "mStayGold",
+        "Calcium indicator",
+        "Directed evolution",
+        "Biosensor"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41587-026-03425-5",
+      "kind": "paper",
+      "title": "Building a better board",
+      "url": "https://doi.org/10.1038/s41587-026-03425-5",
+      "source": "Nat Biotechnol",
+      "published_date": "2026-12-08",
+      "authors": "Kessel M.",
+      "doi": "10.1038/s41587-026-03425-5",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "더 나은 이사회(또는 보드) 구축하기",
+      "ko_summary": "Nature Biotechnology에 게재된 논문으로, 구체적인 초록 정보는 제공되지 않았으나 제목을 통해 바이오테크 산업 및 연구 조직의 거버넌스 또는 이사회 구성 개선에 관한 논의를 다루고 있음을 알 수 있습니다.",
+      "why_it_matters": "바이오테크 기업의 성장과 성공적인 기술 사업화를 위한 조직적·정책적 거버넌스의 중요성을 시사합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biotech governance",
+        "Industry",
+        "Nature Biotechnology"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1136/jitc-2026-016356",
+      "kind": "paper",
+      "title": "TP53INP1 regulates the sensitivity of tumor cells to T-cell-mediated cytolysis via modulation of caspase-3/7 expression",
+      "url": "https://doi.org/10.1136/jitc-2026-016356",
+      "source": "J Immunother Cancer",
+      "published_date": "2026-12-08",
+      "authors": "Wu Y, Liu F, Ye X, Zheng Q et al. (+5)",
+      "doi": "10.1136/jitc-2026-016356",
+      "abstract": "We generated an in vitro T-cell killing system with high efficiency via stable transfection of the anti-CD3 single-chain variable fragment (CD3-scFv) in human cell lines. It is needed to elucidate novel molecular mechanisms underlying tumor cell resistance to T-cell-mediated killing to improve the efficacy of T-cell-based immunotherapies. We generated a stable and highly efficient in vitro tumor cell-killing system via stable expression of CD3-scFv in human cell lines. Genome-wide CRISPR screening, transcriptomic analysis and multiple functional experiments were sequentially performed to identify and validate core genes that regulate tumor cell sensitivity to T-cell killing. More importantly, humanized xenograft models were further used to verify the therapeutic effects of targeted intervention as well as combination with chimeric antigen receptor T-cell (CAR-T) therapy. TP53INP1 downregulation drove tumor resistance to T-cell cytotoxicity through disrupting the transcriptional regulation of CASP3 and CASP7 by the TP53INP1-HOXB9 complex. The transcription factor E2F1 exerted transcriptional repression on TP53INP1, thereby inhibiting the activation of the E2F1-TP53INP1-HOXB9-CASP3/7 axis. In vivo experiments showed that the E2F1 inhibitor HLM006474 could re-sensitize resistant tumor cells to T-cell killing and potentiate CAR-T therapeutic efficacy, and this effect was dependent on TP53INP1 expression. This study reveals a new tumor cell resistance to T-cell-mediated killing mediated by the E2F1-TP53INP1 regulatory axis. Targeting E2F1 provides a promising combinatorial strategy to reverse tumor resistance and optimize outcomes of T cell-based immunotherapy for refractory cancers.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "car-t",
+        "transcriptional regulation"
+      ],
+      "ko_title": "TP53INP1, 카스파제-3/7 발현 조절을 통해 T세포 매개 종양 세포 용해 민감도 조절",
+      "ko_summary": "연구진은 항-CD3 scFv를 발현하는 고효율 체외 T세포 살상 시스템을 구축하고 전장 유전체 CRISPR 스크리닝을 수행하여 종양 세포의 T세포 저항성 기전을 규명했습니다. 분석 결과 전사인자 E2F1이 TP53INP1을 억제함으로써 TP53INP1-HOXB9 복합체에 의한 CASP3/7 전사 조절이 방해받아 T세포 저항성이 유발됨을 확인했습니다. 마우스 모델에서 E2F1 억제제(HLM006474)를 투여하자 저항성 종양 세포가 T세포 살상에 다시 민감해지고 CAR-T 치료 효능이 증대되었습니다.",
+      "why_it_matters": "CRISPR 스크리닝을 통해 발굴한 종양 저항성 경로를 표적화하여 차세대 CAR-T 세포 치료제의 효능을 극대화할 수 있는 병용 전략을 제시했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR screening",
+        "CAR-T",
+        "TP53INP1",
+        "Immunotherapy"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.analchem.6c05838",
+      "kind": "paper",
+      "title": "Triple-Signal Amplification Mechanism-Integrated Organic Photoelectrochemical Transistor Biosensor for Ultrasensitive Cortisol Analysis",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05838",
+      "source": "Anal Chem",
+      "published_date": "2026-12-08",
+      "authors": "Wang LY, Wei YP, Chen JS, Zhu H et al. (+3)",
+      "doi": "10.1021/acs.analchem.6c05838",
+      "abstract": "Organic optoelectrochemical transistor (OPECT) biosensors suffer from issues such as weak photoelectric conversion, low channel transconductance gain, and insufficient molecular signal output, which limit their ability to detect biomarkers with ultra-high sensitivity. In this study, a three-stage cascaded signal amplification OPECT biosensor was developed for the quantification of trace amounts of cortisol. An energy-level-matched In(HNTB)(BPA) (In-DA)@In2S3 heterojunction was fabricated using an in-situ sulfidation method to serve as the photoactive gate, which accelerated the separation of photogenerated charge carriers and enhanced the initial photocurrent. Ethylene glycol (EG) and 3-glyoxypropyltrimethoxysilane (GOPS) were co-introduced into PEDOT:PSS to construct a highly stable conductive channel, achieving a current gain of approximately 140 times and converting the microampere-level gate signal into a detectable drain current. A target-triggered hybrid chain reaction (HCR) was used to assemble a two-legged DNA framework, providing abundant embedding sites for methylene blue and further enhancing the photoresponse. Thanks to the synergistic amplification provided by the three layers, the sensor exhibits a linear detection window of 1 pg/mL to 1 μg/mL and a low limit of detection (LOD) of 0.63 pg/mL, outperforming conventional three-electrode photoelectrochemical platforms. This multi-layer amplification OPECT strategy offers a straightforward approach to developing high-performance clinical sensing devices.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "초고감도 코르티솔 분석을 위한 삼중 신호 증폭 메커니즘 통합 유기 광전기화학 트랜지스터 바이오센서",
+      "ko_summary": "기존 유기 광전기화학 트랜지스터(OPECT) 바이오센서의 낮은 광전 변환 효율과 신호 증폭 한계를 극복하기 위해 3단계 연쇄 신호 증폭 시스템을 개발했습니다. 광활성 게이트로 In-DA@In2S3 이종접합을 도입하고, 전도성 채널 안정화를 통해 약 140배의 전류 이득을 달성했으며, 표적 유도 혼성화 연쇄 반응(HCR) 기반 DNA 프레임워크로 광응답을 극대화했습니다. 그 결과 코르티솔을 1 pg/mL~1 μg/mL 범위에서 선형적으로 검출하며 0.63 pg/mL의 초저검출한계(LOD)를 달성했습니다.",
+      "why_it_matters": "DNA 나노구조 기반 신호 증폭과 유기 전자소자를 결합하여 극미량 바이오마커를 정밀 검출하는 고감도 진단 플랫폼을 구현했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "OPECT biosensor",
+        "Signal amplification",
+        "HCR",
+        "Cortisol"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119491",
+      "kind": "paper",
+      "title": "Structure-licensed dual-signal biosensor for high-fidelity and broad-range detection of junction-defined circRNA in diabetic foot ulcers",
+      "url": "https://doi.org/10.1016/j.bios.2026.119491",
+      "source": "Biosens Bioelectron",
+      "published_date": "2026-12-06",
+      "authors": "Tian Y, Li X, Yeerbao Z, Ru X et al. (+4)",
+      "doi": "10.1016/j.bios.2026.119491",
+      "abstract": "Diabetic foot ulcers (DFUs) are chronic non-healing wounds in which circRNA dysregulation, exemplified by circMT-RNR2, impairs fibroblast function, yet sensitive and specific circRNA detection remains challenging because the back-splicing junction (BSJ) provides only a short recognition window. Herein, we report a dual-signal biosensor that integrates FEN1 (flap endonuclease 1) structure-specific cleavage, rolling circle amplification (RCA), and Cas12a/crRNA-mediated trans-cleavage (FRCD). A sensing probe spanning the BSJ forms a double-flap structure only upon faithful junction engagement, enabling FEN1 to cleave the 5' flap and T4 DNA ligase to seal the nick into a circular template. RCA then generates repeated BSJ-derived sequences that activate Cas12a/crRNA, providing a second sequence-level verification of the ligation product. Activated Cas12a cleaves the linker of an AuNP/FAM reporter, simultaneously restoring FAM fluorescence and producing a colorimetric change. This hierarchical recognition cascade suppressed signals from linear RNA, closely related miRNAs, and mismatched targets, while the dual-mode readouts extended the effective detection range. The fluorescence mode achieved a detection limit of 0.85 fM, and the fluorescence and colorimetric readouts were linear over their respective subranges, jointly covering an effective detection range of approximately 1 fM-5 nM (approximately seven orders of magnitude). The assay quantified circMT-RNR2 in dermal fibroblasts and in clinical serum samples, discriminating DFU patients from healthy controls based on lower serum circMT-RNR2 levels. The FRCD platform thus provides a sensitive, high-fidelity, and broad-range strategy for circRNA profiling in DFU healing assessment and for junction-defined nucleic acid…",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "당뇨병성 족부 궤양 내 접합부 정의 circRNA의 고충실도·광범위 검출을 위한 구조 인가 이중 신호 바이오센서",
+      "ko_summary": "당뇨병성 족부 궤양(DFU)의 주요 바이오마커인 원형 RNA(circRNA)의 짧은 역스플라이싱 접합부(BSJ)를 특이적으로 검출하기 위해 FEN1 효소, 회전환 증폭(RCA), Cas12a를 결합한 FRCD 바이오센서를 개발했습니다. 탐침이 BSJ에 정확히 결합해 이중 플랩 구조를 형성할 때만 FEN1 절단과 RCA가 일어나며, 증폭된 서열이 Cas12a를 활성화해 형광 및 비색 이중 신호를 생성합니다. 이 계층적 인식 캐스케이드는 선형 RNA나 유사 miRNA의 간섭을 억제하고 0.85 fM의 높은 민감도를 달성했습니다.",
+      "why_it_matters": "합성생물학적 효소 캐스케이드와 CRISPR-Cas12a 시스템을 결합해 임상 시료 내 극미량 비암호화 RNA를 고특이적으로 진단하는 기술을 선보였습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Cas12a",
+        "circRNA",
+        "Biosensor",
+        "RCA"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1523/jneurosci.1103-26.2026",
+      "kind": "paper",
+      "title": "The acquisition and consolidation of second-order conditioned fear in rats requires neuronal activity and plasticity in the prelimbic cortex",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154844/",
+      "source": "PubMed · J Neurosci",
+      "published_date": "2026-12-08",
+      "authors": "Saavedra Cardona L, Leake J, Westbrook RF, Holmes N",
+      "doi": "10.1523/jneurosci.1103-26.2026",
+      "abstract": "Rats quickly learn to fear a stimulus (e.g., a light) that signals brief but painful foot-shock. The acquisition of this so-called first-order conditioned fear requires neuronal activity in the basolateral amygdala complex (BLA) and its consolidation requires de novo protein synthesis in the BLA. Rats also learn to fear new associates of a first-order conditioned stimulus such as a novel sound paired with the already-conditioned light. The acquisition of this so-called second-order conditioned fear also requires activity in the BLA, but its consolidation occurs independently of protein synthesis in this region. Here, we investigated whether the protein synthesis requirement for consolidation of second-order fear resides in the prelimbic cortex (PL), a region involved in the retrieval/expression of conditioned fear. We further examined whether this requirement is consistent across different second-order fear conditioning protocols. Female rats underwent first- and second-order fear conditioning under the influence of drug infusions into the PL. The first experiment replicated previous findings that the PL is not required for the acquisition of first-order conditioned fear but is required for the expression of this fear. Subsequent experiments showed that the acquisition of second-order fear was disrupted by intra-PL infusions of the GABAA agonist muscimol and the NMDA receptor antagonist D-APV; and that the consolidation of this fear was disrupted by an intra-PL infusion of the protein synthesis inhibitor cycloheximide. These findings indicate that the PL contributes to both the acquisition and consolidation of second-order fear and suggest that the PL and BLA interact to support this fear.Significance Statement First- and second-order fear conditioning protocols model…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "de novo protein"
+      ],
+      "ko_title": "쥐의 2차 조건 공포 획득 및 공고화에는 전변연 피질의 신경 활동과 가소성이 필요함",
+      "ko_summary": "연구진은 1차 조건 공포와 달리 2차 조건 공포의 공고화 과정에서 전변연 피질(PL)의 역할을 규명하기 위해 암컷 쥐를 대상으로 약물 주입 실험을 진행했습니다. 실험 결과 PL은 1차 공포 획득에는 관여하지 않으나 발현에 필요하며, 2차 조건 공포의 획득은 PL 내 GABAA 작용제 및 NMDA 수용체 억제에 의해 방해받는 것으로 나타났습니다.",
+      "why_it_matters": "뇌 신경회로의 기억 공고화 메커니즘에 대한 기초 신경생물학적 이해를 제공하며, 직접적인 합성생물학 응용과는 거리가 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Neuroscience",
+        "Fear conditioning",
+        "Prelimbic cortex"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.micpath.2026.108958",
+      "kind": "paper",
+      "title": "From Genome Mining to Generative Design in Reverse Vaccinology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154406/",
+      "source": "PubMed · Microb Pathog",
+      "published_date": "2026-12-08",
+      "authors": "Reddy KR, Shirisha K, Dinesh G, Pant K et al. (+3)",
+      "doi": "10.1016/j.micpath.2026.108958",
+      "abstract": "Reverse vaccinology shifted vaccine discovery from empirical pathogen screening to genome-informed identification of candidate antigens, exemplified by serogroup B meningococcal vaccines. Structural biology, human immunology, immunoinformatics and artificial intelligence (AI) have extended this approach to immunogen engineering. This narrative review critically evaluates genome mining, antibody-guided antigen discovery, structure-based epitope prediction, data-driven immunogenicity models, generative protein design, evolutionary assessment and immune simulation across bacterial, viral, fungal and parasitic pathogens. Its distinctive contribution is an evidence-stage framework separating computational nomination, biochemical and structural characterisation, functional immune responses, preclinical evaluation and human clinical outcomes. Genome-informed and structure-guided vaccines demonstrate the value of this integration, whereas most generative designs and virtual immune models remain investigational. Biological heterogeneity, incomplete immune datasets, benchmark leakage, uncertain evolutionary forecasts and product-development constraints limit translation. Priorities include independent benchmarking, representative human immune datasets, iterative experimental validation, responsible AI governance and early attention to formulation, manufacturing and safety. Predicted antigenicity or immunogenicity cannot substitute for demonstrated protective efficacy.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "역백신학에서의 유전체 마이닝부터 생성형 설계까지",
+      "ko_summary": "이 리뷰는 유전체 정보 기반 항원 발굴에서 시작된 역백신학(Reverse vaccinology)이 구조생물학, 면역정보학 및 AI와 결합하여 면역원 공학으로 발전한 과정을 조망합니다. 박테리아, 바이러스 등 다양한 병원체를 대상으로 한 유전체 마이닝, 구조 기반 에피토프 예측, 생성형 단백질 설계 및 면역 시뮬레이션 기술을 비판적으로 평가하고, 전산적 후보 발굴부터 임상 결과까지 이어지는 증거 단계별 프레임워크를 제시합니다. 또한 데이터 불균형, 벤치마크 누출 등 생성형 설계의 실용화 한계를 극복하기 위한 독립적 벤치마킹과 반복적 실험 검증의 필요성을 강조합니다.",
+      "why_it_matters": "생성형 AI 기반 단백질 설계가 차세대 백신 및 면역원 개발에 어떻게 통합되고 있는지와 현재의 기술적 병목을 명확히 짚어줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Reverse vaccinology",
+        "Generative protein design",
+        "AI",
+        "Immunogen engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/smll.77088",
+      "kind": "paper",
+      "title": "An Effective Distance-Regulated Resonance Energy Transfer Acceptor in Tiny AuPtAg Double Rings",
+      "url": "https://doi.org/10.1002/smll.77088",
+      "source": "Small",
+      "published_date": "2026-12-09",
+      "authors": "Song M, Li J, Song C, Xin F et al. (+4)",
+      "doi": "10.1002/smll.77088",
+      "abstract": "Existing electrochemiluminescence resonance energy transfer (ECL-RET) acceptors suffer from inherent limitations, such as poor photostability, narrow spectral tunability, and inability to simultaneously perform catalytic signal amplification. To overcome these challenges, we designed tiny AuPtAg double rings (DRs) as a novel ECL-RET acceptor. The AuPtAg DRs exhibit broadband and intense UV-vis absorption, which efficiently overlaps the ECL emission of CdIn2S4 nanoflowers (CIS, RET donor), enabling effective RET quenching. When miRNA-198 is present, exonuclease III (Exo III)-assisted cyclic amplification generates abundant trigger strands T, which increase the donor-acceptor spacing, thereby weakening RET and restoring the ECL signal. By integrating distance-tunable RET regulation with target-induced signal amplification, the proposed ECL biosensor achieves sensitive miRNA-198 detection with a detection limit of 0.05 fm and exhibits excellent selectivity, good stability, and satisfactory reproducibility to monitor miRNA-198 in real serum samples.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "초소형 AuPtAg 이중 고리에서의 효과적인 거리 조절 공명 에너지 전달 수용체",
+      "ko_summary": "기존 전기화학발광 공명 에너지 전달(ECL-RET) 수용체의 낮은 광안정성과 신호 증폭 부재 문제를 해결하기 위해 초소형 AuPtAg 이중 고리(DRs)를 새로운 수용체로 설계했습니다. 표적 miRNA-198이 존재하면 Exo III 보조 순환 증폭을 통해 다량의 트리거 가닥이 생성되어 공여체(CdIn2S4 나노플라워)와 수용체 간 거리를 넓히고, 결과적으로 RET 소광이 약화되어 ECL 신호가 회복됩니다. 이 바이오센서는 실제 혈청 시료에서 0.05 fM의 검출 한계로 miRNA-198을 고감도·고선택적으로 검출했습니다.",
+      "why_it_matters": "나노소재와 핵산 증폭 회로를 결합하여 초고감도 질병 바이오마커 검출이 가능한 차세대 분자 진단 플랫폼을 제시했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "ECL-RET",
+        "Biosensor",
+        "miRNA-198",
+        "Nanomaterials"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109129",
+      "kind": "paper",
+      "title": "Formate as a programmable carbon-electron currency: Production, assimilation, and route selection for the formate biorefinery",
+      "url": "https://doi.org/10.1016/j.biotechadv.2026.109129",
+      "source": "Biotechnol Adv",
+      "published_date": "2026-12-08",
+      "authors": "Tiwari R, Sathesh-Prabu C, Kim YH, Lee SK.",
+      "doi": "10.1016/j.biotechadv.2026.109129",
+      "abstract": "Formate is emerging not simply as a C1 feedstock but as a programmable carbon-electron currency linking electrochemical, biocatalytic, and hybrid CO₂-reduction processes with biological manufacturing. Cells can deploy formate either as assimilable carbon or as a sacrificial reductant, with the optimal partition determined by the ATP and redox demands of the target product. Because formate carbon is relatively oxidized, cells using formate as both a carbon source and an energy source must oxidize part of it to CO₂ to reduce and assimilate the remainder. Thus, formate uptake alone is an incomplete performance metric, and achievable formate-carbon retention depends strongly on product redox chemistry. This review integrates formate-production technologies, enzymatic interconversion systems, and biological assimilation pathways within a route-selection framework grounded in thermodynamic, kinetic, and techno-economic considerations. We compare electrochemical, biocatalytic, and hybrid formate-production routes; evaluate the Calvin-Benson-Bassham cycle, serine cycle, Wood-Ljungdahl pathway, and reductive glycine pathway; and assess engineered formate utilization across multiple chassis organisms, including synthetic formatotrophy where demonstrated. The analysis reveals context-dependent trade-offs in energy demand, carbon conversion, growth performance, oxygen compatibility, product class, and chassis tractability. Key bottlenecks include formate toxicity, cofactor imbalance, enzyme O₂ sensitivity, feed compatibility, and regulatory constraints, while emerging solutions include AI-assisted enzyme engineering and electro-bio process integration. Quantitative performance indicators and illustrative industrial milestones are proposed to guide route selection and development…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "enzyme engineering",
+        "chassis"
+      ],
+      "ko_title": "프로그래밍 가능한 탄소-전자 화폐로서의 포름산: 포름산 바이오리파이너리를 위한 생산, 동화 및 경로 선택",
+      "ko_summary": "이 리뷰는 포름산(Formate)을 단순한 C1 원료를 넘어 전기화학·생촉매 CO2 환원 공정과 바이오 제조를 연결하는 '프로그래밍 가능한 탄소-전자 화폐'로 정의합니다. 포름산 생산 기술, 효소적 상호전환 시스템, 그리고 CBB 회로, 세린 회로, 환원성 글리신 경로 등 다양한 생물학적 동화 경로를 열역학·동역학·기술경제적 관점에서 비교 분석합니다. 또한 합성 포름산영양(synthetic formatotrophy)이 구현된 여러 섀시 균주에서의 에너지 요구량과 탄소 전환 효율 간 트레이드오프를 체계적으로 정리했습니다.",
+      "why_it_matters": "CO2 기반 친환경 바이오제조의 핵심 플랫폼인 포름산 대사공학 및 섀시 균주 설계를 위한 포괄적인 경로 선택 가이드라인을 제공합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Formate biorefinery",
+        "C1 assimilation",
+        "Synthetic formatotrophy",
+        "Metabolic engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1182/bloodadvances.2025019466",
+      "kind": "paper",
+      "title": "Genetically-engineered universal CD45 CAR T-cells as off-the-shelf immunotherapy for AML",
+      "url": "https://doi.org/10.1182/bloodadvances.2025019466",
+      "source": "Blood Adv",
+      "published_date": "2026-12-08",
+      "authors": "Liao A, Shaw M, Khan N, Freeman SD et al. (+12)",
+      "doi": "10.1182/bloodadvances.2025019466",
+      "abstract": "CAR T-cell therapies for AML have been hampered by heterogenous target antigen expressions and poor autologous T-cell fitness. To overcome these challenges, we developed 'off-the-shelf' CAR T-cells targeting CD45 which is uniformly expressed on LSCs in most patients. CAR T-cells were CRISPR/Cas9-edited to knockout CD45 and TCR (DKO CD45CAR T-cells) to prevent fratricide and GvHD. DKO CD45CAR T cells showed potent cytotoxicity against CD45+ AML cells, antigen-specific proliferation, and cytokine secretion in vitro. In vivo, they prevented the development of AML and induced complete regression of established AML in a MOLM-14 xenogeneic model. Moreover, DKO CD45CAR T-cells effectively prevented the development of AML in a PDX model. DKO CD45CAR T-cells depleted human CD34+ HPSCs in vitro and in vivo. To prevent targeting of donor HSCs, we incorporated an inducible suicide switch (iCaspase9) into our DKO CD45CAR T-cells (DKO CD45CAR-iC9 T-cells). These cells efficiently targeted both human CD34+ cells in vitro, and their cytotoxic activity was abrogated with Rimiducid. Importantly, we demonstrated effectiveness in vivo deletion of DKO CD45CAR-iC9 T-cells in humanized NSG mice with Rimiducid, enabling successful engraftment of GFP-transduced autologous hematopoietic cells. Our data suggests that 3rd party DKO CD45CAR T-cells may serve as an effective bridge-to-transplant strategy for AML patients with refractory or residual disease.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "급성 골수성 백혈병(AML)을 위한 기성품(Off-the-shelf) 면역치료제로서의 유전자 조작 범용 CD45 CAR T세포",
+      "ko_summary": "연구진은 급성 골수성 백혈병(AML) 치료를 위해 대부분의 환자에서 균일하게 발현되는 CD45를 표적하되, 동족 살해(fratricide)와 이식편대숙주병(GvHD)을 막기 위해 CRISPR/Cas9으로 CD45와 TCR을 동시 제거한 범용 CAR-T(DKO CD45CAR-T) 세포를 개발했습니다. 이 세포는 마우스 모델에서 AML을 완전히 퇴치했으나 정상 조혈모세포도 고갈시키는 한계가 있어, 약물(Rimiducid)로 제거 가능한 유도성 자살 스위치(iCaspase9)를 추가로 도입했습니다. 결과적으로 생체 내에서 필요시 CAR-T 세포를 안전하게 제거하여 자가 조혈모세포의 성공적인 생착을 가능하게 했습니다.",
+      "why_it_matters": "CRISPR 유전자 편집과 안전 스위치 회로를 결합하여 동종유래(off-the-shelf) CAR-T 치료제의 유효성과 안전성을 동시에 확보한 우수한 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CAR-T",
+        "CRISPR/Cas9",
+        "iCaspase9",
+        "AML"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1128/jvi.01518-26",
+      "kind": "paper",
+      "title": "TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation",
+      "url": "https://doi.org/10.1128/jvi.01518-26",
+      "source": "J Virol",
+      "published_date": "2026-12-08",
+      "authors": "Niu H, Jia H, Hou C, Cao J et al. (+7)",
+      "doi": "10.1128/jvi.01518-26",
+      "abstract": "Porcine reproductive and respiratory syndrome virus 2 (PRRSV-2) is a major swine pathogen causing substantial economic losses worldwide. The PRRSV-2 N protein plays an essential role in viral replication, but the host restriction factors that regulate its stability and turnover remain poorly understood. Here, we identify TAR DNA-binding protein (TARDBP) as a host restriction factor that suppresses PRRSV-2 replication, as demonstrated by overexpression, knockdown, and CRISPR/Cas9-mediated knockout in the Marc-145 cell line, as well as knockdown in porcine alveolar macrophages, and this restriction extended across multiple PRRSV-2 lineages. Co-immunoprecipitation and in vitro binding assays demonstrated that TARDBP directly binds the viral N protein through its C-terminal domain, and truncation analysis mapped the binding interface to residues 61-63. TARDBP promotes K63-linked polyubiquitination of N in a membrane-associated RING-CH-type finger 8 (MARCHF8)-dependent manner, and systematic lysine mutagenesis identified K7 and K52 as the primary ubiquitination sites. The ubiquitinated N protein is then recognized by the autophagy receptor nuclear dot protein 52 kDa (NDP52) and targeted for autophagic degradation. Reverse genetics revealed that mutation of K7 and K52 in the viral genome abolishes TARDBP-mediated degradation of N and enhances viral replication. Together with the established role of TARDBP in degrading the porcine epidemic diarrhea virus (PEDV) N protein, our findings reveal the TARDBP-MARCHF8-NDP52 axis as a conserved antiviral mechanism that targets nucleocapsid proteins of both a coronavirus (PEDV) and an arterivirus (PRRSV-2) and identify the N protein as a potential target for antiviral intervention against PRRSV-2.IMPORTANCEPorcine reproductive and…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "TARDBP는 K63 연결 유비퀴틴화 및 자가포식 분해를 위해 N 단백질을 표적하여 PRRSV-2 복제를 제한함",
+      "ko_summary": "돼지 생식기 호흡기 증후군 바이러스 2(PRRSV-2)의 복제를 억제하는 숙주 제한 인자를 규명하기 위해 CRISPR/Cas9 녹아웃 및 과발현 실험을 수행하여 TARDBP를 발굴했습니다. TARDBP는 바이러스 N 단백질에 직접 결합해 MARCHF8 의존적 K63 연결 다중유비퀴틴화(K7, K52 잔기)를 촉진하며, 이는 자가포식 수용체 NDP52에 의해 인식되어 N 단백질의 분해를 유도합니다. 역유전학을 통해 해당 유비퀴틴화 부위를 변이시키면 바이러스 복제가 증가함을 입증했습니다.",
+      "why_it_matters": "숙주-바이러스 상호작용에서 유비퀴틴화 기반 단백질 분해 기전을 규명하여 항바이러스 전략 및 가축 질병 저항성 연구에 기초 자료를 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "PRRSV-2",
+        "TARDBP",
+        "CRISPR/Cas9",
+        "Autophagy"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ymthe.2026.12.001",
+      "kind": "paper",
+      "title": "Tcap c.244C>T knock-in mice reveal stiffness defects and enable MyoAAV 2A-Tcap therapy for LGMDR7",
+      "url": "https://doi.org/10.1016/j.ymthe.2026.12.001",
+      "source": "Mol Ther",
+      "published_date": "2026-12-08",
+      "authors": "Li N, Gan Y, Wang L, Xiahou Z et al. (+7)",
+      "doi": "10.1016/j.ymthe.2026.12.001",
+      "abstract": "Limb-girdle muscular dystrophy R7 (LGMDR7), caused by mutations in the telethonin (TCAP) gene, is a progressive and currently untreatable muscle-wasting disorder. Here, we established a novel LGMDR7 mouse model carrying a patient-identical mutation and evaluated the therapeutic potential of a muscle-directed adeno-associated virus (MyoAAV 2A)-mediated codon-optimized Tcap gene replacement. Using cytosine base editing, we generated mice carrying the pathogenic Tcap c.244C>T mutation; these mice recapitulated hallmark disease features, including centralized nuclei, elevated serum creatine kinase (CK) levels, reduced grip strength, and treadmill endurance. Mechanistically, we demonstrate that this functional impairment stems from compromised sarcomeric integrity, as mutant muscle fibers exhibit reduced isometric tension and series stiffness without alterations in cross-bridge cycling kinetics. Systemic delivery of MyoAAV 2A encoding a codon-optimized Tcap transgene under the control of a muscle-specific promoter to adult mutant mice restored telethonin expression in skeletal and cardiac muscle. This treatment significantly reduced CK levels, improved muscle histology, restored isometric tension and series stiffness, and rescued grip strength and treadmill endurance. Together, these findings establish a faithful LGMDR7 preclinical model and support MyoAAV 2A-mediated Tcap gene replacement as a promising therapeutic strategy for clinical translation.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "base editing"
+      ],
+      "ko_title": "Tcap c.244C>T 녹인 마우스에서 강직도 결함 규명 및 LGMDR7 치료를 위한 MyoAAV 2A-Tcap 치료법 입증",
+      "ko_summary": "연구진은 지대형 근이영양증 R7(LGMDR7) 치료제 개발을 위해 시토신 염기 편집(cytosine base editing) 기술을 사용하여 환자 동일 변이(Tcap c.244C>T)를 가진 마우스 모델을 구축했습니다. 이 모델에서 근섬유의 등척성 장력과 직렬 강직도 감소를 확인한 뒤, 근육 특이적 프로모터와 코돈 최적화된 Tcap 유전자를 탑재한 MyoAAV 2A 벡터를 전신 투여했습니다. 치료 결과 골격근과 심장근에서 텔레토닌 발현이 회복되고 혈청 CK 수치 감소, 근조직 개선 및 악력·지구력 회복 효과가 입증되었습니다.",
+      "why_it_matters": "염기 편집으로 정밀 질환 모델을 구축하고 코돈 최적화 및 조직 특이적 AAV 유전자 치료제로 기능적 회복을 입증한 전임상 성과입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Base editing",
+        "MyoAAV",
+        "Gene therapy",
+        "LGMDR7"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s00125-026-06935-8",
+      "kind": "paper",
+      "title": "A recessive HNF1A p.A251T variant causes monogenic diabetes by altering islet cell development, insulin secretion and intercellular connectivity",
+      "url": "https://doi.org/10.1007/s00125-026-06935-8",
+      "source": "Diabetologia",
+      "published_date": "2026-12-07",
+      "authors": "Cherkaoui I, Gasser M, Du Q, Egli DM et al. (+7)",
+      "doi": "10.1007/s00125-026-06935-8",
+      "abstract": "Aims/hypothesis Monogenic diabetes results from single-gene defects that impair pancreatic beta cell function, with mutations in the HNF1A gene being a common cause. While most HNF1A mutations exhibit dominant inheritance, the p.A251T (c.751G>A) variant demonstrates recessive transmission. We aimed to define the pathogenic role of this variant in human pancreatic beta cell development and function. Methods Induced pluripotent stem cells derived from an individual homozygous for HNF1A p.A251T, together with CRISPR/Cas9-edited human embryonic stem cells carrying the hemizygous variant, were differentiated into pancreatic islet-like cells. Cellular composition, gene expression and functional properties were assessed using imaging and molecular and functional assays. Results Islet-like clusters carrying the p.A251T variant showed impaired differentiation into insulin-producing cells, while alpha cell formation was increased. Correspondingly, transcriptomic analysis revealed decreases in beta cell-enriched genes and increases in alpha cell-enriched genes. Functional studies in islet-like clusters demonstrated impaired glucose-stimulated insulin secretion and diminished intracellular Ca 2+ responses, including altered beta cell connectivity. Conclusions/interpretation The HNF1A p.A251T variant impairs beta cell lineage specification and glucose responsiveness while the action of sulfonylureas is retained. Patient-derived and genome-edited stem-cell models provide a translational platform to assess the pathogenicity of rare HNF1A variants and to guide precision therapy for monogenic diabetes. We define intercellular connectivity as a partially preserved feature of stem-cell-derived human beta-like cells and show that this is affected in a model of monogenic diabetes.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "열성 HNF1A p.A251T 변이는 췌장 섬세포 발달, 인슐린 분비 및 세포 간 연결성을 변화시켜 단일유전자 당뇨병을 유발함",
+      "ko_summary": "단일유전자 당뇨병에서 드물게 열성 유전을 보이는 HNF1A p.A251T 변이의 병인 기전을 규명하기 위해 환자 유래 iPSC와 CRISPR/Cas9으로 편집한 인간 배아줄기세포를 췌장 섬 유사 세포로 분화시켰습니다. 변이 세포군은 인슐린 생성 베타 세포로의 분화가 저해되고 알파 세포 형성이 증가했으며, 포도당 자극 인슐린 분비 및 세포 내 칼슘 반응, 베타 세포 간 연결성이 손상되었습니다.",
+      "why_it_matters": "CRISPR 유전자 편집 줄기세포 모델을 활용해 희귀 유전 변이의 세포 계통 분화 및 기능적 결함을 정밀하게 재현했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "iPSC",
+        "HNF1A",
+        "Diabetes"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.intimp.2026.117786",
+      "kind": "paper",
+      "title": "Aspirin-curcumin ester attenuates neuroinflammation in Alzheimer's disease by restoring KLF2-dependent microglial cholesterol biosynthesis",
+      "url": "https://doi.org/10.1016/j.intimp.2026.117786",
+      "source": "Int Immunopharmacol",
+      "published_date": "2026-12-07",
+      "authors": "He J, He C, Yu W, Chen Q et al. (+8)",
+      "doi": "10.1016/j.intimp.2026.117786",
+      "abstract": "Neuroinflammation and cholesterol dyshomeostasis contribute to Alzheimer's disease (AD), but whether defective microglial cholesterol biosynthesis drives inflammation remains unclear. We investigated Krüppel-like factor 2 (KLF2)-dependent cholesterol biosynthesis and aspirin-curcumin ester (CA) as a mechanism-directed intervention. Donor-level microglial single-nucleus data from the multi-region Seattle Alzheimer's Disease Brain Cell Atlas were analysed using age- and sex-adjusted models. CRISPR-Cas9-generated Klf2-deficient BV2 cells underwent lipopolysaccharide stimulation and mevalonate rescue. Cholesterol, cytokines and SREBP cleavage-activating protein (SCAP)-sterol regulatory element-binding protein 2 (SREBP2) signalling were assessed, and CA-KLF2 engagement and stability were examined using molecular modelling, cellular thermal shift assays and ubiquitination co-immunoprecipitation. Efficacy was evaluated in amyloid precursor protein/presenilin 1 (APP/PS1) mice. Human data showed reduced KLF2 expression in dorsolateral prefrontal cortex Micro-PVM_2_3 nuclei (standardized β = -1.3765, P = 0.0044), reduced cholesterol biosynthesis in medial entorhinal cortex Micro-PVM_2 nuclei (β = -0.7695, P = 0.0151) and increased inflammatory Micro-PVM_3 abundance (β = 0.0989, P = 6.33 × 10 -9 ). Klf2 deletion reduced SCAP abundance, impaired SREBP2 processing and nuclear translocation, suppressed cholesterol biosynthetic genes and amplified cytokine expression. Mevalonate partially restored unesterified cholesterol and attenuated inflammation. CA stabilized KLF2, restored SCAP-SREBP2 signalling and cholesterol biosynthesis, and suppressed inflammatory cytokines; these effects were largely lost in KLF2-deficient cells. In APP/PS1 mice, CA improved spatial learning and memory…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "아스피린-커큐민 에스테르, KLF2 의존적 미세아교세포 콜레스테롤 생합성 회복을 통해 알츠하이머병 신경염증 완화",
+      "ko_summary": "알츠하이머병(AD)에서 미세아교세포의 콜레스테롤 생합성 결함과 신경염증 간의 연관성을 밝히기 위해 단일핵 전사체 데이터 분석 및 CRISPR-Cas9 기반 Klf2 결핍 BV2 세포 실험을 수행했습니다. Klf2 결핍은 SCAP-SREBP2 신호 전달을 저해해 콜레스테롤 합성을 감소시키고 염증을 유발했으며, 아스피린-커큐민 에스테르(CA) 투여 시 KLF2 안정화를 통해 이를 회복시키고 APP/PS1 마우스 모델에서 치료 효능을 보였습니다.",
+      "why_it_matters": "CRISPR 기반 세포 모델을 통해 신경염증과 대사 경로(콜레스테롤 생합성) 간의 인과관계를 규명하고 표적 저분자 치료 후보를 검증했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Alzheimer's disease",
+        "CRISPR-Cas9",
+        "KLF2",
+        "Neuroinflammation"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    }
+  ],
+  "news": [
+    {
+      "id": "url:2d1e46675fe4e0",
+      "kind": "news",
+      "title": "U.K. Launches Regulatory Support Service for Biomanufacturing Tech Developers",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNVkR0UTRlX3VLd0dlRU93eGEyTzZsYnhheUlBMm14TktNaGhYZTlyMGR2b0l2VmpHcUtDZTJyazZHSDVmUHBiQUFKZU1xQUp1MzdvOGV4VS1uVTBVRE54R2ZiMmdhcWNKUEJKVDZoU3lCbGhoRGd0NjIyS1hBWHpKMFlHWWlzelk3LThQdVRjS3VGNnkzU1M5WkZWWTJmV2ZRbVhlX0xZT1pMQQ?oc=5",
+      "source": "Genetic Engineering and Biotechnology News",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "영국, 바이오제조 기술 개발자를 위한 규제 지원 서비스 출범",
+      "ko_summary": "영국이 바이오제조(biomanufacturing) 기술 개발자들을 대상으로 한 규제 지원 서비스를 새롭게 시작했습니다. 이는 혁신적인 바이오제조 기술의 상용화와 인허가 과정을 지원하기 위한 정부 차원의 조치입니다.",
+      "why_it_matters": "합성생물학 기반 바이오제조 기술의 사업화 및 규제 대응 속도를 높이는 정책적 지원 사례로 주목할 만합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing",
+        "regulation",
+        "UK",
+        "policy"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:103bc0011442d9",
+      "kind": "news",
+      "title": "Tekedia Capital backs AI biomanufacturing startup AbInitio Bio",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOZEtGb3haYzBtRUJkbnBTZkswaXVFaHlOcUdhMEloMGZfR0Vlak5kaklUQ3l0SEhxSmZHdnR4Vk5QN28wWnVnMm51ODJlTTN0UFdCcmVXc2hDbmNzd2k1bFk2VU1KN2lBT2RjRWJrXzUza3hTYjNmc3U5aXBCcXlJVXlxc0M3RlpJcEw1MjdqaUZvWlJDVnlzYldNUzI?oc=5",
+      "source": "Dealroom",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "Tekedia Capital, AI 바이오제조 스타트업 AbInitio Bio에 투자",
+      "ko_summary": "벤처캐피털 Tekedia Capital이 AI 기반 바이오제조 스타트업인 AbInitio Bio에 투자를 단행했습니다. AI와 바이오제조의 결합을 통한 공정 혁신 가능성에 자본이 유입되고 있음을 보여줍니다.",
+      "why_it_matters": "AI 기반 바이오제조 스타트업에 대한 초기 투자 동향을 파악할 수 있는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "AI",
+        "biomanufacturing",
+        "investment",
+        "startup"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7024465dd8b3fa",
+      "kind": "news",
+      "title": "Synthetic biology equity depends on decisions made before designs are locked in",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWkVBcjNPMHgzU09uX0VTcmR0ZjliZkdxcnNmUS1qMms4TkEyMjQ1dHk1TFlHRndpelFicnB1Q2FLeVc4U3V0R0FBZlV1YzNVRS1JZ0ZlUW81eHBlSkhWbjJKVEFJLU55TnpWUEdhdkp5YU5GTDBFdWNmalcyY180Ykdsd2dqSXlUUE5iVVZLWFRHWVJMMFJrQU9zVUs2Mkc1VkVnMEVSUQ?oc=5",
+      "source": "Bioengineer.org",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "합성생물학의 형평성, 설계 확정 전 초기 의사결정에 달려 있어",
+      "ko_summary": "합성생물학 기술의 형평성(equity)은 시스템이나 제품 설계가 최종 확정되기 전 단계에서 내려지는 의사결정에 크게 좌우된다는 분석이 제기되었습니다. 연구개발 초기부터 접근성과 사회적 영향을 고려한 설계가 필요함을 시사합니다.",
+      "why_it_matters": "합성생물학 연구 및 산업화 과정에서 기술적 설계뿐만 아니라 초기 단계의 윤리적·사회적 고려가 중요함을 일깨워 줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "synthetic biology",
+        "bioethics",
+        "equity",
+        "design"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d43ddb5d3b3c7d",
+      "kind": "news",
+      "title": "Biology Becomes Contested Strategic Terrain: Geneva Weighs Bioweapons Verification, China Plans to Double Biomanufacturing, and the BIOSECURE List Comes Due",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQV9JSk94cXlIMXA2WFRXQ0tIUjlQbDE4VnN5cVctQTBlVm1veEF4VWczcV9Wb0c1SUhIOXh4c2t0Y3dsVmNEUDgzdmJMWExFazc0X1pWcUM2UFRRdENUbXhFU2JYaGdLelROSUpEcGFSUmhPc0xldkZUcC1pZ2RpV1cwMUsyV29LVFphblBXTllqMzZpS3Q1bnJKaGk?oc=5",
+      "source": "OODA Loop",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "전략적 경쟁 무대가 된 생물학: 제네바 생물무기 검증, 중국 바이오제조 2배 확대, BIOSECURE 법안 마감",
+      "ko_summary": "제네바에서의 생물무기 검증 논의, 중국의 바이오제조 역량 2배 확대 계획, 그리고 미국의 BIOSECURE 법안 목록 마감 등이 맞물리며 생물학이 국가 간 전략적 경쟁 분야로 부상하고 있습니다. 글로벌 바이오 안보와 공급망 재편이 가속화되는 흐름을 보여줍니다.",
+      "why_it_matters": "미·중 패권 경쟁과 바이오 안보 규제가 합성생물학 및 글로벌 바이오제조 공급망에 직접적인 영향을 미치고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biosecurity",
+        "BIOSECURE",
+        "biomanufacturing",
+        "geopolitics"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d570aaf2801ce3",
+      "kind": "news",
+      "title": "Artificial Intelligence (AI), Synthetic Biology, and Robotics Combine to Improve Enzymes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZDFJc2VjNUUtd1NPTTBueEduQ1pqcjg5NFlUSzByWVZUY0lPbzFQOTRKS2ZsOHcySWNsakM4aGNGdTJXTmdzV2t0UmJvVUE0RTVfSy12cG5famtibkRyVV9ydlZuU2hmSjN3Zjg0N3V3QmtHY1dvaWtJLW9hQmllN3dPNE05X0lTbkl6WnI2am0zdDhGWms0VTZLZ016dUJEckFPd3ZZUjlmZ2hIcEI5UGo1bjBhejBt?oc=5",
+      "source": "Department of Energy (.gov)",
+      "published_date": "2026-12-07",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "AI, 합성생물학, 로보틱스의 결합을 통한 효소 개량",
+      "ko_summary": "미국 에너지부(DOE)가 인공지능(AI), 합성생물학, 로보틱스 기술을 결합해 효소 성능을 개량하는 연구 소식을 전했습니다. 자동화된 실험 플랫폼과 AI 설계의 통합이 효소 공학의 효율을 높이는 데 활용되고 있습니다.",
+      "why_it_matters": "AI, 로보틱스, 합성생물학의 융합을 통한 차세대 효소 개량 및 바이오파운드리 자동화의 대표적 사례입니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI",
+        "enzyme engineering",
+        "robotics",
+        "DOE"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:83c6bede59fe46",
+      "kind": "news",
+      "title": "Eight impactful biotech companies to know in New York",
+      "url": "https://www.labiotech.eu/best-biotech/biotech-companies-new-york/",
+      "source": "Labiotech.eu",
+      "published_date": "2026-12-08",
+      "authors": "",
+      "doi": "",
+      "abstract": "Discover eight leading biotech companies in New York, where public investment has propelled the city into a thriving biotech hub. The post Eight impactful biotech companies to know in New York appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "뉴욕에서 주목해야 할 8대 유망 바이오텍 기업",
+      "ko_summary": "공공 투자를 바탕으로 바이오텍 허브로 성장한 뉴욕에서 두각을 나타내고 있는 8개 주요 바이오텍 기업을 소개하는 기사입니다. 뉴욕 지역의 바이오 산업 생태계 활성화 현황을 짚어줍니다.",
+      "why_it_matters": "미국 주요 바이오 클러스터 중 하나인 뉴욕의 유망 기업과 투자 생태계 동향을 참고할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biotech",
+        "New York",
+        "ecosystem",
+        "companies"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:374b9a3acc40c3",
+      "kind": "news",
+      "title": "Exosome-Based Therapy Pioneer Quests for High Quality",
+      "url": "https://www.genengnews.com/topics/bioprocessing/exosome-based-therapy-pioneer-quests-for-high-quality/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "A pioneer in exosome-based therapies says it is focusing on promoting high product quality standards in the industry by adopting a master cell bank and patented technology with a packed-bed bioreactor. The post Exosome-Based Therapy Pioneer Quests for High Quality appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "bioreactor"
+      ],
+      "ko_title": "엑소좀 기반 치료제 선도 기업, 고품질 생산 표준 확보에 주력",
+      "ko_summary": "엑소좀(exosome) 기반 치료제 분야의 한 선도 기업이 마스터 세포 은행(master cell bank)과 특허받은 고정층 생물반응기(packed-bed bioreactor) 기술을 도입해 업계 내 높은 제품 품질 표준을 확립하는 데 주력하고 있습니다.",
+      "why_it_matters": "차세대 세포외소포체 치료제의 상용화를 위해 핵심적인 대량 생산 및 품질 관리(CMC) 공정 고도화 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "exosome",
+        "bioreactor",
+        "CMC",
+        "therapeutics"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:43466dd55fdfe5",
+      "kind": "news",
+      "title": "STAT+: Novartis CEO believes deaths in CAR-T trials unlikely due to drug manufacturing process",
+      "url": "https://www.statnews.com/2026/12/09/novartis-ceo-vas-narasimhan-interview-cart/?utm_campaign=rss",
+      "source": "STAT News",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "Novartis believes three deaths that occurred in studies of its CAR-T therapy for autoimmune conditions were not due to the treatment’s manufacturing process, as has been theorized.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "car-t"
+      ],
+      "ko_title": "노바티스 CEO, 자가면역질환 CAR-T 임상 사망 사례는 제조 공정 문제 아닐 것",
+      "ko_summary": "노바티스(Novartis)는 자사의 자가면역질환 대상 CAR-T 치료제 임상시험에서 발생한 3건의 사망 사례가 일각에서 제기된 약물 제조 공정상의 문제 때문은 아닐 것이라고 밝혔습니다.",
+      "why_it_matters": "세포치료제 임상 안전성 이슈와 관련해 제조 공정의 품질 및 일관성이 업계의 주요 관심사임을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CAR-T",
+        "Novartis",
+        "manufacturing",
+        "clinical trial"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b93e60979cfd03",
+      "kind": "news",
+      "title": "tRNA deficiency causes thermo-sensitive genic male sterility in rice",
+      "url": "https://phys.org/news/2026-12-trna-deficiency-thermo-sensitive-genic.html",
+      "source": "Phys.org — Biology News",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "Transfer RNA (tRNA) is a core adapter molecule that links a specific codon in mRNA with its corresponding amino acid during protein synthesis. Conventionally, tRNA was regarded merely as a passive component of the translational machinery.",
+      "relevance_score": 5.5,
+      "matched_keywords": [
+        "mrna"
+      ],
+      "ko_title": "벼에서 tRNA 결핍이 온도 민감성 유전자 웅성 불임을 유발",
+      "ko_summary": "단백질 합성 과정에서 mRNA 코돈과 아미노산을 연결하는 핵심 분자인 tRNA의 결핍이 벼에서 온도 민감성 유전자 웅성 불임(thermo-sensitive genic male sterility)을 유발한다는 연구 결과입니다. 기존에 수동적인 번역 기계 구성 요소로만 여겨지던 tRNA의 새로운 조절 기능을 확인했습니다.",
+      "why_it_matters": "번역(translation) 기계의 핵심인 tRNA가 작물의 생식 발달과 환경 반응에 미치는 역할을 밝혀내어 식물 합성생물학 및 육종에 활용될 수 있습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "tRNA",
+        "rice",
+        "translation",
+        "plant biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:73aa6b2cec5733",
+      "kind": "news",
+      "title": "Making smarter, faster vaccine production possible",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbEJCU0JNRTE4Q0MySk9xUXFsQm9RS241RnNmeDR5TmV3OWlWZXZCM0pVOVRVbnlzQ0ZzVGNtUXZZZ05aV3FhQnJNTzZhc1dtN0R3ZUduWGk1QlpVSEczTU90LVJ0ZTJTUkZwTmxWajlfZGc5S21SNm11dm1sOVd1T1h4T0xWeHc?oc=5",
+      "source": "University of Waterloo",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "더 스마트하고 빠른 백신 생산을 가능하게 하는 기술",
+      "ko_summary": "워털루 대학교(University of Waterloo)에서 백신 생산 공정을 더욱 스마트하고 신속하게 개선할 수 있는 연구 성과를 발표했습니다.",
+      "why_it_matters": "신속한 백신 생산 플랫폼 고도화는 바이오의약품 제조 효율성 향상에 기여합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "vaccine",
+        "bioprocessing",
+        "biomanufacturing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:3f0c30dae7dd34",
+      "kind": "news",
+      "title": "Assistant professor in chemical engineering named American Institute for Medical and Biological Engineering Emerging Leader",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNRDQxZklHWUF0TDMzSTBlUHc3MWRzMHNrVnZuanFRRW1za2kzRjBYVGtfT1U0QkE0aER0dlZWbnZuYVQ0WTFxUU5MbFJyZFdPLWZ6dzBCNTZ1ZEVyX0tVZktFZ3FTM2hpSXBSNjNYVlc0bHdoQmFHNUFEM0tPRk9lMDhLbDRwdjdkWWVvcEVyYU9ld19Yc0ZwaGs4SnNCSEFuWHBnOE56bTF3dG1hVEZJd3czQk9wTUJlcDdWSjRES0JxaE5rcmJjSWlvZnNMTzR2RUIyaFNhdw?oc=5",
+      "source": "Auburn University",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "오번 대학교 화학공학과 조교수, AIMBE 신진 리더(Emerging Leader) 선정",
+      "ko_summary": "오번 대학교(Auburn University) 화학공학과의 한 조교수가 미국 의생명공학회(AIMBE)의 신진 리더(Emerging Leader)로 선정되었습니다.",
+      "why_it_matters": "의생명공학 및 화학공학 분야의 신진 연구자 동향을 확인할 수 있는 단신입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "AIMBE",
+        "academic",
+        "bioengineering"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:8c8d3d2ee0069f",
+      "kind": "news",
+      "title": "Decaf 2.0: Caffree raises $6m to help coffee brands dial down caffeine—and costs",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZHhhSjJYMlVtSnRKWC1FZXVIU24xY0lGb1R0cmFmUXRGSGFHcWU3eWpjS1dsVTV3Qnp3NU5CTGhIYUc3bTlrMndaUFRyVU00bXpsSjR3VEdhWC00UjV6UkFrRWxEZmNHZVVjN2swdjEzbmtieFZqV3lnOG9rVlZNLTF4UFdUOGk3TEl2Wk1CWlEtdzBtWnRES0FZQmVhMXZDR3hlOTdn?oc=5",
+      "source": "AgFunderNews",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "디카페인 2.0: Caffree, 카페인 및 비용 절감을 위해 600만 달러 투자 유치",
+      "ko_summary": "스타트업 Caffree가 커피 브랜드들이 카페인 함량과 생산 비용을 동시에 낮출 수 있도록 지원하는 기술을 바탕으로 600만 달러 규모의 투자를 유치했습니다.",
+      "why_it_matters": "바이오 및 대사공학 기반의 식품·음료 소재 공정 혁신 분야에 대한 투자 사례입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "foodtech",
+        "caffeine",
+        "investment",
+        "bioprocessing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c0c65a78815222",
+      "kind": "news",
+      "title": "European Biotech Act Tests Brussels’ Ability to Turn Scientific Excellence into Industrial Competitiveness",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOM0lyeFVyQWJQTmNzYm1RRHBtTTdJakJVdW9LcE9ZWjhhbnNDczAyd25jQVI2cWVMeF9VX19qX2dLa0hNRV9fXzFKQ1FhMlVSWWUwZzZ3bjlwYmQ3YUNBUVBnSGpfMFpZY0VWdnVCMnBPa2Q4TEJPVF9HYk1fVkRrYS1Da3ZFSEt1NHdv?oc=5",
+      "source": "EU Today",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "유럽 바이오텍 법안(European Biotech Act), 과학적 우수성을 산업 경쟁력으로 전환할 시험대",
+      "ko_summary": "유럽연합(EU)의 '유럽 바이오텍 법안(European Biotech Act)'이 유럽의 우수한 기초 과학 역량을 실제 산업 경쟁력으로 전환할 수 있을지 시험대에 올랐습니다. 유럽 내 바이오산업 육성을 위한 입법 및 정책적 노력을 조명합니다.",
+      "why_it_matters": "미국과 중국에 대응하는 유럽의 바이오산업 육성 및 규제 완화 정책 방향을 파악할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "EU",
+        "Biotech Act",
+        "policy",
+        "competitiveness"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:6d476f25a88d52",
+      "kind": "news",
+      "title": "Popvax's Soham Sankaran Says India's Elite Are 'Cowards' on Biotech — And He's Betting $30 Million on a Per-Patient Cancer Drug to Prove It",
+      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1OalNpR1MwSGREbTVROFhreEkyYVNoMXRFMkJOeHF3VkdtRk9tY0FPMzRwUmczN3BMMnluZnVodjd4bkh2cTVKT21mUW54MDJ1QkQ3QWY2VDBuOEE?oc=5",
+      "source": "BigGo Finance",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "Popvax의 Soham Sankaran, 환자 맞춤형 항암제에 3,000만 달러 베팅",
+      "ko_summary": "Popvax의 Soham Sankaran이 인도의 바이오텍 투자 기피 현상을 비판하며, 환자 맞춤형 항암제 개발에 3,000만 달러를 투자하겠다고 밝혔습니다.",
+      "why_it_matters": "신흥 시장에서의 정밀의학 및 맞춤형 항암 치료제 개발에 대한 과감한 자본 투입 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "cancer",
+        "personalized medicine",
+        "India",
+        "investment"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:fae949b94eceef",
+      "kind": "news",
+      "title": "The year’s top science stories: 2026 in biomedicine",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxOeF9STFc4U25VMkpBazIxMk9PUXBNZDc4aFpCVlNUTnlhU2hTS2VUVWRYYlZ2dDFORUtoamh4d0RoajBUdTRQT0lUX1k0Z3BwYjlhQmpmTkViR0M4aEN1elJVQVJfaUQ0VzZPMjBqQ2ZfYWo5N0F1ckUzOHNBSkk2bG42Z3ZBSGZ3V0x4Z25hak5acTl2aWR5OEtJcHdHdw?oc=5",
+      "source": "Knowable Magazine",
+      "published_date": "2026-12-08",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "2026년 올해의 주요 과학 뉴스: 생의학(Biomedicine) 분야",
+      "ko_summary": "Knowable Magazine이 2026년 한 해 동안 생의학(biomedicine) 분야에서 가장 주목받았던 주요 과학 연구 성과들을 정리해 소개했습니다.",
+      "why_it_matters": "한 해의 생의학 및 바이오 분야 핵심 트렌드를 한눈에 돌아볼 수 있는 리뷰 기사입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "biomedicine",
+        "2026",
+        "review"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:eb0a41ab72d7f2",
+      "kind": "news",
+      "title": "Delivering Wet-Lab Data to Validate AI-Designed Antibodies at Scale with RushDATA",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNS29SNk5OUzZHUTd3UEI1T0dKcUcwT2t3QWUxX3VDbUtLcUU1aTBEdmdRR3FQaDVESUdNSjlUR01hclV5NlF6aGR1M2FmUEVkX3ZIc1dNb2xyR2dqSlY1U3dSRnE1dmt0SkxlUFQ3RzFxbHFNVkZob1VGTE54TWlqOV9kdktZZ01NbXA3SVdNWXlkMVlGa0RiZ0R4dW5JcFZIMEdiNk9kRWNlT1gwdGVqZDdfTlBoMkg2ZG02NjY5R0FJRmY1dThRQQ?oc=5",
+      "source": "Genetic Engineering and Biotechnology News",
+      "published_date": "2026-12-08",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "RushDATA를 통한 AI 설계 항체의 대규모 습식 실험(Wet-Lab) 검증 데이터 제공",
+      "ko_summary": "GEN(Genetic Engineering and Biotechnology News)에 게재된 기사로, RushDATA를 활용해 AI로 설계된 항체를 대규모로 검증할 수 있는 습식 실험(wet-lab) 데이터를 제공하는 내용을 다루고 있습니다.",
+      "why_it_matters": "AI 기반 단백질 및 항체 설계 모델의 성능을 실제로 입증하고 고도화하기 위해서는 대규모의 표준화된 실험적 검증 데이터가 필수적입니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI antibody",
+        "wet-lab validation",
+        "RushDATA"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:6b8895dc256677",
+      "kind": "news",
+      "title": "How gene duplication helped shape plant alkaloid diversity",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1QRzRNOC1HcnNrU0ZIcnV0bHp6TnFUV2wyVnRvZHZORXhVWkl4bllOUTd0bHBrRkJQc0NtdXdxQ3hEMjg3U1FDcHJtZjhkQ0ZTY2NWUnVBVHhFblA5?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-08",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "유전자 중복이 식물 알칼로이드 다양성 형성에 미친 영향",
+      "ko_summary": "EurekAlert!에 보도된 소식으로, 유전자 중복(gene duplication) 과정이 식물의 다양한 알칼로이드(alkaloid) 화합물 형성에 어떻게 기여했는지 탐구한 연구를 다루고 있습니다.",
+      "why_it_matters": "식물 이차 대사산물의 진화적 기작을 이해하면 합성생물학적 대사경로 재설계를 통해 고부가가치 알칼로이드를 미생물 등에서 효율적으로 생산하는 데 응용할 수 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "gene duplication",
+        "plant alkaloid",
+        "metabolic diversity"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:72832f65a21485",
+      "kind": "news",
+      "title": "Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury",
+      "url": "https://www.genengnews.com/topics/translational-medicine/ion-cloud-nanostructures-give-neurons-a-boost-support-functional-recovery-in-mice-with-spinal-cord-injury/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "Researchers developed a nanostructured biomaterial, surrounded by a dense ion cloud, that in lab experiments helped support neuronal growth and electrical activity, sustained neuronal firing in slices of rat brain kept alive in culture, increased neuron survival, and improved functional recovery in a mouse model of severe spinal cord injury. The post Ion Cloud Nanostructures Give Neurons a Boost, Support Functional Recovery in Mice with Spinal Cord Injury appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "이온 구름 나노구조체, 신경세포 활성 촉진 및 척수 손상 마우스 기능 회복 지원",
+      "ko_summary": "연구진이 고밀도 이온 구름(ion cloud)으로 둘러싸인 나노구조 생체재료를 개발했습니다. 이 소재는 배양된 쥐 뇌 절편에서 신경세포의 성장과 전기적 활성을 돕고 신경세포 생존율을 높였으며, 중증 척수 손상 마우스 모델에서 기능적 회복을 개선하는 성과를 보였습니다.",
+      "why_it_matters": "생체재료의 나노구조와 이온 환경을 정밀하게 제어하여 신경 재생을 유도하는 접근법은 조직공학 및 재생의학용 스마트 바이오소재 설계에 새로운 방향을 제시합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "nanostructure",
+        "biomaterial",
+        "spinal cord injury"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:5f54e44659a1ac",
+      "kind": "news",
+      "title": "Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses",
+      "url": "https://www.genengnews.com/topics/infectious-diseases/mosaic-nanoparticle-vaccine-shows-broad-protection-against-sars-cov-2-and-related-viruses/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "A phylogeny-guided mosaic nanoparticle vaccine generated broad antibody responses against SARS-CoV-2 variants and related sarbecoviruses in animal models. The post Mosaic Nanoparticle Vaccine Shows Broad Protection Against SARS-CoV-2 and Related Viruses appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "모자이크 나노입자 백신, SARS-CoV-2 및 관련 바이러스에 광범위한 예방 효과 확인",
+      "ko_summary": "계통발생학적 정보(phylogeny-guided)를 바탕으로 설계된 모자이크 나노입자 백신이 동물 모델에서 SARS-CoV-2 변이체 및 관련 사르베코바이러스(sarbecovirus)에 대해 광범위한 항체 반응을 유도했습니다.",
+      "why_it_matters": "계통발생학적 설계와 나노입자 디스플레이 기술을 결합한 합성 백신 플랫폼은 향후 출현할 수 있는 변종 코로나바이러스에 선제적으로 대응하는 범용 백신 개발의 핵심 전략입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "mosaic nanoparticle",
+        "vaccine",
+        "SARS-CoV-2"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:705a1923cbb523",
+      "kind": "news",
+      "title": "Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques",
+      "url": "https://www.genengnews.com/topics/drug-discovery/anti-hiv-antibody-delivered-by-aav-prevents-rebound-of-simian-hiv-in-newborn-macaques/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-09",
+      "authors": "",
+      "doi": "",
+      "abstract": "A single dose of new antibody regimen for HIV, delivered via adeno-associated virus, prevented rebound of SIV in newborn macaques, pointing to a potential approach to addressing gaps in care for children living with HIV who are at high risk of viral rebound after losing access to antiretroviral therapy. The post Anti-HIV Antibody Delivered by AAV Prevents Rebound of Simian HIV in Newborn Macaques appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "AAV로 전달된 항-HIV 항체, 신생아 마카크 원숭이에서 유인원 HIV 재발 방지",
+      "ko_summary": "아데노부속바이러스(AAV)를 통해 전달된 새로운 HIV 항체 요법의 단일 투여가 신생아 마카크 원숭이 모델에서 유인원 면역결핍 바이러스(SIV)의 재발(rebound)을 막는 데 성공했습니다. 이는 항레트로바이러스 치료 접근성이 떨어져 바이러스 재발 위험이 높은 HIV 감염 아동의 치료 공백을 메울 수 있는 잠재적 접근법으로 주목됩니다.",
+      "why_it_matters": "AAV 벡터를 이용한 생체 내(in vivo) 지속적 항체 발현 기술은 장기 투약이 필요한 감염병 치료에서 합성생물학적 유전자 전달 플랫폼의 임상적 잠재력을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "AAV",
+        "anti-HIV antibody",
+        "gene therapy"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    }
+  ]
+}
