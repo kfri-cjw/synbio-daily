@@ -67,8 +67,15 @@ PYTHONPATH=src .venv/bin/python -m synbio_daily --rebuild-only
    - [Google AI Studio](https://aistudio.google.com/)에서 Gemini API 키 발급
    - 레포지토리 `Settings` → `Secrets and variables` → `Actions` → `New repository secret`
    - Name: `GEMINI_API_KEY` / Secret: 발급받은 키 붙여넣기
-   - `Actions` 탭 → **Daily SynBio Digest** → `Run workflow`로 즉시 테스트 가능!
-   - 매일 한국시간 오전 7시 7분에 발행 작업을 예약합니다. 오전 8시 17분에 한 번 더 확인해 당일 다이제스트가 없으면 발행을 시도합니다.
+   - `Actions` 탭 → **Daily SynBio Digest** → `Run workflow` 또는 CLI/외부 크론의 `repository_dispatch`(`event_type: daily-digest`)로 즉시 실행 가능!
+     ```bash
+     # 수동 즉시 발행 (contents:write PAT 사용 가능)
+     gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest
+
+     # 외부 크론 연동 시 (오늘 호가 이미 있으면 자동 스킵)
+     gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest -F client_payload[skip_if_exists]=true
+     ```
+   - GitHub Actions 크론 지연에 대비해 매일 한국시간 `06:13`, `06:41`, `07:17`, `07:47`, `08:23`, `10:19` 총 6회 분산 예약되어 있으며, 당일 다이제스트가 발행되면 이후 시도는 3초 만에 자동 스킵됩니다.
 
 ---
 

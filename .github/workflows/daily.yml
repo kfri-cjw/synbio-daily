@@ -2,9 +2,16 @@ name: Daily SynBio Digest
 
 on:
   schedule:
-    # 07:07 KST, with a second attempt at 08:17 KST if today's digest is missing.
-    - cron: "7 22 * * *"
-    - cron: "17 23 * * *"
+    # Staggered off-peak morning KST attempts (06:13, 06:41, 07:17, 07:47, 08:23, 10:19 KST)
+    # to absorb GitHub Actions cron delays/drops; once today's issue exists, later runs skip in ~3s.
+    - cron: "13 21 * * *"
+    - cron: "41 21 * * *"
+    - cron: "17 22 * * *"
+    - cron: "47 22 * * *"
+    - cron: "23 23 * * *"
+    - cron: "19 1 * * *"
+  repository_dispatch:
+    types: [daily-digest]
   workflow_dispatch:
     inputs:
       days:
@@ -30,14 +37,19 @@ concurrency:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
     steps:
       - name: Checkout repository
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
         with:
-          ref: ${{ github.event_name == 'schedule' && github.event.repository.default_branch || '' }}
+          ref: ${{ (github.event_name == 'schedule' || github.event_name == 'repository_dispatch') && github.event.repository.default_branch || '' }}
+          fetch-depth: 5
 
       - name: Check whether today's digest is committed
-        if: github.event_name == 'schedule'
+        if: >-
+          github.event_name == 'schedule' ||
+          (github.event_name == 'repository_dispatch' &&
+            (github.event.client_payload.skip_if_exists == true || github.event.client_payload.skip_if_exists == 'true'))
         id: check-digest
         run: |
           DATE_KST=$(TZ=Asia/Seoul date +%F)
@@ -48,7 +60,7 @@ jobs:
 
       - name: Set up Python 3.12
         if: steps.check-digest.outputs.exists != 'true'
-        uses: actions/setup-python@v5
+        uses: actions/setup-python@v7
         with:
           python-version: "3.12"
           cache: "pip"
@@ -65,18 +77,21 @@ jobs:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
           SITE_BASE_URL: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           PYTHONPATH: src
+          INPUT_DAYS: ${{ github.event.inputs.days || github.event.client_payload.days || '' }}
+          INPUT_NO_LLM: ${{ github.event.inputs.no_llm || github.event.client_payload.no_llm || '' }}
+          INPUT_FRESH: ${{ github.event.inputs.fresh || github.event.client_payload.fresh || '' }}
         run: |
-          ARGS=""
-          if [ "${{ github.event.inputs.days }}" != "" ] && [ "${{ github.event.inputs.days }}" != "0" ]; then
-            ARGS="$ARGS --days ${{ github.event.inputs.days }}"
+          ARGS=()
+          if [[ -n "$INPUT_DAYS" && "$INPUT_DAYS" != "0" ]]; then
+            ARGS+=(--days "$INPUT_DAYS")
           fi
-          if [ "${{ github.event.inputs.no_llm }}" = "true" ]; then
-            ARGS="$ARGS --no-llm"
+          if [[ "$INPUT_NO_LLM" == "true" ]]; then
+            ARGS+=(--no-llm)
           fi
-          if [ "${{ github.event.inputs.fresh }}" = "true" ]; then
-            ARGS="$ARGS --fresh"
+          if [[ "$INPUT_FRESH" == "true" ]]; then
+            ARGS+=(--fresh)
           fi
-          python -m synbio_daily $ARGS
+          python -m synbio_daily ${ARGS[@]+"${ARGS[@]}"}
 
       - name: Commit & push updated digest to GitHub Pages (docs/)
         if: steps.check-digest.outputs.exists != 'true'
@@ -89,5 +104,13 @@ jobs:
             exit 0
           fi
           DATE_KST=$(TZ=Asia/Seoul date +%Y-%m-%d)
+          TARGET_BRANCH="${GITHUB_REF_NAME:-main}"
           git commit -m "chore(digest): update SynBio Daily for ${DATE_KST}"
-          git push
+          for attempt in 1 2 3; do
+            if git push origin "HEAD:${TARGET_BRANCH}"; then
+              exit 0
+            fi
+            echo "Push attempt ${attempt} failed; rebasing onto origin/${TARGET_BRANCH} and retrying..."
+            git pull --rebase --autostash origin "${TARGET_BRANCH}"
+          done
+          exit 1
