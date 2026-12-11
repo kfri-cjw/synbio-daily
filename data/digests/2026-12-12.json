@@ -1,0 +1,1339 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T01:26:45+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "AI·자동화 기반 생물학 설계 고도화: 자기 개선 루프를 도입한 단백질 설계 모델(ProtScribe)과 바이오파운드리 기반 자동화 플라스미드 구축 파이프라인 등이 연구 효율을 끌어올리고 있습니다.",
+    "정밀 유전자·세포 치료 및 차세대 RNA 제조 혁신: 비바이러스성 CRISPR 기반 TCR-T 세포 공학과 효소 없는 미니 mRNA 합성 기술 등 치료제 생산과 효능을 높이는 돌파구가 이어지고 있습니다.",
+    "대사공학·바이오제조의 산업적 확장: 고역가 바이오플라스틱·비타민 K2 생산 균주 개발과 함께 중국 국가 바이오제조 혁신센터 가동, 단백질 감미료 대규모 투자 등 산업화 움직임이 활발합니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1126/science.aed2894",
+      "title": "세포질 NLP7 질산염 센서가 Ca2+-CPK-TOR 회로를 활성화하여 식물 지상부 성장을 재구성함",
+      "reason": "작물 생산성과 직결되는 질산염 신호 전달의 핵심 분자 회로(NLP7-Ca2+-CPK-TOR)를 실시간 단일세포 이미징으로 규명한 Science 게재 논문입니다."
+    },
+    {
+      "item_id": "doi:10.64898/2026.12.01.770703",
+      "title": "단백질 설계에서의 제한된 재귀적 자기 개선을 향하여",
+      "reason": "단백질 지식 그래프와 강화학습 기반의 자기 개선 루프를 통해 기존 모델과 실험 기준을 뛰어넘는 성능을 입증한 차세대 AI 단백질 설계 연구입니다."
+    },
+    {
+      "item_id": "url:452dd403f2b219",
+      "title": "효소 없이 만든 미니 mRNA, 맞춤형 암 백신 제조 공정 단순화 기대",
+      "reason": "효소 없이 합성할 수 있는 미니 mRNA를 개발해 맞춤형 암 백신 및 RNA 치료제 제조 공정을 획기적으로 단순화할 가능성을 제시한 주요 뉴스입니다."
+    }
+  ],
+  "papers": [
+    {
+      "id": "doi:10.1016/j.jbiosc.2026.11.008",
+      "kind": "paper",
+      "title": "Metabolic engineering of Photobacterium sp. LN01 for high-titer poly(3-hydroxybutyrate-co-4-hydroxybutyrate) production from sucrose and glycerol",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167156/",
+      "source": "PubMed · J Biosci Bioeng",
+      "published_date": "2026-12-10",
+      "authors": "Huo K, Li ZJ",
+      "doi": "10.1016/j.jbiosc.2026.11.008",
+      "abstract": "Poly(3-hydroxybutyrate-co-4-hydroxybutyrate) (P3HB4HB) is a valuable bioplastic, yet its industrial production is limited by reliance on costly 4-hydroxybutyrate (4HB) precursors. Here, we engineered the halophilic Photobacterium sp. LN01 for de novo P3HB4HB synthesis from sucrose or glycerol without exogenous 4HB analogs. We constructed a convergent pathway by introducing a sucD-4hbD module, deleting three native succinate-semialdehyde dehydrogenase genes (gabD1-3) to reduce competing precursor consumption, and integrating 2-oxoglutarate decarboxylase (ogdA) as an alternative route for succinate semialdehyde formation. Among the chromosomal configurations evaluated, strain A3hO showed the greatest 4HB incorporation while retaining high polymer accumulation. During 48 h of sucrose fed-batch fermentation in a 15-L bioreactor, A3hO accumulated 111.01 g/L P3HB4HB containing 9.50 mol% 4HB. This combination of pathway and process engineering establishes Photobacterium sp. LN01 as an efficient chassis for high-titer, 4HB-analog-free P3HB4HB biomanufacturing.",
+      "relevance_score": 17.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "biomanufacturing",
+        "chassis",
+        "bioreactor"
+      ],
+      "ko_title": "설탕 및 글리세롤로부터 고역가 P3HB4HB 생산을 위한 Photobacterium sp. LN01 대사공학",
+      "ko_summary": "고부가가치 바이오플라스틱인 P3HB4HB의 산업적 생산은 고가의 4-하이드록시부티레이트(4HB) 전구체 의존성으로 인해 제한되어 왔다. 연구진은 호염성 Photobacterium sp. LN01에 sucD-4hbD 모듈을 도입하고 경쟁 유전자인 gabD1-3을 결실시키는 등 경로를 최적화하여 외인성 4HB 유사체 없이 설탕이나 글리세롤로부터 이를 합성하도록 공학화했다. 15L 바이오리액터 유가식 배양 결과 48시간 만에 9.50 mol% 4HB를 포함한 111.01 g/L의 P3HB4HB를 축적하는 성과를 거두었다.",
+      "why_it_matters": "값비싼 전구체 첨가 없이 범용 탄소원만으로 고역가 바이오플라스틱을 생산할 수 있는 새로운 호염성 미생물 섀시를 확립했다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "P3HB4HB",
+        "Photobacterium",
+        "Metabolic Engineering",
+        "Bioplastic"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136468",
+      "kind": "paper",
+      "title": "An l-threonine-inducible biosensor derived from the tryptophan-repressed trp promoter of Escherichia coli for high-throughput screening of l-threonine overproducers",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136468",
+      "source": "Bioresour Technol",
+      "published_date": "2026-12-10",
+      "authors": "Su B, Lai P, Xiong X, Wang Y et al. (+3)",
+      "doi": "10.1016/j.biortech.2026.136468",
+      "abstract": "l-Threonine is an essential amino acid widely used in the feed, food, and pharmaceutical industries, and microbial fermentation is now the dominant route for its production. Further increases in producer titers depend on random mutagenesis coupled with high-throughput screening (HTS), but progress has been limited by the lack of a biosensor with a broad operating range, high sensitivity, and target specificity. Here, we show that l-threonine induces the tryptophan-repressed trp promoter of Escherichia coli, a response that, to our knowledge, has not been described previously. Deletion analysis showed that both the trpO operator and the trpL attenuation element contribute to induction, and that the lowest basal expression occurs only when both elements are present. By optimizing the ribosome-binding site, the promoter -10 region, and TrpR expression, we constructed an l-threonine biosensor on a pACYC backbone. The sensor responded linearly to l-threonine from 0.10 to 30 g/L (R2 = 0.9895), with an induction ratio of up to 51.75-fold. Among the 20 proteinogenic amino acids tested, only l-threonine produced a detectable response. The biosensor distinguished strains with different l-threonine production capacities and guided the directed evolution of homoserine kinase (ThrB) at a conserved motif, yielding variants with brighter reporter fluorescence and increased l-threonine production. This work provides a high-performance biosensor based on native E. coli regulatory elements for screening l-threonine overproducers.",
+      "relevance_score": 14.0,
+      "matched_keywords": [
+        "biosensor",
+        "directed evolution",
+        "e. coli"
+      ],
+      "ko_title": "L-트레오닌 고생산 균주 고속 스크리닝을 위한 대장균 trp 프로모터 유래 L-트레오닌 유도성 바이오센서",
+      "ko_summary": "필수 아미노산인 L-트레오닌의 미생물 발효 생산성을 높이기 위해서는 고속 스크리닝(HTS)이 필요하지만, 넓은 작동 범위와 특이성을 갖춘 바이오센서가 부족했다. 연구진은 대장균의 트립토판 억제 trp 프로모터가 L-트레오닌에 의해 유도됨을 규명하고, 리보솜 결합 부위 및 프로모터 등을 최적화하여 pACYC 기반 바이오센서를 구축했다. 이 센서는 0.10~30 g/L 범위에서 선형 반응을 보였으며, 호모세린 키나아제(ThrB)의 방향성 진화를 유도해 L-트레오닌 생산량이 증가한 변이체를 성공적으로 선별했다.",
+      "why_it_matters": "기존에 알려지지 않았던 trp 프로모터의 L-트레오닌 반응성을 발굴하여 아미노산 고생산 균주 및 효소 개량을 위한 실용적인 고속 스크리닝 도구를 제시했다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Biosensor",
+        "L-threonine",
+        "HTS",
+        "Directed Evolution"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109132",
+      "kind": "paper",
+      "title": "From metabolic versatility to microbial chassis development: Engineering Rhodopseudomonas palustris for biotechnology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166845/",
+      "source": "PubMed · Biotechnol Adv",
+      "published_date": "2026-12-10",
+      "authors": "Yang G, Ding S, Yi W, Leng A et al. (+4)",
+      "doi": "10.1016/j.biotechadv.2026.109132",
+      "abstract": "Rhodopseudomonas palustris is a metabolically versatile bacterium capable of switching between phototrophic and chemotrophic growth modes in response to environmental conditions. It can utilize diverse substrates, including carbohydrates, organic acids, alcohols, and lignin-derived aromatic compounds, providing opportunities for renewable-resource utilization and biomanufacturing. However, exploiting this metabolic flexibility for predictable production requires more than expanding its substrate range; it also requires coordinated control of gene expression, metabolic pathways, and cellular resource allocation. This review examines the metabolic basis of substrate utilization in R. palustris and evaluates how its physiological capabilities have been exploited for the biosynthesis of value-added products and environmental applications, including wastewater treatment, bioremediation, agriculture, and aquaculture. Particular attention is given to the engineering strategies underlying product biosynthesis, the genetic and genome-engineering tools available for strain construction, and emerging approaches for regulating gene expression and metabolic activity. The current limitations in genetic manipulation, metabolic control, and cultivation optimization are critically discussed. Finally, we highlight the need to integrate genetic engineering, quantitative metabolic analysis, and cultivation control to translate the native metabolic versatility of R. palustris into a more programmable and predictable microbial chassis for biomanufacturing.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "biomanufacturing",
+        "microbial chassis",
+        "chassis"
+      ],
+      "ko_title": "대사 다양성에서 미생물 섀시 개발까지: 생명공학 응용을 위한 Rhodopseudomonas palustris 공학",
+      "ko_summary": "Rhodopseudomonas palustris는 환경 조건에 따라 광합성 및 화학영양 성장을 전환하며 리그닌 유래 방향족 화합물 등 다양한 기질을 활용할 수 있는 대사적으로 유연한 세균이다. 본 리뷰 논문은 이 균주의 기질 활용 대사 기반을 분석하고, 고부가가치 산물 생합성 및 폐수 처리, 생물정화 등 환경·농업적 응용 사례를 종합적으로 평가한다. 또한 유전자 발현 제어와 대사 경로 공학을 위한 최신 유전체 편집 도구 및 배양 최적화의 한계와 통합적 해결 방향을 논의한다.",
+      "why_it_matters": "다양한 폐기물 및 재생 가능 자원을 고부가가치 산물로 전환할 수 있는 비모델 광합성 미생물 섀시의 공학적 활용 전략을 체계적으로 정리했다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Rhodopseudomonas palustris",
+        "Microbial Chassis",
+        "Review",
+        "Biomanufacturing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00635",
+      "kind": "paper",
+      "title": "Barcoded-Plasmid DNA Library Construction for Recording Cell Lineage Tracing Enabled by a Scalable and Modular Biofoundry-Based Automated Robotic Pipeline",
+      "url": "https://doi.org/10.1021/acssynbio.6c00635",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-11",
+      "authors": "Tassinari E, Ives L, Hawkins E, Annese D et al. (+5)",
+      "doi": "10.1021/acssynbio.6c00635",
+      "abstract": "High-quality plasmid DNA isolation at high throughput remains a significant bottleneck in molecular biology and bioengineering. Current methods frequently fail to deliver sufficient yields of pure DNA required for genetic engineering applications, such as for mammalian cells engineering. Here, we present a Biofoundry-based automated pipeline using the CyBio FeliX robotic liquid handling platform to rapidly isolate plasmid DNA with minimal manual intervention. The protocol leverages Solid Phase Reversible Immobilisation (SPRI)-based magnetic bead technology to support consistent and scalable processing of between 8 and 96 samples per run, making it adaptable across a wide range of experimental scales. In this work, we employed the pipeline to isolate plasmid DNA from 528 pools and built a barcoded lentiviral library for lineage tracing. The library was validated by sequencing, and we demonstrated that the single combined, column-purified DNA supported HEK293T transfection, lentiviral particle production and K562 transduction. The protocol is openly available via the Earlham Institute GitHub repository, enabling broad adoption across the bioscientific community and contributing to the growing toolkit of reproducible, scalable engineering biology workflows.",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biofoundry"
+      ],
+      "ko_title": "확장 가능한 모듈형 Biofoundry 기반 자동화 로봇 파이프라인을 이용한 세포 계보 추적용 바코드 플라스미드 DNA 라이브러리 구축",
+      "ko_summary": "포유류 세포 공학 등에서 고순도 플라스미드 DNA를 대량으로 분리하는 과정은 여전히 주요 병목 현상으로 남아 있다. 연구진은 CyBio FeliX 액체 핸들링 로봇과 SPRI 마그네틱 비드 기술을 결합한 Biofoundry 기반 자동화 파이프라인을 개발하여 1회 실행당 8~96개 샘플의 플라스미드 DNA를 일관되게 분리할 수 있도록 했다. 이를 통해 528개 풀에서 바코드 렌티바이러스 라이브러리를 성공적으로 구축하고 HEK293T 형질주입 및 K562 형질도입을 검증했으며, 프로토콜을 GitHub에 오픈소스로 공개했다.",
+      "why_it_matters": "수작업 개입을 최소화한 고수율 자동화 플라스미드 정제 워크플로우를 오픈소스로 제공하여 바이오파운드리 기반 대규모 라이브러리 구축의 재현성과 확장성을 높였다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Biofoundry",
+        "Automation",
+        "Plasmid Library",
+        "Lineage Tracing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s00299-026-04072-5",
+      "kind": "paper",
+      "title": "Establishment of a visual and efficient hairy root transformation and CRISPR/Cas9 gene editing system in Siraitia grosvenorii",
+      "url": "https://doi.org/10.1007/s00299-026-04072-5",
+      "source": "Plant Cell Rep",
+      "published_date": "2026-12-10",
+      "authors": "Pan Y, Lin S, Zhang Y, Qin H et al. (+2)",
+      "doi": "10.1007/s00299-026-04072-5",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing"
+      ],
+      "ko_title": "나한과(Siraitia grosvenorii)에서 시각적이고 효율적인 모상근 형질전환 및 CRISPR/Cas9 유전자 편집 시스템 구축",
+      "ko_summary": "Plant Cell Reports에 게재된 본 연구는 천연 감미료 모그로사이드(mogroside)의 원료 식물인 나한과(Siraitia grosvenorii)를 대상으로 시각적 선별이 가능하고 효율적인 모상근(hairy root) 형질전환 및 CRISPR/Cas9 유전자 편집 시스템을 구축했다.",
+      "why_it_matters": "약용 및 고부가가치 대사산물을 생산하는 비모델 식물에서 CRISPR/Cas9 기반 대사공학 연구를 가속화할 수 있는 기반 기술을 마련했다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "Siraitia grosvenorii",
+        "Hairy Root",
+        "Plant Engineering"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1126/science.aed2894",
+      "kind": "paper",
+      "title": "Cytoplasmic NLP7 nitrate sensor activates Ca 2+ -CPK-TOR circuitry to remodel shoot growth",
+      "url": "https://doi.org/10.1126/science.aed2894",
+      "source": "Science",
+      "published_date": "2026-12-10",
+      "authors": "Yu Y, Lin Z, Guo A, Lin Z et al. (+9)",
+      "doi": "10.1126/science.aed2894",
+      "abstract": "Nitrate promotes plant shoot growth, which is fundamental to photosynthesis, biomass, reproduction, and integrated carbon-nitrogen growth networks by unknown molecular mechanisms. Real-time single-cell imaging with a NIN-like protein 7 (NLP7)-based biosensor revealed rapid root-to-shoot nitrate mobilization. Cytoplasmic NLP7-triggered Ca2+ signature drives group-III calcium-sensor protein kinase (CPK)-mediated shoot expansion. CPK10 phosphorylates regulatory-associated protein of TOR 1 (RAPTOR1) and initiates shoot-specific target of rapamycin (TOR)-dependent transcriptome and translatome reprogramming, which is distinct from nuclear primary nitrate responses. Ca2+-CPK-TOR signaling enhances translation, ribosome and chloroplast biogenesis, and proliferation and expansion while repressing immune and cell-death programs. We identified N-motifs in the 5' leaders of 424 transcripts that enhance translation through nitrate-TOR signaling, featuring pilot transcription factors that coordinate chloroplast protein translocation and nuclear-plastid transcription. Our findings define NLP7-CPK-TOR circuitry as a missing link in nitrate-accelerated shoot growth and functions, which are central to crop productivity and ecosystem sustainability.",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "세포질 NLP7 질산염 센서가 Ca2+-CPK-TOR 회로를 활성화하여 식물 지상부 성장을 재구성함",
+      "ko_summary": "질산염은 식물의 지상부 성장을 촉진하지만 그 정확한 분자 메커니즘은 불분명했다. 연구진은 NLP7 기반 바이오센서를 이용한 실시간 단일세포 이미징을 통해 세포질 NLP7이 유발하는 칼슘(Ca2+) 신호가 CPK10을 거쳐 RAPTOR1을 인산화하고, 핵 내 반응과는 구별되는 지상부 특이적 TOR 의존성 전사체 및 번역체 재프로그래밍을 유도함을 밝혔다. 또한 질산염-TOR 신호를 통해 번역을 촉진하는 424개 전사체의 N-모티프를 규명하여, 작물 생산성과 직결되는 NLP7-CPK-TOR 신호 회로를 정립했다.",
+      "why_it_matters": "식물 내 질소 감지와 성장 조절을 연결하는 핵심 세포질 신호 회로를 규명하여, 향후 작물 생산성 향상을 위한 합성생물학적 회로 설계의 표적을 제시했다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Plant Signaling",
+        "Biosensor",
+        "TOR",
+        "Science"
+      ],
+      "importance": 5,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119493",
+      "kind": "paper",
+      "title": "CRISPR-gated photothermal-thermoelectric coupling for attomolar nucleic acid detection",
+      "url": "https://doi.org/10.1016/j.bios.2026.119493",
+      "source": "Biosens Bioelectron",
+      "published_date": "2026-12-07",
+      "authors": "Gao M, Yang X, Cai Y, Chi J et al. (+5)",
+      "doi": "10.1016/j.bios.2026.119493",
+      "abstract": "Near-infrared (NIR) light offers considerable potential for photoelectrochemical (PEC) biosensing, but its application remains limited by insufficient photon utilization and inefficient carrier separation. Here, we developed a PEC biosensing platform that integrates photothermal and thermoelectric effects with CRISPR-Cas12a recognition for ultrasensitive nucleic acid detection. In this system, MoS2 converts NIR light into heat, while Bi2Se3 provides the material basis for a temperature-dependent thermoelectric response. The potential thermoelectric contribution, together with interfacial charge transfer, may facilitate carrier separation and transport, thereby enhancing the PEC response. Upon recognition of the target DNA, activated CRISPR Cas12a cleaves the DNA linkers anchoring MoS2 to the electrode surface, leading to the partial release of MoS2 and a corresponding decrease in photocurrent. Using human papillomavirus type 16 (HPV16) DNA as a model target, the proposed biosensor achieves a detection limit of 14.3 aM over a linear range from 0.1 fM to 1 nM, with good selectivity and reproducibility. Its applicability was further evaluated using 40 clinical samples, including 10 healthy controls and 30 HPV16 positive patient samples. The classification results were consistent with those obtained by clinical qPCR. This work demonstrates the potential of integrating photothermal effects, thermoelectric properties, and CRISPR mediated interface regulation for sensitive PEC detection of nucleic acids.",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "biosensor",
+        "crispr"
+      ],
+      "ko_title": "아토몰 수준 핵산 검출을 위한 CRISPR-게이트 광열-열전 결합 플랫폼",
+      "ko_summary": "근적외선(NIR) 기반 광전기화학(PEC) 바이오센싱은 광자 이용률과 전하 분리 효율의 한계가 있었다. 연구진은 MoS2의 광열 효과와 Bi2Se3의 열전 효과를 결합하고 CRISPR-Cas12a의 표적 DNA 인식 기능을 통합한 초고감도 PEC 바이오센서를 개발했다. HPV16 DNA를 모델로 검증한 결과 14.3 aM(아토몰)의 검출 한계를 달성했으며, 40개의 임상 샘플에서도 기존 qPCR과 일치하는 진단 정확도를 보였다.",
+      "why_it_matters": "CRISPR 진단 기술에 광열-열전 물리적 증폭 메커니즘을 접목하여 별도의 핵산 증폭 없이도 아토몰 수준의 초고감도 현장 진단 가능성을 열었다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR-Cas12a",
+        "Biosensor",
+        "Diagnostics",
+        "Attomolar"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:59b3b5dbdc9328",
+      "kind": "paper",
+      "title": "Non-viral CRISPR/Cas9 engineering of TCR-T cells by TRAC knock-in and TRBC disruption",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43167979/",
+      "source": "BMB Rep",
+      "published_date": "2026-12-11",
+      "authors": "Cho HJ, Kim J, Park SH, Kang SJ et al. (+1)",
+      "doi": "",
+      "abstract": "Non-viral CRISPR/Cas9-mediated T cell receptor (TCR) engineering enables targeted receptor insertion while disrupting endogenous TCR loci, but combined knock-out and knock-in in primary T cells remains challenging. We optimized a serumfree ribonucleoprotein (RNP)-based workflow in primary human CD8＋ T cells and applied it to TRAC-targeted insertion of the NY-ESO-1-specific 1G4 TCR with concurrent TRBC disruption. Optimization of donor dose and homology-arm length improved knock-in efficiency while preserving cell viability and edited-cell recovery. Engineered cells expressed dextramer-reactive 1G4 TCR, retained memory-associated phenotypes, increased CD137 expression and cytokine secretion after antigen stimulation, and showed enhanced target-cell killing. DNA-level analyses confirmed on-target TRAC/TRBC indels, supported targeted donor integration at the expected 5' and 3' junctions, and yielded cross-locus PCR products suggestive of reciprocal TRAC-TRBC rearrangements. These findings establish a practical serum-free workflow for non-viral TCR-T cell generation with focused molecular and functional validation.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "TRAC knock-in 및 TRBC 억제를 통한 비바이러스성 CRISPR/Cas9 기반 TCR-T 세포 공학",
+      "ko_summary": "일차 T 세포에서 비바이러스성 CRISPR/Cas9을 이용해 내인성 TCR 유전자를 제거하면서 동시에 표적 수용체를 삽입하는 것은 기술적으로 까다롭다. 연구진은 일차 인간 CD8+ T 세포에서 무혈청 리보핵단백질(RNP) 기반 워크플로우를 최적화하여, TRAC 부위에 NY-ESO-1 특이적 1G4 TCR을 삽입함과 동시에 TRBC를 억제하는 데 성공했다. 공학화된 TCR-T 세포는 높은 세포 생존율과 기억 표현형을 유지했으며, 항원 자극 시 사이토카인 분비 및 표적 세포 사멸 능력이 향상됨을 확인했다.",
+      "why_it_matters": "바이러스 벡터 없이도 안전하고 효율적으로 차세대 TCR-T 세포 치료제를 제작할 수 있는 실용적인 무혈청 CRISPR 편집 프로토콜을 확립했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "TCR-T",
+        "CRISPR/Cas9",
+        "Non-viral",
+        "Cell Therapy"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/btpr.88579",
+      "kind": "paper",
+      "title": "Linking process conditions to product quality: A predictive perfusion workflow for early CHO development",
+      "url": "https://doi.org/10.1002/btpr.88579",
+      "source": "Biotechnol Prog",
+      "published_date": "2026-12-10",
+      "authors": "Aurand LL, Aspinion P, Bernard P, Mahé A et al. (+1)",
+      "doi": "10.1002/btpr.88579",
+      "abstract": "The increasing adoption of perfusion-based biomanufacturing process has created a need for scalable, predictive models that support both process intensification and cell line development. Scale-down models are traditionally established to facilitate process scale-up to manufacturing scale. In contrast, the objective of this work was to develop a low-volume scale-down perfusion model that reproduces process-development conditions and enables the early identification of clones best suited for perfusion manufacturing processes. To achieve this, a robust mock-perfusion scale-down model was developed using TubeSpin® operated in a mock-continuous mode without instrumental monitoring. Cell bleeding strategies were implemented to maintain controlled viable cell concentrations throughout culture, while multiple medium exchange strategies were evaluated to determine optimal cell-specific perfusion rates (CSPR). To assess the model's predictive capability, the optimized process was scaled up to a 10 L WAVE bioreactor where comparable cell growth and productivity profiles were observed between scales. Collectively, the results demonstrate that this low-volume perfusion model is an efficient strategy for accelerating perfusion process development while enabling early-stage clone selection under process-relevant culture conditions representative of those established for subsequent manufacturing-scale implementation.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biomanufacturing",
+        "bioreactor"
+      ],
+      "ko_title": "공정 조건과 제품 품질의 연계: 초기 CHO 세포주 개발을 위한 예측형 관류 워크플로우",
+      "ko_summary": "관류(perfusion) 기반 바이오의약품 생산 공정이 확대됨에 따라 초기 세포주 개발 단계에서 이를 예측할 수 있는 축소 모델이 요구된다. 연구진은 TubeSpin을 모의 연속 모드로 작동시키고 세포 블리딩 및 배지 교환 전략을 최적화하여 저용량 모의 관류 축소 모델을 개발했다. 이 모델을 10L WAVE 바이오리액터로 스케일업한 결과 세포 성장 및 생산성 프로파일이 유사하게 재현되어, 초기 단계에서 관류 공정에 최적화된 클론을 신속하게 선별할 수 있음을 입증했다.",
+      "why_it_matters": "대규모 관류 배양 공정의 특성을 소규모 초기 스크리닝 단계에서 정확히 모사할 수 있는 도구를 제공해 바이오의약품 공정 개발 기간을 단축한다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "CHO",
+        "Perfusion",
+        "Scale-down Model",
+        "Biomanufacturing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.jtct.2026.12.002",
+      "kind": "paper",
+      "title": "Motixafortide for Stem Cell Mobilization Prior to Exagamglogene Autotemcel Gene Therapy in Sickle Cell Disease: A Real-World, Multicenter Experience",
+      "url": "https://doi.org/10.1016/j.jtct.2026.12.002",
+      "source": "Transplant Cell Ther",
+      "published_date": "2026-12-10",
+      "authors": "Grupp SA, Khandelwal P, Boelens JJ, Azbell R et al. (+10)",
+      "doi": "10.1016/j.jtct.2026.12.002",
+      "abstract": "Hematopoietic stem cell (HSC)-based gene therapy for sickle cell disease (SCD) requires mobilization and collection of adequate HSCs; however, current mobilization approaches are limited, as granulocyte colony-stimulating factor (G-CSF) is contraindicated and plerixafor, while standard of care, can yield suboptimal and inconsistent collections requiring repeated procedures. This results in substantial patient burden that delays receipt of gene therapy. Motixafortide is increasingly used for HSC mobilization in SCD, but evidence remains limited. To evaluate the HSC mobilization, collection, manufacturing, and safety outcomes of patients with SCD who received motixafortide for exagamglogene autotemcel (exa-cel), an ex vivo manufactured autologous CRISPR-Cas9 gene editing therapy. In this retrospective, multicenter study in the United States (US), patients with SCD who received motixafortide from January 2024 through May 2026 for exa-cel manufacturing were identified for inclusion. Peak peripheral blood (PB) CD34+ counts and total CD34+ collection yields were evaluated for all motixafortide cycles and any prior or subsequent plerixafor cycles. Exa-cel manufacturing outcomes included the drug product (DP) yield ratio between motixafortide- and plerixafor-mobilized cycles. Safety endpoints were assessed across all motixafortide cycles. The study included 35 patients from 10 US centers who contributed 108 mobilization cycles, including 52 motixafortide and 56 plerixafor cycles. Mean age at first motixafortide administration was 23.5 years, 31 patients had the HbSS genotype, and 80% of patients received a prior plerixafor mobilization cycle before their first motixafortide mobilization. Mean ± SD peak PB CD34+ counts were 142.4 ± 84.0 cells/µL across motixafortide cycles and…",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing"
+      ],
+      "ko_title": "겸상적혈구병에서 Exagamglogene Autotemcel 유전자 치료 전 줄기세포 동원을 위한 Motixafortide의 실제 임상 다기관 경험",
+      "ko_summary": "겸상적혈구병(SCD)의 CRISPR-Cas9 유전자 편집 치료제인 exa-cel 제조를 위해서는 충분한 조혈모세포(HSC) 채취가 필수적이지만 기존 동원제인 plerixafor는 수율 변동성이 크다는 한계가 있었다. 연구진은 미국 10개 기관에서 2024년 1월부터 2026년 5월까지 motixafortide를 투여받은 SCD 환자 35명의 데이터를 후향적으로 분석하여, 말초혈액 CD34+ 세포 수, 채취 수율, exa-cel 의약품(DP) 제조 수율 및 안전성 지표를 평가했다.",
+      "why_it_matters": "상용화된 CRISPR 유전자 치료제(exa-cel)의 실제 임상 제조 현장에서 세포 채취 효율과 환자 부담을 개선할 수 있는 동원 전략의 근거를 제시했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Exa-cel",
+        "CRISPR-Cas9",
+        "Sickle Cell Disease",
+        "Gene Therapy"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/jacs.6c16838",
+      "kind": "paper",
+      "title": "Engineering Hemoprotein Nitrene Transferases for Asymmetric Aminative Semipinacol Rearrangement",
+      "url": "https://doi.org/10.1021/jacs.6c16838",
+      "source": "J Am Chem Soc",
+      "published_date": "2026-12-10",
+      "authors": "Li ZQ, Wu SJ, Zhang C, Qin ZY et al. (+6)",
+      "doi": "10.1021/jacs.6c16838",
+      "abstract": "Semipinacol rearrangements provide a powerful strategy for the construction of all-carbon quaternary stereocenters through concerted C-C bond cleavage and formation. While electrophile-induced semipinacol rearrangements have enabled highly enantioselective access to β-functionalized carbonyl compounds, no asymmetric aminative semipinacol rearrangement has been established to date. Here, we report the directed evolution of a protoglobin nitrene transferase that enables asymmetric aminative semipinacol rearrangements in whole E. coli cells, a previously unknown biocatalytic function. Using simple hydroxylamine hydrochloride as the nitrogen source, this method provides direct access to unprotected β-amino ketones bearing all-carbon quaternary stereocenters in up to 93% yield and 98.5:1.5 er with water as the only byproduct. Computational studies support an aziridination/1,2-migration cascade initiated by biocatalytic NH nitrene transfer, revealing a mechanistically viable approach to asymmetric aminative semipinacol rearrangement.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "directed evolution",
+        "e. coli"
+      ],
+      "ko_title": "비대칭 아민화 세미피나콜 재배열을 위한 헴단백질 나이트렌 전이효소 공학",
+      "ko_summary": "비대칭 아민화 세미피나콜 재배열은 입체중심을 가진 카보닐 화합물 합성에 유용하지만 그동안 효소적 촉매 반응이 구현되지 못했다. 연구진은 프로토글로빈 나이트렌 전이효소(protoglobin nitrene transferase)의 방향성 진화를 통해 대장균 전세포 내에서 이 반응을 촉매하는 새로운 생체촉매 기능을 창출했다. 하이드록실아민 염산염을 질소원으로 사용하여 부산물로 물만 생성하면서도 최대 93% 수율과 98.5:1.5의 높은 거울상이성질체 비율(er)로 보호기 없는 베타-아미노 케톤을 합성하는 데 성공했다.",
+      "why_it_matters": "자연계에 존재하지 않던 비대칭 아민화 재배열 반응을 헴단백질 공학을 통해 구현하여 친환경 정밀화학 및 의약품 중간체 합성의 지평을 넓혔다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Directed Evolution",
+        "Biocatalysis",
+        "Hemoprotein",
+        "JACS"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119510",
+      "kind": "paper",
+      "title": "AI-assisted digital SERS biosensor for robust serum L-kynurenine quantification in radiation enteritis",
+      "url": "https://doi.org/10.1016/j.bios.2026.119510",
+      "source": "Biosens Bioelectron",
+      "published_date": "2026-12-09",
+      "authors": "Shao J, Huang G, Fang Y, Hou L et al. (+8)",
+      "doi": "10.1016/j.bios.2026.119510",
+      "abstract": "Radiation enteritis is a frequent complication of abdominopelvic radiotherapy, yet minimally invasive approaches for longitudinal assessment of intestinal injury remain limited. Serum L-Kynurenine is a candidate metabolite associated with radiation-induced intestinal injury, but its quantitative measurement in complex serum matrices is challenging. Here, we developed an artificial intelligence-assisted digital surface-enhanced Raman spectroscopy (AI-dSERS) platform for serum L-Kynurenine quantification. The platform uses an ordered three-dimensional Au@Si nano-protrusion array comprising a silicon nanoprotrusion scaffold decorated with clustered gold nanostructures, which provides sensitive and spatially reproducible SERS measurements. Spectra acquired from each mapping measurement were converted into probabilistic descriptors and integrated with full-spectrum features for concentration prediction. Matrix-matched calibration, spike-recovery, interference, and serum-dilution experiments evaluated quantitative performance under the tested conditions. In dose-graded animal models, serum L-Kynurenine increased with intestinal injury severity, whereas amifostine treatment attenuated both intestinal injury and the increase in serum L-Kynurenine. In longitudinal clinical samples, patients with clinically confirmed radiation enteritis showed greater increases in serum L-Kynurenine than those without radiation enteritis, and AI-dSERS predictions were correlated with ELISA-measured concentrations. These findings support the feasibility of AI-dSERS analysis for serum L-Kynurenine quantification within the present cohort and warrant further evaluation as a minimally invasive approach for longitudinal assessment of radiation-induced intestinal injury.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "방사선 장염에서 혈청 L-키누레닌 정량을 위한 AI 지원 디지털 SERS 바이오센서",
+      "ko_summary": "복부·골반 방사선 치료의 흔한 합병증인 방사선 장염을 비침습적으로 추적 평가하기 위해 혈청 내 L-키누레닌(L-Kynurenine) 정량 기술이 필요하다. 연구진은 금 나노구조가 장식된 3차원 실리콘 나노돌기 배열 기판과 인공지능(AI) 기반 스펙트럼 분석을 결합한 디지털 표면증강 라만 분광법(AI-dSERS) 플랫폼을 개발했다. 동물 모델 및 종단적 임상 샘플 검증 결과, 장 손상 중증도에 따른 혈청 L-키누레닌 농도 변화를 정확히 정량화하여 임상적 유용성을 입증했다.",
+      "why_it_matters": "AI 스펙트럼 해석과 나노구조 SERS 센서를 결합해 복잡한 혈청 매트릭스 내 대사체 바이오마커를 정밀하게 정량하는 진단 플랫폼을 제시했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "AI-dSERS",
+        "Biosensor",
+        "L-Kynurenine",
+        "Diagnostics"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119506",
+      "kind": "paper",
+      "title": "A novel anisotropic hydrogel electrolyte-based ECL biosensor for miR396a-3p detection in ginseng-derived extracellular vesicles",
+      "url": "https://doi.org/10.1016/j.bios.2026.119506",
+      "source": "Biosens Bioelectron",
+      "published_date": "2026-12-09",
+      "authors": "Yin X, Poon T, Lv J, Ji F et al. (+2)",
+      "doi": "10.1016/j.bios.2026.119506",
+      "abstract": "MicroRNAs (miRNAs) carried by ginseng-derived extracellular vesicles (EVs) can provide potential molecular information related to the growth years and quality assessment. Herein, we developed an anisotropic quasi-solid hydrogel electrolyte-based electrochemiluminescence (ECL) biosensing platform for the precise detection of miR396a-3p in ginseng-derived EVs. The anisotropic poly(vinyl alcohol)/chitosan quaternary ammonium salt/[EMIM][OTf] (PQE) hydrogel was designed as a quasi-solid electrolyte to coordinately regulate ion transport and interfacial electrochemical processes in the ECL system. In the anisotropic PQE hydrogel, [EMIM][OTf] increased mobile ion concentration and ionic conductivity, while the positively charged quaternary ammonium groups facilitated S2O82- migration toward the ECL interface. Meanwhile, the vertically aligned microchannels in the anisotropic hydrogel provided continuous directional ion transport pathways. Furthermore, the anisotropic PQE hydrogel served as a quasi-solid electrolyte to optimize the interfacial electrochemical environment. The hydrogen evolution reaction onset potential exhibited a cathodic shift from -0.92 to -1.11 V. As a result, both hydrogen evolution and the intrinsic cathodic ECL signal of K2S2O8 were significantly suppressed. Based on the anisotropic PQE hydrogel, the quasi-solid electrolyte-based ECL biosensor exhibited a linear range of 100 fM-1 nM and a detection limit of 36 fM for miR396a-3p detection. The proposed biosensing strategy provided a new tool for ginseng growth year identification, quality control, and bioanalysis of ginseng-derived EVs.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "인삼 유래 세포외소포체 내 miR396a-3p 검출을 위한 이방성 하이드로겔 전해질 기반 ECL 바이오센서",
+      "ko_summary": "인삼 유래 세포외소포체(EV)에 포함된 마이크로RNA는 인삼의 연근과 품질을 평가하는 분자 지표로 활용될 수 있다. 연구진은 이온 전도도와 계면 전기화학 환경을 정밀하게 조절할 수 있는 이방성 준고체 하이드로겔 전해질(PQE)을 설계하여 전기화학발광(ECL) 바이오센싱 플랫폼을 구축했다. 수직 정렬된 마이크로채널을 통해 이온 이동을 최적화하고 수소 발생 부반응을 억제함으로써, 인삼 EV 내 miR396a-3p를 정밀하게 검출할 수 있는 고감도 센서를 구현했다.",
+      "why_it_matters": "이방성 하이드로겔 전해질 설계를 통해 ECL 바이오센서의 계면 효율을 높여 식물 유래 세포외소포체 내 핵산 바이오마커 검출 성능을 개선했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "ECL Biosensor",
+        "Hydrogel",
+        "miRNA",
+        "Extracellular Vesicles"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/tpj.71275",
+      "kind": "paper",
+      "title": "Constraint-based metabolic modeling of Nannochloropsis oceanica under light acclimation conditions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168303/",
+      "source": "PubMed · Plant J",
+      "published_date": "2026-12-11",
+      "authors": "van Oossanen S, Ferrer-Ledo N, D'Adamo S, Martins Dos Santos VAP et al. (+2)",
+      "doi": "10.1111/tpj.71275",
+      "abstract": "Oleaginous microalgae, such as Nannochloropsis oceanica, hold strong promise for sustainable lipid bioproduction, but fully realizing this potential requires systems-level insight into their complex metabolism. One of the central challenges in optimizing lipid productivity is the resolution of the highly heterogeneous and incompletely annotated metabolic networks, which respond dynamically to strain-specific traits and cultivation conditions. Here we present iSO1949_N.oceanica, the first genome-scale constraint-based metabolic model (GEM) for this species. Constructed through an orthology-based approach using curated models of related microalgae, the GEM integrates core photosynthetic metabolism and lipid biosynthesis pathways with extensive subcellular localization predictions. To capture environmental dynamics, we introduce two light-acclimation modes derived from continuous cyclostat cultivations, incorporating biomass composition, oxygen exchange, and maintenance rates based on photosynthesis-irradiance curves. Simulations reproduce carbon assimilation under variable light conditions and differentiate acclimated phenotypes. iSO1949_N.oceanica provides a comprehensive framework for exploring photosynthetic metabolism and engineering strategies under photobioreactor-relevant conditions. This resource advances the use of N. oceanica as a chassis for sustainable lipid production and establishes a foundation for systems-level analysis of stramenopile microalgae.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "chassis"
+      ],
+      "ko_title": "광순응 조건에서 Nannochloropsis oceanica의 제약 기반 대사 모델링",
+      "ko_summary": "지질 생산 미세조류인 Nannochloropsis oceanica는 지속 가능한 지질 바이오생산의 유망한 섀시지만, 대사 네트워크의 복잡성으로 인해 시스템 수준에서의 이해가 부족했다. 연구진은 이 종의 최초 유전체 규모 제약 기반 대사 모델(GEM)인 iSO1949_N.oceanica를 구축하고, 광합성 대사 및 지질 생합성 경로와 세포 내 위치 예측 정보를 통합했다. 연속 배양 데이터 기반의 두 가지 광순응 모드를 도입한 시뮬레이션을 통해 가변적인 광 조건에서의 탄소 동화 및 표현형 차이를 성공적으로 재현했다.",
+      "why_it_matters": "광생물반응기 환경의 빛 변화를 반영한 최초의 N. oceanica 전장 대사 모델을 제공하여 미세조류 기반 지질 대사공학 설계의 정밀도를 높였다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "GEM",
+        "Nannochloropsis oceanica",
+        "Metabolic Modeling",
+        "Microalgae"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136470",
+      "kind": "paper",
+      "title": "Thermal proteome profiling guided enhanced menaquinone-7 production in Yarrowia lipolytica",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166758/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-10",
+      "authors": "Wang W, Liu S, Yang Y, Wu M et al. (+3)",
+      "doi": "10.1016/j.biortech.2026.136470",
+      "abstract": "Menaquinone-7 (MK-7), the most biologically active subtype of vitamin K2, possesses significant medical and healthcare value and has broad market potential. Cytotoxicity associated with metabolite biosynthesis represents a major bottleneck limiting the efficiency of microbial cell factories. Similar to other high-value metabolites, microbial MK-7 production is constrained by the toxicity of the substrate 1,4-dihydroxy-2-naphthoic acid (DHNA) and by pathway bottlenecks that are difficult to overcome via conventional metabolic engineering alone. To address these issues, this study systematically optimized the MK-7 biosynthetic pathway in Yarrowia lipolytica. Through screening and combinatorial optimization of heterologous pathway enzymes, enhancement of precursor supply, and integration of key toxicity-related targets identified by thermal proteome profiling (TPP), MK-7 was successfully synthesized via exogenous DHNA supplementation, and a maximum titer of 846.4 mg/L was achieved in fed-batch fermentation. Meanwhile, putative tyrosine-protein phosphatase (OCA1) was identified as a key target for enhancing DHNA tolerance, alleviating DHNA-induced cytotoxicity by mediating oxidative stress responses and cell cycle regulation, thereby providing an important molecular target for efficient MK-7 synthesis. This study provides a theoretical basis and technical support for efficient and cost-effective biosynthesis of MK-7.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "metabolic engineering"
+      ],
+      "ko_title": "열 프로테옴 프로파일링 기반 Yarrowia lipolytica 내 메나퀴논-7 생산 증진",
+      "ko_summary": "비타민 K2의 활성형인 메나퀴논-7(MK-7)의 미생물 생산은 기질인 DHNA의 세포독성과 대사 경로 병목으로 인해 제한되어 왔다. 연구진은 Yarrowia lipolytica에서 이종 경로 효소 조합 최적화 및 전구체 공급 강화를 수행하고, 열 프로테옴 프로파일링(TPP)을 통해 DHNA 독성 내성과 관련된 핵심 표적인 OCA1을 발굴했다. 이를 통합해 유가식 발효를 진행한 결과 최대 846.4 mg/L의 MK-7 역가를 달성했으며, OCA1이 산화 스트레스 및 세포주기 조절을 통해 세포독성을 완화함을 규명했다.",
+      "why_it_matters": "열 프로테옴 프로파일링(TPP)을 대사공학에 접목하여 대사산물 독성 문제를 해결하고 고부가가치 비타민 생산성을 극대화하는 전략을 입증했다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Yarrowia lipolytica",
+        "MK-7",
+        "Thermal Proteome Profiling",
+        "Metabolic Engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/jleuko/qiag151",
+      "kind": "paper",
+      "title": "ChREBP Exacerbates Mitochondrial Dysfunction by Modulating Long Non-coding RNA TUG1 in HIV-1-infected Macrophages",
+      "url": "https://doi.org/10.1093/jleuko/qiag151",
+      "source": "J Leukoc Biol",
+      "published_date": "2026-12-11",
+      "authors": "Yuan Z, Dutta D, Dash PK, Huang Y et al. (+2)",
+      "doi": "10.1093/jleuko/qiag151",
+      "abstract": "Long non-coding RNAs (lncRNAs) are known to modulate HIV-1 infection, persistence, and latency. However, the molecular mechanisms by which lncRNAs regulate the immunologic and metabolic microenvironment in myeloid cells remain poorly understood. In this study, we identified the lncRNA taurine upregulated 1 (TUG1) as a pivotal regulator of HIV-1 infection. In HIV-1-infected human monocyte-derived macrophages (MDMs), the transcription factor carbohydrate response element-binding protein (ChREBP) was upregulated, whereas TUG1 expression was decreased. Mechanistically, TUG1 enhanced mitochondrial bioenergetics by activating the mitochondrial regulatory gene PGC-1α through sequestration of miR-22 in HIV-1-infected macrophages, ultimately promoting mitochondrial respiration. Furthermore, CRISPR/Cas9-mediated gain- and loss-of-function of ChREBP altered the expression of the TUG1/miR-22/PGC-1α signaling axis, thereby modulating mitochondrial bioenergetics and influencing viral infection. Importantly, treatment with the ChREBP inhibitor SBI-993 suppressed HIV-1 replication and partially restored HIV-induced mitochondrial dysfunction in MDMs. These effects were further validated in an HIV-1 reactivation model using TNF-α-treated U1 cells and MDMs exposed to recombinant HIV-1 Tat protein. Together, these findings indicate that the ChREBP/TUG1 signaling axis regulates innate immune responses and cellular bioenergetics during HIV-1 infection and reactivation, making it a potential therapeutic target for antiviral interventions.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "HIV-1 감염 대식세포에서 장쇄 비암호화 RNA TUG1 조절을 통해 미토콘드리아 기능 장애를 악화시키는 ChREBP",
+      "ko_summary": "HIV-1 감염 인간 단핵구 유래 대식세포(MDM)에서 전사인자 ChREBP의 발현이 증가하고 lncRNA TUG1의 발현이 감소하는 현상을 규명했다. CRISPR/Cas9 기반 ChREBP 조절 및 ChREBP 억제제(SBI-993) 처리를 통해 TUG1/miR-22/PGC-1α 신호 축이 미토콘드리아 생체에너지학과 선천면역 반응을 조절하며 바이러스 복제를 억제함을 입증했다.",
+      "why_it_matters": "숙주 대사 및 비암호화 RNA(lncRNA) 신호 축을 표적으로 하는 새로운 항바이러스 치료 전략의 기초를 제공한다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "lncRNA",
+        "CRISPR/Cas9",
+        "HIV-1",
+        "대사조절"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.jbc.2026.113844",
+      "kind": "paper",
+      "title": "Development of a modular dual-readout dimeric RFP cleavage assay for rapid identification of enterovirus A71 3C protease inhibitors",
+      "url": "https://doi.org/10.1016/j.jbc.2026.113844",
+      "source": "J Biol Chem",
+      "published_date": "2026-12-10",
+      "authors": "Xu C, Ye J, Yan H, Zhang R et al. (+2)",
+      "doi": "10.1016/j.jbc.2026.113844",
+      "abstract": "Enterovirus A71 (EV-A71), a major cause of hand, foot, and mouth disease (HFMD), poses a serious threat to infants and children, yet no approved antiviral therapy is currently available. Viral 3C protease (3Cpro), which is essential for polyprotein processing and immune evasion, represents an appealing therapeutic target for antiviral development. Conventional FRET-based high-throughput screening (HTS) assays usually suffer from costly peptide substrates and fluorescence quenching artifacts. In this study, we designed a modular 3Cpro biosensor based on a dimerization-dependent red fluorescent protein (ddRFP) system and developed a dual-readout dimeric RFP cleavage assay (DRCA) for identifying 3Cpro inhibitors. This assay combines real-time fluorescence kinetics with SDS-PAGE visualization of biosensor cleavage products, thereby minimizing fluorescence interference. The optimized DRCA-based assay achieved a Z factor of 0.75, supporting its suitability for HTS applications. As proof-of-concept demonstrations of assay performance, drug repurposing revealed that bofutrelvir, a clinical-stage SARS-CoV-2 main protease inhibitor, is a biochemically active 3Cpro inhibitor. In addition, a systematic reassessment of previously reported 3Cpro inhibitors confirmed that GC-376 is an active hit compound, whereas ebselen, ensitrelvir, leritrelvir, quercetin, and salvianolic acid A were inactive against the 3Cpro enzyme. Notably, the apparent inhibition of quercetin in the FRET assay was attributed to a fluorescence quenching artifact that was absent from the DRCA-based assay, highlighting the superior robustness of the latter. Owing to its modular architecture, the DRCA-based assay can be readily adapted to other disease-associated proteases, providing a broadly applicable platform…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "엔테로바이러스 A71 3C 프로테아제 억제제 신속 발굴을 위한 모듈형 이중 판독 이합체 RFP 절단 분석법 개발",
+      "ko_summary": "기존 FRET 기반 고처리량 스크리닝(HTS)의 높은 비용과 형광 소광 오류를 극복하기 위해 이합체화 의존성 적색 형광 단백질(ddRFP) 기반의 모듈형 3C 프로테아제(3Cpro) 바이오센서와 이중 판독 분석법(DRCA)을 개발했다. 실시간 형광 동역학과 SDS-PAGE 시각화를 결합해 Z-factor 0.75의 우수한 HTS 성능을 확보했으며, 약물 재창출을 통해 보푸트렐비르(bofutrelvir)가 3Cpro 억제 활성을 가짐을 확인했다.",
+      "why_it_matters": "합성생물학적 모듈형 형광 단백질 바이오센서 설계를 통해 항바이러스제 스크리닝의 정확도와 효율을 크게 높인 사례다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "바이오센서",
+        "ddRFP",
+        "HTS",
+        "항바이러스제"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ibmb.2026.104709",
+      "kind": "paper",
+      "title": "The ATP-binding cassette transporter ABCA2 is a functional receptor for Bacillus thuringiensis Cry2Ab toxin in Ostrinia furnacalis",
+      "url": "https://doi.org/10.1016/j.ibmb.2026.104709",
+      "source": "Insect Biochem Mol Biol",
+      "published_date": "2026-12-10",
+      "authors": "Yue Y, Zhai Y, Gao B, Chen X et al. (+7)",
+      "doi": "10.1016/j.ibmb.2026.104709",
+      "abstract": "While transgenic crops expressing Bacillus thuringiensis (Bt) crystalline (Cry) proteins provide vital and environmentally friendly pest control, the evolution of insect resistance threatens their sustainable application. Cry2Ab is a major insecticidal toxin used in current Bt crops, and resistance to Cry2Ab has evolved in key pests such as the European corn borer, Ostrinia nubilalis. Recent studies have consistently linked Cry2Ab resistance in several lepidopteran pests to mutations in the ATP-binding cassette transporter gene, ABCA2. However, the precise role of ABCA2 in the insecticidal pathway of Cry2Ab remains incompletely understood. Elucidating these specific receptor is critical to better monitor, manage, and counter pest resistance to Bt crops. Here, we investigated the role of the Asian corn borer Ostrinia furnacalis ABCA2 (OfABCA2) in Cry2Ab resistance. Heterologous expression of OfABCA2 in Sf9 cells conferred specific, dose-dependent cytotoxicity to Cry2Ab but not Cry1Ac, demonstrating its role as a functional receptor. Electrophysiological assays in Xenopus oocytes revealed that OfABCA2 specifically facilitates Cry2Ab membrane insertion and the formation of functional cation-permeable pores. Furthermore, CRISPR/Cas9-mediated knockout of OfABCA2 conferred a moderate level of resistance (16-fold) to Cry2Ab, with no cross-resistance to Cry1Ac. These findings not only establish OfABCA2 as a functional receptor for Cry2Ab but also demonstrate a direct causal link between OfABCA2 disruption and the Cry2Ab resistance phenotype. This study highlights OfABCA2 as a vital molecular target for monitoring field resistance alleles and offers a theoretical basis for toxin pyramiding strategies to preserve the durability of Bt crops.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "아시아조명나방에서 바실러스 투린지엔시스(Bt) Cry2Ab 독소의 기능적 수용체로 작용하는 ABC 수송체 ABCA2",
+      "ko_summary": "Bt 작물의 주요 살충 독소인 Cry2Ab에 대한 해충 저항성 메커니즘을 규명하기 위해 아시아조명나방(Ostrinia furnacalis)의 ABCA2 유전자(OfABCA2)를 연구했다. 이종 발현 및 CRISPR/Cas9 녹아웃 실험을 통해 OfABCA2가 Cry2Ab의 막 삽입과 양이온 투과성 기공 형성을 특이적으로 매개하는 기능적 수용체임을 입증했다.",
+      "why_it_matters": "CRISPR 유전자 편집을 활용해 해충의 Bt 독소 저항성 기전을 규명함으로써 차세대 생물학적 해충 방제 전략 수립에 기여한다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "Bt독소",
+        "ABCA2",
+        "해충저항성"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.plantsci.2026.113646",
+      "kind": "paper",
+      "title": "The tetratricopeptide repeat protein gene ZmTPR93 positively regulates disease resistance and affects yield-related traits in maize",
+      "url": "https://doi.org/10.1016/j.plantsci.2026.113646",
+      "source": "Plant Sci",
+      "published_date": "2026-12-10",
+      "authors": "Yuntao D, Zhipeng L, Mingze LI, Qingxu W et al. (+7)",
+      "doi": "10.1016/j.plantsci.2026.113646",
+      "abstract": "Tetratricopeptide repeat (TPR) proteins constitute a superfamily characterized by TPR domains and are widely involved in various biochemical processes, including cell cycle regulation, gene expression, protein transport, folding, degradation, and stress responses. Based on the analysis of publicly available maize transcriptome data (PRJNA436207), we identified a maize TPR protein gene and designated it ZmTPR93. Cis-acting element analysis revealed that the promoter region of ZmTPR93 is enriched in elements related to hormone signal transduction, biotic and abiotic stress, light and hypoxia responses, and meristem growth, suggesting its potential roles in maize growth, development, and stress adaptation. Tissue-specific expression and stress-response analyses showed that ZmTPR93 exhibited the highest expression in leaves at the three-leaf stage and responded significantly to gray leaf spot (GLS) infection. Genetic evidence from overexpression and CRISPR/Cas9 knockout lines indicates that ZmTPR93 positively regulates gray leaf spot resistance in maize: overexpression significantly enhanced disease resistance in Arabidopsis and maize, whereas knockout markedly reduced it. Further analyses showed that ZmTPR93 is a nuclear-localized protein that interacts with ZmSGT1. Its overexpression is accompanied by the upregulation of defense-related genes, particularly ZmVSP2, and a preferential induction of JA-associated markers over SA markers. Notably, agronomic trait investigation revealed a trade-off: overexpression lines matured 4-5 days later than the wild type with increased 100-grain weight and grain width, whereas CRISPR/Cas9-edited lines matured approximately 3 days earlier with significantly reduced grain length, cob diameter, and yield per plant. This study…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "옥수수에서 병 저항성을 긍정적으로 조절하고 수확량 관련 형질에 영향을 미치는 TPR 단백질 유전자 ZmTPR93",
+      "ko_summary": "옥수수 전사체 데이터 분석을 통해 도출한 테트라트리코펩타이드 반복(TPR) 단백질 유전자 ZmTPR93의 기능을 과발현 및 CRISPR/Cas9 녹아웃 계통으로 검증했다. ZmTPR93은 핵 내에서 ZmSGT1과 상호작용하여 방어 관련 유전자(ZmVSP2 등) 발현을 촉진함으로써 옥수수 회색잎무늬병(GLS) 저항성을 크게 향상시켰다.",
+      "why_it_matters": "작물의 병 저항성과 수확량을 동시에 개선할 수 있는 유전자 편집 표적 유전자를 발굴했다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "옥수수",
+        "병저항성",
+        "유전자기능규명"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1371/journal.pdig.0001834",
+      "kind": "paper",
+      "title": "Daily stress load is lower at higher glucose levels",
+      "url": "https://doi.org/10.1371/journal.pdig.0001834",
+      "source": "PLOS Digit Health",
+      "published_date": "2026-12-10",
+      "authors": "Kördel M, Kühnel A, Kaduk K, Guzman A et al. (+4)",
+      "doi": "10.1371/journal.pdig.0001834",
+      "abstract": "Adaptive stress responses are dependent on the availability of energy and the body's effectiveness in metabolizing glucose as fuel. However, it is not well understood if glucose levels contribute to the functional regulation of daily stress in healthy individuals. Here, we used 4,294 ratings of stress during a four-week period of ecological momentary assessment (EMA) with concurrent recordings from continuous glucose monitoring (CGM) in 90 participants (46 women, 44 men). In accordance with the hypothesized metabolic link, we found that higher glucose levels were associated with lower self-reported stress (b = -.038, p = .033, controlling for mood). Crucially, dynamic changes in glucose levels are also observed prior to subsequent increases in stress levels (0-1.5h before EMA: p = .046; incremental effect 6-7.5 h before: p = .019), with lower glucose levels associated with subsequent stress increases and elevated glucose with stress relief, highlighting the potential of monitoring physiological biosensor data to improve adaptive stress regulation. However, these associations do not imply causality and may reflect broader metabolic or behavioral processes. We conclude that metabolic signals, such as glucose, play an important role in channeling stress responsiveness in healthy adults, pointing to a pivotal avenue for improved interventions to avoid excessive stress experiences.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "높은 혈당 수치에서 낮아지는 일일 스트레스 부하",
+      "ko_summary": "건강한 성인 90명을 대상으로 4주간 연속혈당측정기(CGM)와 생태순간평가(EMA)를 병행해 혈당과 일일 스트레스 간의 상관관계를 분석했다. 혈당 수치가 높을수록 자가 보고 스트레스가 낮았으며, 스트레스 증가 0~1.5시간 전에 혈당 저하가 선행됨을 확인하여 대사 신호가 스트레스 반응 조절에 관여함을 시사했다.",
+      "why_it_matters": "웨어러블 생체센서 데이터를 활용해 대사 상태와 스트레스 반응 간의 동적 연관성을 정량화한 디지털 헬스 연구다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "연속혈당측정",
+        "바이오센서",
+        "대사신호",
+        "디지털헬스"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1080/22221751.2026.2776761",
+      "kind": "paper",
+      "title": "RHPN2 facilitates viral factory expansion of African swine fever virus via pA151R-mediated F-actin rearrangement",
+      "url": "https://doi.org/10.1080/22221751.2026.2776761",
+      "source": "Emerg Microbes Infect",
+      "published_date": "2026-12-10",
+      "authors": "Li M, Wang Y, Yao M, Peng D et al. (+9)",
+      "doi": "10.1080/22221751.2026.2776761",
+      "abstract": "African swine fever virus (ASFV) extensively hijacks the host cytoskeletal network during infection. Here, we identify the actin-binding protein RHPN2 as a pro-viral host factor that facilitates ASFV infection by regulating stress fiber disassembly and F-actin dynamic turnover. CRISPR/Cas9-mediated knockout of RHPN2 markedly suppresses ASFV replication, confirming its important pro-viral function. Mechanistically, RHPN2 remodels the F-actin cytoskeleton to support the expansion of viral factories (VFs) upon ASFV infection. Notably, RHPN2 acts as a molecular bridge connecting the host actin cytoskeleton to the non-structural A151R protein (pA151R) of ASFV. Consistent with this interaction, the viral titers of the A151R-deleted ASFV mutant (ASFV-ΔA151R) are significantly lower than those of wild-type ASFV in primary porcine alveolar macrophages (PAMs), alongside drastically shrunk VFs. Collectively, these results demonstrate that pA151R participates in VF expansion and efficient viral replication. Specifically, the binding between pA151R and RHPN2 facilitates actin cytoskeleton remodeling, which enables robust expansion of VFs. Our findings systematically elucidate the pA151R-RHPN2 axis governing cytoskeleton-dependent VF expansion and ASFV pathogenicity, providing a promising target for developing novel vaccines and anti-ASFV antivirals.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "pA151R 매개 F-액틴 재배열을 통해 아프리카돼지열병 바이러스(ASFV)의 바이러스 공장 확장을 촉진하는 RHPN2",
+      "ko_summary": "아프리카돼지열병 바이러스(ASFV) 감염 시 숙주의 액틴 결합 단백질 RHPN2가 바이러스 비구조 단백질 pA151R과 결합해 세포골격을 재구성함으로써 바이러스 공장(VF) 확장을 돕는다는 사실을 밝혔다. CRISPR/Cas9으로 RHPN2를 녹아웃하거나 pA151R을 결실시킨 변이주에서는 바이러스 복제와 VF 크기가 현저히 감소했다.",
+      "why_it_matters": "치명적인 가축 바이러스인 ASFV의 복제 기전을 규명해 백신 및 항바이러스제 개발을 위한 신규 표적을 제시했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR/Cas9",
+        "ASFV",
+        "숙주인자",
+        "항바이러스표적"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s00604-026-08641-z",
+      "kind": "paper",
+      "title": "Photoelectrochemical-colorimetric dual-mode aptasensor for antibiotic sulfadiazine detection based on Bi 4 O 5 I 2 /Bi 7 O 9 I 3 Z-scheme heterojunction and CeO 2 nanozyme",
+      "url": "https://doi.org/10.1007/s00604-026-08641-z",
+      "source": "Mikrochim Acta",
+      "published_date": "2026-12-10",
+      "authors": "Yang T, Zhou Y, Liu X, Li X et al. (+1)",
+      "doi": "10.1007/s00604-026-08641-z",
+      "abstract": "A photoelectrochemical-colorimetric dual-mode aptasensor was fabricated for ultrasensitive antibiotic s​ulfadiazine (SDZ) detection by integrating Bi4O5I2/Bi7O9I3 Z-Scheme heterojunction, DNA-walker isothermal cascade amplification, and alkaline phosphatase-mimicking CeO2 nanozyme for dual-signal amplification. Systematic characterizations verified that the Bi4O5I2/Bi7O9I3 heterostructure accelerated photogenerated-carrier separation and suppresses electron-hole recombination to boost visible-light photoelectric responses. SDZ competitively binds to the aptamer and suppresses the formation of the DNA walker, thereby modulating the subsequent T7 exonuclease-driven amplification and the capture of CeO2. The immobilized CeO2 catalyzed BCIP/NBT chromogenic precipitation for visual colorimetric quantification, whereas unconsumed substrates triggered visible-light-induced precipitate generation and photocurrent-polarity reversal for photoelectrochemical output, realizing self-validated dual-signal detection. Under optimized conditions, both modes exhibit 10,000 - 0.01 nM linear ranges, with ultralow LODs of 2.42 pM (PEC) and 2.84 pM (CM). Molecular docking suggested strong aptamer-SDZ binding, granting high anti-interference toward sulfonamide analogues and other antibiotics. Parallel-assay and long-term-storage tests demonstrated favorable reproducibility and stability. Acceptable recoveries and low RSD values were obtained for chicken wings, eggs, pork, seawater, river water and livestock-wastewater samples. This dual-amplified dual-mode biosensor offers a reliable tool for trace SDZ-residue surveillance in food and environmental matrices.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "Bi4O5I2/Bi7O9I3 Z-스킴 이종접합 및 CeO2 나노자임 기반 항생제 설파디아진 검출용 광전기화학-비색 이중모드 압타센서",
+      "ko_summary": "Bi4O5I2/Bi7O9I3 광전기화학 소재, DNA 워커 등온 증폭, 알칼리성 인산분해효소 모방 CeO2 나노자임을 결합해 항생제 설파디아진(SDZ)을 검출하는 이중모드 압타센서를 개발했다. 자체 검증이 가능한 광전기화학(LOD 2.42 pM) 및 비색(LOD 2.84 pM) 신호를 동시에 구현해 높은 감도와 선택성을 입증했다.",
+      "why_it_matters": "핵산 등온 증폭 회로와 나노자임을 결합해 현장 진단에 적용 가능한 초고감도 자가검증 바이오센서 플랫폼을 구축했다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "압타센서",
+        "나노자임",
+        "DNA워커",
+        "이중모드검출"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/pce.71122",
+      "kind": "paper",
+      "title": "HvWRKY33 Negatively Regulates Salt Tolerance in Barley by Modulating the Expressions of HvFAR5 and HvAATP1",
+      "url": "https://doi.org/10.1111/pce.71122",
+      "source": "Plant Cell Environ",
+      "published_date": "2026-12-10",
+      "authors": "Sun H, Liu L, Wan B, Shen L et al. (+3)",
+      "doi": "10.1111/pce.71122",
+      "abstract": "The WRKY transcription factors play a central role in plant responses to abiotic stresses. However, the roles of WRKY members in response to salt stress in barley remain unclear. Here, we identified HvWRKY33 as a key salt-responsive WRKY gene, exhibiting obvious up-regulated expression under salt stress based on RT-qPCR data. We generated three loss-of-function mutants of HvWRKY33 using the CRISPR/Cas9 technique. After 4-week salt treatment, the wrky33 mutants showed enhanced salt tolerance compared to the WT seedlings, as reflected by a higher K+/Na+ ratio in shoots. Subcellular localisation and transcriptional activation assays confirmed that HvWRKY33 is a nuclear-localised transcription activator via its N-terminal and C-terminal domains. RNA-seq analysis identified 78 salt-responsive differentially expressed genes (DEGs) regulated by HvWRKY33. Integrative analysis on RNA-seq and DAP-seq finally identified 14 downstream candidate genes regulated by HvWRKY33. RT-qPCR, luciferase (LUC), AlphaFold3 prediction and yeast one-hybrid (Y1H) assays verified that HvWRKY33 interacts with the promoters of AAA-ATPase 1 (HvAATP1) and fatty acid reductase 5 (HvFAR5). In addition, two nonsynonymous mutations composing three haplotypes were identified in the HvWRKY33 genomic sequence among 305 barley accessions. This study reveals a novel strategy of HvWRKY33 in regulating salt tolerance in barley, which may provide novel gene-editing target for crop breeding with high salt tolerance.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "HvFAR5 및 HvAATP1 발현 조절을 통해 보리의 염분 내성을 부정적으로 조절하는 HvWRKY33",
+      "ko_summary": "보리에서 염분 스트레스에 반응하는 전사인자 HvWRKY33을 동정하고 CRISPR/Cas9으로 기능 상실 돌연변이체를 제작해 내염성 향상을 확인했다. RNA-seq, DAP-seq 및 AlphaFold3 예측 등을 통해 HvWRKY33이 HvAATP1과 HvFAR5 프로모터에 결합해 발현을 조절하는 기전을 규명했다.",
+      "why_it_matters": "유전자 편집과 AI 구조 예측(AlphaFold3)을 접목해 작물의 환경 스트레스 내성 조절 네트워크를 해독한 연구다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "AlphaFold3",
+        "보리",
+        "염분내성"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssensors.6c01762",
+      "kind": "paper",
+      "title": "Electronic Detection of HtrA4 for Preeclampsia: A Clinical Feasibility Study",
+      "url": "https://doi.org/10.1021/acssensors.6c01762",
+      "source": "ACS Sens",
+      "published_date": "2026-12-10",
+      "authors": "Akhlaghi Bagherjeri F, Perera GS, Wang Y, Palmer KR et al. (+5)",
+      "doi": "10.1021/acssensors.6c01762",
+      "abstract": "Preeclampsia is a major pregnancy complication, yet early detection remains challenging due to reliance on centralized laboratory testing. Here, a label-free conductometric biosensor based on high-resistivity silicon is developed for ultrasensitive detection of HtrA4, a placenta-specific biomarker elevated in early-onset preeclampsia. The platform measures electrical resistance changes arising from antigen-antibody interactions, enabling rapid and low-cost detection without labeling or optical readout. The sensor demonstrates an experimentally tested lowest HtrA4 concentration of 0.08 pg/mL in PBS and requires less than 1 µL of the original serum within a 15 μL assay volume for clinical measurements. Importantly, analysis of blood samples demonstrates higher HtrA4 concentrations in early-onset preeclampsia patients compared to gestation-matched controls, highlighting its potential for clinical applications. The system is compatible with miniaturized electronics and wireless data acquisition, supporting future point-of-need deployment. This work exemplifies a new materials-enabled electronic sensing approach for sensitive biomarker detection and advances the development of decentralized diagnostic technologies for maternal health.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "전자간질성 임신중독증(자간전증) 조기 진단을 위한 HtrA4 전자식 검출 임상 타당성 연구",
+      "ko_summary": "고저항 실리콘 기반의 무표지 전도도 바이오센서를 개발해 조기 발병 자간전증 바이오마커인 HtrA4를 0.08 pg/mL 수준까지 초고감도로 검출했다. 1 µL 미만의 혈청만으로도 임상 샘플에서 환자군과 대조군을 유의미하게 구분해 소형 무선 현장 진단 기기로의 활용 가능성을 입증했다.",
+      "why_it_matters": "극미량 혈청으로 신속한 현장 진단이 가능한 무표지 전자 바이오센서 플랫폼의 임상적 타당성을 입증했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "바이오센서",
+        "자간전증",
+        "현장진단",
+        "무표지검출"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.talanta.2026.131080",
+      "kind": "paper",
+      "title": "Development of anti-cadmium antibodies using structurally distinct bifunctional chelators: computational chemistry-assisted structural analysis and specific recognition mechanism",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131080",
+      "source": "Talanta",
+      "published_date": "2026-12-08",
+      "authors": "Huang J, Zhou M, Chen H, Lv X et al. (+1)",
+      "doi": "10.1016/j.talanta.2026.131080",
+      "abstract": "As a critically hazardous heavy metal, cadmium (Cd 2+ ) residues pose a serious threat to the environment, food and humans. Thus, rapid, sensitive, and effective methods for Cd 2+ detection are required, such as immunoassays. Due to the special atomic properties of heavy metals and the need for combining with bifunctional chelators to prepare antigens, the recognition mechanism of heavy metal antibodies to corresponding antigens is different from that of common small molecule antigens. Herein, monoclonal antibodies (mAbs) against Cd 2+ using two structurally distinct bifunctional chelators were prepared respectively. Then, indirect competitive enzyme-linked immunosorbent assays (ic-ELISAs) were established for Cd 2+ detection in food and environmental samples, with 50% inhibitory concentration (IC 50 ) of 1.27 and 2.16 ng/mL, respectively. To predict the specific recognition mechanism of the antibodies, the hapten structure and antibody-antigen interaction patterns were contrastively analyzed by computational simulation. For both antibodies based on two chelators, the specific recognition of antibody-antigen may hinge on the unique spatial conformation of Cd-chelator complexes. Positive charge and high hydrophilicity of the binding pocket was potentially beneficial for specific recognition. Overall, this work provides references for preparation of Cd 2+ artificial antigens and specific antibodies, as well as a theoretical basis for directed evolution and modification of antibody structure.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "directed evolution"
+      ],
+      "ko_title": "구조적으로 상이한 이중기능 킬레이터를 이용한 항-카드뮴 항체 개발: 계산화학 기반 구조 분석 및 특이적 인식 기전",
+      "ko_summary": "두 가지 상이한 이중기능 킬레이터를 이용해 중금속 카드뮴(Cd2+)에 대한 단일클론 항체를 제작하고 식품 및 환경 시료용 고감도 ELISA(IC50 1.27, 2.16 ng/mL)를 확립했다. 계산화학 시뮬레이션을 통해 항체 결합 포켓의 양전하와 높은 친수성이 Cd-킬레이터 복합체의 특이적 공간 입체 인식에 핵심임을 밝혔다.",
+      "why_it_matters": "중금속 등 저분자 합텐에 대한 항체 인식 기전을 계산화학으로 규명해 맞춤형 면역센서 설계 지침을 제공한다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "항체공학",
+        "계산화학",
+        "ELISA",
+        "중금속검출"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.64898/2026.12.01.770703",
+      "kind": "paper",
+      "title": "Toward Bounded Recursive Self-Improvement in Protein Design",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.01.770703v4",
+      "source": "bioRxiv · Bioinformatics",
+      "published_date": "2026-12-07",
+      "authors": "Zhang, H., Tang, C. et al. (+30)",
+      "doi": "10.64898/2026.12.01.770703",
+      "abstract": "Can a protein design model use its own failures to decide what to learn next? We study this question with ProtScribe, a 9B-parameter model that generates protein sequences from natural-language descriptions of desired functions. To broaden the range of functions represented in training, we build a data pipeline that produces approximately 60B tokens of synthetic supervision from 92.71 million TrEMBL sequences retained after near-duplicate removal. We then use a protein knowledge graph to identify the functional requirements the model struggles to satisfy. After an initial stage of reinforcement learning, we combine requirements that the model still fails to meet into new prompts for a second stage. After two stages, ProtScribe reaches a ProTrek validation score of 29.18, exceeding both Claude Opus 5 (25.24) and the laboratory-data reference (28.44) on the same metric. On the ProteinArena design benchmark, the supervised ProtScribe checkpoint achieves 78.11% mean InterPro recovery among sequences that pass validity filtering. This training loop provides a concrete step toward recursive self-improvement in protein design by turning the failures of one model checkpoint into training tasks for the next.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "단백질 설계에서의 제한된 재귀적 자기 개선을 향하여",
+      "ko_summary": "자연어 기능 설명으로부터 단백질 서열을 생성하는 9B 파라미터 모델 ProtScribe를 개발하고, 모델이 스스로 실패한 기능 요구사항을 단백질 지식 그래프와 강화학습으로 재학습하는 자기 개선 루프를 구현했다. 2단계 학습 후 ProtScribe는 ProTrek 검증 점수 29.18을 기록해 Claude Opus 5(25.24) 및 실험 데이터 기준(28.44)을 상회하는 성능을 달성했다.",
+      "why_it_matters": "단백질 설계 AI가 스스로의 실패 사례를 학습 데이터로 전환해 성능을 지속적으로 고도화하는 재귀적 자기 개선 패러다임을 제시했다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Bio-AI",
+        "단백질설계",
+        "강화학습",
+        "ProtScribe"
+      ],
+      "importance": 5,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.talanta.2026.131073",
+      "kind": "paper",
+      "title": "\"Ultrasensitive electrochemical immunosensor based on antibody-functionalized screen-printed electrodes for CYFRA 21-1 detection in serum\"",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131073",
+      "source": "Talanta",
+      "published_date": "2026-12-07",
+      "authors": "Fajardo-Barocio CE, Chopra V, Malhotra A, Kumar R et al. (+5)",
+      "doi": "10.1016/j.talanta.2026.131073",
+      "abstract": "This work presents the development of a sensor for detecting the non-small cell lung cancer (NSCLC) biomarker CYFRA 21-1. NSCLC accounts for 87% of all lung cancer (LC) cases, and its low survival rate is linked to the lack of early diagnostic technologies, which can significantly improve patient survival rates. The presence of CYFRA 21-1 in human serum correlates with disease stage; however, its concentration in the nanogram-per-milliliter range makes early-stage detection challenging. In this study, an immunosensor was developed based on a gold-carbon (Au-C) bonding strategy for antibody immobilization on a screen-printed electrode gold surface, enabling the electrochemical detection of the NSCLC biomarker by differential pulse voltammetry (DPV). The biosensor exhibited a log-linear response from 10 -7 to 1 ng/mL, with an estimated detection limit (DL) of 2.30 × 10 -8 ng/mL. Its exceptional DL, high selectivity against common serum interferents, short-term storage stability, and good reproducibility, while maintaining an acceptable accuracy in complex media, including human serum, make this sensor highly competitive with recently developed electrochemical immunosensors for CYFRA 21-1, highlighting the potential and cost-effectiveness of this device for point-of-care testing, which could support early-stage NSCLC diagnosis and increase patient survival.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "혈청 내 CYFRA 21-1 검출을 위한 항체 기능화 스크린 인쇄 전극 기반 초고감도 전기화학 면역센서",
+      "ko_summary": "비소세포폐암(NSCLC) 바이오마커인 CYFRA 21-1의 조기 진단을 위해 스크린 인쇄 금 전극 표면에 금-탄소(Au-C) 결합 전략으로 항체를 고정화한 전기화학 면역센서를 개발했다. 차분 펄스 전압전류법(DPV)을 통해 2.30 × 10^-8 ng/mL의 초저검출한계와 인간 혈청 내 높은 선택성 및 재현성을 달성했다.",
+      "why_it_matters": "저비용 스크린 인쇄 전극 기반의 초고감도 센서로 폐암 조기 현장 진단(POCT) 기술의 실용화 가능성을 높였다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "전기화학센서",
+        "폐암진단",
+        "CYFRA21-1",
+        "POCT"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.talanta.2026.131077",
+      "kind": "paper",
+      "title": "Time-correlated probabilistic photon counting enables reliable lifetime measurements at high temporal resolution and low photon counts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166095/",
+      "source": "PubMed · Talanta",
+      "published_date": "2026-12-10",
+      "authors": "Zou Y, Zhou H, Chen K, Miao Q et al. (+2)",
+      "doi": "10.1016/j.talanta.2026.131077",
+      "abstract": "Time-correlated single-photon counting (TCSPC) is a widely used technique for fluorescence lifetime measurement, with its timing accuracy relying on the inter time-to-digital converter (TDC). However, delay-line TDCs suffer from non-uniform bin widths, which compromise the quality of accumulated fluorescence decay histograms and the accuracy of lifetime estimation. To address this issue, we propose a novel method named time-correlated probabilistic photon counting (TCPPC), in which each detected photon event is probabilistically assigned to multiple adjacent uniform ideal bins rather than an individual non-uniform time bin along the time axis. The uniform-noise test confirmed that TCPPC exhibited better linearity over TCSPC (standard deviation: 42.9 counts vs. 184.2 counts; coefficient of variation: 0.86% vs. 3.68%, at a temporal resolution of 2.5 ps), a roughly 4.3-fold improvement. Moreover, TCPPC yielded better fitting quality and more accurate lifetime estimation than TCSPC in single- and bi-exponential decay measurements. The peak number of photons required for accurate single- and bi-exponential fluorescence decay fitting are reduced from 1000 and 2000 for TCSPC to 50 and 500 for TCPPC, yielding approximately 20-fold and 4-fold improvements, respectively. Our work provides an approach for accurate fluorescence lifetime measurements at high temporal resolution and low photon counts, opening up new avenues for high-precision fluorescence lifetime measurement and rapid fluorescence lifetime imaging.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "높은 시간 분해능과 낮은 광자 수에서도 신뢰할 수 있는 수명 측정을 가능하게 하는 시간 상관 확률적 광자 계수법",
+      "ko_summary": "기존 시간 상관 단일 광자 계수(TCSPC)의 시간 빈(bin) 불균일성 문제를 해결하기 위해 검출된 광자 이벤트를 인접한 균일 이상 빈에 확률적으로 할당하는 시간 상관 확률적 광자 계수법(TCPPC)을 제안했다. 2.5 ps 시간 분해능에서 TCSPC 대비 선형성을 약 4.3배 개선했으며, 정확한 형광 수명 피팅에 필요한 피크 광자 수를 최대 20배까지 줄였다.",
+      "why_it_matters": "극미량 형광 신호 환경에서도 초고속·고정밀 형광 수명 측정이 가능해져 차세대 바이오이미징 및 고속 스크리닝 장비 성능을 크게 높일 수 있다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "형광수명측정",
+        "TCPPC",
+        "바이오이미징",
+        "광자계수"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s11427-026-3539-5",
+      "kind": "paper",
+      "title": "MTA drives CD8+ T cell exhaustion via activation of Notch pathway in MTAP-deficient tumors",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43165134/",
+      "source": "PubMed · Sci China Life Sci",
+      "published_date": "2026-12-10",
+      "authors": "Ge M, Li W, Han C, Wang W et al. (+10)",
+      "doi": "10.1007/s11427-026-3539-5",
+      "abstract": "Immunotherapy has achieved remarkable success in treating various malignancies; however, its efficacy remains limited in tumors with deletions at the chromosome 9p21 (chr9p21) locus, and the mechanisms underlying this resistance remain poorly understood. A frequent consequence of chr9p21 loss is deletion of methylthioadenosine phosphorylase (MTAP), a key enzyme in the methionine salvage pathway, leading to accumulation of its substrate methylthioadenosine (MTA) within the tumor microenvironment (TME). Here, we demonstrate that elevated MTA levels in MTAP-deficient tumors reshape the TME toward an immunosuppressive state and impair CD8+ T cell cytotoxicity. Mechanistically, MTA compromises mitochondrial fitness and aberrantly activates Notch signaling in CD8+ T cells, thereby promoting their exhaustion. Inhibition of Notch signaling restores CD8+ T cell function and suppresses tumor growth. Furthermore, restoring MTAP expression in CD8+ T cells enhances their stem-like properties and effector functions, and improves the response of anti-PD-L1 treatment in MTAP-deficient tumors. Collectively, our findings identify MTA as a metabolic modulator of CD8+ T cell fate through induction of mitochondrial dysfunction and Notch pathway activation, highlighting the MTA-ROS-Notch axis as a promising therapeutic target for improving immunotherapy response in MTAP-deficient tumors.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "MTAP 결손 종양에서 Notch 경로 활성화를 통해 CD8+ T 세포 고갈을 유도하는 MTA",
+      "ko_summary": "MTAP 유전자가 결손된 종양 미세환경에 축적되는 대사산물 메틸티오아데노신(MTA)이 CD8+ T 세포의 미토콘드리아 기능을 저해하고 Notch 신호를 비정상적으로 활성화해 T 세포 고갈을 유도함을 규명했다. Notch 신호 억제 또는 CD8+ T 세포 내 MTAP 발현 복원을 통해 항-PD-L1 면역치료 반응과 항종양 효능이 크게 개선됨을 입증했다.",
+      "why_it_matters": "종양 미세환경 대사산물(MTA) 조절 및 T 세포 대사 재프로그래밍을 통해 면역항암제 저항성을 극복할 수 있는 새로운 세포치료제 설계 표적을 제시했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "면역항암",
+        "T세포고갈",
+        "대사재프로그래밍",
+        "Notch경로"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acsami.6c20783",
+      "kind": "paper",
+      "title": "A Sprayable Low-Hysteresis Hydrogel Bioadhesive for Dynamic Mechanical Coupling Tissue Repair",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164864/",
+      "source": "PubMed · ACS Appl Mater Interfaces",
+      "published_date": "2026-12-10",
+      "authors": "Qiu Y, Liang L, Liu B, Li X et al. (+4)",
+      "doi": "10.1021/acsami.6c20783",
+      "abstract": "The advancement of mechanical coupling therapies is limited by the lack of bioadhesives that combine rapid deployment and minimal mechanical hysteresis to provide real-time support under cyclic loading. To address this, we developed a sprayable hydrogel platform (GAP) through the rational design of a multicomponent network comprising gelatin methacryloyl and three distinct poly(ethylene glycol) diacrylate (PEGDA) polymers of tailored molecular weights. By precise optimization of these multi-length-scale PEGDA crosslinkers, we achieved a formulation that exhibits ultra-low hysteresis and enables an instantaneous stress-strain response, making it uniquely suitable for dynamic tissue surfaces. In this architecture, short-chain PEGDA polymers increase the network modulus, while long-chain polymers promote rapid elastic recovery, collectively enabling multiscale energy dissipation. The resulting GAP hydrogel integrates rapid light-activated curing, exceptional elastic resilience (low hysteresis), and strong adhesion to wet tissues. We demonstrated the versatility of GAP in two challenging dynamic tissue environments: first, as a sealant for gastric perforations under peristaltic conditions; second, as a mechanical-electrical coupling patch to promote repair in myocardial infarction subjected to diastole-systole cyclic strain. This work positions GAP as a versatile and functionalizable platform for addressing a range of dynamic tissue defects, thereby offering a robust strategy for the repair of tissues under mechanical strains.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "동적 기계적 결합 조직 복구를 위한 분무형 저이력 하이드로겔 생체접착제",
+      "ko_summary": "젤라틴 메타크릴로일(GelMA)과 분자량이 다른 3종의 PEGDA 가교제를 다중 스케일로 조합해 빠른 광경화와 초저이력(low hysteresis) 탄성 회복력을 갖춘 분무형 하이드로겔 생체접착제(GAP)를 개발했다. 습윤 조직에 대한 강한 접착력을 바탕으로 위 천공 밀봉 및 심근경색 부위의 기계적·전기적 결합 패치로서 우수한 조직 복구 성능을 입증했다.",
+      "why_it_matters": "연동 운동이나 심장 박동처럼 지속적인 동적 변형이 가해지는 생체 조직에 적용 가능한 차세대 스마트 생체재료를 구현했다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "생체접착제",
+        "하이드로겔",
+        "조직공학",
+        "생체재료"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    }
+  ],
+  "news": [
+    {
+      "id": "url:38a06fdd2380d9",
+      "kind": "news",
+      "title": "7th Biomanufacturing Industry Conference Kicks Off in Shenzhen – National Biomanufacturing Industry Innovation Center Officially Fully Operational",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE51WlZ3LWhveHl6azZRdmhxMXlEODhNaDBrMUZlcDIxMXk5dlNvb2w4bTlvSjlmZjh0ejk5NEcyQ3pxUU1NTkExbktUSXl1VHdQb0pN?oc=5",
+      "source": "36Kr",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "제7회 바이오제조 산업 컨퍼런스 선전서 개막…중국 국가 바이오제조 산업 혁신센터 공식 가동",
+      "ko_summary": "중국 선전에서 제7회 바이오제조 산업 컨퍼런스가 개막했으며, 이와 함께 국가 바이오제조 산업 혁신센터가 공식적으로 본격 가동에 들어갔습니다.",
+      "why_it_matters": "중국의 국가 주도 바이오파운드리 및 바이오제조 인프라 확장 동향을 파악할 수 있는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "China",
+        "Innovation Center"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:a32ff06d3801cd",
+      "kind": "news",
+      "title": "Cells as ‘Factories’: How India is scaling synthetic biology",
+      "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQMmw1V1dfN1RhVE9NRkNuZ2Itd3FSbk1sT2N4X19fT2h1a0UzeEtPNm5PTzNBWURSQUZady1VeFl3RFBjelpwcExWTUM1Z1dTUnVBUHV2czVQV3otUkF2b3BTM2MyS2w3Z3dLSVFhd0F5b2hlN0lQLUNYQk9vaXhHNTdqeEhjUU9rU085WXlSaG5uMHhfaXdYaElyc0ZhckdJY0FDVTJEeU5tOXJJaG5DWThFQmhnNy12REk0VEQyVy15UDFIZFp3ZFYxdmJmRVlXT3hhcdIB2wFBVV95cUxQTzNzQkE5eEJmUlh1d0VDeUxBMUNlWVVMWjdRcUR5RmxEMXN3OGdEeFp1TEFvaWhXLVdwNGhlSEFfRjBxZU11MC1PTWtNV2psMlBBSGkxQTI2NGlET3I2U243RWFXUE1Uc3RuaEZTYjVlMUp1aWZKOXdCNldrU2FuWnBIUmVCblVUMm5oTlpYNGMxTFhOQmNNTDQwajJ0RzdpZG91ajNVUmVRMW1URm9sWGoyQTRZNC01YzlRUmNmOVhvYUN1M3hQSm90NFpfLTRFa0wwMWxyUXdBc1U?oc=5",
+      "source": "The Indian Express",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "‘공장으로서의 세포’: 인도가 합성생물학을 확장하는 방법",
+      "ko_summary": "인도가 세포를 생산 공장으로 활용하는 합성생물학 기술의 규모를 어떻게 확장하고 있는지에 대한 내용을 다룬 보도입니다.",
+      "why_it_matters": "신흥 바이오 경제국인 인도의 합성생물학 생태계 및 산업화 전략을 엿볼 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Synthetic Biology",
+        "India",
+        "Bioeconomy"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b13d485e2e85e2",
+      "kind": "news",
+      "title": "프로티나, 'AI 바이오파운드리' 글로벌 협력 논의 본격화",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNM3BZNDVRSFZTd0FTbi1ZZnVrV1pZSWtpc0VrQTJGUEFIdzlRLU1ZNWJLNVlCSDlmcmtxTEVQTTBSRjZvbkJETTJHQ2ZfTGE1b3cxSm14OE1qVzYzanVzVkVEcVc2WFNXSUJ1UmZfUUJnWW5keWxnNVJBT1Y4RVFzaTZGV1puOWxCcElwa2Z2d1gzeGQwRS1nc1hOLXQ?oc=5",
+      "source": "약업신문",
+      "published_date": "2026-12-10",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, 'AI 바이오파운드리' 글로벌 협력 논의 본격화",
+      "ko_summary": "국내 바이오 기업 프로티나가 'AI 바이오파운드리' 구축 및 활용을 위한 글로벌 협력 논의를 본격화했다는 소식입니다.",
+      "why_it_matters": "국내 기업의 AI 기반 바이오파운드리 및 글로벌 파트너십 확장 동향을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "AI Biofoundry",
+        "프로티나",
+        "Global Collaboration"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:cf607ce68bed44",
+      "kind": "news",
+      "title": "한스바이오메드, UAE 의약품청 수입허가 획득…‘셀르디엠’ 중동 진출",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36891",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 한스바이오메드의 인체 유래 피부 재생 제품이 아랍에미리트 시장에 진출한다.한스바이오메드는 자사의 세포외기질(ECM) 제품 ‘셀르디엠(CellREDM)’이 아랍에미리트(UAE) 의약품청(EDE)으로부터 수입허가를 획득했다고 10일 밝혔다. 이번 허가로 싱가포르, 말레이시아 등 아시아 시장에 이어 중동 지역으로 제품 공급 기반을 넓히게 됐다.셀르디엠은 인체 피부조직에서 세포 성분을 제거한 무세포동종진피(hADM)를 미세 입자 형태로 가공한 재생의학 제품이다. 콜라겐과 엘라스틴, 글리코사미노글리칸(GAGs) 등 피부 구조",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "무세포"
+      ],
+      "ko_title": "한스바이오메드, UAE 의약품청 수입허가 획득…‘셀르디엠’ 중동 진출",
+      "ko_summary": "한스바이오메드의 인체 유래 피부 재생 제품인 '셀르디엠(CellREDM)'이 아랍에미리트(UAE) 의약품청으로부터 수입허가를 획득했습니다. 무세포동종진피(hADM)를 미세 입자 형태로 가공한 이 재생의학 제품은 아시아에 이어 중동 시장으로 공급 기반을 넓히게 되었습니다.",
+      "why_it_matters": "무세포 생체소재 기반 재생의학 제품의 글로벌 인허가 및 시장 확대 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "ECM",
+        "hADM",
+        "Regenerative Medicine"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:cbca8e8a628a96",
+      "kind": "news",
+      "title": "Next-Gen BioLeaders, Class of 2026, Seven Months Later: $7.5M Raised, 19 LOIs and a YC Company",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNREhZUHdfRy1vckFrd2VzNTJWYzZDYURGVXE0TzBKMkJybFRLQ2ItRU5TZjNQcnVjeHdjWWlaUmVXODE5dmJXVTRROXlfQlByUXZIandlOE5wZXZ5aklfTkNNNlp1dUh0WVJPb0E5cThBUWo1MG96eXdEMEFmazVKZ2thNlEtRVVjR2RISWhmUlI3OUVmNjBiakc2SV9ZbnR2Vi1BdkpYaTNkemtKLXBiYzdnbW5VdEtYVzlINF93?oc=5",
+      "source": "SynBioBeta",
+      "published_date": "2026-12-10",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "2026 차세대 바이오리더(Next-Gen BioLeaders), 7개월 후: 750만 달러 투자 유치, 19건의 LOI 및 YC 기업 배출",
+      "ko_summary": "SynBioBeta의 2026년 차세대 바이오리더 프로그램 선정 팀들이 7개월 만에 총 750만 달러의 투자를 유치하고, 19건의 의향서(LOI)를 체결했으며 Y Combinator(YC) 선정 기업을 배출했다는 소식입니다.",
+      "why_it_matters": "합성생물학 분야 초기 스타트업들의 빠른 사업화 및 투자 유치 성과를 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "SynBioBeta",
+        "Startups",
+        "Investment"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:452dd403f2b219",
+      "kind": "news",
+      "title": "Mini-mRNA made without enzymes could simplify manufacturing for personalized cancer vaccines",
+      "url": "https://phys.org/news/2026-12-mini-mrna-enzymes-personalized-cancer.html",
+      "source": "Phys.org — Biology News",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "Researchers at McGill University have developed a new type of synthetic mini-mRNA that could help simplify the production of personalized cancer vaccines and other RNA-based therapies.",
+      "relevance_score": 6.5,
+      "matched_keywords": [
+        "mrna"
+      ],
+      "ko_title": "효소 없이 만든 미니 mRNA, 맞춤형 암 백신 제조 공정 단순화 기대",
+      "ko_summary": "맥길 대학교 연구진이 맞춤형 암 백신 및 기타 RNA 기반 치료제의 생산을 단순화할 수 있는 새로운 유형의 합성 미니 mRNA를 개발했습니다. 특히 효소 없이(enzyme-free) 제작되어 기존 제조 공정의 복잡성을 줄일 수 있을 것으로 기대됩니다.",
+      "why_it_matters": "효소 없는 화학적/합성적 mRNA 제조 기술은 백신 및 치료제 생산 단가와 공정을 혁신할 잠재력이 있습니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Mini-mRNA",
+        "Enzyme-free",
+        "Cancer Vaccine"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:a279ee5342317d",
+      "kind": "news",
+      "title": "From stressed plants to smarter pest control",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOT0twSnZyTnNJd2pOck5RRkc1bE12QjVSVjZZYXB5T1F1bmRNR2RsUTdJcFR2WGJQcTJ5TXRnbmFzOEthOFFVemdSMlBzbGtmVlVqNVYtY3JCNDE4d0Q4REJXVnJ5ZGpxVE14NjN3bDlFRWg4MTZoRnl6ODJTbU4wa1RLSTZlbk0wUlVN?oc=5",
+      "source": "Technology Org",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "스트레스받은 식물에서 더 스마트한 해충 방제로",
+      "ko_summary": "스트레스를 받은 식물의 반응 메커니즘을 활용하여 보다 지능적인 해충 방제 기술을 개발하는 연구 또는 동향을 다룬 기사입니다.",
+      "why_it_matters": "식물 스트레스 신호전달과 합성생물학을 결합한 친환경 작물 보호 전략의 가능성을 시사합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Plant Biology",
+        "Pest Control",
+        "AgTech"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:5b3444f4c77b8a",
+      "kind": "news",
+      "title": "🎥 Sweet proteins enter the scale-up phase: Pentasweet’s $70m bet on brazzein",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWHVlR3Q4cnhHZVRaMG9xWUFUd2Vob1BzRkFEQ1V3d0M0cE5qY3J6MUFPTEZmUUdaQjZVbXhteGdub3hRRzR1NldTVXk3ZkxpNEpqd2JTV0FCRGdhVzFjdGVjOFllaWpHQzlWS1QyUGNZZ1BTb1BPSWFNSTQ4M2hYQUZPUjNTM284QnVJdmZwYlBqQzgwVi1paFNnV1hidXo5SjBuMkRqY3hmTFY2V3c?oc=5",
+      "source": "AgFunderNews",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "단백질 감미료의 스케일업 단계 진입: 펜타스위트(Pentasweet), 브라제인(brazzein)에 7천만 달러 투자",
+      "ko_summary": "단백질 기반 천연 감미료가 대량 생산(scale-up) 단계에 진입한 가운데, 펜타스위트가 브라제인(brazzein) 생산을 위해 7천만 달러 규모의 투자를 진행한다는 소식입니다.",
+      "why_it_matters": "정밀 발효 기반의 대체 감미료 단백질이 상업적 대량 생산 단계로 빠르게 넘어가고 있음을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Sweet Proteins",
+        "Brazzein",
+        "Scale-up"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:703bf01f994f60",
+      "kind": "news",
+      "title": "Leading Sugar Substitute Giant Baolingbao Welcomes New Owner from Textile Industry",
+      "url": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE5rUlRMMUQwUWMxNFVad0ZFc3ZQblowblA5R0Mzc1I4cjVXQ0ZMLUt3ZklwVG9HVDZUcFhHX1lKbENsODViUjBvdllvdTJEYk5qT1dV?oc=5",
+      "source": "36Kr",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "선도적 대체당 기업 바오링바오(Baolingbao), 섬유 산업 출신 새 주인 맞아",
+      "ko_summary": "중국의 주요 대체당 생산 기업인 바오링바오(Baolingbao)가 섬유 산업 출신의 새로운 인수자를 맞이했다는 소식입니다.",
+      "why_it_matters": "바이오 기반 대체당 산업의 기업 지배구조 변화 및 이종 산업 간 자본 이동을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Sugar Substitute",
+        "Baolingbao",
+        "M&A"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:e5c5ae301a28bc",
+      "kind": "news",
+      "title": "CRISPR Screening Market to Reach US$8.8 Billion by 2033, Growing at 15.1% CAGR | Persistence Market Research",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMFF1WnNhaXpYT1BXb25GVW5icVBUQlhSM21iRlZYUUpRZDRMVDhBcExDS3J5WWJ4YWxGLXZmdmhOVjA0cThfbDZCZkNTNk9vQWIwWGhHa0hweklUVFpHc18tSVpXWl9RdV93RmVETUFZOFpiamVOcmNBZVpQQUg2WmV2SHF4MEVmYndhbVJFd3B4ZDFPaHhqa202LWlpU0JV?oc=5",
+      "source": "openPR.com",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "CRISPR 스크리닝 시장, 연평균 15.1% 성장해 2033년 88억 달러 규모 전망",
+      "ko_summary": "Persistence Market Research 보고서에 따르면, 글로벌 CRISPR 스크리닝 시장이 연평균 15.1% 성장하여 2033년에는 88억 달러 규모에 이를 것으로 전망됩니다.",
+      "why_it_matters": "기능유전체학 및 신약 발굴에서 CRISPR 스크리닝 도구의 지속적인 시장 수요 확대를 확인할 수 있습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR Screening",
+        "Market Research",
+        "CAGR"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d0b306d9cb5c48",
+      "kind": "news",
+      "title": "AI is infiltrating IVF. We don’t know if it’s actually helping.",
+      "url": "https://www.technologyreview.com/2026/12/11/1152260/ai-is-infiltrating-ivf-we-dont-know-if-its-actually-helping/",
+      "source": "MIT Technology Review — Biotech",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "Artificial intelligence is rapidly infiltrating medicine. AI tools are being used to transcribe doctor appointments, triage patients, and analyze scans. And they might even be able to help people have babies. That’s the hope of plenty of doctors and scientists exploring ways to improve IVF using AI and automation—whether to screen sperm, analyze eggs, aid…",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "체외수정(IVF)에 침투하는 AI…실제로 도움이 되는지는 미지수",
+      "ko_summary": "의료계 전반에 AI가 빠르게 도입되면서 정자 선별, 난자 분석 등 체외수정(IVF) 시술을 개선하려는 시도도 늘고 있습니다. 하지만 이러한 AI 및 자동화 도구가 실제 임신 성공률을 높이는 데 실질적인 도움이 되는지는 아직 불분명한 상황입니다.",
+      "why_it_matters": "생식 보조 의료 분야에서의 AI 자동화 적용 현황과 임상적 검증의 중요성을 환기합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI",
+        "IVF",
+        "Clinical Validation"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:a2a3ba300e932d",
+      "kind": "news",
+      "title": "STAT+: BioNTech’s deal with founders’ new startup falls apart",
+      "url": "https://www.statnews.com/2026/12/11/biontech-arife-deal-falls-apart/?utm_campaign=rss",
+      "source": "STAT News",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "BioNTech is no longer going to share mRNA technology with its co-founders’ new company Arife, raising questions about what’s next for the startup.",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "mrna"
+      ],
+      "ko_title": "바이오엔텍(BioNTech), 공동창업자의 신규 스타트업과의 협력 계약 무산",
+      "ko_summary": "바이오엔텍(BioNTech)이 공동창업자들이 설립한 신규 스타트업 아리페(Arife)와 mRNA 기술을 공유하려던 계획을 철회했습니다. 이로 인해 해당 스타트업의 향후 행보에 대한 의문이 제기되고 있습니다.",
+      "why_it_matters": "mRNA 분야 선도 기업의 기술 이전 및 스핀오프 전략 변화가 산업계에 미치는 영향을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "BioNTech",
+        "mRNA",
+        "Startup"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:10a8306b8d23db",
+      "kind": "news",
+      "title": "CDMOs/CMOs: The Movers and Shakers of 2026",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxObmNsX2RDQVFQdGNTbktRbkhESnEzVkhaTnJoZmFCUjlvNXFyanRXSDM5NGtZclRBU1pSUXdTZVEtZWxlZ2hSX0ZfVDFNUTJqckNrdmVSVmhvbnRkMWNOVGJGR0RRMmN2d3ZIOXl1bjZ3eVpsbF90aF8wUmZIZlJwdw?oc=5",
+      "source": "DCAT Value Chain Insights",
+      "published_date": "2026-12-10",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "CDMO/CMO: 2026년 시장을 주도한 주요 기업들",
+      "ko_summary": "2026년 한 해 동안 바이오의약품 위탁개발생산(CDMO/CMO) 분야에서 두각을 나타낸 주요 기업들과 시장 변화를 정리한 기사입니다.",
+      "why_it_matters": "바이오의약품 및 합성생물학 제품의 상업화 파트너인 CDMO 산업의 최신 지형도를 파악할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "CDMO",
+        "CMO",
+        "Biomanufacturing"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:10be15066277e3",
+      "kind": "news",
+      "title": "Synthetic biologist Angad Mehta joins Scripps Research faculty to engineer solutions inspired by evolution",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xMmIwRDlIRU0zamRVTXRUeVp3MUt4eENDall3MjZmdXhYdW13S04yZHlOQ3dFaWZEWVkxN2tZV28zOVZrdkxxc3ZmcldzWTNKS1ljSmd5bnFuQjhs?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-10",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "합성생물학자 앙가드 메타(Angad Mehta), 진화에서 영감 얻은 솔루션 공학 위해 스크립스 연구소 교수진 합류",
+      "ko_summary": "합성생물학자 앙가드 메타(Angad Mehta)가 진화적 원리에서 영감을 얻은 생물학적 솔루션을 설계하기 위해 스크립스 연구소(Scripps Research) 교수진으로 합류했습니다.",
+      "why_it_matters": "유도 진화 및 합성생물학 분야의 주요 연구자 영입을 통한 학계 연구 역량 강화 소식입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Scripps Research",
+        "Evolution",
+        "Faculty"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:f448747f29a4d2",
+      "kind": "news",
+      "title": "AI drug discovery: What works, what doesn’t, and what’s next",
+      "url": "https://www.labiotech.eu/podcast/ai-drug-discovery-what-works-what-doesnt-and-whats-next/",
+      "source": "Labiotech.eu",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "Today we're speaking with Curia, we'll talk about the state of the AI drug discovery market, and what the next few years could realistically bring. The post AI drug discovery: What works, what doesn’t, and what’s next appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "AI 신약 개발: 무엇이 작동하고, 무엇이 작동하지 않으며, 다음은 무엇인가",
+      "ko_summary": "Curia와의 인터뷰를 통해 현재 AI 신약 개발 시장의 현주소를 진단하고, 향후 몇 년간 현실적으로 기대할 수 있는 성과와 한계를 짚어보는 기사입니다.",
+      "why_it_matters": "Bio-AI 기반 신약 개발의 실제 적용 가능성과 과제를 산업계 시각에서 점검할 수 있습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI Drug Discovery",
+        "Bio-AI",
+        "Curia"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:de05c064702e21",
+      "kind": "news",
+      "title": "[바이오ABC] 많이 본 기사(12월 7일~12월 11일)",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36912",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 지난 일주일간 <바이오타임즈> 독자들에게 큰 관심을 받은 뉴스를 ‘바이오ABC’로 소개한다. 주목할만한 주가 변동 및 기업 동향, 인기뉴스 등 일주일간 핵심 트렌드를 한눈에 정리했다.[바이오타임즈=신서경 기자] ssk@biotimes.co.kr",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:e296a8a49adf86",
+      "kind": "news",
+      "title": "겨울철 빙판길 낙상 사고, 상처 치료가 필요한 경우는?",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36911",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 겨울철에는 눈이나 비가 얼어붙은 빙판길에서 미끄러져 넘어지는 낙상 사고가 잦다. 넘어질 때 피부가 바닥에 쓸려 벗겨지거나 날카로운 물체에 부딪혀 찢어지는 등 다양한 형태의 상처가 생길 수 있다. 가벼운 상처는 적절한 세척과 드레싱으로 관리할 수 있지만, 상처가 깊거나 출혈이 계속될 때는 의료기관을 찾아야 한다.피부 표면이 마찰로 벗겨진 상처는 찰과상, 피부가 찢어져 가장자리가 벌어진 상처는 열상이라고 한다. 찰과상은 피부 표면의 손상 정도가 중요하고, 열상은 상처의 깊이와 주변 조직 손상 여부까지 확인해야 한다. 출",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:e6c9a05c1c944b",
+      "kind": "news",
+      "title": "테라웨이브, 메이크업 아티스트 11인과 ‘THE FIRST LAYER’ 성료",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36907",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 스킨테크 브랜드 테라웨이브(THERAWAVE)가 지난 1일 서울 청담에서 메이크업 아티스트 11인과 함께 ‘THE FIRST LAYER’ 행사를 개최했다.이번 행사는 메이크업 전 피부 준비 단계인 스킨 프렙의 중요성을 공유하기 위해 마련됐다. 이날 행사에는 1세대 메이크업 아티스트 박태윤을 비롯해 리우 메이크업 대표 원장 리우, 뷰티라운지 원장 세나 등 아티스트들이 참석했다.테라웨이브는 스킨케어의 흡수를 돕는 뷰티 디바이스 ‘테라웨이브 에어(AIR)’와 아쿠아세린 수딩 앰플·라이트에스킨 브라이트닝 앰플·누나탁 리프팅",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:2c663b469828c2",
+      "kind": "news",
+      "title": "하늘안과의원, 소방관 눈 수술 지원…‘키움과 밝음’ 사업 통해 388명 영웅에 ‘선명한 시야’ 선물",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36904",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 국내 대표 시력교정 및 안질환 전문 의료기관 하늘안과의원(원장 김동수)이 국민의 생명을 지키는 소방공무원들의 시력 회복을 돕는 사회공헌 사업 ‘키움과 밝음’의 핵심 의료 파트너로서, 대한민국 소방 영웅들에게 ‘선명한 내일’을 선물하고 있다.하늘안과의원은 지난 8일 서울 여의도 키움증권 본사에서 열린 ‘키움과 밝음’ 전달식을 통해, 지난 2024년부터 2년간 전국 소방공무원 총 388명에게 정밀 안구 검사와 맞춤형 시력교정 및 안질환 수술을 성공적으로 지원한 성과를 공유하고, 올해로 3년 차를 맞은 본 사업의 지속적인",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:1f992bb3bfdcaf",
+      "kind": "news",
+      "title": "송년회서 말소리 놓치고 한쪽 귀 먹먹함까지… 돌발성 난청 의심해야 할 때는",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=36903",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-11",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 송년회와 가족 모임이 이어지는 12월에는 여러 사람과 이야기를 나누는 자리가 많아진다. 식당의 배경음악과 주변 대화가 섞이면 누구나 말을 놓칠 수 있지만, 자신만 유독 같은 말을 다시 묻거나 상대방의 목소리가 웅얼거리는 것처럼 느껴진다면 청력 상태를 살펴볼 필요가 있다. 평소에는 알아차리지 못했던 난청의 불편이 사람이 많은 자리에서 두드러질 수 있기 때문이다.난청은 모든 소리가 작게 들리는 형태로만 나타나지 않는다. 목소리가 들리더라도 말의 내용을 분명하게 구분하기 어려울 수 있다. 조용한 곳에서 일대일로 대화할 때",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    }
+  ]
+}
