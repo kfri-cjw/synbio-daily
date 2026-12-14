@@ -5,8 +5,678 @@
     <link>https://kfri-cjw.github.io/synbio-daily/</link>
     <description>Automated daily synthetic biology paper &amp; industry news digest summarized in Korean by Gemini 4 Hydrogen.</description>
     <language>ko</language>
-    <lastBuildDate>Sun, 13 Dec 2026 22:20:14 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 15:43:57 +0000</lastBuildDate>
     <atom:link href="https://kfri-cjw.github.io/synbio-daily/feed.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>[논문] PRIME: 박테리아 전반에서 직교 레플리콘을 구축하기 위한 모듈형 플라스미드 기반 플랫폼</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43182573/</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.synbio.2026.11.003</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Synth Syst Biotechnol (2026-12-14)</p>
+        <p><em>PRIME: A modular plasmid-based platform for establishing orthogonal replicons across bacteria</em></p>
+        <p>생체 내 돌연변이 유발과 유도 진화를 위한 직교 레플리콘(orthogonal replicon) 구축의 실용적 한계를 극복하기 위해, 단백질 프라이밍 DNA 복제(PPDR) 기반의 모듈형 플라스미드 플랫폼 &#39;PRIME&#39;을 개발했습니다. 오류 유발(error-prone) DNA 중합효소를 이용해 직교 플라스미드만 선택적으로 복제함으로써 숙주 유전체 손상 없이 지속적인 생체 내 진화가 가능하며, 대장균에서 msfGFP 형광을 11.8배 향상시켰습니다. 또한 슈도모나스 푸티다(Pseudomonas putida)로의 이식성까지 입증해 표준 실험 장비만으로 다양한 박테리아 숙주에 적용할 수 있는 범용 플랫폼을 제시했습니다.</p>
+        <p><strong>Why it matters:</strong> 숙주 유전체에 영향을 주지 않고 표준 실험실 환경에서 간편하게 연속 유도 진화(in vivo evolution)를 수행할 수 있는 범용 직교 복제 시스템을 제공합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] The Frida Project: from a classroom in Málaga to the forefront of synthetic biology</title>
+      <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxQN2VVeTREYVlWeGNIVW9xazBBOVlHMzlJUjYzbVY1bmFmYWJWeTRjT2hYS2IyTk5HZGFXYTlHMEp3RnpyNEs5ODNGRmk5VlBTZmlhNExwUUlsQU96ZEtWUXVHcGpSNVgtODhDTVdWTjlDR1FjNzdoTlpSa3oxaktremhCUQ?oc=5</link>
+      <guid isPermaLink="false">2026-12-15:url:a09ae573a57c3d</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Sur in English (2026-12-14)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] AI and synthetic biology to predict cell behavior</title>
+      <link>https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSWRFUGxBR1BCWXZmbXlrM2Ywc2NuR1JjR1pIcG9HZmZxQWtVNXVaQWdDX0c4bENqZWNXVklyVVRHTDJEWF9LeW1XYUZ3SEVpbHg3SG1aWm1Ld1NmYmE5TXViaHJuZVk4UDl5VmduaE1Sd3RVbEhxQzhlTWNqNFMwX3JCT3E4NF84WTB1d2h3SExkdi1NY3FyODY5RWhPb2lRc3lJN1k0azE?oc=5</link>
+      <guid isPermaLink="false">2026-12-15:url:c6474675a35837</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Foro3D (2026-12-13)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 프로그래밍 가능한 CRISPR-Cas9 숙주 고갈을 통한 야생동물 메타유전체 감시 내 미생물 검출 향상</title>
+      <link>https://doi.org/10.1080/22221751.2026.2776304</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1080/22221751.2026.2776304</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Emerg Microbes Infect (2026-12-11)</p>
+        <p><em>Programmable CRISPR-Cas9 host depletion improves microbial detection in metagenomic wildlife surveillance</em></p>
+        <p>야생동물 유래 인수공통감염병 메타유전체 시퀀싱 시 과도한 숙주 핵산으로 인한 민감도 저하를 해결하기 위해 CRISPR-Cas9 기반 숙주 RNA 고갈 패널(DASH)을 개발했습니다. 야생 설치류 2종의 혈청 시료에 적용한 결과, 표적 숙주 RNA를 9.4~148배 감소시키고 바이러스 리드 회수율을 26~85배 향상시켰습니다. 상용 키트(FastSelect) 대비 50배 높은 고갈 효율과 10배 낮은 시약 비용을 달성하며 424마리 야생 포유류 시료에서 다양한 병원체를 성공적으로 검출했습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR-Cas9을 활용한 저비용·고효율 숙주 핵산 제거 기술(DASH)이 메타유전체 기반 감염병 감시의 민감도와 경제성을 획기적으로 높였습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 모델 개발 및 후보 스크리닝 전반에 걸친 에이전트 기반 단백질 설계 벤치마킹</title>
+      <link>https://arxiv.org/abs/2612.18048v1</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.48550/arxiv.2612.18048</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> arXiv · Bio-AI (2026-12-11)</p>
+        <p><em>Benchmarking Agentic Protein Design across Model Development and Candidate Screening</em></p>
+        <p>AI 에이전트의 단백질 설계 모델 구축 능력과 실험 후보 선별 능력을 분리해 평가하는 벤치마크 &#39;PDBench&#39;를 제안했습니다. 모델 개발 트랙에서 9개 에이전트 구성이 훈련 데이터를 직접 큐레이션해 ProteinMPNN 체크포인트를 미세조정한 결과, 한 구성은 기존 전문가 모델의 종합 점수(50.00)를 넘어선 54.55점을 기록했습니다. 반면 12,970개의 실제 실험 데이터를 대상으로 한 후향적 후보 순위 매기기 평가에서는 무작위 대비 개선 폭이 13.36~23.04%로 제한적이고 불균일한 결과를 보였습니다.</p>
+        <p><strong>Why it matters:</strong> 자율 AI 에이전트가 계산 벤치마크용 단백질 설계 모델 구축에는 이미 전문가 수준에 근접했으나, 실제 실험 후보 선별 역량은 아직 보완이 필요함을 정량적으로 입증했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] Fusion-pM: 견고한 펩타이드-MHC 클래스 I 결합 예측을 위한 패딩 인식 위치 분석 기반 교차 어텐션 트랜스포머</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43182311/</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.isci.2026.118395</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · iScience (2026-12-14)</p>
+        <p><em>Fusion-pM: Cross-attention transformer with padding-aware positional analysis for robust peptide-MHC class I binding prediction</em></p>
+        <p>신항원 발굴 및 백신 설계를 위해 펩타이드와 HLA 서열의 앵커 위치를 정밀하게 포착하는 이중 서열 교차 어텐션 트랜스포머 모델 &#39;Fusion-pM&#39;을 개발했습니다. 112개 HLA 대립유전자 벤치마크에서 기존 15개 예측 모델을 능가하는 ROC-AUC 0.9789를 기록했으며, 희귀 대립유전자에서도 0.90 이상의 높은 성능을 유지했습니다.</p>
+        <p><strong>Why it matters:</strong> 면역치료제 및 맞춤형 백신 설계에서 실험 전 펩타이드 후보 우선순위를 정밀하게 선별할 수 있는 해석 가능한 Bio-AI 도구입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] DASH: 야로위아 리폴리티카(Yarrowia lipolytica)의 진화 가능성을 높이는 전장유전체 과변이 시스템</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43181348/</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.ymben.2026.102601</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Metab Eng (2026-12-13)</p>
+        <p><em>DASH: A genome-wide hypermutation system that enhances the evolvability of Yarrowia lipolytica</em></p>
+        <p>숙주 복제·수선 경로를 직접 조작하지 않고도 전장유전체 수준에서 유전적 다양성을 창출하기 위해 니카아제(nickase), 엑소뉴클레아제, 시티딘 탈아미노효소를 결합한 모듈형 과변이 시스템 &#39;DASH&#39;를 개발했습니다. 유지효모 Yarrowia lipolytica에서 변이 빈도를 6자릿수 범위로 조절할 수 있었으며, 이를 통해 50일 만에 역대 최고 수준의 아세트산 내성 균주를 신속히 진화시키는 데 성공했습니다.</p>
+        <p><strong>Why it matters:</strong> 산업용 비모델 효모의 적응 실험실 진화(ALE) 속도를 획기적으로 앞당길 수 있는 모듈형 전장유전체 변이 플랫폼입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 단일 이중기능 프로브를 활용한 CRISPR/Cas12a 기반 균질 전기화학-비색 곰팡이독소 동시 검출 바이오센서</title>
+      <link>https://doi.org/10.1021/acs.analchem.6c07896</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1021/acs.analchem.6c07896</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Anal Chem (2026-12-13)</p>
+        <p><em>CRISPR/Cas12a-Driven Homogeneous Electrochemical-Colorimetric Biosensor Employing a Single Bifunctional Probe for Simultaneous Detection of Mycotoxins</em></p>
+        <p>다중 신호 프로브 제작의 번거로움을 줄이기 위해 ZIF-90 내부에 헤민(Hemin)과 BSA를 원팟(one-pot)으로 캡슐화한 단일 이중기능 프로브(Hemin@BSA@ZIF-90)를 개발했습니다. 아플라톡신 B1(AFB1)과 오크라톡신 A(OTA)를 인식하면 CRISPR/Cas12a가 활성화되어 자성 비드에 연결된 단일가닥 DNA를 절단하고 프로브를 방출하며, 이를 통해 전기화학 신호와 종이 기반 비색 신호를 동시에 획득합니다. 이 플랫폼은 두 가지 곰팡이독소를 정밀하게 동시 정량할 수 있는 간소화된 이중 모드 분석법을 구현했습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR/Cas12a의 표적 인식 능력과 나노자임 기반 단일 프로브를 결합해 다중 모드 현장 진단의 공정 복잡성을 크게 낮췄습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 우유 내 테트라사이클린 잔류물의 초고감도 신뢰성 검출을 위한 3중 모드 SERS/형광/비색 바이오센서 플랫폼</title>
+      <link>https://doi.org/10.1016/j.foodchem.2026.152650</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.foodchem.2026.152650</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Food Chem (2026-12-12)</p>
+        <p><em>A tri-mode SERS/fluorescence/colorimetric biosensor platform for ultrasensitive and reliable detection of tetracycline residues in milk</em></p>
+        <p>복잡한 유제품 시료에서 단일 모드 검출의 신뢰성 한계를 극복하기 위해 Fe3O4@MoS2 자성 나노소재 기반의 3중 모드(SERS/형광/비색) 바이오센서를 개발했습니다. 압타머 기반 SERS(검출한계 0.72 pg/mL)와 FRET 형광 분석을 결합하고, 나노소재의 과산화효소 유사 활성을 이용한 스마트폰 RGB 비색 사전 스크리닝 기능을 통합했습니다. 실제 우유 시료에서 HPLC-MS와 높은 일치도를 보이며 넓은 선형 범위(1 × 10~1 × 10^9 pg/mL)를 달성했습니다.</p>
+        <p><strong>Why it matters:</strong> 압타머 기반 분자 인식과 다중 신호 출력 기술을 통합해 식품 안전 모니터링을 위한 고정밀·현장 친화적 진단 플랫폼을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 2-하이드록시테레프탈산 합성을 위한 2,3-DHBD_Ao 촉매 활성 향상의 반합리적 설계</title>
+      <link>https://doi.org/10.1016/j.biortech.2026.136488</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.biortech.2026.136488</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Bioresour Technol (2026-12-12)</p>
+        <p><em>Semi-rational design to enhance the catalytic activity of 2,3-DHBD_Ao for the synthesis of 2-hydroxyterephthalic acid</em></p>
+        <p>비천연 기질인 3-하이드록시벤조산(3-HBA)에 대한 탈탄산효소의 낮은 역카르복실화 활성을 개선하기 위해 반합리적 설계와 반복 포화 돌연변이 유발을 수행했습니다. 선별된 변이체 M5는 72시간 전세포 생물전환에서 야생형 대비 110.09배 증가한 518.36 mg/L의 2-하이드록시테레프탈산(2-HTA)을 생산했습니다. 분자동역학 시뮬레이션과 터널 분석을 통해 돌연변이가 CO2 위치 선정, Mg2+ 배위 및 기질/산물 출입 경로를 최적화했음을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 비천연 기질에 대한 효소의 역반응 활성을 극대화해 고부가가치 방향족 디카르복실산의 친환경 바이오제조 가능성을 높였습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 혈액 배양 내 대장균 및 폐렴간균 검출을 위한 자성 분리 보조 기능성 핵산 측면 유동 바이오센서</title>
+      <link>https://doi.org/10.1039/d6ra10389h</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1039/d6ra10389h</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> RSC Adv (2026-12-11)</p>
+        <p><em>Magnetic separation-assisted functional nucleic acid lateral flow biosensor for detection of &lt;i&gt;Escherichia coli&lt;/i&gt; and &lt;i&gt;Klebsiella pneumoniae&lt;/i&gt; in blood cultures</em></p>
+        <p>혈액 배양 검체에서 대장균(Ec)과 폐렴간균(Kp)을 신속하게 육안으로 검출하기 위해 자성 분리와 압타머-혼성화 연쇄 반응(HCR)을 결합한 측면 유동 바이오센서(LFS)를 개발했습니다. 표적 박테리아 인식 시 DNA 가닥 치환을 통해 효소 없이 HCR 신호 증폭을 유도하며, 1.5 × 10^1 CFU/mL의 낮은 검출한계와 비표적 균주에 대한 우수한 특이성을 보였습니다. 4°C에서 7일간 보관 후에도 성능을 유지했으며 48건의 임상 검체 맹검 평가로 실용성을 검증했습니다.</p>
+        <p><strong>Why it matters:</strong> 효소 없이 작동하는 DNA 나노구조 기반 신호 증폭(HCR)과 측면 유동 스트립을 결합해 현장용 신속 패혈증 원인균 진단 기술을 구현했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 전사체-소형 RNA 아틀라스를 통해 규명한 옥수수 이삭 분열조직 개시의 KN1 및 ZmLAX2-BA1에 의한 miR394 단계별 조절</title>
+      <link>https://doi.org/10.1016/j.xplc.2026.102253</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.xplc.2026.102253</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Plant Commun (2026-12-11)</p>
+        <p><em>A transcriptome-small RNA atlas reveals stage-specific regulation of miR394 by KN1 and ZmLAX2-BA1 underlying spatiotemporal initiation of ear meristem in maize</em></p>
+        <p>옥수수 이삭의 기원이 되는 액아 분열조직(AM) 개시 메커니즘을 밝히기 위해 72개 라이브러리의 쌍을 이룬 mRNA 및 소형 RNA 발현 아틀라스를 구축했습니다. CRISPR-Cas9 돌연변이체 분석을 통해 miR394a와 miR394b가 AM 형성에 중복적·필수적 역할을 수행함을 입증했습니다. 분자적 검증 결과, 어린 잎겨드랑이에서는 KN1이 MIR394 전사를 억제해 분열조직 세포를 유지하고, 성숙한 잎겨드랑이에서는 ZmLAX2-BA1 복합체가 발현을 활성화해 AM 개시를 촉진함을 밝혔습니다.</p>
+        <p><strong>Why it matters:</strong> 작물 수확량과 직결되는 분열조직 발달의 정교한 유전자 조절 네트워크를 규명해 향후 CRISPR 기반 작물 형질 개량의 표적을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 15 biotech companies we are betting on for 2027</title>
+      <link>https://www.labiotech.eu/best-biotech/biotech-companies-to-watch-2027/</link>
+      <guid isPermaLink="false">2026-12-15:url:7fb5aff329733b</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Labiotech.eu (2026-12-14)</p>
+        <p>Discover the top biotech companies to watch in 2027 that are set for major clinical, regulatory, and strategic milestones. The post 15 biotech companies we are betting on for 2027 appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 두경부 편평세포암에서 EMT 및 NET 의존적 면역 회피에 대한 VAV1의 상반된 역할</title>
+      <link>https://doi.org/10.1002/advs.79285</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1002/advs.79285</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Adv Sci (Weinh) (2026-12-13)</p>
+        <p><em>Distinct Roles of VAV1 in EMT and NET-Dependent Immune Evasion in Head and Neck Squamous Cell Carcinoma</em></p>
+        <p>두경부 편평세포암(HNSCC)의 면역관문억제제(anti-PD-1) 내성 기전을 규명하기 위해 전장 유전체 CRISPR-Cas9 스크리닝을 수행해 VAV1 소실이 핵심 결정인자임을 발견했습니다. VAV1 과발현은 상피-간엽 전환(EMT)을 촉진하는 반면, VAV1 소실은 HSPB1 의존적 복합체 조절을 통해 세포외 소포체 내 GSDMD-N 축적을 증가시켜 호중구 세포외 덫(NET) 기반의 CD8+ T세포 면역 억제를 유발했습니다. 호중구 및 NET을 표적으로 하는 병용 요법은 anti-PD-1 치료 시 종양 제어 효과를 개선했습니다.</p>
+        <p><strong>Why it matters:</strong> 전장 유전체 CRISPR 스크리닝을 통해 면역항암제 내성과 연관된 새로운 면역 회피 축(VAV1-GSDMD-N-NET)을 발굴했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 기능적 HIV 완치를 위한 CCR5 편집 조혈모세포: 발전, 과제 및 향후 전망</title>
+      <link>https://doi.org/10.1080/1750743x.2026.2774620</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1080/1750743x.2026.2774620</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Immunotherapy (2026-12-13)</p>
+        <p><em>CCR5-edited hematopoietic stem cells for functional HIV cure: advances, challenges, and future perspectives</em></p>
+        <p>항레트로바이러스 요법(ART)에도 불구하고 잠복 HIV 저장소가 지속되는 한계를 극복하기 위한 자가 CCR5 편집 조혈모세포(HSC) 치료법의 최신 발전을 다룬 리뷰입니다. CRISPR-Cas9, ZFN, TALEN, 염기 편집기(base editor), 프라임 편집기(prime editor) 등 정밀 유전자 편집 기술을 활용한 CCR5 유전자 파괴 전략과 초기 임상 연구의 생착 및 지속성 결과를 정리했습니다. 또한 표적 이탈 효과(off-target), 편집 효율 편차, CXCR4 지향성 변이주에 의한 바이러스 회피 등 해결해야 할 핵심 과제를 논의했습니다.</p>
+        <p><strong>Why it matters:</strong> 프라임 및 염기 편집을 포함한 최신 유전체 편집 기술이 HIV 기능적 완치를 위한 세포 치료제 개발에 어떻게 적용되고 있는지 조망합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 나노입자 기반 크기 배제 크로마토그래피(NSEC)를 이용한 무세포(cell-free) 합성 막단백질의 품질 평가</title>
+      <link>https://doi.org/10.1016/j.jmb.2026.170138</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.jmb.2026.170138</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cell-Free &amp; Tools</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Mol Biol (2026-12-12)</p>
+        <p><em>Quality assessment of cell-free synthesized membrane proteins by nanoparticle-based size exclusion chromatography (NSEC)</em></p>
+        <p>무세포 발현 시스템으로 합성한 막단백질은 나노입자 막에 가용화되더라도 응집이나 불완전한 삽입으로 인해 비기능성 입자가 혼재하기 쉽습니다. 연구진은 막단백질 크기와 무관하게 나노입자 복합체의 막 삽입 효율과 적절한 폴딩 비율을 초기 단계에서 평가할 수 있는 NSEC(nanoparticle-based size exclusion chromatography) 기법을 제안했습니다. 다양한 원핵·진핵 막단백질에 적용해 기능성 복합체 농축을 확인함으로써 무세포 막단백질 생산 프로토콜의 정량적 최적화 도구로서의 유용성을 입증했습니다.</p>
+        <p><strong>Why it matters:</strong> 무세포 합성 막단백질의 폴딩 품질과 막 삽입 효율을 빠르고 정량적으로 선별할 수 있어 생산 조건 최적화 속도를 높여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 체외(in vitro) ATP 재생을 위한 에너지 변환 프레임워크: 생화학적 시스템에서 전기화학적 시스템으로</title>
+      <link>https://doi.org/10.1016/j.biotechadv.2026.109135</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.biotechadv.2026.109135</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cell-Free &amp; Tools</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Biotechnol Adv (2026-12-12)</p>
+        <p><em>Energy transduction framworks for in vitro ATP regeneration: from biochemical to electrochemical systems</em></p>
+        <p>무세포 생합성의 핵심 에너지원인 ATP의 화학량론적 공급 한계를 극복하기 위해 기존 생화학적 ATP 재생 시스템의 기질 비용 및 부산물 축적 문제를 짚고, 전기화학적 구동 기반 ATP 재생 기술을 비교 분석한 리뷰입니다. 전자 전달체 매개 경로와 ATP 합성효소 기반 전기인산화 시스템을 속도, 열역학적 효율, 적용성 측면에서 평가했습니다. 이를 바탕으로 체외 생물전환(ivBT), 인공세포 및 지속가능한 바이오제조를 위한 확장 가능한 전기화학적 ATP 재생 모듈 설계 원칙을 제시했습니다.</p>
+        <p><strong>Why it matters:</strong> 무세포 대사공학 및 인공세포 구현의 가장 큰 병목 중 하나인 ATP 공급을 전기화학적 에너지 변환으로 해결할 설계 지침을 제공합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 천연물 항생제 피닥소마이신(Fidaxomicin) 및 그 션트 대사산물의 효소적 후기 단계 기능화</title>
+      <link>https://doi.org/10.1021/jacs.6c16710</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1021/jacs.6c16710</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Am Chem Soc (2026-12-12)</p>
+        <p><em>Enzymatic Late-Stage Functionalization of the Natural Product Antibiotic Fidaxomicin and Its Shunt Metabolites</em></p>
+        <p>천연물 구조를 직접 변형하는 후기 단계 기능화(late-stage functionalization)를 위해 철/알파-케토글루타르산 의존성 이산소화효소 WelO5* 변이체 라이브러리를 임상 항생제 피닥소마이신에 스크리닝했습니다. 선별된 변이체는 말단 이소부티레이트 에스터를 선택적으로 수산화하여 클로스트리디오이데스 디피실레(C. difficile)와 결핵균에 활성을 유지하는 신규 항생제 후보를 생성했습니다. 또한 기질의 당 및 아렌 치환기에 따라 효소의 위치선택성이 전환됨을 규명해 복합 천연물 유도체화의 생촉매 활용 가능성을 넓혔습니다.</p>
+        <p><strong>Why it matters:</strong> 까다로운 거대 고리 천연물 항생제의 구조를 온화한 수용액 조건에서 위치선택적으로 변형할 수 있는 생촉매 공학 전략을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] GNB1L-SAGA 후성유전-면역 축 표적화를 통한 항종양 면역 활성화</title>
+      <link>https://doi.org/10.1158/0008-5472.can-26-1034</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1158/0008-5472.can-26-1034</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Cancer Res (2026-12-11)</p>
+        <p><em>Targeting the GNB1L-SAGA Epigenetic-Immune Axis Unleashes Anti-tumor Immunity</em></p>
+        <p>병렬 CRISPR/Cas9 sgRNA 녹아웃 스크리닝을 통해 종양 내재적 IFNγ 반응을 억제하는 GNB1L-TTT-R2 복합체와 SAGA 히스톤 아세틸전달효소 복합체의 역할을 규명했습니다. SAGA 복합체 소단위체 유전자 제거 또는 KAT2A/B PROTAC 분해제를 이용한 약리학적 억제는 크로마틴 접근성을 높여 종양 미세환경을 재편하고 항종양 면역을 증진했습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR 스크리닝으로 면역항암제 감수성을 조절하는 후성유전적 표적을 발굴하고 PROTAC 기반 치료 전략으로 연결했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 인간 거대세포바이러스 UL40 단백질의 PKM2 핵 이동 제한을 통한 단핵구 내 잠복 감염 확립 기전</title>
+      <link>https://doi.org/10.1128/mbio.02469-26</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1128/mbio.02469-26</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> mBio (2026-12-11)</p>
+        <p><em>Human cytomegalovirus UL40 promotes latency establishment in monocytes by restricting nuclear translocation of PKM2</em></p>
+        <p>단핵구 내 바이러스 전장유전체 CRISPR-Cas9 녹아웃 스크리닝을 통해 인간 거대세포바이러스(HCMV)의 잠복 감염 유지에 필수적인 바이러스 인자 UL40을 발굴했습니다. UL40은 숙주 세포의 PKM2와 상호작용해 핵 이동을 방해함으로써 NF-κB 매개 주요 즉시초기 프로모터(MIEP) 활성화를 억제하고 잠복 상태를 유지합니다.</p>
+        <p><strong>Why it matters:</strong> 바이러스 전장유전체 CRISPR 스크리닝으로 숙주-병원체 상호작용 및 잠복 감염 조절 회로를 규명했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] STAT+: Pharmalittle: We’re reading about a nearing AstraZeneca deal, U.K. rules on mRNA cancer therapies, and more</title>
+      <link>https://www.statnews.com/pharmalot/2026/12/14/astrazeneca-nearing-rhythm-deal-uk-mrna-cancer-therapy-guidance/?utm_campaign=rss</link>
+      <guid isPermaLink="false">2026-12-15:url:ee19445c9840e8</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> STAT News (2026-12-14)</p>
+        <p>AstraZeneca is nearing a deal to acquire Rhythm Pharmaceuticals, which would complement its ongoing development efforts for anti-obesity GLP-1 drugs</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] STAT+: Cabaletta Bio pauses CAR-T trials after death in autoimmune study</title>
+      <link>https://www.statnews.com/2026/12/14/cabaletta-bio-car-t-patient-death-autoimmune-disease-study/?utm_campaign=rss</link>
+      <guid isPermaLink="false">2026-12-15:url:8428c24a482096</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> STAT News (2026-12-14)</p>
+        <p>A patient with an autoimmune disease died after receiving a CAR-T therapy made by Cabaletta Bio, the latest safety issue in studies testing the approach.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 국소 좌절(Local Frustration)이 반복 단백질의 폴딩 동역학에 미치는 영향</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43181464/</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1021/acs.jcim.6c03112</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · J Chem Inf Model (2026-12-13)</p>
+        <p><em>Local Frustration Modulates the Folding Dynamics of a Repeat Protein</em></p>
+        <p>안키린 반복(AR) 도메인 단백질 IκBα의 야생형과 합의 설계(consensus-designed) 변이체(V93L, L131V)를 대상으로 거친 입자 시뮬레이션(AWSEM)과 국소 좌절 분석을 수행했습니다. 미세한 서열 변이인 L131V가 비천연 동역학적 트랩을 안정화해 폴딩 경로를 재편하고 미스폴딩을 유발함을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 반복 단백질 기반 인공 스캐폴드 설계 시 서열 변이가 에너지 지형과 폴딩 효율에 미치는 영향을 예측하는 데 유용한 통찰을 줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] How can the Texas GOP rebound? Listen to workers, not just employers. | Opinion</title>
+      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPRHJ4Z29HSTNQRENiSFVPMGx6RFJKdGRHT0ZYOTg5UXhTcGJybE00NmtrbkgyVzhXdTJqaFlFSWM2MTlNTm9KX1BzeElWME5aRFZhLUVNczdHM3g4VTJRYUlNOHJ3U2JrSEN4NXQxaVBqZFhnQlhKTmM0M184aFVZMDFlU2N6SDFHT1Q1SjdESVNCUGd2eFBXZXc5TFNMY0R1a0Z6UWF1dGQzVVF4UklpaGxfclBPX1lxMUs4Ng?oc=5</link>
+      <guid isPermaLink="false">2026-12-15:url:d1feb381e57fd9</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Houston Chronicle (2026-12-14)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] CRISPR Therapeutics reports 87% zugo-cel response rate</title>
+      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxPdV9uWWdWMWtTanRNMUhvVll3VVI4Nk5tbzFaU2RVbDFQbUJpMVhLWDBwVUFvdHVXOUlQZy1mVGx1Ty1ITmxwNV9oZ0pMdnpnTTZfRHRoU183MFh2THFEdzZ2dlg0MFFRdE03WXp1YnVBZXhES01WUUdtQmgtUTloaDluLWpWeUVOc3p6cWR4T3I1RHFFQmFIMmcteUNjUQ?oc=5</link>
+      <guid isPermaLink="false">2026-12-15:url:639f35f24a1bb1</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> grafa.com (2026-12-14)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] STAT+: Capricor Therapeutics replaces CEO following FDA rejection</title>
+      <link>https://www.statnews.com/2026/12/14/capricor-therapeutics-replaces-ceo-following-fda-rejection/?utm_campaign=rss</link>
+      <guid isPermaLink="false">2026-12-15:url:2d8e64415d0981</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> STAT News (2026-12-14)</p>
+        <p>The CEO of the embattled biotech Capricor Therapeutics is out, following last month’s rejection of the company’s Duchenne muscular dystrophy treatment by the FDA.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] Cathie Wood Goes Nuclear, Loads Up on CRISPR and Defense Stocks for Third Straight Day</title>
+      <link>https://news.google.com/rss/articles/CBMi2AFBVV95cUxNS1VkTnBRSWE5TEdEc1dORmFtVFpLZzl5NUVtUlpGV0VMR1FKNm9MYnBBYVczeHRiYU92bGR5TUJUajkwV2FtWUYxbmdQcnNoYTVMVGJyN2FfUXVTR0dUdEZPNU9mbVEwbEpBQ01QNzJTWVZPUHgwYzFxN3NDWVdlTVJ1dnFwT2oyM3VpRGFWU0JwSVc3a1hRYkk0T0tVUlhsRHBqa1hSQ05CMlpnSy1KQ1NEM1pDU2pBQnVic0VPb1phWjRlRGI5OE45Q2ZKSnpMeE5pdFlidl8?oc=5</link>
+      <guid isPermaLink="false">2026-12-15:url:3ed476458fb0b9</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> NewsBreak: Local News &amp; Alerts (2026-12-11)</p>
+        <p></p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 메디맵바이오, 정부 글로벌 팁스 과제 선정…자가면역질환 신약 개발 가속</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36929</link>
+      <guid isPermaLink="false">2026-12-15:url:5600a12dee663f</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p><em>메디맵바이오, 정부 R&amp;D 과제 선정···자가면역질환 신약 개발</em></p>
+        <p>메디맵바이오가 중소벤처기업부의 ‘2026년도 글로벌 팁스(Global TIPS)’ 과제에 최종 선정돼 4년간 50억 원의 연구개발 자금을 지원받는다. 회사는 특정 표적 인식 항체에 면역세포 간 상호작용을 조절하는 자사 융합항체 플랫폼 ‘메디링크(MediLink)’를 활용해 자가면역질환 신약을 개발할 계획이다.</p>
+        <p><strong>Why it matters:</strong> 이중·융합항체 플랫폼 기술을 활용한 자가면역질환 치료제 개발이 정부 대형 과제로 선정되며 항체 공학 기반 신약의 산업화 가능성을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 온코닉테라퓨틱스, 항암 유발 악액질 신약 ‘OCN-501’ 비임상 결과 발표</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36927</link>
+      <guid isPermaLink="false">2026-12-15:url:478428dd0894de</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p><em>온코닉테라퓨틱스, 항암 유발 악액질 신약 비임상 결과 발표···“근육 소실 억제”</em></p>
+        <p>온코닉테라퓨틱스가 국제 근감소증·악액질·근육소실 학술대회(SCWD 2026)에서 경구용 저분자 화합물 ‘OCN-501’의 항암치료 유발 악액질 관련 비임상 연구 3건을 발표했다. OCN-501은 근육의 에너지 대사 항상성을 유지하고 단백질 분해 신호를 완화하는 기전으로, 기존 비만치료제 병용에서 적응증을 확대하고 있다.</p>
+        <p><strong>Why it matters:</strong> 근육 에너지 대사 및 단백질 분해 경로를 표적하는 대사 조절 신약 후보물질의 적응증 확장 사례로, 대사질환 치료제 개발 동향을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 저온성 리파아제: 저온 적응의 분자적 기반, 공학 전략 및 생명공학적 응용</title>
+      <link>https://doi.org/10.1007/s00449-026-03460-1</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1007/s00449-026-03460-1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Bioprocess Biosyst Eng (2026-12-11)</p>
+        <p><em>Psychrophilic lipases: molecular basis of cold adaptation, engineering strategies, and biotechnological applications</em></p>
+        <p>저온 공정에서 에너지 효율적인 생체촉매로 주목받는 저온성 리파아제(psychrophilic lipases)의 저온 적응 분자 메커니즘과 공학 전략을 종합적으로 고찰한 리뷰 논문입니다. 서열 변이, 구조적 재구성, 촉매 역학 분석을 통해 저온 적응이 단순한 유연성-안정성 트레이드오프가 아니라 효소 특이적인 구조적 조율의 결과임을 설명합니다. 또한 합리적 설계, 유도 진화, 효소 고정화 등 산업적 확장성과 안정성을 높이기 위한 최신 단백질 공학 접근법과 응용 분야를 제시했습니다.</p>
+        <p><strong>Why it matters:</strong> 산업용 바이오촉매의 저온 활성과 운전 안정성을 동시에 확보하기 위한 단백질 공학 및 계산적 설계 전략의 핵심 가이드를 제공합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 과산화수소 검출을 위한 2차원 Ag3PO4 필름 기반 전기화학 바이오센서</title>
+      <link>https://doi.org/10.1016/j.talanta.2026.131105</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.talanta.2026.131105</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Talanta (2026-12-12)</p>
+        <p><em>Two-dimensional Ag 3 PO 4 film-based electrochemical biosensor for hydrogen peroxide detection</em></p>
+        <p>기체-액체 계면 자가조립 및 템플릿 변환 전략을 통해 2차원(2D) 정렬된 인산은(Ag3PO4) 나노필름을 합성하고, 카탈라아제(CAT)를 고정화한 전기화학 바이오센서를 제작했습니다. 기존 입자 형태보다 넓은 전기화학적 활성 표면적과 낮은 전하 이동 저항을 확보하여 0.11 μM의 낮은 검출한계와 높은 민감도(171.83 μA mM-1 cm-2)로 H2O2를 검출했습니다. 나아가 안구건조증 환자의 눈물 속 산화 스트레스 바이오마커 모니터링을 위한 웨어러블 패치 및 콘택트렌즈 플랫폼으로의 응용 가능성을 입증했습니다.</p>
+        <p><strong>Why it matters:</strong> 효소 고정화 효율을 높인 2D 나노소재 기반 바이오전극을 통해 웨어러블 헬스케어 진단 기기로의 확장성을 보여주었습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 혈액암 관리에서의 지질 나노운반체(LNCs)에 대한 최신 통찰</title>
+      <link>https://doi.org/10.1016/j.critrevonc.2026.105772</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.critrevonc.2026.105772</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Crit Rev Oncol Hematol (2026-12-12)</p>
+        <p><em>Current insights into lipid nanocarriers in the management of hematological cancers</em></p>
+        <p>혈액암 치료에서 기존 화학요법제의 낮은 용해도와 비특이적 독성 문제를 해결하기 위한 지질 나노운반체(LNCs)의 최신 연구 동향을 정리한 리뷰입니다. 저분자 약물부터 siRNA, mRNA, CRISPR 유전자 편집 도구, LNP-CAR-T/NK 치료제 및 LNP 백신에 이르기까지 다양한 치료 모달리티의 골수 미세환경 표적 전달 전략을 다룹니다. 또한 FDA 승인 제형 사례와 표면 공학, 생산 및 임상 번역 과정의 주요 과제들을 심층적으로 분석했습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR 및 mRNA 기반 차세대 유전자·세포 치료제의 혈액암 표적 전달을 위한 LNP 제형 및 표면 공학의 핵심 동향을 파악할 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 아연 셀레나이드, 바륨 갈륨 셀레나이드 및 알루미늄 안티모나이드 나노시트 기반 무표지 표면 플라즈몬 공명 바이오센서</title>
+      <link>https://doi.org/10.1039/d6ra07335b</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1039/d6ra07335b</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> RSC Adv (2026-12-10)</p>
+        <p><em>A label-free surface plasmon resonance biosensor based on zinc selenide, barium gallium selenide and aluminum antimonide nanosheets</em></p>
+        <p>수용액 내 납(Pb2+) 중금속 이온을 실시간·무표지로 검출하기 위해 ZnSe, BaGa4Se7, AlSb 나노시트 다층 구조를 적용한 표면 플라즈몬 공명(SPR) 센서를 수치 모델링했습니다. 각 광학층의 두께 최적화를 통해 플라즈몬 공명 가둠 효과를 극대화하고 반사 손실을 최소화했습니다. 최적화된 구조는 410°/RIU의 민감도와 113.33의 품질 계수(QF)를 달성해 기존 은(Ag) 기반 SPR 센서보다 우수한 검출 성능을 보였습니다.</p>
+        <p><strong>Why it matters:</strong> 2D 나노시트 다층 설계를 통해 환경 및 생물의학 분야의 무표지 실시간 중금속 이온 센싱 민감도를 향상시켰습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 유전성 혈관부종: 역학, 위험 인자, 분류, 분자 병인, 치료 발전 및 향후 전망</title>
+      <link>https://doi.org/10.1002/mco2.71204</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1002/mco2.71204</guid>
+      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> MedComm (2020) (2026-12-12)</p>
+        <p><em>Hereditary Angioedema: Epidemiology, Risk Factors, Classification, Molecular Pathogenesis, Therapeutic Progress, and Future Perspective</em></p>
+        <p>희귀 질환인 유전성 혈관부종(HAE)의 분자적 병인과 정밀의학 기반 치료 전략을 종합적으로 고찰한 리뷰입니다. SERPING1뿐만 아니라 F12, PLG, KNG1 등 새롭게 밝혀진 연관 유전자들과 브라디키닌 생성 경로의 내재형(endotype)을 분석했습니다. 특히 기존 보충 요법 및 소분자 억제제 외에도 KLKB1 표적 안티센스 올리고뉴클레오티드와 현재 임상 연구 중인 CRISPR-Cas9 기반 체내 유전체 편집 치료제의 잠재력과 한계를 평가했습니다.</p>
+        <p><strong>Why it matters:</strong> 희귀 유전 질환 영역에서 CRISPR-Cas9 기반의 일회성 근본 치료제 개발이 기존 만성 예방 치료 패러다임을 어떻게 바꾸고 있는지 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 식품 알레르겐 바이오센싱을 위한 MXene-압타머 플랫폼: 실험적·계산적 통찰 리뷰</title>
+      <link>https://doi.org/10.1039/d6ra05757h</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1039/d6ra05757h</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> RSC Adv (2026-12-11)</p>
+        <p><em>MXene-aptamer platforms for food allergen biosensing: a review with experimental and computational insights</em></p>
+        <p>현장 신속 진단이 어려운 기존 식품 알레르겐 분석법의 대안으로 높은 전기전도도와 생체분자 고정화 능력을 갖춘 Ti3C2Tx MXene 기반 전기화학 바이오센서 연구 동향을 정리한 리뷰입니다. 항체 및 압타머 기반 센싱 시스템, 신호 증폭 전략, 휴대용 플랫폼 설계 전략을 실험적·계산적 관점에서 종합했습니다.</p>
+        <p><strong>Why it matters:</strong> 압타머 등 합성생물학 인식 요소와 고성능 나노소재를 결합한 현장형 바이오센서 개발에 참고가 됩니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 발달 중인 제브라피시에서 인터루킨-6에 의한 혈전성 급성기 반응</title>
+      <link>https://doi.org/10.1016/j.jtha.2026.11.028</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.jtha.2026.11.028</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Thromb Haemost (2026-12-11)</p>
+        <p><em>A prothrombotic acute-phase response to interleukin-6 in developing zebrafish</em></p>
+        <p>연구진은 제브라피시 유생에서 염증 자극(Il6)이 간 급성기 반응(APR)과 혈전성 상태를 유발하는지 확인하기 위해 조직 특이적 발현 시스템과 CRISPR-Cas9 기반 Il6 수용체 결손 모델을 구축했습니다. 실험 결과 Il6 발현은 APR 유전자 발현과 피브리노겐 증가를 유도해 혈전성 지혈 반응을 촉진함을 확인했습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR 유전자 편집을 활용해 척추동물 염증-응고 연계 모델을 구축한 기초 생물학 연구입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 전장유전체 연관분석(GWAS)으로 밝힌 옥수수 종자근 수 조절 다유전자군 구성원</title>
+      <link>https://doi.org/10.1093/plphys/kiag911</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1093/plphys/kiag911</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Plant Physiol (2026-12-11)</p>
+        <p><em>Genome-wide association study unveils members of multigene families controlling seminal root number in maize</em></p>
+        <p>옥수수 집단의 GWAS 분석을 통해 종자근 수(SRN)와 연관된 20개 유전자좌를 발굴하고, 삽입 돌연변이 및 CRISPR-Cas9 유전체 편집으로 후보 유전자(ZmEXO70 및 익스팬신 유전자군)의 기능을 검증했습니다. 분석 결과 ZmEXO70과 ZmEXPA29가 종자근 형성을 음성적으로 조절하는 핵심 인자임을 확인했습니다.</p>
+        <p><strong>Why it matters:</strong> 작물의 환경 적응성과 직결되는 뿌리 구조 형질을 CRISPR 유전체 편집으로 정밀하게 규명한 식물 합성생물학·육종 기반 연구입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 남부 브라질(29°S)에서 구름량이 자외선 입사량 및 DNA 손상 유도에 미치는 영향</title>
+      <link>https://doi.org/10.1007/s43630-026-01039-z</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1007/s43630-026-01039-z</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cell-Free &amp; Tools</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Photochem Photobiol Sci (2026-12-11)</p>
+        <p><em>Influence of cloud cover on ultraviolet radiation incidence and DNA damage induction in Southern Brazil (29°S)</em></p>
+        <p>초나선 플라스미드 DNA를 포함한 시험관 내 DNA 바이오센서를 활용해 4년간 구름량에 따른 지표면 UVA/UVB 선량과 DNA 손상(CPD, 단일가닥 절단 등)을 모니터링했습니다. 총 DNA 손상은 UVB 선량과 강한 선형 상관관계를 보였으나 맑은 날과 흐린 날의 선량-반응 기울기에는 통계적으로 유의한 차이가 없었습니다.</p>
+        <p><strong>Why it matters:</strong> 플라스미드 DNA 기반 바이오센서를 환경 자외선 유전독성 장기 모니터링에 적용한 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 리슈마니아 브라질리엔시스(Leishmania braziliensis) PDI2의 기능적 통찰: 약물 감수성에 미치는 영향</title>
+      <link>https://doi.org/10.1007/s00203-026-05389-1</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1007/s00203-026-05389-1</guid>
+      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Arch Microbiol (2026-12-11)</p>
+        <p><em>Functional insights into Leishmania braziliensis PDI2: implications for pharmacological susceptibility</em></p>
+        <p>신규 항기생충 표적 발굴을 위해 리슈마니아 브라질리엔시스의 단백질 이황화 이성질화효소 2(LbPDI2)를 동정하고 CRISPR/Cas9으로 유전자 결손 균주를 제작했습니다. LbPDI2 결손은 기생충의 기본 증식에는 영향을 주지 않았으나 약리학적 스트레스에 대한 반응과 약물 감수성을 변화시켰습니다.</p>
+        <p><strong>Why it matters:</strong> CRISPR/Cas9을 이용해 소외 열대질환 원인 기생충의 약물 저항성 관련 유전자 기능을 검증했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 초장쇄 지방산 생합성 및 제초제 내성을 조절하는 벼 3-케토아실-CoA 합성효소</title>
+      <link>https://doi.org/10.1016/j.plaphy.2026.112066</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.plaphy.2026.112066</guid>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Plant Physiol Biochem (2026-12-10)</p>
+        <p><em>A rice 3-ketoacyl-CoA synthase regulates very-long-chain fatty acid biosynthesis and herbicide tolerance</em></p>
+        <p>벼의 3-케토아실-CoA 합성효소 Q6F365를 효모 상보 실험과 CRISPR/Cas9 녹아웃 및 과발현 형질전환체를 통해 기능 규명했습니다. Q6F365는 포화 초장쇄 지방산(VLCFA) 신장 초기 단계에 관여하며, 과발현 시 VLCFA 합성 억제제인 피록사설폰 제초제에 대한 내성이 향상되었습니다.</p>
+        <p><strong>Why it matters:</strong> 작물의 지질 대사 경로 공학 및 CRISPR 편집을 통해 제초제 내성 형질을 조절할 수 있음을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 목화진딧물(Aphis gossypii)의 니코틴성 아세틸콜린 수용체 β1 소단위체 신규 변이 S248P의 도메인 간 상위성 상호작용을 통한 네오니코티노이드 저항성 유발</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43181357/</link>
+      <guid isPermaLink="false">2026-12-15:doi:10.1016/j.ijbiomac.2026.155619</guid>
+      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Int J Biol Macromol (2026-12-13)</p>
+        <p><em>A novel mutation S248P in nicotinic acetylcholine receptor β1 subunit drives neonicotinoid resistance in Aphis gossypii through cross-domain epistatic interactions with two known mutations</em></p>
+        <p>목화진딧물 야외 저항성 집단에서 막관통 도메인의 신규 변이 S248P가 기존 리간드 결합 도메인 변이(V62I, R81T)와 공존하며 네오니코티노이드계 살충제에 대한 저항성을 19.2~216배까지 증폭시킴을 확인했습니다. 전기생리학 및 분자동역학 시뮬레이션을 통해 도메인 간 상위성(epistatic) 상호작용 기전을 규명했습니다.</p>
+        <p><strong>Why it matters:</strong> 단백질 도메인 간 장거리 상위성 상호작용이 수용체 기능과 약물 저항성을 극적으로 변화시키는 분자 기전을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments</title>
+      <link>https://www.genengnews.com/topics/infectious-diseases/new-vivax-malaria-research-model-paves-the-way-to-test-vaccines-and-treatments/</link>
+      <guid isPermaLink="false">2026-12-15:url:f549bf91ea8633</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> GEN (Genetic Engineering &amp; Biotech News) (2026-12-14)</p>
+        <p>Scientists at Oxford and Radboud University have developed new experimental models to study vivax malaria infection, transmission, and relapse, creating opportunities to accelerate vaccine and treatment development. The post New Vivax Malaria Research Model Paves the Way to Test Vaccines and Treatments appeared first on GEN - Genetic Engineering and Biotechnology News .</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 같은 위암인데 면역항암제 효과는 왜 달랐나…종양 속 헬리코박터균이 찾은 새로운 단서</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36949</link>
+      <guid isPermaLink="false">2026-12-15:url:d11d9f2d0e7280</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p>[바이오타임즈] 같은 위암 진단을 받고 동일한 면역항암제를 투여받아도 치료 결과는 환자마다 다르다. 어떤 환자는 종양이 줄어들며 치료 효과를 보이지만, 다른 환자는 약물에 충분히 반응하지 않는다. 그동안 연구진은 이런 차이를 설명하기 위해 암세포의 유전자 변이와 단백질 발현, 면역세포의 활성 등 다양한 요인을 살펴왔다. 최근에는 암 조직 안에 존재하는 미생물 역시 치료 반응을 좌우할 수 있는 새로운 변수로 주목받고 있다.국내 연구진이 위암 조직에 남아 있는 헬리코박터 파일로리(Helicobacter pylori, 이하 헬리코박터균)</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 24일부터 MRI 찍기 전 다른 병원 촬영 이력 확인∙∙∙비중 큰 CT는 추후 논의</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36916</link>
+      <guid isPermaLink="false">2026-12-15:url:a4eb30b5144bc4</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p>[바이오타임즈] 건강보험이 적용되는 MRI 중복촬영 관리가 사후 심사에서 촬영 전 단계로 앞당겨진다. 병원이 MRI를 찍기 전에 환자의 타 병원 촬영 이력을 먼저 확인하는 제도가 24일 시행될 예정이다.보건복지부는 13일 이런 내용을 담은 ‘요양급여내역 확인시스템 운영 등에 관한 고시’ 제정안을 21일까지 행정예고한다고 밝혔다. 아직 확정 고시가 아닌 제정안으로, 예고 기간에 의견을 받는다. 근거는 2025년 12월 23일 공포돼 24일 시행되는 국민건강보험법 제41조의6이다.제정안에 따라 의료기관은 건강보험 요양급여 대상인 MRI</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 노바티스 골수섬유증 신약, 3년간 비장 축소 효과∙∙∙증상 개선 입증은 새 3상으로</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36914</link>
+      <guid isPermaLink="false">2026-12-15:url:9b07446d8512d8</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p>[바이오타임즈] 골수섬유증 표준약에 먹는 신약 후보를 더한 병용요법이 약 3년 시점까지 비장 축소에서 단독요법을 앞서며 유럽 허가 신청에 들어갔다. 다만 증상 개선은 24주 분석에서 유의성을 넘지 못해 노바티스(Novartis)는 새 3상으로 검증을 이어간다.노바티스는 13일(현지시간) ‘펠라브레십(pelabresib)’과 룩소리티닙 병용 3상 ‘MANIFEST-2’의 144주 추적 결과를 공개했다. 앞서 10월에는 유럽의약품청(EMA)에 허가 신청을 마쳤다고 밝혔다. 결과는 13일 미국혈액학회(ASH) 구두 발표로 배정됐다. 펠라</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 페이지랩의원 이소유 원장, 한국 대표 울쎄라피 프라임 키닥터로 멀츠 글로벌 엑스퍼트 서밋 초청</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36951</link>
+      <guid isPermaLink="false">2026-12-15:url:18acd624d41022</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p>[바이오타임즈] 페이지랩의원 이소유 수석원장이 지난 11월 21일부터 22일까지 네덜란드 암스테르담에서 개최된 ‘2026 멀츠 에스테틱스 엑스퍼트 서밋(Merz Aesthetics Expert Summit, 이하 MAX Expert Summit)’에 한국을 대표하는 울쎄라피 프라임(Ultherapy PRIME) 키닥터로 초청돼 국제 학술 교류를 진행했다고 전했다.올해로 14회를 맞이한 MAX Expert Summit은 글로벌 메디컬 에스테틱 기업 멀츠 에스테틱스(Merz Aesthetics)가 주최하는 국제 학술 행사로, 세계 각국</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 민트병원, 이대목동병원 박선화 교수에 ‘OGS민트병원의학상’ 수여</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36946</link>
+      <guid isPermaLink="false">2026-12-15:url:51729d96d750ac</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p>[바이오타임즈] 민트병원이 제112차 대한산부인과학회 학술대회에서 이대목동병원 산부인과 박선화 교수에게 ‘OGS민트병원의학상’을 수여했다. 박 교수는 질 마이크로바이옴과 조산의 관계를 다룬 논문으로 수상했다.민트병원은 산부인과 분야의 학술 연구를 지원하고 우수 연구자를 격려하기 위해 지난 13일 열린 학술대회에서 시상을 진행했다. 시상에는 기경도 민트병원 여성의학센터 대표원장(산부인과 전문의·의학박사)이 나섰다.대한산부인과학회의 OGS최우수의학상은 모체태아의학, 부인종양학, 생식내분비학, 일반부인과학 등 4개 분야를 대상으로 한다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 종근당바이오 ‘티엠버스’, 대한비만미용학회 동계학술대회서 보툴리눔 톡신 시술 방향 공유</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36945</link>
+      <guid isPermaLink="false">2026-12-15:url:d037233820c9e7</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p><em>종근당바이오 ‘티엠버스’, 대한비만미용학회 동계학술대회서 소개…보툴리눔 톡신 시술 방향 공유</em></p>
+        <p>종근당바이오가 대한비만미용학회 동계학술대회에서 자사의 보툴리눔 톡신 제제 ‘티엠버스(TYEMVERS)’를 소개했다. 강연에서는 보툴리눔 톡신 시술이 단순한 주름 개선을 넘어 개인의 표정과 얼굴 밸런스를 디자인하는 방향으로 나아가고 있음을 공유했다.</p>
+        <p><strong>Why it matters:</strong> 미생물 유래 단백질 독소인 보툴리눔 톡신의 임상적·미용적 활용 범위가 확대되면서 관련 바이오의약품 시장의 동향을 파악할 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] GE헬스케어코리아, 충남대병원과 폐암 정밀진단 역량 강화 업무협약 체결</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36928</link>
+      <guid isPermaLink="false">2026-12-15:url:75d3d96fa8bb70</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p><em>GE헬스케어코리아, 충남대병원과 업무협약∙∙∙‘폐암 정밀진단’ 역량 강화</em></p>
+        <p>GE헬스케어코리아와 충남대학교병원이 폐암 정밀진단 분야의 임상 역량 강화 및 국내외 의료진 교육 확대를 위한 업무협약(MOU)을 체결했다. 충남대병원은 GE헬스케어의 국내 첫 폐암 정밀진단 협력병원으로 지정되어 첨단 영상 기술의 임상 현장 적용을 추진한다.</p>
+        <p><strong>Why it matters:</strong> 정밀진단 인프라와 글로벌 의료기기 기업의 병원 협력이 강화되면서 향후 바이오마커·영상 융합 진단 생태계 확장에 참고할 만합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[뉴스] 리프톤 피부과 문성훈 원장, 울쎄라피프라임 다기관 임상 연구 참여 및 AMWC 논문 게재</title>
+      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36944</link>
+      <guid isPermaLink="false">2026-12-15:url:bd588908bebe14</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-14)</p>
+        <p><em>리프톤 피부과 문성훈 대표 원장, 울쎄라피프라임 다기관 임상 연구 참여… 국제학회 AMWC에 논문 게재</em></p>
+        <p>리프톤 피부과 문성훈 원장이 국내 환자 1,155명을 대상으로 울쎄라의 유효성과 안전성을 평가한 다기관 임상 연구에 참여했다. 해당 연구 결과는 국제미용항노화학회(AMWC)에 논문으로 게재되며 고강도 집속 초음파(HIFU) 기반 비수술적 리프팅의 학술적 근거를 더했다.</p>
+        <p><strong>Why it matters:</strong> 합성생물학 직접 관련성은 낮으나, 미용·항노화 의료기기 분야의 대규모 국내 임상 데이터 확보 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-15.html">SynBio Daily 2026-12-15 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
     <item>
       <title>[논문] 광합성의 초고속 진화를 위한 액적 미세유체(Droplet Microfluidics) 플랫폼</title>
       <link>https://www.biorxiv.org/content/10.64898/2026.12.05.771639v1</link>
@@ -424,699 +1094,6 @@
         <p>코오롱티슈진이 무릎 골관절염 세포유전자치료제 &#39;TG-C&#39;의 미국 임상 3상 실패에도 불구하고 ㈜코오롱으로부터 1,000억 원 규모의 자금을 조달해 후속 임상에 나선다. 회사는 환자 선별 전략을 통해 임상적 유효성을 입증하고 돌파구를 마련할 계획이다.</p>
         <p><strong>Why it matters:</strong> 국내 대표 세포유전자치료제의 글로벌 임상 재도전 및 대규모 자금 조달 소식으로, 바이오 산업계와 치료제 개발 동향에 중요한 시사점을 준다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] CRISPR/Cas9 유전자 편집 키트 시장 2035년 전망: GMP 등급 키트 도입이 성장 견인</title>
-      <link>https://news.google.com/rss/articles/CBMi4gFBVV95cUxQdFlRVFdIbUZwRHU1UkQ3WFlFTmYxZVpWcEFiTXNhaDM1Wi1KT0xCRDNhcU9KbU1aZkZTNFlrVUo1Mk9KUWNhWmpWSGktZWMtVUZkZ0ZLXzEwZDlYUXgwSWdOZkgxdm1DaEdKNnR2OVRUX0gxY2pYTUN4TzZtNWo4VHp2VXlWWFp6WnVOMEhfUDc1OTJoZ0o3ZlRjZzJSbkJnTWJmcnNUQm9acGtRTU9rYlU3RnlDRTFrb0x2SVBfZnhfWmZyX1U2NnA4NExEMC1uNU5iV1VKZVVVUGVycFgxbjFB?oc=5</link>
-      <guid isPermaLink="false">2026-12-14:url:ca09c49e7be18f</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> IndexBox (2026-12-13)</p>
-        <p><em>CRISPR/Cas9 Gene Editing Kits Market To 2035: Growth Driven by GMP-Grade Kit Adoption - News and Statistics</em></p>
-        <p>IndexBox가 발표한 2035년 CRISPR/Cas9 유전자 편집 키트 시장 통계 및 전망 뉴스입니다. 임상 및 상업화 수요 증가에 따른 GMP 등급 키트 채택이 시장 성장의 주요 동력으로 분석됩니다.</p>
-        <p><strong>Why it matters:</strong> 합성생물학 및 유전자 편집 분야의 연구 성과가 실제 GMP 생산과 상업적 공급망으로 확장되는 흐름을 확인할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 페롭토시스(Ferroptosis) 연구의 최전선</title>
-      <link>https://doi.org/10.1038/s41589-026-02393-w</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1038/s41589-026-02393-w</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Nat Chem Biol (2026-12-10)</p>
-        <p><em>Frontiers in ferroptosis research</em></p>
-        <p>Nature Chemical Biology에 게재된 논문으로, 철 의존적 지질 과산화에 의한 세포 사멸 기전인 페롭토시스(ferroptosis) 연구의 최신 동향과 핵심 주제를 다룹니다.</p>
-        <p><strong>Why it matters:</strong> 세포 사멸 경로인 페롭토시스의 화학생물학적 기전 이해는 향후 표적 항암 치료제 및 세포 회로 설계에 기초 자료로 활용될 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 뉴질랜드 유전자 변형(GM) 관련 30년간 언론 보도의 어조와 양극화/탈양극화 평가</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43179162/</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1177/09636625261491170</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Public Underst Sci (2026-12-12)</p>
-        <p><em>In search of nuance: Appraising news media tone and (de)polarisation across 30 years of genetic modification reporting in New Zealand</em></p>
-        <p>유전자 변형(GM) 기술의 급속한 발전과 뉴질랜드의 규제 변화 속에서 1995년부터 2025년까지 869건의 뉴질랜드 언론 텍스트를 분석해 GM 보도의 양극화 양상을 조사했습니다. 초기에는 찬반 어조가 균형을 이뤘으나 최근에는 찬성 관점으로 기울었으며, 찬반 프레임과 논쟁적 묘사가 양극화를 부추기는 경향을 보였습니다. 반면 드물지만 관점의 혼재 인정, 맥락 구분, 불확실성 인정, 반대 측과의 대화 등을 통해 언론이 논의를 탈양극화하고 뉘앙스를 전달하는 사례도 확인했습니다.</p>
-        <p><strong>Why it matters:</strong> 유전자 편집 및 합성생물학 기술의 사회적 수용성과 규제 개편 과정에서 언론의 프레임이 대중의 양극화 완화에 미치는 역할을 시사합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 전 세계 바이오테크 뉴스</title>
-      <link>https://www.nature.com/articles/s41587-026-03407-7</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1038/s41587-026-03407-7</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Nature Biotechnology (2026-12-09)</p>
-        <p><em>Biotech news from around the world</em></p>
-        <p>Nature Biotechnology가 전 세계 바이오테크 산업 및 연구계의 주요 단신들을 모아 전하는 뉴스 섹션입니다.</p>
-        <p><strong>Why it matters:</strong> 글로벌 바이오테크 산업의 최신 동향과 정책·투자 흐름을 빠르게 파악할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] ReGen Valley Tech Hub, Rogue Space Systems 공동창업자 선임</title>
-      <link>https://news.google.com/rss/articles/CBMi5gFBVV95cUxOeC1wVXdwYXZlalhMS25ldzZEVjlYcGk5bmhqeEc1NW14dE9uOUNjZUc0a1N0dU9Fb0FZalpZTElWaUFYUWJScGFoTG1YNnBKSHJEd3N3RnRjMGJFSFJ5Yzlpa3MtanhOM200NGRvMTlCMUhOVVVhSzVDOXZxWEY2N3hDcWRWaFlNRnhSdlJhR04wRTVOanBOX1RsSDQzTFNmb29fQ3ltTzhYZmpKU29NcEVhSUFYWmUtaGRwTFZNSmR0cGpMTGE4b29DV1hjRGJlZ3pSMzIwa0htTVJSVVRQTE16RHZaUQ?oc=5</link>
-      <guid isPermaLink="false">2026-12-14:url:2c46111eb0c8a9</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> New Hampshire Union Leader (2026-12-13)</p>
-        <p><em>ReGen Valley Tech Hub names Rogue Space Systems co-founder J...</em></p>
-        <p>뉴햄프셔의 재생의학 및 바이오제조 혁신 클러스터인 ReGen Valley Tech Hub가 Rogue Space Systems 공동창업자를 주요 직책에 선임했다는 소식입니다. 구체적인 역할과 배경은 본문이 제공되지 않아 확인되지 않습니다.</p>
-        <p><strong>Why it matters:</strong> 바이오제조 및 재생의학 허브의 리더십 변화는 지역 바이오 파운드리 및 산업 생태계 네트워크 확장을 가늠하는 지표가 됩니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] The Cultivated B 자회사 n!Biomachines 소개</title>
-      <link>https://news.google.com/rss/articles/CBMie0FVX3lxTE9fMGdldUZuN1lOZDk2YVZNcXBBS3g1a1d2WjF5RkZOYklQWElldXZIV2JsZGhMc1FpZ0NCOXhueEdXR013M1Y5eXAtOUtDMjlHUDg2TDhWc292Q1kxV0Y1ejI4RFgwYS1ZZGl1dXQ1d3ZIeGExa1JZdVVmQQ?oc=5</link>
-      <guid isPermaLink="false">2026-12-14:url:efe28f36d5df40</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Siemens (2026-12-12)</p>
-        <p><em>n!Biomachines, a The Cultivated B company</em></p>
-        <p>지멘스(Siemens)가 배양육 및 바이오리액터 관련 기업인 The Cultivated B의 자회사 n!Biomachines에 대해 다룬 소식입니다. 세부 내용은 제공되지 않았으나, 배양육·바이오공정 장비 분야의 산업적 협력을 시사합니다.</p>
-        <p><strong>Why it matters:</strong> 정밀발효 및 세포배양 스케일업을 위한 바이오리액터·자동화 장비 인프라는 합성생물학 상업화의 핵심 병목을 해결합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] Inventiva, 임상 3상 데이터 판독 지연으로 주가 급락</title>
-      <link>https://www.genengnews.com/topics/translational-medicine/stockwatch-inventiva-shares-crater-as-readability-setback-pushes-back-timing-of-topline-data/</link>
-      <guid isPermaLink="false">2026-12-14:url:81a447804c3b2d</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> GEN (Genetic Engineering &amp; Biotech News) (2026-12-13)</p>
-        <p><em>StockWatch: Inventiva Shares Crater as Readability Setback Pushes Back Timing of Topline Data</em></p>
-        <p>Inventiva가 NATiV3 임상 3상 시험의 주요 결과(topline) 발표 시점을 데이터 판독 문제로 인해 2027년 1분기로 연기했습니다. 회사는 대안적 데이터 판독 방안을 마련하기 위해 규제당국과 긴급 회의를 요청할 계획입니다.</p>
-        <p><strong>Why it matters:</strong> 후기 임상 단계에서의 데이터 판독 및 규제 대응 리스크가 바이오텍 기업 가치와 신약 개발 일정에 미치는 영향을 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 페니트리움바이오, 항암제 전 암종 기술도입…‘가짜내성’ 극복 임상 나선다</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36893</link>
-      <guid isPermaLink="false">2026-12-14:url:6c8416c4a8985c</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>페니트리움바이오사이언스가 대주주 씨앤팜과 전립선암·췌장암을 제외한 모든 고형암 대상 항암 신약 후보물질 &#39;페니트리움&#39;의 특허 전용실시권 기술도입 계약을 체결했습니다. 30억 원 규모의 이번 계약을 통해 암세포 주변 장벽이 유발하는 &#39;가짜내성&#39; 극복 임상을 확대할 계획입니다.</p>
-        <p><strong>Why it matters:</strong> 종양 미세환경의 물리적 장벽을 극복하는 항암 전략은 차세대 표적 치료제 및 약물전달 시스템 설계에 참고할 만한 동향입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 뷰웍스, 엑스레이 ‘얼룩 노이즈’ 극복···AI로 저선량 화질 개선</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36886</link>
-      <guid isPermaLink="false">2026-12-14:url:d3544ca096df55</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>뷰웍스가 북미영상의학회(RSNA 2026)에서 엑스레이 검출기 회로의 노이즈 특성을 AI에 학습시켜 저선량 촬영 환경의 화질을 개선하는 &#39;노이즈엑스 AI&#39; 개선 버전을 공개했습니다. 두꺼운 신체 부위 촬영 시 신호 약화로 발생하는 노이즈를 효과적으로 보정합니다.</p>
-        <p><strong>Why it matters:</strong> 저선량 영상 획득을 위한 AI 노이즈 제거 기술은 바이오이미징 및 현미경 자동화 파이프라인의 신호 처리에도 응용될 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 카카오헬스케어, 스마트 안경에 ‘파스타’ 연동···음성으로 AI 건강 코칭</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36884</link>
-      <guid isPermaLink="false">2026-12-14:url:56343e565a6df1</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>카카오헬스케어가 혈당 관리 앱 &#39;파스타&#39;의 AI 건강 코칭 서비스를 구글·삼성전자 등이 협업 출시한 스마트 안경 &#39;인텔리전트 아이웨어&#39;에 연동했습니다. 사용자는 스마트폰 없이도 음성으로 식사 기록과 맞춤형 건강 조언을 받을 수 있습니다.</p>
-        <p><strong>Why it matters:</strong> 웨어러블 디바이스와 생성형 AI를 결합한 실시간 대사·혈당 모니터링 인터페이스의 진화를 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 지방줄기세포 논의 및 지방추출주사 연수를 위한 한·일·태국·인니 의료진 서울 집결</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36896</link>
-      <guid isPermaLink="false">2026-12-14:url:68606f08cac108</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p><em>지방줄기세포 논의·지방추출주사 연수…서울 집결 한·일·태국·인니 의료진</em></p>
-        <p>한국, 일본, 태국, 인도네시아 의료진이 서울에서 열린 &#39;2026 연합학술대회&#39;에 모여 지방이식과 지방유래 세포의 재생의료 활용 방안을 논의했다. 365mc는 해외 지점 의료진을 대상으로 국내 연수를 진행하며 지방이식 원리와 생착률 등 임상 노하우를 공유했다.</p>
-        <p><strong>Why it matters:</strong> 지방유래 줄기세포를 활용한 재생의료 및 임상 응용 분야의 국제적 교류와 기술 확산 동향을 보여준다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 분변잠혈검사 &#39;정상&#39; 판정에도 대장 용종 가능성…대장내시경 필요성 강조</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36895</link>
-      <guid isPermaLink="false">2026-12-14:url:38d8d07f625ddf</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p><em>분변검사는 ‘정상’인데 대장 용종? 대장내시경이 필요한 이유</em></p>
-        <p>국가암검진의 분변잠혈검사는 미세 출혈을 확인하는 방식이어서 출혈이 없는 용종이나 초기 병변을 놓칠 수 있다. 전문의들은 대장암으로 발전할 수 있는 선종성 용종을 조기에 발견하기 위해 대장내시경 검사가 필수적이라고 설명했다.</p>
-        <p><strong>Why it matters:</strong> 기존 비침습적 대장암 선별검사의 한계를 보여주며, 향후 정밀 바이오마커 기반 진단 기술 개발의 필요성을 시사한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 비수술 치료로 호전 없는 척추관협착증, 양방향 척추내시경술로 정밀 치료</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36894</link>
-      <guid isPermaLink="false">2026-12-14:url:26a0a39f57aac5</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p><em>척추관협착증, 비수술 치료에도 다리 저림 계속된다면…양방향 척추내시경 고려</em></p>
-        <p>양방향 척추내시경술은 1cm 크기의 구멍 두 개를 통해 고화질 내시경과 수술 기구를 삽입하여 협착 부위만 정밀하게 제거하는 수술법이다. 정상 조직을 최대한 보존해 척추 안정성을 유지하고 출혈과 수술 후 통증을 줄일 수 있다.</p>
-        <p><strong>Why it matters:</strong> 최소 침습적 정밀 의료 기기 및 수술 기법의 발전 사례로, 바이오·의료공학 응용 분야의 동향을 참고할 수 있다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Drynaria quercifolia의 항염증 잠재력에 대한 식물화학적 프로파일링, 인실리코 및 시험관 내 평가</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43166803/</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1016/j.jep.2026.122747</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Ethnopharmacol (2026-12-10)</p>
-        <p><em>&#34;Phytochemical Profiling, in silico and in vitro Assessment of Drynaria quercifolia for Anti-Inflammatory Potential.&#34;</em></p>
-        <p>전통 약용 양치류 Drynaria quercifolia의 항염증 효능을 검증하기 위해 에탄올 추출물의 GC-MS 분석을 수행해 γ-시토스테롤 등 26종의 생리활성 화합물을 동정했습니다. 항산화(DPPH, NO 소거) 및 무세포 단백질 변성 억제, 적혈구 막 안정화, 대식세포 세포독성, 랫드 급성 독성 평가를 진행했으며, TNF-α, IL-6, COX-2에 대한 분자 도킹으로 결합 친화도를 확인했습니다.</p>
-        <p><strong>Why it matters:</strong> 천연물 유래 항염증 생리활성 물질의 표적 결합 및 안전성 데이터를 확보해 향후 생합성 경로나 치료제 개발의 기초 자료로 활용할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 정정: &#34;바이오의약품 개발 및 제조에서의 소규모 데이터 과제 해결: 다중 충실도(Multi-Fidelity) 기법 미니 리뷰&#34;</title>
-      <link>https://doi.org/10.1002/bit.70472</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1002/bit.70472</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Biotechnol Bioeng (2026-12-09)</p>
-        <p><em>Correction to &#34;Addressing Small Data Challenges in Biopharmaceutical Development and Manufacturing: A Mini Review of Multi-Fidelity Techniques&#34;</em></p>
-        <p>Biotechnology and Bioengineering에 게재된 바이오의약품 개발·제조의 소규모 데이터 문제와 다중 충실도 기법에 관한 미니 리뷰 논문의 정정 공고입니다.</p>
-        <p><strong>Why it matters:</strong> 해당 리뷰 논문을 참고하는 연구자라면 정정된 내용을 확인해 인용 및 적용에 오류가 없도록 해야 합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 정정: 성장 주기 전반에 걸친 Bacillus subtilis의 생체에너지 상태 및 세포 용해 모니터링</title>
-      <link>https://doi.org/10.1186/s12934-026-03199-0</link>
-      <guid isPermaLink="false">2026-12-14:doi:10.1186/s12934-026-03199-0</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Microb Cell Fact (2026-12-09)</p>
-        <p><em>Correction to: Monitoring the bioenergetic state and cell lysis of Bacillus subtilis throughout the growth cycle</em></p>
-        <p>Microbial Cell Factories에 게재된 Bacillus subtilis의 성장 주기별 생체에너지 상태와 세포 용해 모니터링 연구의 정정 공고입니다.</p>
-        <p><strong>Why it matters:</strong> 원 논문의 실험 데이터나 분석 내용을 참조할 때 정정 사항을 반영할 필요가 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] “팔을 올릴 때마다 힘이 빠진다면?”…단순 어깨 통증 아닐 수도</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36908</link>
-      <guid isPermaLink="false">2026-12-14:url:80838df4ca189b</guid>
-      <pubDate>Sun, 13 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-13)</p>
-        <p>회전근개파열은 통증이 심하지 않더라도 어깨 기능이 저하될 수 있는 질환으로, 통증 강도만으로 힘줄 손상 정도를 판단하기 어렵습니다. 노화나 반복 사용으로 힘줄이 끊어지면 팔을 들어 올리거나 등 뒤로 돌리는 동작이 어려워질 수 있습니다.</p>
-        <p><strong>Why it matters:</strong> 일반 정형외과 건강 정보로 합성생물학 연구·산업과의 직접적 연관성은 낮습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 루메니스비코리아, ‘마이봄 옵티라이트 심포지엄’ 부산서 성료</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36890</link>
-      <guid isPermaLink="false">2026-12-14:url:faf8a746c18724</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>루메니스비코리아가 안과 의료진을 대상으로 안구건조증 및 마이봄 샘기능장애 진료에 IPL 장비를 활용하는 심포지엄을 부산에서 개최했습니다. 행사에서는 장비 특성과 실제 진료 적용 방안이 논의되었습니다.</p>
-        <p><strong>Why it matters:</strong> 안과 의료기기 임상 적용 사례 공유 행사로 합성생물학 분야와의 직접적 연관성은 낮습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 미국 의료당국, 표적 UVB 레이저 보험 기준 개정···레이저옵텍, 현지 공략 청신호</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36887</link>
-      <guid isPermaLink="false">2026-12-14:url:2bea1d83cb7236</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>미국에서 표적 자외선B(UVB) 레이저 치료의 보험 청구 기준이 장비 기술 방식에서 &#39;308~312nm 파장&#39; 중심으로 개정되어 2027년 1월부터 발효됩니다. 이에 따라 레이저옵텍의 미국 시장 공략에 긍정적 환경이 조성되었습니다.</p>
-        <p><strong>Why it matters:</strong> 피부과 레이저 의료기기의 미국 보험 코드 개정 소식으로 합성생물학과의 직접적 관련성은 적습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 라식·라섹·스마일 후에도 흐릿한 시야… 정확한 난시 교정이 중요</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36897</link>
-      <guid isPermaLink="false">2026-12-14:url:8f13f5fa7fa956</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p>시력교정술 후에도 사물이 흐릿하거나 겹쳐 보이는 현상의 주요 원인은 불규칙 난시입니다. 기존 수술 방식으로는 불규칙 난시가 증가할 수 있어 수술 전 정확한 난시 교정 계획이 중요합니다.</p>
-        <p><strong>Why it matters:</strong> 일반 안과 시력교정술 건강 정보로 합성생물학 연구·산업과의 직접적 연관성은 낮습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-14.html">SynBio Daily 2026-12-14 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] CALB 공학에 적용된 새로운 합리적 효소 설계 전략: SMarT-CEEA</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43170861/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1007/s10822-026-00995-z</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Comput Aided Mol Des (2026-12-11)</p>
-        <p><em>SMarT-CEEA: novel rational design strategy for enzymes applied to CALB engineering</em></p>
-        <p>전통적인 효소 공학의 대규모 스크리닝과 긴 주기를 극복하기 위해 TorchANI 기반의 컴퓨터 효소 설계 전략인 SMarT-CEEA를 제안했습니다. 물리 기반 입체구조 샘플링과 신경망 퍼텐셜 기반 상호작용 에너지 예측을 결합하여 CALB 및 12개 변이체의 고활성·저활성 여부를 성공적으로 구분했습니다. 기하학적 촉매 평가만 수행하는 기존 방식보다 우수한 정성적 예측 정확도를 보여, 신속하고 비용 효율적인 효소 활성 예측 가능성을 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> 신경망 퍼텐셜과 물리 기반 시뮬레이션을 결합해 방향성 진화의 스크리닝 부담을 크게 줄일 수 있는 차세대 합리적 효소 설계 워크플로우를 제시합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 효소 및 시스템 대사 공학을 통한 효모 내 파르케올 및 디하이드로파르케올의 신생 생합성</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43170000/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1016/j.synbio.2026.11.006</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Synth Syst Biotechnol (2026-12-11)</p>
-        <p><em>De novo biosynthesis of parkeol and dihydroparkeol in Saccharomyces cerevisiae through enzyme and systems metabolic engineering</em></p>
-        <p>해양 사포닌 및 코르티코스테로이드의 핵심 전구체인 파르케올(parkeol)과 디하이드로파르케올을 Saccharomyces cerevisiae에서 신생 생합성하는 플랫폼을 구축했습니다. 해삼 유래 AjPS 효소의 활성 부위 변이(AjPST448N)를 발굴해 활성을 약 30% 높이고, MVA 경로 강화, 경쟁 라노스테롤 경로 약화, GAL 조절 시스템 재설계를 통해 유가식 발효에서 432 mg/L의 역가를 달성했습니다. 또한 제브라피시 유래 DrDHCR24를 도입해 디하이드로파르케올 생산까지 성공했습니다.</p>
-        <p><strong>Why it matters:</strong> 자연계에서 얻기 힘든 희귀 스테롤 전구체를 효모 시스템 대사 공학으로 고수율 생산하여 의약품 원료 공급의 새로운 대안을 제시합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] MIBiG 5.0: 글로벌 협력을 통한 생합성 유전자 클러스터(BGC) 큐레이션 고도화</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43177858/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1093/nar/gkag1161</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Nucleic Acids Res (2026-12-12)</p>
-        <p><em>MIBiG 5.0: advancing biosynthetic gene cluster curation through global collaboration</em></p>
-        <p>천연물 생합성 유전자 클러스터(BGC)의 표준 데이터베이스인 MIBiG의 5.0 버전 업데이트를 발표했습니다. 전 세계 411명의 과학자가 참여한 커뮤니티 큐레이션을 통해 724개의 신규 항목을 추가하고 기존 555개 항목을 수정하는 등 총 1,279건의 대규모 업데이트를 완료했습니다. 기계 판독 가능한 고품질 BGC 데이터를 확충함으로써 유전체 마이닝과 합성생물학 기반 천연물 발굴의 기반을 더욱 공고히 했습니다.</p>
-        <p><strong>Why it matters:</strong> 합성생물학 및 바이오파운드리 연구자들이 새로운 천연물 경로를 탐색하고 설계할 때 필수적으로 참조하는 글로벌 표준 DB의 대규모 업그레이드입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] Beam Therapeutics의 겸상적혈구빈혈증 CRISPR 치료제, 주요 임상서 우수한 결과</title>
-      <link>https://www.statnews.com/2026/12/12/beam-therapeutics-crispr-therapy-sickle-cell-disease/?utm_campaign=rss</link>
-      <guid isPermaLink="false">2026-12-13:url:ada059350d4967</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> STAT News (2026-12-12)</p>
-        <p><em>STAT+: Beam Therapeutics’ CRISPR therapy for sickle cell disease post strong results</em></p>
-        <p>Beam Therapeutics가 개발 중인 1회 투여 방식의 CRISPR 유전자 편집 치료제가 주요 임상시험에서 겸상적혈구빈혈증 환자들의 극심한 통증 발작을 없애는 성과를 거두었습니다.</p>
-        <p><strong>Why it matters:</strong> CRISPR 기반 유전자 편집 치료제의 임상적 유효성과 상용화 가능성을 다시 한번 입증한 주요 사례입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] T세포 이펙터 기능을 강화하기 위해 해당과정의 보조인자로 작용하는 콜레스테롤</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43172215/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1016/j.molcel.2026.11.026</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Mol Cell (2026-12-11)</p>
-        <p><em>Cholesterol is a cofactor for glycolysis to boost the T cell effector function</em></p>
-        <p>연구진은 콜레스테롤이 세포막 유동성 조절을 넘어 인간 헥소키나아제 2(HK2) 및 젖산 탈수소효소 A(LDHA)의 콜레스테롤 인식 모티프에 직접 결합해 효소 활성을 높이는 보조인자로 작용함을 밝혔다. 종양 미세환경에서 T세포 내 콜레스테롤 수송이 저해되면 해당과정과 항종양 면역이 약화되며 항-PD-1 치료 효능도 제한됨을 확인했다.</p>
-        <p><strong>Why it matters:</strong> 콜레스테롤 대사와 해당과정을 직접 연결하는 새로운 면역 대사 조절 기전을 규명해 CAR-T 등 세포치료제 대사 리프로그래밍에 새로운 타깃을 제공한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] BMS, 할리아 18억 달러 인수 계약…먹는 MDS 약 더해 주사제 보완</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36877</link>
-      <guid isPermaLink="false">2026-12-13:url:3d1c60b476bc34</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p><em>BMS, 할리아 18억 달러 인수 계약∙∙∙먹는 MDS 약 더해 주사제 보완</em></p>
-        <p>브리스톨마이어스스퀴브(BMS)가 저위험 골수이형성증후군(MDS) 빈혈 치료용 경구용 신약 후보물질을 확보하기 위해 임상 단계 바이오기업 할리아 테라퓨틱스를 18억 달러에 현금 인수하는 계약을 체결했습니다. 이를 통해 기존 피하주사제 레블로질을 보완하는 경구 치료제 파이프라인을 강화하게 됩니다.</p>
-        <p><strong>Why it matters:</strong> 대형 제약사의 대규모 M&amp;A를 통해 혈액질환 치료제 시장의 경구제 전환 및 파이프라인 확장 트렌드를 확인할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 존슨앤드존슨, 이중항체 2종 美 2차 치료 확대…병용 구강 독성 81%</title>
-      <link>https://www.biotimes.co.kr/news/articleView.html?idxno=36880</link>
-      <guid isPermaLink="false">2026-12-13:url:ed1988fbc885ee</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> 바이오타임즈 (BioTimes KR) (2026-12-11)</p>
-        <p><em>존슨앤드존슨, 이중항체 2종 美 2차 치료 확대∙∙∙병용 구강 독성 81%</em></p>
-        <p>존슨앤드존슨의 GPRC5D 표적 다발골수종 이중항체 &#39;탈베이&#39;와 피하주사형 &#39;다잘렉스 파스프로&#39; 병용요법이 미국 FDA로부터 재발·불응성 다발골수종 성인 환자 대상 2차 치료제로 승인받았습니다. 같은 회사의 BCMA 표적 이중항체 역시 단독요법으로 2차 치료 영역에 진입했습니다.</p>
-        <p><strong>Why it matters:</strong> 이중항체(bispecific antibody) 기반 암 면역치료제의 FDA 적응증 확대와 병용요법 임상 동향을 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Chlamydomonas reinhardtii에서 외래 유전자 발현을 강화하는 모듈형 도구로서의 PRK 인트론</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43176386/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/ijms272310948</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Int J Mol Sci (2026-12-12)</p>
-        <p><em>PRK Introns Provide Modular Tools for Enhanced Transgene Expression in Chlamydomonas reinhardtii</em></p>
-        <p>광합성 미세조류인 Chlamydomonas reinhardtii의 핵 내 외래 유전자 발현 효율을 높이기 위해 PRK 유전자의 인트론(PRKi1, PRKi2)을 이용한 인트론 매개 발현 증진(IME) 효과를 검증했습니다. 다양한 리포터와 프로모터-터미네이터 조합에서 인트론이 없는 대조군 대비 최대 35배의 발현 증가를 확인했습니다. 특히 고부가가치 세스퀴테르펜인 파출롤 합성효소 발현에 적용해 기존 표준 인트론(RBCS2i1)보다 우수한 생산성을 입증하며 MoClo 호환 모듈형 도구로 확립했습니다.</p>
-        <p><strong>Why it matters:</strong> 미세조류 기반 합성생물학에서 난제였던 핵 유전자 발현 저하 문제를 해결할 수 있는 표준화된 MoClo 호환 인트론 부품을 제공합니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 식물 숙주에서의 식물 특이적 대사 공학: 본래 숙주의 강점과 전략</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43174175/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/plants15233845</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Plants (Basel) (2026-12-12)</p>
-        <p><em>There Is No Place Like Home: Plant Specialized Metabolism Engineering in Plant Hosts</em></p>
-        <p>미생물 숙주에서 복잡한 식물 특이 대사산물을 고수율로 생산하는 데 한계가 있어, 원천 식물 또는 Nicotiana benthamiana 같은 대체 식물 숙주를 활용한 대사 공학 전략을 고찰한 리뷰입니다. 전사인자 과발현, 조직 특이적 프로모터 활용, 경쟁 경로 유전자 녹아웃을 위한 유전체 편집 등 1998년부터 축적된 주요 공학 기법의 발전을 정리했습니다. 식물 숙주 기반의 경로 규명 및 고부가가치 대사산물 생산 플랫폼으로서의 잠재력을 강조합니다.</p>
-        <p><strong>Why it matters:</strong> 효모나 대장균 등 미생물 숙주에서 구현하기 어려운 다층적 식물 대사 경로를 식물체 자체에서 최적화하는 최신 전략을 조망할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 포도당으로부터 플로레틴 및 플로레틴 배당체를 생산하기 위한 대장균 모듈형 경로 재구성 및 최적화</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43171160/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3724/abbs.2026204</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Acta Biochim Biophys Sin (Shanghai) (2026-12-11)</p>
-        <p><em>Reconstitution and optimization of a modular pathway in Escherichia coli for producing phloretin and phloretin glycosides from glucose</em></p>
-        <p>전구체 공급 없이 포도당으로부터 식물 유래 디하이드로칼콘인 플로레틴과 그 배당체를 생산하기 위해 대장균(SDJM3) 내 모듈형 대사 경로를 재구성했습니다. 상류 TAL-ER 오페론 구조 조정, 칼콘 합성효소 변이체(GuCHS V261A) 발굴, malonyl-CoA 공급 강화를 통해 기존 20 μg/L 수준이던 플로레틴 생산량을 0.95 mg/L까지 끌어올렸습니다. 여기에 위치선택적 당전이효소를 도입해 플로리진, 트릴로바틴, 노토파긴 등 배당체 생산까지 성공적으로 확장했습니다.</p>
-        <p><strong>Why it matters:</strong> 고부가가치 식물성 폴리케타이드 계열 화합물을 값싼 포도당 단일 탄소원으로부터 미생물에서 직접 생합성할 수 있는 경로를 최적화했습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] CO2 기반 바이오제조를 위한 전기촉매-생체촉매 결합 전략</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43171869/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1016/j.copbio.2026.103601</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Curr Opin Biotechnol (2026-12-11)</p>
-        <p><em>Coupled electrocatalytic-biocatalytic strategies for CO2-based biomanufacturing</em></p>
-        <p>재생 전력을 이용해 CO2를 연료와 화학물질로 전환하는 전기-구동 바이오제조(electro-driven biomanufacturing)의 결합 전략을 분류하고 분석한 논문입니다. 직접 전자 전달 기반 방식과 포름산, 메탄올, 아세트산 등 탄소 중간체 매개 방식을 비교하며 1차 화학양론 모델을 통해 탄소 보존율을 평가했습니다. 분석 결과 보편적으로 최적인 단일 중간체는 없으며, 목표 산물에 맞춘 대사 전구체·숙주 경로·전기화학적 산물의 통합적 선택이 필수적임을 결론지었습니다.</p>
-        <p><strong>Why it matters:</strong> 탄소 중립 바이오제조를 위한 전기화학과 합성생물학의 융합 설계 시 정량적 기준을 제공하는 핵심 가이드라인입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 지능형 가이드 RNA(IngRNAs)를 이용한 포유류 세포의 선택적 CRISPR/Cas9 유전자 편집 프로토콜</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43169090/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.21769/bioprotoc.5881</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Bio Protoc (2026-12-11)</p>
-        <p><em>Streamlined and Selective CRISPR/Cas9 Editing of Mammalian Cells Using Intelligent Guide RNAs</em></p>
-        <p>CRISPR/Cas9의 지속적 활성으로 인한 오프타겟 문제를 줄이기 위해 RNA 나노기술 기반의 시스-억제 gRNA 회로인 지능형 가이드 RNA(IngRNAs) 활용 프로토콜을 제시했습니다. 특정 자극 RNA(예: miR-16)가 인식되면 순차적 토홀드(toehold) 스위치가 작동해 gRNA가 활성화되고, 이에 따라 표적 리포터 유전자(루시퍼라제)를 정밀하게 편집합니다. HEK293T 세포를 모델로 한 모듈형 설계로 다양한 내재적 신호 반응형 유전자 조절에 응용 가능합니다.</p>
-        <p><strong>Why it matters:</strong> 세포 내 특정 RNA 신호에 반응해서만 작동하는 조건부 CRISPR/Cas9 스위치를 구현할 수 있는 실용적 실험 프로토콜입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 싱가포르 A*STAR·NUS, 합성생물학 발전을 위한 공동 연구소 출범</title>
-      <link>https://news.google.com/rss/articles/CBMilAFBVV95cUxNbUtkZlN5cU8tc1pvTDVKZ1hwck05VnZGcXlmMGphaDM0M1MtTlpNajdrVkNjc19JcXAtLTZfWnRuYktramtKYjVSZlNzM1RZOUJCYm51Mjg0cVpGVFdXTFQ4clQyLXR3enl4Qy1HRVdQdjh1VjNRWVhsZkdJRUJkcUM2M09kdzJncFhWcXRkd2swWlJP?oc=5</link>
-      <guid isPermaLink="false">2026-12-13:url:287350d44d3bff</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Singapore Economic Development Board (EDB) (2026-12-10)</p>
-        <p><em>A*STAR, NUS launch lab to advance synthetic biology</em></p>
-        <p>싱가포르 경제개발청(EDB)에 따르면, 싱가포르 과학기술청(A*STAR)과 싱가포르국립대학교(NUS)가 합성생물학 연구 역량 강화를 위해 새로운 공동 연구소를 출범시켰습니다.</p>
-        <p><strong>Why it matters:</strong> 아시아 주요 바이오 허브인 싱가포르의 합성생물학 인프라 확대 및 글로벌 연구 협력 동향을 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 영국 규제기관, 차세대 바이오제조 개발사 지원을 위한 &#39;AdvanceGxP&#39; 출범</title>
-      <link>https://news.google.com/rss/articles/CBMilgFBVV95cUxNSVBIYi1rdkJFek9BTUZPZDhhai1qVUZqRERMRl9uSkRJUjNqYzl3TjhZTGExWWFmb2hhdjUwU09jUEwzc1FENFdPRUJJeXMtd05SS1lvSHR2U2QzX3lLQ29tZ3Z2QldWOWVvY081MDgyTVZUdnNTejRpYTNUa3hTYVhLRUQwY3hsZXhGTFBpTUdKUGctaVE?oc=5</link>
-      <guid isPermaLink="false">2026-12-13:url:56b8d4392eb7a6</guid>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Industry &amp; Policy</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Wisevoter (2026-12-09)</p>
-        <p><em>UK Regulator Launches AdvanceGxP to Support Novel Biomanufacturing Developers</em></p>
-        <p>영국 규제기관이 혁신적인 바이오제조(biomanufacturing) 기술 개발사들을 지원하기 위해 &#39;AdvanceGxP&#39; 이니셔티브를 출범시켰습니다.</p>
-        <p><strong>Why it matters:</strong> 새로운 바이오제조 공정과 합성생물학 기반 생산 기술의 상용화 및 규제 대응을 가속화하는 정책적 지원입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 메티오닌 생합성을 위한 대장균 대사 공학의 최신 발전</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43177683/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/foods15234399</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Foods (2026-12-12)</p>
-        <p><em>Advances in Metabolic Engineering of Escherichia coli for Methionine Biosynthesis</em></p>
-        <p>의약품·식품·사료 첨가제로 널리 쓰이는 L-메티오닌의 대장균 기반 미생물 발효 생산 전략을 종합적으로 고찰한 리뷰입니다. 피드백 저해 해제, 경쟁 경로 차단, 중심 탄소 플럭스 재분배, NADPH 공급 강화 등 핵심 대사 공학 기법과 조절 메커니즘을 체계적으로 평가했습니다. 5-L 생물반응기 기준 전구체(OSH 131.99 g/L, OAH 94.1 g/L) 및 L-메티오닌(직접 발효 36.06 g/L, 2단계 전환 62.6 g/L)의 최고 생산 성적을 정리해 산업화 전략을 제시합니다.</p>
-        <p><strong>Why it matters:</strong> 화학 합성의 환경적·광학이성질체 분리 한계를 극복할 수 있는 대장균 기반 L-메티오닌 대량 생산 공정의 현재 기술 수준을 한눈에 파악할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 효모 합성 유전체학 기법을 이용한 엡스타인-바 바이러스(EBV) Akata 균주 감염성 클론의 모듈형 조립</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43171282/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1099/jgv.0.002391</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Gen Virol (2026-12-11)</p>
-        <p><em>Modular assembly of an infectious clone of the Akata strain of Epstein-Barr virus using synthetic genomics methods in yeast</em></p>
-        <p>효모 내 형질전환 연관 재조합(TAR) 기법을 활용해 171.3 kb 크기의 엡스타인-바 바이러스(EBV) Akata 균주 전체 유전체를 11개 단편으로 분할해 성공적으로 조립했습니다. 두 개의 반쪽 유전체(TAR 1-6, TAR 7-11)를 먼저 구축한 뒤 이를 결합해 전체 유전체를 완성했으며, 나노포어 시퀀싱과 제한효소 분석으로 검증했습니다. 조립된 유전체를 HEK-293 세포에 도입해 실제 바이러스 입자를 생산하는 세포주 구축까지 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> 대형 바이러스 유전체를 효모에서 모듈형으로 합성·조립하는 합성 유전체학 플랫폼의 확장성과 신뢰성을 재확인한 연구입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] X-MAS: 시험관 내 합성 펩타이드의 효율적 질량분석을 위한 웹 기반 전산 도구</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43169845/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1021/acsomega.6c09044</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Omega (2026-12-11)</p>
-        <p><em>X‑MAS: A Web-Based Computational Tool for the Efficient Mass Spectrometric Analysis of Peptides Synthesized In Vitro</em></p>
-        <p>비표준 아미노산(ncAA)을 도입하는 재구성 무세포 단백질 합성 시스템(rCFS)의 MALDI 질량분석 스펙트럼을 체계적으로 해석하는 웹 도구 X-MAS를 개발했습니다. 비표준 아미노산 도입 시 리보솜 정지, 오삽입 등으로 인해 발생하는 복잡한 부산물 피크를 정확히 판별하기 위해 서열-질량 변환 및 질량-서열 역추적 기능을 통합했습니다. 생화학적 설계 파라미터와 스펙트럼 해석을 직접 연결해 유전암호 확장 연구의 분석 속도와 정확도를 크게 높였습니다.</p>
-        <p><strong>Why it matters:</strong> 무세포 유전암호 확장 및 펩타이드 라이브러리 스크리닝 과정에서 병목이던 MALDI-MS 데이터 해석을 자동화·표준화하는 유용한 도구입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] WhiteLab Genomics, AI 설계 전달체 대동물 모델 검증 위해 2,600만 달러 투자 유치</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxQM3daQ2owV3Z4UUpMM2ZLNkNxNXZGMm1aM0JOVVRrNks0alAtOVFTcExVRnJlak8tOUE2V0JDQTdJUzl1dVZ4Y21rSFJSWFdUZWl1YnB1aW1NbnJUTGw0dmgwa3ZnN3M4Mm9NdlcxbTJTQnEwcWY4dlBiTkJxcWhXOVJ3QTNLQ2tEVVEwTGh6WVBMWTNwOHRsOXZDZ2VNYjAwMmpNN25EcEpubURNQnk4MXl3SFk4MFdqSW91a1BPcw?oc=5</link>
-      <guid isPermaLink="false">2026-12-13:url:be5f4df3e702f6</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> SynBioBeta (2026-12-11)</p>
-        <p><em>WhiteLab Genomics raises $26 million to push AI-designed delivery into larger animal models</em></p>
-        <p>유전자 치료제 전달체 개발 기업 WhiteLab Genomics가 AI로 설계한 전달체(delivery) 기술의 대동물 모델 검증을 추진하기 위해 2,600만 달러 규모의 투자를 유치했습니다.</p>
-        <p><strong>Why it matters:</strong> 유전자 치료제의 핵심 난제인 전달체 개발에 AI 설계를 접목하고 전임상 단계를 확장하는 사례로 주목됩니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 실패한 항암제의 재발견: Noetik, 유효 환자군 선별 기술 주목</title>
-      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxPYzI0dVl4NHhySHM5R29sM0xyUENIM1Bvbzh1U1RqdDFQZFV1SmZidzJpbVozSVdoVjR5ejRuWGxxVGFXbGVCcEliN1VLbGo0bGVWd2pJODlqakFvaXY0TTVoRHRBdTJHM3ZDNTdwd3VocklmZUppbE1XWmRLcHdyT0Z3UkZjbGtlY19XQ3VRZ203TDNhR2FaTFptWkxSQW1TaktPQUx6SXRLYkNjdUJ2ako3X1Rvanh3Um83bXY3MEhqMmc?oc=5</link>
-      <guid isPermaLink="false">2026-12-13:url:16e1629620dc4b</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> SynBioBeta (2026-12-11)</p>
-        <p><em>Ron Alfa Thinks Many Failed Cancer Drugs Work. Noetik Wants to Know Which Patients They Help.</em></p>
-        <p>SynBioBeta 보도에 따르면, Ron Alfa는 과거 임상에 실패한 많은 항암제가 실제로는 효과가 있다고 보고 있으며, Noetik은 이러한 약물이 어떤 환자군에 효과가 있는지 규명하고자 합니다.</p>
-        <p><strong>Why it matters:</strong> 데이터 및 바이오 AI 기반의 정밀의료를 통해 기존 약물의 가치를 재창출하는 새로운 신약 개발 접근법입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[뉴스] 비-CRISPR 유전자 편집 스타트업 Pencil Biosciences, 희귀 간질환 치료제 개발에 425만 파운드 투자 유치</title>
-      <link>https://news.google.com/rss/articles/CBMiwAFBVV95cUxOMXY5aDkwbU0xNDFtVUJXTEw4UUlSaUpTVDNHVlUweHIyZXJKM21VVFhhWXlOaEZNbGVtZ25xM3dVYWtQR3pZMFVEdmVhYUZVM2ZEXzdzVzlsRGxtbDQ5Um5OUWhMNUl0Z1d0dkp0ZkxBOWFZbW84UUNrTW1PLXViTEFqSnV6dE1uN3FIclBDNy1DTFpiWjAzX0ZveTdCZGFZak14UTVhR083VmVUOTFDM1lZTF8yRzRDMGZpSjJNNU8?oc=5</link>
-      <guid isPermaLink="false">2026-12-13:url:136c85fbbec145</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Tech Funding News (2026-12-10)</p>
-        <p><em>Non-CRISPR gene editing startup Pencil Biosciences raises £4.25M to target a rare liver disease</em></p>
-        <p>CRISPR가 아닌 독자적인 유전자 편집 기술을 개발하는 스타트업 Pencil Biosciences가 희귀 간질환 치료제 개발을 위해 425만 파운드의 투자를 유치했습니다.</p>
-        <p><strong>Why it matters:</strong> 기존 CRISPR 기술의 한계를 보완하거나 대체할 수 있는 차세대 비-CRISPR 유전자 편집 플랫폼에 대한 투자 수요를 보여줍니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] α-에스트라디올을 이용한 hOCTN1 표적화로 자궁경부암 및 폐암 모델에서 종양 성장 억제</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43176640/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/cells15232211</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Cells (2026-12-12)</p>
-        <p><em>Targeting hOCTN1 with α-Estradiol Inhibits Proliferation and Tumor Growth in Cervical and Lung Cancer Models</em></p>
-        <p>여러 암종에서 과발현되어 종양 미세환경을 촉진하는 수송체 hOCTN1을 표적화하기 위해 AlphaFold 예측 구조를 활용해 고친화성 저해제 α-에스트라디올(α-E2)을 발굴했습니다. 구조 모델링과 친화도 분석 결과 α-E2가 기질 결합 포켓에 안정적으로 결합해 아세틸콜린과 에르고티오네인 수송을 입체적으로 차단함을 규명했습니다. 자궁경부암(HeLa) 및 폐암(A549) 세포와 마우스 이종이식 모델에서 OCTN1 의존적 항종양 효과를 입증했습니다.</p>
-        <p><strong>Why it matters:</strong> AlphaFold 구조 예측을 기반으로 막 수송체 표적 저분자 치료제 후보를 신속하게 발굴하고 기전을 규명한 응용 사례입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Streptomyces sp. IHM06에서 악티노마이신 D 생산에 관여하는 DUF6875 포함 단백질 AcmT의 기능 규명</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43176747/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/molecules31234314</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Molecules (2026-12-12)</p>
-        <p><em>The Domain of Unknown Function 6875 (DUF6875)-Containing AcmT Is Involved in Actinomycin D Production in Streptomyces sp. IHM06</em></p>
-        <p>방선균(Streptomyces sp. IHM06)의 항암 항생제 악티노마이신 D(Act D) 생합성 유전자 클러스터 내 미지 기능 유전자 acmT의 역할을 규명했습니다. AlphaFold 구조 예측으로 AcmT가 보존된 DUF6875 도메인을 가짐을 확인했고, nCas9 유전자 편집으로 결손 돌연변이를 제작해 Act D 생산에 관여함을 입증했습니다. 강력한 rpsL 프로모터로 acmT를 과발현한 결과 Act D 생산량이 기존 30.6 mg/L에서 69.7 mg/L로 약 2.3배 증가했습니다.</p>
-        <p><strong>Why it matters:</strong> 기능이 알려지지 않았던 유전자 클러스터 내 보존 단백질의 역할을 밝혀내어 항생제 생산 수율을 2배 이상 높인 실용적 성과입니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 만노실에리트리톨 지질(MEL) 생합성에 관여하는 핵심 세포외 리파아제 MaLip1의 규명 및 CreA 매개 조절 기전</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43170809/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1021/acs.jafc.6c10252</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Agric Food Chem (2026-12-11)</p>
-        <p><em>Identification and CreA-Mediated Regulation of the Key Extracellular Lipase MaLip1 Involved in Mannosylerythritol Lipid Biosynthesis</em></p>
-        <p>연구진은 유전체·전사체·단백질체 및 유전학적 분석을 통해 Moesziomyces aphidis의 MEL 발효 과정에서 식물성 오일 가수분해에 필수적인 세포외 리파아제 MaLip1을 규명했다. 또한 전사 조절인자 MaCreA가 포도당 존재 시 MaLIP1 발현을 억제함을 밝히고, MaCREA 결손을 통해 혼합 탄소원 조건에서 MEL 생산량을 80.8 g/L까지 향상시켰다.</p>
-        <p><strong>Why it matters:</strong> 포도당 억제 해제(MaCREA 결손)를 통해 고부가가치 바이오계면활성제인 MEL의 대량 생산을 위한 효과적인 대사공학 전략을 제시했다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Plukenetia volubilis의 텔로미어-투-텔로미어(T2T) 유전체 조립을 통한 리놀렌산 생합성 양성 조절인자 PvMYB14 규명</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43169944/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1093/hr/uhag265</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Hortic Res (2026-12-11)</p>
-        <p><em>Telomere-to-telomere genome assembly of Plukenetia volubilis reveals a positive regulatory role of PvMYB14 on linolenic acid biosynthesis</em></p>
-        <p>고함량 알파-리놀렌산(ALA)을 생산하는 Plukenetia volubilis의 29개 염색체(665.29 Mb)에 대한 첫 갭-프리(gap-free) T2T 참조 유전체를 구축했다. 지질체·전사체·유전체 통합 분석을 통해 전사인자 PvMYB14가 CNGTTA-box 모티프에 결합해 PvFAD3 발현을 직접 활성화함으로써 ALA 생합성을 촉진함을 입증했다.</p>
-        <p><strong>Why it matters:</strong> 고품질 참조 유전체와 핵심 전사 조절인자 규명으로 고함량 오메가-3 지방산(ALA) 생산을 위한 식물·미생물 대사공학 설계 기반을 제공한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 합성 미생물 군집(SynComs): 농업, 의학 및 발효 식품에서의 구축 전략과 응용</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43177490/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3390/foods15234206</guid>
-      <pubDate>Sat, 12 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Foods (2026-12-12)</p>
-        <p><em>Synthetic Microbial Communities: Construction Strategies and Applications in Agriculture, Medicine, and Fermented Foods</em></p>
-        <p>본 리뷰는 정체성이 규명된 두 개 이상의 미생물 균주를 조합해 집단 기능을 구현하는 합성 미생물 군집(SynComs)의 하향식(top-down)·상향식(bottom-up) 설계 원칙을 정리했다. 균주 간 상호작용 평가, 대사 교차 급식(cross-feeding), 군집 안정성 검증 전략과 함께 농업·의학·발효 식품 분야의 대표 응용 사례 및 한계점을 비교 분석했다.</p>
-        <p><strong>Why it matters:</strong> 단일 균주 스크리닝만으로는 조합 시 성능을 예측하기 어려운 SynComs의 한계를 짚고, 대사 모델링 기반의 체계적 군집 설계 방향을 제시한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 포자 기반 약물 표적 전달 시스템: 제어된 치료제 전달을 위한 생물학적 자가 캡슐화</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43172591/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1016/j.ijpharm.2026.127772</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Int J Pharm (2026-12-11)</p>
-        <p><em>Spore-based drug targeting systems: biological self-encapsulation for controlled therapeutic delivery</em></p>
-        <p>본 리뷰는 고형암이나 위장관 질환 등 저산소·괴사 미세환경에서 기존 리포좀·나노입자의 한계를 극복할 수 있는 세균 포자(bacterial spore) 기반 약물 전달 플랫폼을 조명한다. 포자 형성 과정에서의 자가 캡슐화 기전과 저산소·영양분 등 질환 특이적 환경 신호에 반응하는 발아(germination) 유도 방출 메커니즘을 상세히 다루었다.</p>
-        <p><strong>Why it matters:</strong> 가혹한 생체 환경에서도 페이로드를 보호하고 질환 부위에서 선택적으로 활성화되는 살아있는(living) 치료제 전달체 설계 전략을 제시한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 효모 Starmerella bombicola의 비교 단백질체학 및 표적 스크리닝을 통한 지방산 수송체 SbMFS.11 발굴</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43170650/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1093/femsyr/foag066</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · FEMS Yeast Res (2026-12-11)</p>
-        <p><em>Comparative proteomics and targeted screening in the yeast Starmerella bombicola results in the discovery of the fatty acid exporter SbMFS.11</em></p>
-        <p>소포로리피드 생산 효모인 Starmerella bombicola에서 유리 지방산(FFA)의 세포 외 축적 효율을 높이기 위해 비교 단백질체학 및 상동성 분석을 수행했다. 수송 관련 단백질 후보군을 선별해 결손 및 과발현 실험을 진행한 결과, SbMFS.11이 핵심 지방산 수송체(exporter)임을 규명했다.</p>
-        <p><strong>Why it matters:</strong> 미생물 기반 유리 지방산 생산 시 생산성과 회수 비용을 동시에 개선할 수 있는 핵심 수송체 엔지니어링 부품을 확보했다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Ori-Finder-Pombe: 분열효모 Schizosaccharomyces pombe의 유전체 전체 DNA 복제 기점 주석 웹 서버</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43169297/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.3389/fmicb.2026.2017953</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Front Microbiol (2026-12-11)</p>
-        <p><em>Ori-Finder-Pombe: a web server for genome-wide annotation of DNA replication origins in Schizosaccharomyces pombe</em></p>
-        <p>합의 서열 없이 AT-rich 특성으로 정의되는 분열효모(S. pombe)의 자율 복제 서열(ARS)을 DNA 서열만으로 예측하는 웹 서버 Ori-Finder-Pombe를 개발했다. 앙상블 후보 탐색 알고리즘과 머신러닝 분류기를 결합한 2단계 파이프라인으로 벤치마크 ARS의 92.76%를 91.69% 정밀도로 검출했으며, 47개 균주에서 42,172개의 ARS 데이터베이스를 구축했다.</p>
-        <p><strong>Why it matters:</strong> 분열효모 기반 인공 염색체 및 유전체 공학 설계 시 필수적인 복제 기점(ARS)을 신속·정확하게 탐색할 수 있는 무료 웹 도구를 제공한다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] 고품질 Turpinia arguta 유전체 분석을 통한 고추나무과 진화사 및 리구스트로플라본·로이폴린 생합성 기전 규명</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43169241/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.48130/forres-0026-0036</guid>
-      <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · For Res (Fayettev) (2026-12-11)</p>
-        <p><em>A high-quality Turpinia arguta genome reveals the evolutionary history of Staphyleaceae and the biosynthetic mechanisms of ligustroflavone and rhoifolin</em></p>
-        <p>약용 식물 Turpinia arguta의 염색체 수준 유전체(1.83 Gb, contig N50 = 34.26 Mb)를 최초로 조립하고, 두 차례의 전장유전체 중복(WGD) 사건이 이차대사 관련 유전자군 확장을 주도했음을 밝혔다. 다중 조직 전사체와 대사체 통합 분석 및 WGCNA를 통해 어린 잎이 플라보노이드 배당체(리구스트로플라본, 로이폴린) 생합성의 핵심 허브임을 규명했다.</p>
-        <p><strong>Why it matters:</strong> 고부가가치 생리활성 플라보노이드 배당체의 생합성 경로 유전자 발굴 및 이종 숙주 기반 대사공학 생산을 위한 유전체 자원을 확보했다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Rheum tanguticum 유래 다기능 UGT84 글리코실트랜스퍼라아제 UGT37228의 규명 및 페놀릭 갈로일글루코사이드 생합성 기능 분석</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43164863/</link>
-      <guid isPermaLink="false">2026-12-13:doi:10.1021/acs.jnatprod.6c01184s</guid>
-      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Nat Prod (2026-12-10)</p>
-        <p><em>Identification and Functional Characterization of UGT37228, a Promiscuous UGT84 Glycosyltransferase Involved in Phenolic Galloylglucosides Biosynthesis in Rheum Tanguticum</em></p>
-        <p>대황(Rheum tanguticum)에서 갈릭산을 β-글루코갈린으로 전환하는 동시에 레스베라트롤의 O-글루코실화를 촉매하는 다기능 글리코실트랜스퍼라아제 UGT37228을 동정했다. 효소 동역학 및 분자 도킹 분석을 통해 스틸벤, 플라보노이드, 안트라퀴논 등 다양한 페놀릭 스캐폴드에 대한 기질 유연성과 위치 선택성의 구조적 기반을 규명했다.</p>
-        <p><strong>Why it matters:</strong> 활성화된 갈로일 공여체 생성과 수용체 당화를 단일 효소로 수행할 수 있는 다목적 생촉매(biocatalyst)를 확보했다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-13.html">SynBio Daily 2026-12-13 브리핑에서 보기</a></p>
       ]]></description>
     </item>
   </channel>
