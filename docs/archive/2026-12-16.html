@@ -1,0 +1,2734 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SynBio Daily · 2026-12-16</title>
+  <meta name="description" content="Automated daily synthetic biology paper &amp; industry news digest summarized in Korean by Gemini 4 Hydrogen." />
+  <link rel="alternate" type="application/rss+xml" title="SynBio Daily RSS" href="../feed.xml" />
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --bg-elev: #ffffff;
+      --bg-subtle: #f1f5f9;
+      --text: #0f172a;
+      --text-muted: #475569;
+      --text-faint: #64748b;
+      --border: #e2e8f0;
+      --accent: #0f766e;
+      --accent-soft: #ccfbf1;
+      --accent-text: #115e59;
+      --hero-grad: linear-gradient(135deg, #0f172a 0%, #134e4a 100%);
+      --shadow: 0 1px 3px rgba(15, 23, 42, 0.06), 0 1px 2px rgba(15, 23, 42, 0.04);
+      --shadow-hover: 0 8px 24px rgba(15, 23, 42, 0.08);
+      --radius: 14px;
+    }
+    [data-theme="dark"] {
+      --bg: #0b1120;
+      --bg-elev: #111827;
+      --bg-subtle: #1e293b;
+      --text: #f1f5f9;
+      --text-muted: #cbd5e1;
+      --text-faint: #94a3b8;
+      --border: #1f2937;
+      --accent: #2dd4bf;
+      --accent-soft: rgba(45, 212, 191, 0.14);
+      --accent-text: #5eead4;
+      --hero-grad: linear-gradient(135deg, #0f172a 0%, #0d3b38 100%);
+      --shadow: 0 1px 3px rgba(0, 0, 0, 0.35);
+      --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.45);
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Pretendard", "Apple SD Gothic Neo", "Noto Sans KR", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.62;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; text-decoration: none; }
+
+    /* Top Nav */
+    .topbar {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(12px);
+      background: color-mix(in srgb, var(--bg-elev) 88%, transparent);
+      border-bottom: 1px solid var(--border);
+    }
+    .topbar-inner {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 0.75rem 1.25rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      flex-wrap: wrap;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 0.6rem;
+      font-weight: 800;
+      font-size: 1.1rem;
+      letter-spacing: -0.02em;
+    }
+    .brand-icon {
+      width: 30px;
+      height: 30px;
+      border-radius: 9px;
+      background: var(--hero-grad);
+      color: #5eead4;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1rem;
+      flex-shrink: 0;
+    }
+    .brand-sub {
+      font-weight: 500;
+      font-size: 0.8rem;
+      color: var(--text-faint);
+      display: none;
+    }
+    @media (min-width: 640px) {
+      .brand-sub { display: inline; }
+    }
+
+    .nav-controls {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+    .nav-select, .nav-btn {
+      background: var(--bg-subtle);
+      color: var(--text);
+      border: 1px solid var(--border);
+      border-radius: 9px;
+      padding: 0.42rem 0.7rem;
+      font-size: 0.84rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      transition: border-color 0.15s ease, background 0.15s ease;
+    }
+    .nav-select:hover, .nav-btn:hover {
+      border-color: var(--accent);
+    }
+
+    /* Main Container */
+    .container {
+      max-width: 1040px;
+      margin: 0 auto;
+      padding: 1.5rem 1.25rem 4rem;
+    }
+
+    /* Hero Briefing */
+    .hero {
+      background: var(--hero-grad);
+      color: #f8fafc;
+      border-radius: 18px;
+      padding: 1.6rem 1.75rem;
+      margin-bottom: 1.5rem;
+      box-shadow: var(--shadow);
+    }
+    .hero-meta {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+      font-size: 0.8rem;
+    }
+    .hero-pill {
+      background: rgba(255, 255, 255, 0.12);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      color: #e2e8f0;
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-weight: 600;
+    }
+    .hero-pill.accent {
+      background: rgba(45, 212, 191, 0.2);
+      border-color: rgba(94, 234, 212, 0.35);
+      color: #99f6e4;
+    }
+    .hero h1 {
+      margin: 0 0 0.85rem;
+      font-size: 1.5rem;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+    }
+    .exec-list {
+      margin: 0;
+      padding-left: 1.15rem;
+      display: grid;
+      gap: 0.45rem;
+      color: #e2e8f0;
+      font-size: 0.94rem;
+    }
+    .exec-list li::marker { color: #5eead4; }
+
+    /* Top Picks */
+    .picks-wrap {
+      margin-top: 1.25rem;
+      padding-top: 1.1rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.14);
+    }
+    .picks-heading {
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: #99f6e4;
+      margin: 0 0 0.65rem;
+    }
+    .picks-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 0.7rem;
+    }
+    .pick-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.13);
+      border-radius: 12px;
+      padding: 0.75rem 0.9rem;
+      transition: transform 0.15s ease, background 0.15s ease;
+      display: block;
+    }
+    .pick-card:hover {
+      transform: translateY(-2px);
+      background: rgba(255, 255, 255, 0.13);
+    }
+    .pick-title {
+      font-weight: 700;
+      font-size: 0.88rem;
+      color: #ffffff;
+      margin-bottom: 0.25rem;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .pick-reason {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+      line-height: 1.45;
+    }
+
+    /* Filter Toolbar */
+    .toolbar {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1rem 1.1rem;
+      margin-bottom: 1.25rem;
+      box-shadow: var(--shadow);
+      display: grid;
+      gap: 0.85rem;
+    }
+    .toolbar-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+    }
+    .tabs {
+      display: inline-flex;
+      background: var(--bg-subtle);
+      padding: 0.25rem;
+      border-radius: 10px;
+      gap: 0.2rem;
+    }
+    .tab-btn {
+      border: none;
+      background: transparent;
+      color: var(--text-muted);
+      font-weight: 600;
+      font-size: 0.84rem;
+      padding: 0.42rem 0.8rem;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: all 0.15s ease;
+    }
+    .tab-btn.active {
+      background: var(--bg-elev);
+      color: var(--text);
+      box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+    }
+    .search-sort {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      flex: 1;
+      justify-content: flex-end;
+      min-width: 220px;
+    }
+    .search-input {
+      flex: 1;
+      max-width: 300px;
+      padding: 0.48rem 0.8rem;
+      border-radius: 9px;
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      font-size: 0.86rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--accent); }
+
+    .cat-chips {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+    }
+    .cat-chip {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-muted);
+      border-radius: 999px;
+      padding: 0.3rem 0.72rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      transition: all 0.15s ease;
+    }
+    .cat-chip:hover { border-color: var(--accent); color: var(--text); }
+    .cat-chip.active {
+      background: var(--accent-soft);
+      border-color: var(--accent);
+      color: var(--accent-text);
+    }
+    .cat-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    /* Status bar */
+    .results-meta {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      font-size: 0.83rem;
+      color: var(--text-faint);
+      margin-bottom: 0.75rem;
+      padding: 0 0.2rem;
+    }
+
+    /* Cards */
+    .cards {
+      display: grid;
+      gap: 1rem;
+    }
+    .card {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem 1.35rem;
+      box-shadow: var(--shadow);
+      transition: box-shadow 0.18s ease, border-color 0.18s ease;
+      scroll-margin-top: 76px;
+    }
+    .card:hover {
+      box-shadow: var(--shadow-hover);
+      border-color: color-mix(in srgb, var(--accent) 45%, var(--border));
+    }
+    .card-top {
+      display: flex;
+      align-items: flex-start;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 0.55rem;
+    }
+    .badges {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.4rem;
+      font-size: 0.75rem;
+      font-weight: 700;
+    }
+    .badge-kind {
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      text-transform: uppercase;
+      letter-spacing: 0.04em;
+    }
+    .badge-kind.paper {
+      background: rgba(99, 102, 241, 0.12);
+      color: #4f46e5;
+    }
+    [data-theme="dark"] .badge-kind.paper { color: #a5b4fc; }
+    .badge-kind.news {
+      background: rgba(245, 158, 11, 0.14);
+      color: #b45309;
+    }
+    [data-theme="dark"] .badge-kind.news { color: #fcd34d; }
+
+    .badge-cat {
+      padding: 0.18rem 0.55rem;
+      border-radius: 6px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+    .badge-source {
+      color: var(--text-faint);
+      font-weight: 600;
+    }
+    .card-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.45rem;
+      flex-shrink: 0;
+    }
+    .imp-badge {
+      font-size: 0.76rem;
+      font-weight: 700;
+      color: #d97706;
+      background: rgba(245, 158, 11, 0.12);
+      padding: 0.16rem 0.5rem;
+      border-radius: 6px;
+    }
+    [data-theme="dark"] .imp-badge { color: #fbbf24; }
+    .bookmark-btn {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text-faint);
+      border-radius: 8px;
+      width: 30px;
+      height: 30px;
+      cursor: pointer;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 0.95rem;
+      transition: all 0.15s ease;
+    }
+    .bookmark-btn:hover { border-color: #f59e0b; color: #f59e0b; }
+    .bookmark-btn.saved {
+      background: rgba(245, 158, 11, 0.15);
+      border-color: #f59e0b;
+      color: #f59e0b;
+    }
+
+    .card-ko-title {
+      margin: 0 0 0.25rem;
+      font-size: 1.08rem;
+      font-weight: 750;
+      line-height: 1.4;
+      letter-spacing: -0.015em;
+    }
+    .card-ko-title a:hover {
+      color: var(--accent);
+      text-decoration: underline;
+    }
+    .card-orig-title {
+      margin: 0 0 0.75rem;
+      font-size: 0.86rem;
+      color: var(--text-faint);
+      line-height: 1.45;
+    }
+    .card-orig-title a:hover { color: var(--accent); }
+
+    .card-summary {
+      margin: 0 0 0.7rem;
+      font-size: 0.94rem;
+      color: var(--text);
+    }
+    .why-box {
+      background: var(--bg-subtle);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 8px 8px 0;
+      padding: 0.52rem 0.8rem;
+      font-size: 0.86rem;
+      color: var(--text-muted);
+      margin-bottom: 0.8rem;
+    }
+    .why-box strong { color: var(--accent-text); }
+
+    .card-footer {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.6rem;
+      padding-top: 0.55rem;
+      border-top: 1px dashed var(--border);
+    }
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+    }
+    .tag {
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.16rem 0.52rem;
+      border-radius: 999px;
+      background: var(--bg-subtle);
+      color: var(--text-muted);
+      cursor: pointer;
+      border: 1px solid transparent;
+    }
+    .tag:hover { border-color: var(--accent); color: var(--accent-text); }
+    .ext-link {
+      font-size: 0.82rem;
+      font-weight: 700;
+      color: var(--accent-text);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.25rem;
+    }
+    .ext-link:hover { text-decoration: underline; }
+
+    details.raw-details {
+      margin-top: 0.65rem;
+      font-size: 0.83rem;
+      color: var(--text-muted);
+    }
+    details.raw-details summary {
+      cursor: pointer;
+      color: var(--text-faint);
+      font-weight: 600;
+      user-select: none;
+    }
+    details.raw-details summary:hover { color: var(--accent-text); }
+    .raw-body {
+      margin-top: 0.5rem;
+      padding: 0.7rem 0.85rem;
+      border-radius: 9px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      line-height: 1.55;
+    }
+    .raw-meta {
+      font-size: 0.78rem;
+      color: var(--text-faint);
+      margin-bottom: 0.45rem;
+    }
+
+    .empty-state {
+      text-align: center;
+      padding: 3rem 1.25rem;
+      background: var(--bg-elev);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+      color: var(--text-faint);
+    }
+
+    footer.site-footer {
+      margin-top: 3rem;
+      padding-top: 1.25rem;
+      border-top: 1px solid var(--border);
+      font-size: 0.8rem;
+      color: var(--text-faint);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 0.5rem;
+    }
+    footer.site-footer a { text-decoration: underline; }
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="../index.html">
+        <span class="brand-icon">🧬</span>
+        <span>SynBio Daily</span>
+        <span class="brand-sub">매일 아침 합성생물학 논문 &amp; 뉴스 브리핑</span>
+      </a>
+      <div class="nav-controls">
+        <select id="archiveSelect" class="nav-select" aria-label="날짜별 아카이브 선택">
+          <option value="2026-12-16" selected>
+            2026-12-16 (최신)          </option>
+          <option value="2026-12-15" >
+            2026-12-15          </option>
+          <option value="2026-12-14" >
+            2026-12-14          </option>
+          <option value="2026-12-13" >
+            2026-12-13          </option>
+          <option value="2026-12-12" >
+            2026-12-12          </option>
+          <option value="2026-12-11" >
+            2026-12-11          </option>
+          <option value="2026-12-10" >
+            2026-12-10          </option>
+          <option value="2026-12-09" >
+            2026-12-09          </option>
+          <option value="2026-12-08" >
+            2026-12-08          </option>
+        </select>
+        <a class="nav-btn" href="../feed.xml" title="RSS 피드 구독">RSS</a>
+        <button id="themeToggle" class="nav-btn" type="button" title="다크모드 전환">🌙</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <div class="hero-meta">
+        <span class="hero-pill accent">📅 2026-12-16</span>
+        <span class="hero-pill">📄 논문 18편</span>
+        <span class="hero-pill">📰 뉴스 20건</span>
+        <span class="hero-pill">✨ gemini-4-hydrogen</span>
+      </div>
+      <h1>오늘의 합성생물학 브리핑</h1>
+      <ul class="exec-list">
+        <li>오늘 gemini-4-hydrogen 모델로 총 8건의 합성생물학 논문 및 뉴스를 요약했습니다.</li>
+        <li>논문 18편과 뉴스 20건이 카테고리별로 정리되었습니다.</li>
+        <li>상단 카테고리 필터와 검색창을 활용해 관심 주제를 빠르게 모아볼 수 있습니다.</li>
+      </ul>
+
+      <div class="picks-wrap">
+        <div class="picks-heading">Today's Top Picks</div>
+        <div class="picks-grid">
+          <a class="pick-card" href="#item-doi-10-1016-j-biortech-2026-136492">
+            <div class="pick-title">1. Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose</div>
+            <div class="pick-reason">PubMed · Bioresour Technol · 중요도 5/5</div>
+          </a>
+          <a class="pick-card" href="#item-url-9da4ba735a8276">
+            <div class="pick-title">2. CRISPR And CRISPR-Associated Genes Market To 2035 | Clinical Gene Editing, Research Funding and Prime Editing Drive Growth</div>
+            <div class="pick-reason">SNS Insider · 중요도 5/5</div>
+          </a>
+          <a class="pick-card" href="#item-doi-10-1242-dev-205757">
+            <div class="pick-title">3. KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits</div>
+            <div class="pick-reason">PubMed · Development · 중요도 4/5</div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="toolbar" aria-label="필터 및 검색">
+      <div class="toolbar-row">
+        <div class="tabs" role="tablist">
+          <button class="tab-btn active" data-kind="all" type="button">전체 (38)</button>
+          <button class="tab-btn" data-kind="paper" type="button">논문 (18)</button>
+          <button class="tab-btn" data-kind="news" type="button">뉴스 (20)</button>
+          <button class="tab-btn" data-kind="saved" type="button">북마크 (<span id="savedCount">0</span>)</button>
+        </div>
+        <div class="search-sort">
+          <input id="searchInput" class="search-input" type="search" placeholder="키워드·저널·태그 검색..." />
+          <select id="sortSelect" class="nav-select" aria-label="정렬 기준">
+            <option value="importance">중요도순</option>
+            <option value="date">최신순</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="cat-chips">
+        <button class="cat-chip active" data-cat="all" type="button">모든 분야</button>
+        <button class="cat-chip" data-cat="protein-bio-ai" type="button">
+          <span class="cat-dot" style="background: #6366f1"></span>
+          단백질 설계 · Bio-AI (2)
+        </button>
+        <button class="cat-chip" data-cat="genome-crispr" type="button">
+          <span class="cat-dot" style="background: #10b981"></span>
+          유전체 편집 · 회로 (8)
+        </button>
+        <button class="cat-chip" data-cat="metabolic-eng" type="button">
+          <span class="cat-dot" style="background: #f59e0b"></span>
+          대사공학 · 바이오파운드리 (12)
+        </button>
+        <button class="cat-chip" data-cat="cell-free-tools" type="button">
+          <span class="cat-dot" style="background: #06b6d4"></span>
+          무세포 · DNA 합성 · 자동화 (2)
+        </button>
+        <button class="cat-chip" data-cat="therapeutics-app" type="button">
+          <span class="cat-dot" style="background: #ec4899"></span>
+          치료제 · 진단 · 소재 응용 (2)
+        </button>
+        <button class="cat-chip" data-cat="industry-policy" type="button">
+          <span class="cat-dot" style="background: #8b5cf6"></span>
+          산업 · 투자 · 정책 (12)
+        </button>
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <span id="visibleCount">총 38건 표시 중</span>
+      <span>업데이트: 2026-12-16 00:25</span>
+    </div>
+
+    <section id="cardsContainer" class="cards">
+      <article
+        class="card"
+        id="item-doi-10-1016-j-biortech-2026-136492"
+        data-id="doi:10.1016/j.biortech.2026.136492"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="5"
+        data-score="15.5"
+        data-date="2026-12-14"
+        data-search=" multi-module metabolic engineering of escherichia coli for efficient 3-fucosyllactose production from lactose  3-fucosyllactose (3-fl) is an important human milk oligosaccharide with prebiotic and immunomodulatory functions. despite the application of various metabolic engineering strategies to improve microbial 3-fl biosynthesis, achieving high titers remains challenging. in this study, substrate utilization engineering, heterologous enzyme screening, and genome engineering were combined to construct a high-producing 3-fl e. coli strain. deletion of ebgac improved 3-fl production from 7.50 to 8.16 g/l, accompanied by an increase in molar yield on consumed lactose from 0.81 to 0.92 mol 3-fl/mol lactose. a heterologous mannose-6-phosphate isomerase, mana1, was identified from ligilactobacillus ruminis atcc 27782. ribosome binding site (rbs) engineering of plasmid-based mana1 expression increased the 3-fl titer to 9.89 g/l, representing a 32% improvement over the initial strain. coordinating chromosomal mana1 expression with plasmid-mediated gene dosage enhancement further raised production to 10.57 g/l, corresponding to a 41% increase relative to the parental strain. subsequently, multicopy genomic integration of the fucosyltransferase-efflux module enabled the engineered strain to produce 11.08 g/l 3-fl in shake-flask cultivation. finally, strain beya100m3-a produced 96.55 g/l 3-fl during fed-batch fermentation in a 3-l bioreactor, with a molar yield of 0.95 mol 3-fl/mol consumed lactose and a volumetric productivity of 0.94 g/l/h. these results demonstrate the potential of coordinating substrate utilization, precursor supply, and functional module gene dosage to enhance microbial 3-fl biosynthesis. pubmed · bioresour technol metabolic engineering genome engineering e. coli"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Bioresour Technol · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 5/5">★ 5</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1016/j.biortech.2026.136492" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43186773/" target="_blank" rel="noopener noreferrer">
+            Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose
+          </a>
+        </h2>
+
+
+        <p class="card-summary">3-Fucosyllactose (3-FL) is an important human milk oligosaccharide with prebiotic and immunomodulatory functions. Despite the application of various metabolic engineering strategies to improve microbial 3-FL biosynthesis, achieving high titers remains challenging. In this study, substrate utilization engineering, heterologous enzyme screening, and genome engineering were combin…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Jia R, Li M, Han M, Miao M et al. (+1)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.biortech.2026.136492" target="_blank" rel="noopener noreferrer">10.1016/j.biortech.2026.136492</a></div>
+            <div>3-Fucosyllactose (3-FL) is an important human milk oligosaccharide with prebiotic and immunomodulatory functions. Despite the application of various metabolic engineering strategies to improve microbial 3-FL biosynthesis, achieving high titers remains challenging. In this study, substrate utilization engineering, heterologous enzyme screening, and genome engineering were combined to construct a high-producing 3-FL E. coli strain. Deletion of ebgAC improved 3-FL production from 7.50 to 8.16 g/L, accompanied by an increase in molar yield on consumed lactose from 0.81 to 0.92 mol 3-FL/mol lactose. A heterologous mannose-6-phosphate isomerase, ManA1, was identified from Ligilactobacillus ruminis ATCC 27782. Ribosome binding site (RBS) engineering of plasmid-based ManA1 expression increased the 3-FL titer to 9.89 g/L, representing a 32% improvement over the initial strain. Coordinating chromosomal ManA1 expression with plasmid-mediated gene dosage enhancement further raised production to 10.57 g/L, corresponding to a 41% increase relative to the parental strain. Subsequently, multicopy genomic integration of the fucosyltransferase-efflux module enabled the engineered strain to produce 11.08 g/L 3-FL in shake-flask cultivation. Finally, strain BEYA100M3-A produced 96.55 g/L 3-FL during fed-batch fermentation in a 3-L bioreactor, with a molar yield of 0.95 mol 3-FL/mol consumed lactose and a volumetric productivity of 0.94 g/L/h. These results demonstrate the potential of coordinating substrate utilization, precursor supply, and functional module gene dosage to enhance microbial 3-FL biosynthesis.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="metabolic engineering">#metabolic engineering</button>
+            <button class="tag" type="button" data-tag="genome engineering">#genome engineering</button>
+            <button class="tag" type="button" data-tag="e. coli">#e. coli</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43186773/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-9da4ba735a8276"
+        data-id="url:9da4ba735a8276"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="5"
+        data-score="14.0"
+        data-date="2026-12-14"
+        data-search=" crispr and crispr-associated genes market to 2035 | clinical gene editing, research funding and prime editing drive growth   sns insider prime editing crispr gene editing"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">SNS Insider · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 5/5">★ 5</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:9da4ba735a8276" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGtEN0hzX3RiT2l2SnFQN21MQjIzd3Z2aVVaNUFQSE1hT0s3TWJ4cEg1NUpuM2JtUE40VEwxTjdCcE5pTzhUVHZiNm9EdWgyMUR1bDJTSUZkZ1lLeS03M185N09xdjNTTW1qbGZrTEJaTTFsR21rXzlyNFpMNG1RQW82U2N3RlRIOGlMX0ZhTHZwZ0U?oc=5" target="_blank" rel="noopener noreferrer">
+            CRISPR And CRISPR-Associated Genes Market To 2035 | Clinical Gene Editing, Research Funding and Prime Editing Drive Growth
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="prime editing">#prime editing</button>
+            <button class="tag" type="button" data-tag="crispr">#crispr</button>
+            <button class="tag" type="button" data-tag="gene editing">#gene editing</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGtEN0hzX3RiT2l2SnFQN21MQjIzd3Z2aVVaNUFQSE1hT0s3TWJ4cEg1NUpuM2JtUE40VEwxTjdCcE5pTzhUVHZiNm9EdWgyMUR1bDJTSUZkZ1lLeS03M185N09xdjNTTW1qbGZrTEJaTTFsR21rXzlyNFpMNG1RQW82U2N3RlRIOGlMX0ZhTHZwZ0U?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1242-dev-205757"
+        data-id="doi:10.1242/dev.205757"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="4"
+        data-score="13.5"
+        data-date="2026-12-15"
+        data-search=" kelpe: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits  the establishment of genetic circuits in embryonic stem cells (escs) allows to model and manipulate developmental events. however, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. here, we introduce kelpe: escs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow for silencing-resistant constitutive and inducible transgene expression. kelpe cells enable the stable integration of multiple transgenes into the same genomic region, facilitating fair comparisons of genetic circuit components. we demonstrate this by fine-tuning &#34;synthetic neighbour-labelling&#34; technologies. we generate optimised pufffin escs, which report on cell-cell interactions by fluorescently labelling wild-type neighbours, and new synnotch &#34;receiver&#34; escs, which can trigger expression of any transgene following interaction with &#34;sender&#34; cells of interest. we describe a circuit syntax that abolishes ligand-independent transgene induction in receiver escs, and showcase this by synthetically programming cell death in receiver cells engineered to express a toxin following interaction with sender cells. in summary, we describe a new cell line that facilitates silencing-resistant transgene expression and prototyping of synthetic biology tools in a developmentally relevant model. pubmed · development synthetic biology genetic circuit"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Development · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1242/dev.205757" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43189102/" target="_blank" rel="noopener noreferrer">
+            KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits
+          </a>
+        </h2>
+
+
+        <p class="card-summary">The establishment of genetic circuits in embryonic stem cells (ESCs) allows to model and manipulate developmental events. However, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. Here, we introduce KELPE: ESCs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Fairweather A, Gonzalez-Suarez E, Slavova Y, Malaguti M</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1242/dev.205757" target="_blank" rel="noopener noreferrer">10.1242/dev.205757</a></div>
+            <div>The establishment of genetic circuits in embryonic stem cells (ESCs) allows to model and manipulate developmental events. However, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. Here, we introduce KELPE: ESCs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow for silencing-resistant constitutive and inducible transgene expression. KELPE cells enable the stable integration of multiple transgenes into the same genomic region, facilitating fair comparisons of genetic circuit components. We demonstrate this by fine-tuning &#34;synthetic neighbour-labelling&#34; technologies. We generate optimised PUFFFIN ESCs, which report on cell-cell interactions by fluorescently labelling wild-type neighbours, and new synNotch &#34;receiver&#34; ESCs, which can trigger expression of any transgene following interaction with &#34;sender&#34; cells of interest. We describe a circuit syntax that abolishes ligand-independent transgene induction in receiver ESCs, and showcase this by synthetically programming cell death in receiver cells engineered to express a toxin following interaction with sender cells. In summary, we describe a new cell line that facilitates silencing-resistant transgene expression and prototyping of synthetic biology tools in a developmentally relevant model.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="synthetic biology">#synthetic biology</button>
+            <button class="tag" type="button" data-tag="genetic circuit">#genetic circuit</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43189102/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1021-acssynbio-6c00637"
+        data-id="doi:10.1021/acssynbio.6c00637"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="4"
+        data-score="13.5"
+        data-date="2026-12-14"
+        data-search=" endogenous regulatory elements and subcellular markers expand genetic engineering toolbox for the centric diatom chaetoceros muelleri  advancing the centric diatom chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity through dual-resistance-gene expression. four compact promoters (mlrqp_500bp, fcp1p_300bp, ef1ap_300bp, and atpcp_800bp) and five native bidirectional promoters (dp1-dp5) were identified. promoter activity was further confirmed using green fluorescent protein (gfp) reporters, which produced robust cytosolic fluorescence and protein accumulation. as a proof of utility, one promoter drove expression of a plastid-targeted δ12 fatty acid desaturase, increasing the abundance of its corresponding c16 polyunsaturated fatty acid products. in parallel, gfp fusion markers established a fluorescence-based reference framework for major cellular compartments and plastid-associated subcompartments in c. muelleri. together, these resources provide a foundational genetic expression and localization toolkit for c. muelleri and support future functional-genomics and metabolic engineering in this ecologically and biotechnologically important centric diatom. pubmed · acs synth biol synthetic biology metabolic engineering"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · ACS Synth Biol · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1021/acssynbio.6c00637" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43183132/" target="_blank" rel="noopener noreferrer">
+            Endogenous Regulatory Elements and Subcellular Markers Expand Genetic Engineering Toolbox for the Centric Diatom Chaetoceros muelleri
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Advancing the centric diatom Chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. Here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity thr…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Yin W, Pan Y, Hu Z, Huang Q et al. (+4)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1021/acssynbio.6c00637" target="_blank" rel="noopener noreferrer">10.1021/acssynbio.6c00637</a></div>
+            <div>Advancing the centric diatom Chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. Here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity through dual-resistance-gene expression. Four compact promoters (MLRQp_500bp, FCP1p_300bp, EF1Ap_300bp, and ATPCp_800bp) and five native bidirectional promoters (Dp1-Dp5) were identified. Promoter activity was further confirmed using green fluorescent protein (GFP) reporters, which produced robust cytosolic fluorescence and protein accumulation. As a proof of utility, one promoter drove expression of a plastid-targeted Δ12 fatty acid desaturase, increasing the abundance of its corresponding C16 polyunsaturated fatty acid products. In parallel, GFP fusion markers established a fluorescence-based reference framework for major cellular compartments and plastid-associated subcompartments in C. muelleri. Together, these resources provide a foundational genetic expression and localization toolkit for C. muelleri and support future functional-genomics and metabolic engineering in this ecologically and biotechnologically important centric diatom.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="synthetic biology">#synthetic biology</button>
+            <button class="tag" type="button" data-tag="metabolic engineering">#metabolic engineering</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43183132/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1016-j-tibtech-2026-11-014"
+        data-id="doi:10.1016/j.tibtech.2026.11.014"
+        data-kind="paper"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="11.5"
+        data-date="2026-12-14"
+        data-search=" global metabolic rewiring driven by a heterologous methylmalonyl-coa pathway elevates malonyl-coa availability in pseudomonas putida  pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. to further tailor p. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-coa (mm-coa) biosynthetic operon to supply a key extender unit for polyketide assembly. expression of this operon led to a marked increase in malonate production, which was further amplified upon co-expression with a polyketide synthase (pks). given that malonate is a hydrolysis product of malonyl-coa (m-coa), this observation indicates that the mm-coa operon elevates intracellular m-coa levels, followed by pks-mediated hydrolysis. proteomic and transcriptomic analyses and validation experiments further revealed that mm-coa operon expression globally rewired metabolic fluxes, enhancing m-coa availability through upregulated fatty acid degradation. this strategy enabled improved production of m-coa-derived compounds, including flaviolin and 6-methylsalicylic acid, and established a broadly applicable approach to enhance polyketide biosynthesis in p. putida. pubmed · trends biotechnol synthetic biology chassis"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">PubMed · Trends Biotechnol · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1016/j.tibtech.2026.11.014" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43187375/" target="_blank" rel="noopener noreferrer">
+            Global metabolic rewiring driven by a heterologous methylmalonyl-CoA pathway elevates malonyl-CoA availability in Pseudomonas putida
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. To further tailor P. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-CoA (MM-CoA) biosynthetic operon to supply a key extender unit for polyketide asse…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Hwang S, Li C, Chen Y, Gin JW et al. (+10)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.tibtech.2026.11.014" target="_blank" rel="noopener noreferrer">10.1016/j.tibtech.2026.11.014</a></div>
+            <div>Pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. To further tailor P. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-CoA (MM-CoA) biosynthetic operon to supply a key extender unit for polyketide assembly. Expression of this operon led to a marked increase in malonate production, which was further amplified upon co-expression with a polyketide synthase (PKS). Given that malonate is a hydrolysis product of malonyl-CoA (M-CoA), this observation indicates that the MM-CoA operon elevates intracellular M-CoA levels, followed by PKS-mediated hydrolysis. Proteomic and transcriptomic analyses and validation experiments further revealed that MM-CoA operon expression globally rewired metabolic fluxes, enhancing M-CoA availability through upregulated fatty acid degradation. This strategy enabled improved production of M-CoA-derived compounds, including flaviolin and 6-methylsalicylic acid, and established a broadly applicable approach to enhance polyketide biosynthesis in P. putida.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="synthetic biology">#synthetic biology</button>
+            <button class="tag" type="button" data-tag="chassis">#chassis</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43187375/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1016-j-biortech-2026-136493"
+        data-id="doi:10.1016/j.biortech.2026.136493"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="4"
+        data-score="11.5"
+        data-date="2026-12-14"
+        data-search=" metabolic engineering of escherichia coli for recombinant biosynthesis of mussel foot protein mfp151 as a multi-substrate adhesive  mussel foot proteins (mfps), especially the chimeric protein mfp151, are promising bioadhesives owing to their exceptional wet adhesion and biocompatibility, yet practical application is severely limited by extremely low natural extraction yields and poor heterologous expression efficiency. here, escherichia coli was systematically engineered as an ultra-high-yielding microbial cell factory for mfp151. optimization of the expression system at the transcriptional, translational, and structural levels, using a strong t7 promoter, an engineered moderate-strength ribosome-binding site, and a flexible (ggggs)3 linker, markedly enhanced fusion protein accumulation. to circumvent precursor limitations, native feedback regulation was removed by deleting tyrr (the tyrosine repressor) and puta, while overexpression of the terminal-pathway enzymes lysa, tyrb, and proc enabled autonomous supply of tyrosine, lysine, and proline without exogenous supplementation. integrating these strategies with medium optimization and a dissolved-oxygen (do)-feedback fed-batch fermentation strategy in a 5 l bioreactor escalated the mfp151 titer to 2.23 g/l. tyrosine residues were then converted into 3,4-dihydroxyphenylalanine (dopa) by in vitro post-translational modification using a highly active tyrosinase from verrucomicrobium spinosum (tyr-vs), and the resulting dmfp151 exhibited markedly improved adhesion strength (up to 0.95 mpa) across diverse substrates, including metals, polymers, and ceramics. this study establishes a scalable, potentially cost-effective bacterial platform for recombinant mfp production and offers a metabolic-engineering paradigm for synthesizing complex structural proteins. pubmed · bioresour technol metabolic engineering bioreactor"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Bioresour Technol · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1016/j.biortech.2026.136493" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43186772/" target="_blank" rel="noopener noreferrer">
+            Metabolic engineering of Escherichia coli for recombinant biosynthesis of mussel foot protein Mfp151 as a multi-substrate adhesive
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Mussel foot proteins (Mfps), especially the chimeric protein Mfp151, are promising bioadhesives owing to their exceptional wet adhesion and biocompatibility, yet practical application is severely limited by extremely low natural extraction yields and poor heterologous expression efficiency. Here, Escherichia coli was systematically engineered as an ultra-high-yielding microbial…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Li Q, Pan L, Liu H, Chen Q et al. (+8)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.biortech.2026.136493" target="_blank" rel="noopener noreferrer">10.1016/j.biortech.2026.136493</a></div>
+            <div>Mussel foot proteins (Mfps), especially the chimeric protein Mfp151, are promising bioadhesives owing to their exceptional wet adhesion and biocompatibility, yet practical application is severely limited by extremely low natural extraction yields and poor heterologous expression efficiency. Here, Escherichia coli was systematically engineered as an ultra-high-yielding microbial cell factory for Mfp151. Optimization of the expression system at the transcriptional, translational, and structural levels, using a strong T7 promoter, an engineered moderate-strength ribosome-binding site, and a flexible (GGGGS)3 linker, markedly enhanced fusion protein accumulation. To circumvent precursor limitations, native feedback regulation was removed by deleting tyrR (the tyrosine repressor) and putA, while overexpression of the terminal-pathway enzymes lysA, tyrB, and proC enabled autonomous supply of tyrosine, lysine, and proline without exogenous supplementation. Integrating these strategies with medium optimization and a dissolved-oxygen (DO)-feedback fed-batch fermentation strategy in a 5 L bioreactor escalated the Mfp151 titer to 2.23 g/L. Tyrosine residues were then converted into 3,4-dihydroxyphenylalanine (DOPA) by in vitro post-translational modification using a highly active tyrosinase from Verrucomicrobium spinosum (Tyr-VS), and the resulting dMfp151 exhibited markedly improved adhesion strength (up to 0.95 MPa) across diverse substrates, including metals, polymers, and ceramics. This study establishes a scalable, potentially cost-effective bacterial platform for recombinant Mfp production and offers a metabolic-engineering paradigm for synthesizing complex structural proteins.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="metabolic engineering">#metabolic engineering</button>
+            <button class="tag" type="button" data-tag="bioreactor">#bioreactor</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43186772/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1093-femsyr-foag068"
+        data-id="doi:10.1093/femsyr/foag068"
+        data-kind="paper"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="11.5"
+        data-date="2026-12-14"
+        data-search=" connecting pathways: energy and redox interplay in methylotrophic yeasts  methylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to co2. although this pathway has been studied extensively, the organization of energy metabolism during methylotrophic growth remains incompletely understood. in particular, the contribution of reducing equivalents, atp generation, and metabolic crosstalk with central carbon metabolism is more complex than suggested by simplified pathway models. here, we discuss the electron and atp sources in methylotrophic yeasts growing on methanol, glucose, and glycerol, with emphasis on the interplay of formaldehyde dissimilation, glycolysis, the tricarboxylic acid cycle, and the respiratory chain. we highlight that regulatory principles derived from saccharomyces cerevisiae cannot be directly generalized to methylotrophic yeasts, and that regulatory networks themselves may differ substantially among methylotrophic species, reflecting species-specific differences in redox balancing and carbon flux regulation. this review shows how these unresolved metabolic features constrain rational strain engineering and it underlines the need for a more integrated understanding of methylotrophic energy metabolism to guide future metabolic engineering and methanol-based bioprocesses. pubmed · fems yeast res metabolic engineering saccharomyces cerevisiae strain engineering"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">PubMed · FEMS Yeast Res · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1093/femsyr/foag068" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43183102/" target="_blank" rel="noopener noreferrer">
+            Connecting pathways: Energy and redox interplay in methylotrophic yeasts
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Methylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. Methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to CO2. Altho…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Ahlheit D, Mattanovich D, Ata Ö</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1093/femsyr/foag068" target="_blank" rel="noopener noreferrer">10.1093/femsyr/foag068</a></div>
+            <div>Methylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. Methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to CO2. Although this pathway has been studied extensively, the organization of energy metabolism during methylotrophic growth remains incompletely understood. In particular, the contribution of reducing equivalents, ATP generation, and metabolic crosstalk with central carbon metabolism is more complex than suggested by simplified pathway models. Here, we discuss the electron and ATP sources in methylotrophic yeasts growing on methanol, glucose, and glycerol, with emphasis on the interplay of formaldehyde dissimilation, glycolysis, the tricarboxylic acid cycle, and the respiratory chain. We highlight that regulatory principles derived from Saccharomyces cerevisiae cannot be directly generalized to methylotrophic yeasts, and that regulatory networks themselves may differ substantially among methylotrophic species, reflecting species-specific differences in redox balancing and carbon flux regulation. This review shows how these unresolved metabolic features constrain rational strain engineering and it underlines the need for a more integrated understanding of methylotrophic energy metabolism to guide future metabolic engineering and methanol-based bioprocesses.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="metabolic engineering">#metabolic engineering</button>
+            <button class="tag" type="button" data-tag="saccharomyces cerevisiae">#saccharomyces cerevisiae</button>
+            <button class="tag" type="button" data-tag="strain engineering">#strain engineering</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43183102/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-287613bc3b4ff9"
+        data-id="url:287613bc3b4ff9"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="11.0"
+        data-date="2026-12-15"
+        data-search=" the research triangle&#39;s biomanufacturing capabilities continue to stand out nationally   axios biomanufacturing"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">Axios · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:287613bc3b4ff9" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWduNWNPRUVPWFU0bjZEMUJuWjVVNE5BRGtCQUtEZXhpbjZMNEdqa3ltNi1XMkRicmJRb3ZCMHgxTVczTFVZejZrT0Y1MXFLS2RFZFQxYWlaSmVjcFhFa2VfTTNFNUJpWFE1Qi1BVDE1VWJybU5yM3lUeE5kLWgwdW9IMWhGbzVfYmJsUEF1SVljblpG?oc=5" target="_blank" rel="noopener noreferrer">
+            The Research Triangle&#39;s biomanufacturing capabilities continue to stand out nationally
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biomanufacturing">#biomanufacturing</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWduNWNPRUVPWFU0bjZEMUJuWjVVNE5BRGtCQUtEZXhpbjZMNEdqa3ltNi1XMkRicmJRb3ZCMHgxTVczTFVZejZrT0Y1MXFLS2RFZFQxYWlaSmVjcFhFa2VfTTNFNUJpWFE1Qi1BVDE1VWJybU5yM3lUeE5kLWgwdW9IMWhGbzVfYmJsUEF1SVljblpG?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-f13cee722d6bf4"
+        data-id="url:f13cee722d6bf4"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="11.0"
+        data-date="2026-12-15"
+        data-search=" beyond batch: continuous biomanufacturing at commercial scale   fierce biotech biomanufacturing"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">Fierce Biotech · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:f13cee722d6bf4" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNmNWc1VhQlV1QnZKV2kyaHh4dWZFVTBoSUxIWVN0cUZ2eS1tb1FKZU5LSk9DVzhfSFo0MHZ2X3NiS1UxTUlUOGlWdmtHbDUyeUYxdTNnTGRfWDZ1X2VIT1JQYw?oc=5" target="_blank" rel="noopener noreferrer">
+            Beyond Batch: Continuous Biomanufacturing at Commercial Scale
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biomanufacturing">#biomanufacturing</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNmNWc1VhQlV1QnZKV2kyaHh4dWZFVTBoSUxIWVN0cUZ2eS1tb1FKZU5LSk9DVzhfSFo0MHZ2X3NiS1UxTUlUOGlWdmtHbDUyeUYxdTNnTGRfWDZ1X2VIT1JQYw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-23fd1cde920643"
+        data-id="url:23fd1cde920643"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="11.0"
+        data-date="2026-12-15"
+        data-search=" proteina takes ai biofoundry business to north america at aet 2026, unveils poc with twist for first time   매일경제 biofoundry"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">매일경제 · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:23fd1cde920643" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNDR5STU1cllrbURyNTVBNWxUc1lmYUZLNm43TnI0dnhzUlJEQ1FuR1RIdVZHWnlhMDdYY2hZUWVoMGpEbldNQktuYUw0eVE?oc=5" target="_blank" rel="noopener noreferrer">
+            PROTEINA Takes AI Biofoundry Business to North America at AET 2026, Unveils PoC With Twist for First Time
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biofoundry">#biofoundry</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNDR5STU1cllrbURyNTVBNWxUc1lmYUZLNm43TnI0dnhzUlJEQ1FuR1RIdVZHWnlhMDdYY2hZUWVoMGpEbldNQktuYUw0eVE?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-72c7126407cb6a"
+        data-id="url:72c7126407cb6a"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="4"
+        data-score="11.0"
+        data-date="2026-12-14"
+        data-search=" famu receives $10 million department of war grant to advance biomanufacturing, strengthen stem workforce   wctv biomanufacturing"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">WCTV · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:72c7126407cb6a" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGZJNklUanVSYjNfZFBxYk9MMDIwNE1BbzZUMW5QUV84X21ycldFenk0ZU83ejdjcHlPbmNyb2hob3pWTUdfcHBod3Y3WFo3SmF3bURLaUpia1Ffa1ZZOUsxeVAzbTlRc2REWW5WWm5aYlJvZFBKRUhPalhVejJjTjZtS2c5aF9mQmVxdHA1anZHaDU1TlBFWVI3MTZLWVZrZEVkbFdBSi1OYlNXdDNlZHhOa05VOUlGYmlRZ1RJUTJSVkp4OTlR?oc=5" target="_blank" rel="noopener noreferrer">
+            FAMU receives $10 million Department of War grant to advance biomanufacturing, strengthen STEM workforce
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biomanufacturing">#biomanufacturing</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGZJNklUanVSYjNfZFBxYk9MMDIwNE1BbzZUMW5QUV84X21ycldFenk0ZU83ejdjcHlPbmNyb2hob3pWTUdfcHBod3Y3WFo3SmF3bURLaUpia1Ffa1ZZOUsxeVAzbTlRc2REWW5WWm5aYlJvZFBKRUhPalhVejJjTjZtS2c5aF9mQmVxdHA1anZHaDU1TlBFWVI3MTZLWVZrZEVkbFdBSi1OYlNXdDNlZHhOa05VOUlGYmlRZ1RJUTJSVkp4OTlR?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1002-smll-77154"
+        data-id="doi:10.1002/smll.77154"
+        data-kind="paper"
+        data-cat="cell-free-tools"
+        data-importance="4"
+        data-score="9.5"
+        data-date="2026-12-15"
+        data-search=" synthetic cells as platforms for production of bioactive glp-1 analogs with functional activity in human tissue models  the ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. here, synthetic cells (scs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. current pharmacological approaches for type 2 diabetes include glp-1 receptor agonists, such as exenatide, which promote glucose-dependent insulin secretion. building on this therapeutic paradigm, scs were engineered to synthesize exenatide-derived proteins, including an fc-fused variant, and their biological activity was evaluated using human-relevant in vitro and ex vivo models. results demonstrated that sc-produced proteins retain the ability to activate the glp-1 receptor, as demonstrated by bioluminescence resonance energy transfer (bret)-based signaling assays, and maintain functionality after permeation through intestinal epithelial monolayers derived from human intestinal organoids. importantly, sc-derived antidiabetic proteins induced glucose-dependent insulin secretion in primary human pancreatic islets without compromising islet integrity. these findings demonstrate that scs can generate bioactive therapeutic proteins and elicit physiologically relevant endocrine responses in human tissue models, establishing a functional link between synthetic biomaterials and complex biological outcomes. pubmed · small synthetic biology"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #06b6d4"></span>
+              Cell-Free &amp; Tools
+            </span>
+            <span class="badge-source">PubMed · Small · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1002/smll.77154" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43189009/" target="_blank" rel="noopener noreferrer">
+            Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models
+          </a>
+        </h2>
+
+
+        <p class="card-summary">The ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. Here, synthetic cells (SCs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. Current pharmacological approaches for type 2 diabetes …</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Siquenique S, Ackerman S, Liang Y, Motso A et al. (+5)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1002/smll.77154" target="_blank" rel="noopener noreferrer">10.1002/smll.77154</a></div>
+            <div>The ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. Here, synthetic cells (SCs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. Current pharmacological approaches for type 2 diabetes include GLP-1 receptor agonists, such as exenatide, which promote glucose-dependent insulin secretion. Building on this therapeutic paradigm, SCs were engineered to synthesize exenatide-derived proteins, including an Fc-fused variant, and their biological activity was evaluated using human-relevant in vitro and ex vivo models. Results demonstrated that SC-produced proteins retain the ability to activate the GLP-1 receptor, as demonstrated by bioluminescence resonance energy transfer (BRET)-based signaling assays, and maintain functionality after permeation through intestinal epithelial monolayers derived from human intestinal organoids. Importantly, SC-derived antidiabetic proteins induced glucose-dependent insulin secretion in primary human pancreatic islets without compromising islet integrity. These findings demonstrate that SCs can generate bioactive therapeutic proteins and elicit physiologically relevant endocrine responses in human tissue models, establishing a functional link between synthetic biomaterials and complex biological outcomes.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="synthetic biology">#synthetic biology</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43189009/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1016-j-foodchem-2026-152638"
+        data-id="doi:10.1016/j.foodchem.2026.152638"
+        data-kind="paper"
+        data-cat="cell-free-tools"
+        data-importance="4"
+        data-score="9.5"
+        data-date="2026-12-14"
+        data-search=" volatile metabolomics, transcriptomics, and machine learning to develop bacillus-based whole-cell biosensors for early warning of aspergillus flavus contamination and afb1 threshold exceedance in maize  aflatoxin b1 (afb1) contamination by aspergillus flavus threatens food safety and public health. herein, we developed a spore-forming bacillus-based whole-cell biosensor array for early detection of a. flavus contamination and prediction of subsequent afb1 threshold exceedance in maize. volatile metabolomics tentatively identified styrene and 2-hexyl-1-octanol as early a. flavus infection-associated markers across three maize varieties. guided by transcriptomics, 20 biosensors were constructed and 8 responsive strains were selected for the array. using 60 samples from one maize variety (30 infected and 30 uninfected), random forest models combining responses at 2 and 3 days post-inoculation (dpi) achieved internal-validation aucs of 0.957 for infection classification and 0.963 for predicting afb1 threshold exceedance (5 μg/kg) at 5 dpi. after 1 month of room-temperature storage as spores, the biosensors retained high sensitivity (&lt;1 μg/kg) and concentration-response patterns comparable to those observed before sporulation. however, the limited sample size, single-variety evaluation, and lack of external validation limit generalizability. future studies should evaluate larger, more diverse maize datasets and independently validate both models. pubmed · food chem biosensor"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #06b6d4"></span>
+              Cell-Free &amp; Tools
+            </span>
+            <span class="badge-source">PubMed · Food Chem · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1016/j.foodchem.2026.152638" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43186295/" target="_blank" rel="noopener noreferrer">
+            Volatile metabolomics, transcriptomics, and machine learning to develop Bacillus-based whole-cell biosensors for early warning of Aspergillus flavus contamination and AFB1 threshold exceedance in maize
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Aflatoxin B1 (AFB1) contamination by Aspergillus flavus threatens food safety and public health. Herein, we developed a spore-forming Bacillus-based whole-cell biosensor array for early detection of A. flavus contamination and prediction of subsequent AFB1 threshold exceedance in maize. Volatile metabolomics tentatively identified styrene and 2-hexyl-1-octanol as early A. flavu…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Guan Y, Yu X, Ke C, Wang G et al. (+5)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.foodchem.2026.152638" target="_blank" rel="noopener noreferrer">10.1016/j.foodchem.2026.152638</a></div>
+            <div>Aflatoxin B1 (AFB1) contamination by Aspergillus flavus threatens food safety and public health. Herein, we developed a spore-forming Bacillus-based whole-cell biosensor array for early detection of A. flavus contamination and prediction of subsequent AFB1 threshold exceedance in maize. Volatile metabolomics tentatively identified styrene and 2-hexyl-1-octanol as early A. flavus infection-associated markers across three maize varieties. Guided by transcriptomics, 20 biosensors were constructed and 8 responsive strains were selected for the array. Using 60 samples from one maize variety (30 infected and 30 uninfected), random forest models combining responses at 2 and 3 days post-inoculation (dpi) achieved internal-validation AUCs of 0.957 for infection classification and 0.963 for predicting AFB1 threshold exceedance (5 μg/kg) at 5 dpi. After 1 month of room-temperature storage as spores, the biosensors retained high sensitivity (&lt;1 μg/kg) and concentration-response patterns comparable to those observed before sporulation. However, the limited sample size, single-variety evaluation, and lack of external validation limit generalizability. Future studies should evaluate larger, more diverse maize datasets and independently validate both models.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biosensor">#biosensor</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43186295/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-9037e17d77553b"
+        data-id="url:9037e17d77553b"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="9.0"
+        data-date="2026-12-15"
+        data-search=" 프로티나, ‘aet 2026’서 ai 바이오파운드리 북미 공략…트위스트와 poc 첫 공개   매일경제 마켓 바이오파운드리"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">매일경제 마켓 · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:9037e17d77553b" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XY1NHUGtOc2M3R1VoRjFnOWgzeVBjVTVHVXM1Q3dIRmFsOG5pSDA2OE9SbHA4M2FURHFNUHhZR0FTNjVJTzJ2WHFUM1U2RE0zMFE?oc=5" target="_blank" rel="noopener noreferrer">
+            프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 공략…트위스트와 PoC 첫 공개
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="바이오파운드리">#바이오파운드리</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XY1NHUGtOc2M3R1VoRjFnOWgzeVBjVTVHVXM1Q3dIRmFsOG5pSDA2OE9SbHA4M2FURHFNUHhZR0FTNjVJTzJ2WHFUM1U2RE0zMFE?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-d6efa1543f2144"
+        data-id="url:d6efa1543f2144"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="9.0"
+        data-date="2026-12-15"
+        data-search=" 프로티나, 美 ‘aet 2026’서 ai 바이오파운드리 서비스 소개   팜뉴스 바이오파운드리"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">팜뉴스 · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:d6efa1543f2144" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMURoVXVlOC14VjZlRDI0T05NS01tTUZHMzhRYV95TTc2Zy1ZeEtBd0FWRmxuYklnaFgxM1NDbHhwWk1IWHJ5ZHdPU1pMQzg2aHlCS3BaZFkzblN3X29PYllyUXJmd2pBUS1wNQ?oc=5" target="_blank" rel="noopener noreferrer">
+            프로티나, 美 ‘AET 2026’서 AI 바이오파운드리 서비스 소개
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="바이오파운드리">#바이오파운드리</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMURoVXVlOC14VjZlRDI0T05NS01tTUZHMzhRYV95TTc2Zy1ZeEtBd0FWRmxuYklnaFgxM1NDbHhwWk1IWHJ5ZHdPU1pMQzg2aHlCS3BaZFkzblN3X29PYllyUXJmd2pBUS1wNQ?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-a6a7ac3f404956"
+        data-id="url:a6a7ac3f404956"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="9.0"
+        data-date="2026-12-15"
+        data-search=" 프로티나, 美 항체학회서 ai 바이오파운드리 북미 시장 공략   뉴스핌 바이오파운드리"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">뉴스핌 · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:a6a7ac3f404956" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzNnNmaGUyTW1CQ0RoYUduZFljUEhBejNFTTZNVVBXZ2JTYUNJTDlBNzk4RWVqcjRpYTNUMzlOcmlXT3pMZVdLQ19DbnI3aTc3LU5wUHNVdENpMFpm?oc=5" target="_blank" rel="noopener noreferrer">
+            프로티나, 美 항체학회서 AI 바이오파운드리 북미 시장 공략
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="바이오파운드리">#바이오파운드리</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzNnNmaGUyTW1CQ0RoYUduZFljUEhBejNFTTZNVVBXZ2JTYUNJTDlBNzk4RWVqcjRpYTNUMzlOcmlXT3pMZVdLQ19DbnI3aTc3LU5wUHNVdENpMFpm?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-85282ac7e5b1c8"
+        data-id="url:85282ac7e5b1c8"
+        data-kind="news"
+        data-cat="metabolic-eng"
+        data-importance="4"
+        data-score="9.0"
+        data-date="2026-12-14"
+        data-search=" 프로티나, ‘aet 2026’서 ai 바이오파운드리 북미 시장 공략   더바이오 바이오파운드리"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">더바이오 · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:85282ac7e5b1c8" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT0lpREJGeTJqeXJzazVtdlh6b0lVZkdZLWxqZ0N1b1lnN2FPR080MjAwRFJfTXJ1cURpUFJrellpbVUyQWs3aHdJbFpNR1kzV042QkNIVkp2eXF4NEx6ZEFJc004cUVVaC1ZdNIBcEFVX3lxTE1fajFScWduYzdOWThheF9qNk5DVUF6TWxldjZsb3lSRVFxdktCamktVTVuTEV4SlRQQ19PQ0VyblpGNlBwNnhhc1ZqOEVnSjQyV0JrNDBVOVRTUlJscW5OaDFhUWIzQlNiZzljMk1QRjM?oc=5" target="_blank" rel="noopener noreferrer">
+            프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="바이오파운드리">#바이오파운드리</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT0lpREJGeTJqeXJzazVtdlh6b0lVZkdZLWxqZ0N1b1lnN2FPR080MjAwRFJfTXJ1cURpUFJrellpbVUyQWs3aHdJbFpNR1kzV042QkNIVkp2eXF4NEx6ZEFJc004cUVVaC1ZdNIBcEFVX3lxTE1fajFScWduYzdOWThheF9qNk5DVUF6TWxldjZsb3lSRVFxdktCamktVTVuTEV4SlRQQ19PQ0VyblpGNlBwNnhhc1ZqOEVnSjQyV0JrNDBVOVRTUlJscW5OaDFhUWIzQlNiZzljMk1QRjM?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-4a05facaa03b4a"
+        data-id="url:4a05facaa03b4a"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="4"
+        data-score="9.0"
+        data-date="2026-12-14"
+        data-search=" professor emeritus c. forbes dewey jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91  a distinguished faculty member in the departments of mechanical engineering and biological engineering, dewey helped bridge traditional engineering disciplines with the field of biological engineering. mit biological engineering mit biological engineering"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">MIT Biological Engineering · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 4/5">★ 4</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:4a05facaa03b4a" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214" target="_blank" rel="noopener noreferrer">
+            Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91
+          </a>
+        </h2>
+
+
+        <p class="card-summary">A distinguished faculty member in the departments of Mechanical Engineering and Biological Engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div>A distinguished faculty member in the departments of Mechanical Engineering and Biological Engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="MIT Biological Engineering">#MIT Biological Engineering</button>
+          </div>
+          <a class="ext-link" href="https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-bd76b2f9a017fc"
+        data-id="url:bd76b2f9a017fc"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="3"
+        data-score="8.0"
+        data-date="2026-12-15"
+        data-search=" wpi wins $317k as state awards $3m for army-focused biotech research   this week in worcester biotech"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">This Week in Worcester · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:bd76b2f9a017fc" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOaTNBSGtYRTlnZVdSV3lrazEzTnRGTUt2S1V5YnRleEZPWWpOcGdZU2diOXV2ZHY5eUVaYVJ4QkVNWTE1NU5TZEdDNG5PNmxkWE9Yb0htQ09iMWtGYlNHVXRSRGk2ZDA2bnNuX1JLMGdMYmdIWWJYc1lFNWFndG41Nw?oc=5" target="_blank" rel="noopener noreferrer">
+            WPI wins $317K as state awards $3M for Army-focused biotech research
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="biotech">#biotech</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxOaTNBSGtYRTlnZVdSV3lrazEzTnRGTUt2S1V5YnRleEZPWWpOcGdZU2diOXV2ZHY5eUVaYVJ4QkVNWTE1NU5TZEdDNG5PNmxkWE9Yb0htQ09iMWtGYlNHVXRSRGk2ZDA2bnNuX1JLMGdMYmdIWWJYc1lFNWFndG41Nw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-e504f6fa9f4434"
+        data-id="url:e504f6fa9f4434"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="3"
+        data-score="8.0"
+        data-date="2026-12-15"
+        data-search=" top 5 biotech readings for ash 2026: kura oncology&#39;s usd 13.9 million komzifti revenue, adc therapeutics&#39; pfs of 6.14 against 4.73 months, genmab&#39;s 0.40 hazard ratio, disc medicine&#39;s 4.0 to 0.6 phlebotomy decline, crispr therapeutics&#39; 87% response   kalkine.ca crispr biotech"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">kalkine.ca · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:e504f6fa9f4434" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMihANBVV95cUxONWxTZXptd0Z3aWYzUk9CSnFESkMzaWNVaENZd2Z1OVRSMWY5UkNJUDJTUnFCdTRvaEYwWGlHWjhrR1UtQ255aUtoX3JWUTNhNW1hbDdVQTAtWmxqTVpFV1dnY1ZLSS00RW56Zndja0NscmRjcU9Qb1lTOVVFUVZKRXZKNk84UkIxMC1lY0U0TjRoMGt2TnprNnlCNDNvQUcxdEdGT1NmS3pGa0ZlWDFLTzcwY3lpc201UDd5UjRKRXVrNUxSZnp1ZmQ4X2xsLWtkOTcwNWttWHV3MXEwdDIwdWVmWTluOU9iVnpySElqTFhOdVZ0ckUtMU9VVzhheEZ0ZXpwT01Yel9wdjdMN1ViajF6NVR2Y3BPVENqbnlFTHZEeUpJNldIcFlhZnZneDE1N3RGVl9rM09vM2tpRmNhYmdmWWVSV3lsLWZ6aDUyQWVpd3F0emtaVGxxdS01MWc1Z1J2SGtTVEFoVHc4eEJuUTB5WGpJb1liLTFRNEUtR1lDNnNZ?oc=5" target="_blank" rel="noopener noreferrer">
+            Top 5 Biotech Readings for ASH 2026: Kura Oncology&#39;s USD 13.9 million Komzifti revenue, ADC Therapeutics&#39; PFS of 6.14 against 4.73 months, Genmab&#39;s 0.40 hazard ratio, Disc Medicine&#39;s 4.0 to 0.6 phlebotomy decline, CRISPR Therapeutics&#39; 87% response
+          </a>
+        </h2>
+
+
+
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="crispr">#crispr</button>
+            <button class="tag" type="button" data-tag="biotech">#biotech</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMihANBVV95cUxONWxTZXptd0Z3aWYzUk9CSnFESkMzaWNVaENZd2Z1OVRSMWY5UkNJUDJTUnFCdTRvaEYwWGlHWjhrR1UtQ255aUtoX3JWUTNhNW1hbDdVQTAtWmxqTVpFV1dnY1ZLSS00RW56Zndja0NscmRjcU9Qb1lTOVVFUVZKRXZKNk84UkIxMC1lY0U0TjRoMGt2TnprNnlCNDNvQUcxdEdGT1NmS3pGa0ZlWDFLTzcwY3lpc201UDd5UjRKRXVrNUxSZnp1ZmQ4X2xsLWtkOTcwNWttWHV3MXEwdDIwdWVmWTluOU9iVnpySElqTFhOdVZ0ckUtMU9VVzhheEZ0ZXpwT01Yel9wdjdMN1ViajF6NVR2Y3BPVENqbnlFTHZEeUpJNldIcFlhZnZneDE1N3RGVl9rM09vM2tpRmNhYmdmWWVSV3lsLWZ6aDUyQWVpd3F0emtaVGxxdS01MWc1Z1J2SGtTVEFoVHc4eEJuUTB5WGpJb1liLTFRNEUtR1lDNnNZ?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-27e667b9f3c6f3"
+        data-id="url:27e667b9f3c6f3"
+        data-kind="news"
+        data-cat="therapeutics-app"
+        data-importance="3"
+        data-score="8.0"
+        data-date="2026-12-14"
+        data-search="셀루라젠(celuragen), 자가면역질환 대상 체내(in vivo) car-t 치료제 개발 celuragen develops in vivo car-t therapies for autoimmune diseases 조선비즈 보도에 따르면 셀루라젠이 자가면역질환을 표적으로 하는 체내(in vivo) car-t 치료제를 개발하고 있습니다. 기존 체외(ex vivo) 방식의 한계를 넘어 체내에서 직접 면역세포를 엔지니어링하는 접근법으로 주목됩니다.  chosunbiz car-t in vivo 자가면역질환 세포치료제"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #ec4899"></span>
+              Therapeutics &amp; Bio-App
+            </span>
+            <span class="badge-source">Chosunbiz · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:27e667b9f3c6f3" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTA0WUhOc0FpdE9OcXJ4S3l4WVdNbk1rc1Z4SXhjRGw3QUxwVklXYU1XZE11MVpTSm5YZDUzR0ZTMzdkS2M3YUdnSXlIcVdQSDRSM0QxUVM2WUJwRC1ubmw3Q2tkd29FRi1WbUFtT0ZObGd1RjRMN2pMUmJrQm1OeNIBlAFBVV95cUxOOV9jVWtseDBlTlhjQi00ajE4OW1oY1M1U1NlLUllXzlPMzdyNGoxRmFjUkFRNGpaSVJORFpnWXB1NzIxVHBmOExnOVUwN3Q4cUFsWHU2b2x0YXdRN05fMmVzQ2Z3TlZBZllxQXUxdm5hR2pYZkRFbkxGbFgwTXFrZ3c0ZmdxNS1YNEpLSUxUejMwTmJf?oc=5" target="_blank" rel="noopener noreferrer">
+            셀루라젠(Celuragen), 자가면역질환 대상 체내(in vivo) CAR-T 치료제 개발
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTA0WUhOc0FpdE9OcXJ4S3l4WVdNbk1rc1Z4SXhjRGw3QUxwVklXYU1XZE11MVpTSm5YZDUzR0ZTMzdkS2M3YUdnSXlIcVdQSDRSM0QxUVM2WUJwRC1ubmw3Q2tkd29FRi1WbUFtT0ZObGd1RjRMN2pMUmJrQm1OeNIBlAFBVV95cUxOOV9jVWtseDBlTlhjQi00ajE4OW1oY1M1U1NlLUllXzlPMzdyNGoxRmFjUkFRNGpaSVJORFpnWXB1NzIxVHBmOExnOVUwN3Q4cUFsWHU2b2x0YXdRN05fMmVzQ2Z3TlZBZllxQXUxdm5hR2pYZkRFbkxGbFgwTXFrZ3c0ZmdxNS1YNEpLSUxUejMwTmJf?oc=5" target="_blank" rel="noopener noreferrer">Celuragen develops in vivo CAR-T therapies for autoimmune diseases</a>
+        </div>
+
+        <p class="card-summary">조선비즈 보도에 따르면 셀루라젠이 자가면역질환을 표적으로 하는 체내(in vivo) CAR-T 치료제를 개발하고 있습니다. 기존 체외(ex vivo) 방식의 한계를 넘어 체내에서 직접 면역세포를 엔지니어링하는 접근법으로 주목됩니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> 합성생물학 및 세포·유전자 치료제 분야에서 in vivo CAR-T 기술이 항암제를 넘어 자가면역질환으로 확장되는 흐름을 보여줍니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="CAR-T">#CAR-T</button>
+            <button class="tag" type="button" data-tag="in vivo">#in vivo</button>
+            <button class="tag" type="button" data-tag="자가면역질환">#자가면역질환</button>
+            <button class="tag" type="button" data-tag="세포치료제">#세포치료제</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTA0WUhOc0FpdE9OcXJ4S3l4WVdNbk1rc1Z4SXhjRGw3QUxwVklXYU1XZE11MVpTSm5YZDUzR0ZTMzdkS2M3YUdnSXlIcVdQSDRSM0QxUVM2WUJwRC1ubmw3Q2tkd29FRi1WbUFtT0ZObGd1RjRMN2pMUmJrQm1OeNIBlAFBVV95cUxOOV9jVWtseDBlTlhjQi00ajE4OW1oY1M1U1NlLUllXzlPMzdyNGoxRmFjUkFRNGpaSVJORFpnWXB1NzIxVHBmOExnOVUwN3Q4cUFsWHU2b2x0YXdRN05fMmVzQ2Z3TlZBZllxQXUxdm5hR2pYZkRFbkxGbFgwTXFrZ3c0ZmdxNS1YNEpLSUxUejMwTmJf?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1021-acsami-6c15366"
+        data-id="doi:10.1021/acsami.6c15366"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="3"
+        data-score="7.5"
+        data-date="2026-12-14"
+        data-search=" functionalized graphene oxide nanocarriers for plasmid dna delivery to plants: protoplast, seedling, and leaf transformation  this study investigates the use of graphene oxide (go) functionalized with various polymers, polyethylene glycol (peg), polyethyleneimine (pei), and chitosan (cs), as carriers for cas9 protein and plasmid dna delivery to plants. go conjugates were synthesized and their size, surface charge, and dna loading capacity were characterized. the dna loading efficiency was significantly enhanced in the positively charged polymers, go-pei and go-cs, which could load up to 82% and 90% of gfp-encoding plasmid, respectively. go-peg and go-cs exhibited larger hydrodynamic sizes (12 and 6 µm, respectively) and no clearly detectable gfp expression in preliminary protoplast transfection assays, whereas go-pei (920 nm) showed detectable gfp expression and was therefore selected for subsequent experiments. gene delivery via the graphene nanocarrier was demonstrated in arabidopsis thaliana (arabidopsis), nicotiana benthamiana (benth), and spinacia oleracea (spinach) protoplasts, seedlings, and leaves by gfp fluorescence and qpcr. transmission electron microscopy (tem) revealed electron-dense structures in go-pei-treated plant tissues, providing additional morphological observations of potential nanocarrier-plant cell interactions. furthermore, analysis of stress-responsive biomarker genes and chlorophyll contents in arabidopsis seedlings treated with go-pei-plasmid dna complexes revealed no significant alterations in their expression and quantity, suggesting minimal treatment-induced cellular stress under the tested conditions. molecular dynamics simulations further demonstrated that pei functionalization enhances the structural stability and binding affinity of pectin to go, supporting the experimentally observed improved interaction of go-pei with the plant cell wall. these findings… pubmed · acs appl mater interfaces cas9"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · ACS Appl Mater Interfaces · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1021/acsami.6c15366" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43186133/" target="_blank" rel="noopener noreferrer">
+            Functionalized Graphene Oxide Nanocarriers for Plasmid DNA Delivery to Plants: Protoplast, Seedling, and Leaf Transformation
+          </a>
+        </h2>
+
+
+        <p class="card-summary">This study investigates the use of graphene oxide (GO) functionalized with various polymers, polyethylene glycol (PEG), polyethyleneimine (PEI), and chitosan (CS), as carriers for Cas9 protein and plasmid DNA delivery to plants. GO conjugates were synthesized and their size, surface charge, and DNA loading capacity were characterized. The DNA loading efficiency was significantl…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Goli N, Gholami A, Roshanzamir F, Sasanian N et al. (+8)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1021/acsami.6c15366" target="_blank" rel="noopener noreferrer">10.1021/acsami.6c15366</a></div>
+            <div>This study investigates the use of graphene oxide (GO) functionalized with various polymers, polyethylene glycol (PEG), polyethyleneimine (PEI), and chitosan (CS), as carriers for Cas9 protein and plasmid DNA delivery to plants. GO conjugates were synthesized and their size, surface charge, and DNA loading capacity were characterized. The DNA loading efficiency was significantly enhanced in the positively charged polymers, GO-PEI and GO-CS, which could load up to 82% and 90% of gfp-encoding plasmid, respectively. GO-PEG and GO-CS exhibited larger hydrodynamic sizes (12 and 6 µm, respectively) and no clearly detectable GFP expression in preliminary protoplast transfection assays, whereas GO-PEI (920 nm) showed detectable GFP expression and was therefore selected for subsequent experiments. Gene delivery via the graphene nanocarrier was demonstrated in Arabidopsis thaliana (Arabidopsis), Nicotiana benthamiana (benth), and Spinacia oleracea (spinach) protoplasts, seedlings, and leaves by GFP fluorescence and qPCR. Transmission electron microscopy (TEM) revealed electron-dense structures in GO-PEI-treated plant tissues, providing additional morphological observations of potential nanocarrier-plant cell interactions. Furthermore, analysis of stress-responsive biomarker genes and chlorophyll contents in Arabidopsis seedlings treated with GO-PEI-plasmid DNA complexes revealed no significant alterations in their expression and quantity, suggesting minimal treatment-induced cellular stress under the tested conditions. Molecular dynamics simulations further demonstrated that PEI functionalization enhances the structural stability and binding affinity of pectin to GO, supporting the experimentally observed improved interaction of GO-PEI with the plant cell wall. These findings…</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="cas9">#cas9</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43186133/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1021-acsnano-6c14783"
+        data-id="doi:10.1021/acsnano.6c14783"
+        data-kind="paper"
+        data-cat="protein-bio-ai"
+        data-importance="3"
+        data-score="7.5"
+        data-date="2026-12-14"
+        data-search=" intra-protein interfaces control folding dynamics and mechanical stability in a de novo designed repeat protein  protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of dhr14r, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. by introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. dhr14r unfolds reversibly from its mechanically weakest boundary, the n-terminus, through a series of discrete intermediates. refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. this establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins. pubmed · acs nano protein design"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #6366f1"></span>
+              Protein &amp; Bio-AI
+            </span>
+            <span class="badge-source">PubMed · ACS Nano · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1021/acsnano.6c14783" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43187596/" target="_blank" rel="noopener noreferrer">
+            Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hyd…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Weiß M, Heit AL, Milles LF, Stigler J</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1021/acsnano.6c14783" target="_blank" rel="noopener noreferrer">10.1021/acsnano.6c14783</a></div>
+            <div>Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="protein design">#protein design</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43187596/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1002-mlf2-70126"
+        data-id="doi:10.1002/mlf2.70126"
+        data-kind="paper"
+        data-cat="metabolic-eng"
+        data-importance="3"
+        data-score="5.5"
+        data-date="2026-12-15"
+        data-search=" sinefungin biosynthesis featuring b12-dependent c-adenosylation and cryptic phosphorylation steps  sinefungin (sfn) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing c-c bond. here, we decipher the mechanism for sfn biosynthesis. we demonstrate that sfni, sfnb, sfnh, sfnc, and sfne individually function as adenosyltransferase, a b12-dependent radical s-adenosylmethionine (sam) enzyme, phosphotransferase, arginase, and phosphatase, which orchestrate the relay reactions leading to sfn biosythesis. remarkably, we determine that sfnb (sffb) utilizes an unusual b12-dependent mechanism to catalyze c-c bond construction for c-adenosylation of l-arginine, with adenosylcobalamin (adocbl) as the direct precursor of the adenosyl moiety. these results expand the enzymatic knowledge regarding natural product biosynthesis, and set the basis for rational mining of other sfn-related antibiotics. pubmed · mlife pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">PubMed · mLife · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1002/mlf2.70126" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43189964/" target="_blank" rel="noopener noreferrer">
+            Sinefungin biosynthesis featuring B12-dependent C-adenosylation and cryptic phosphorylation steps
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Sinefungin (SFN) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing C-C bond. Here, we decipher the mechanism for SFN biosynthesis. We demonstrate that SfnI, SfnB, SfnH, SfnC, and SfnE individually function as adenosyltransferase, a B12-dependent r…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Wang Z, Wang Y, Jin B, Zhang T et al. (+8)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1002/mlf2.70126" target="_blank" rel="noopener noreferrer">10.1002/mlf2.70126</a></div>
+            <div>Sinefungin (SFN) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing C-C bond. Here, we decipher the mechanism for SFN biosynthesis. We demonstrate that SfnI, SfnB, SfnH, SfnC, and SfnE individually function as adenosyltransferase, a B12-dependent radical S-adenosylmethionine (SAM) enzyme, phosphotransferase, arginase, and phosphatase, which orchestrate the relay reactions leading to SFN biosythesis. Remarkably, we determine that SfnB (SffB) utilizes an unusual B12-dependent mechanism to catalyze C-C bond construction for C-adenosylation of l-arginine, with adenosylcobalamin (AdoCbl) as the direct precursor of the adenosyl moiety. These results expand the enzymatic knowledge regarding natural product biosynthesis, and set the basis for rational mining of other SFN-related antibiotics.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43189964/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-3389-fpls-2026-2056304"
+        data-id="doi:10.3389/fpls.2026.2056304"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="3"
+        data-score="5.5"
+        data-date="2026-12-15"
+        data-search=" editorial: evolutionary dynamics, functional variation and application of plant organellar genome, volume ii   pubmed · front plant sci pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Front Plant Sci · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.3389/fpls.2026.2056304" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43189400/" target="_blank" rel="noopener noreferrer">
+            Editorial: Evolutionary dynamics, functional variation and application of plant organellar genome, volume II
+          </a>
+        </h2>
+
+
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Wu Z, Tembrock LR, Bi C</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.3389/fpls.2026.2056304" target="_blank" rel="noopener noreferrer">10.3389/fpls.2026.2056304</a></div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43189400/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-3389-fphar-2026-1946658"
+        data-id="doi:10.3389/fphar.2026.1946658"
+        data-kind="paper"
+        data-cat="therapeutics-app"
+        data-importance="3"
+        data-score="5.5"
+        data-date="2026-12-15"
+        data-search=" toward an ai-enabled multi-omics-to-design framework for livestock science  multi-omics has enabled livestock scientists to map associations among genetic variation, gene expression, microbial functions, metabolites, and economically important traits. however, most multi-omics discoveries remain difficult to translate into molecular interventions because association signals rarely specify causal and designable targets. here, we propose an ai-enabled multi-omics-to-design (mod) framework that links multi-omics discovery, causal prioritization, structural interpretation, generative molecular design, and staged experimental validation. mod is presented as a conceptual and engineering roadmap rather than evidence that an end-to-end livestock pipeline already exists. its central requirement is an explicit translation chain from association signal to causal target, sequence-defined molecule, designable functional site, candidate intervention, and measurable phenotype. by standardizing these hand-offs, mod may provide a shared logic for precision breeding, disease control, microbiome engineering, intelligent nutrition, and low-emission livestock production. because its endpoint is a candidate molecular intervention whose efficacy and safety must be established through staged, drug-development-style assays, mod is positioned here as a decision-support framework for veterinary pharmacology and food-animal intervention development, not for animal breeding alone. two independent qualification gates (causal qualification and designability qualification) separate a statistical association from a designable molecular target, and explicit decision gates, uncertainty checkpoints and feedback arcs make every module hand-off auditable. pubmed · front pharmacol microbiome engineering"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #ec4899"></span>
+              Therapeutics &amp; Bio-App
+            </span>
+            <span class="badge-source">PubMed · Front Pharmacol · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.3389/fphar.2026.1946658" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43189394/" target="_blank" rel="noopener noreferrer">
+            Toward an AI-enabled multi-omics-to-design framework for livestock Science
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Multi-omics has enabled livestock scientists to map associations among genetic variation, gene expression, microbial functions, metabolites, and economically important traits. However, most multi-omics discoveries remain difficult to translate into molecular interventions because association signals rarely specify causal and designable targets. Here, we propose an AI-enabled Mu…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Gong H, Jiang Z, Zheng L</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.3389/fphar.2026.1946658" target="_blank" rel="noopener noreferrer">10.3389/fphar.2026.1946658</a></div>
+            <div>Multi-omics has enabled livestock scientists to map associations among genetic variation, gene expression, microbial functions, metabolites, and economically important traits. However, most multi-omics discoveries remain difficult to translate into molecular interventions because association signals rarely specify causal and designable targets. Here, we propose an AI-enabled Multi-Omics-to-Design (MoD) framework that links multi-omics discovery, causal prioritization, structural interpretation, generative molecular design, and staged experimental validation. MoD is presented as a conceptual and engineering roadmap rather than evidence that an end-to-end livestock pipeline already exists. Its central requirement is an explicit translation chain from association signal to causal target, sequence-defined molecule, designable functional site, candidate intervention, and measurable phenotype. By standardizing these hand-offs, MoD may provide a shared logic for precision breeding, disease control, microbiome engineering, intelligent nutrition, and low-emission livestock production. Because its endpoint is a candidate molecular intervention whose efficacy and safety must be established through staged, drug-development-style assays, MoD is positioned here as a decision-support framework for veterinary pharmacology and food-animal intervention development, not for animal breeding alone. Two independent qualification gates (causal qualification and designability qualification) separate a statistical association from a designable molecular target, and explicit decision gates, uncertainty checkpoints and feedback arcs make every module hand-off auditable.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="microbiome engineering">#microbiome engineering</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43189394/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1021-jacs-6c23464"
+        data-id="doi:10.1021/jacs.6c23464"
+        data-kind="paper"
+        data-cat="protein-bio-ai"
+        data-importance="3"
+        data-score="5.5"
+        data-date="2026-12-14"
+        data-search=" engineering reversible covalent protein-protein interactions with a genetically encoded salicylaldehyde warhead  proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (ppis) and has fostered the emergence of covalent protein drugs. however, the engineered covalency in this scenario remains limited to the irreversible mode. here, we report our efforts in engineering proximity-induced reversible covalent ppis. first, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized schiff base with lys ε-amine (kd = 1.42 × 10-2 m). then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (say) into proteins, two nanobodies, binding green fluorescent protein (gfp) and epidermal growth factor receptor (egfr), respectively, were remodeled to allow proximity-induced schiff base formation between the warhead and a specific lys residue on the respective targets. the introduced schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/lys schiff base formation at ppi interfaces. moreover, the engineered egfr nanobody (7d12-e44say) shows markedly enhanced cellular activity in inhibiting egf-induced egfr autophosphorylation. this work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance. pubmed · j am chem soc pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #6366f1"></span>
+              Protein &amp; Bio-AI
+            </span>
+            <span class="badge-source">PubMed · J Am Chem Soc · 2026-12-14</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1021/jacs.6c23464" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43183035/" target="_blank" rel="noopener noreferrer">
+            Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Meng H, Zhao L, Liang Q, Li Z et al. (+4)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1021/jacs.6c23464" target="_blank" rel="noopener noreferrer">10.1021/jacs.6c23464</a></div>
+            <div>Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized Schiff base with Lys ε-amine (Kd = 1.42 × 10-2 M). Then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (SaY) into proteins, two nanobodies, binding green fluorescent protein (GFP) and epidermal growth factor receptor (EGFR), respectively, were remodeled to allow proximity-induced Schiff base formation between the warhead and a specific Lys residue on the respective targets. The introduced Schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/Lys Schiff base formation at PPI interfaces. Moreover, the engineered EGFR nanobody (7D12-E44SaY) shows markedly enhanced cellular activity in inhibiting EGF-induced EGFR autophosphorylation. This work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43183035/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-65c78eaca76e7f"
+        data-id="url:65c78eaca76e7f"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="3"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="필드스톤 바이오(fieldstone bio), 미 육군과의 바이오테크 개발을 위한 bionexus 어워드 2건 수상 fieldstone bio wins two bionexus awards to develop biotechnology with u.s. army 필드스톤 바이오가 미 육군(u.s. army)과 협력하여 바이오기술을 개발하기 위한 bionexus 어워드 2건을 수상했습니다. 국방 및 바이오 분야에서 민관 협력을 통한 합성생물학·바이오기술 응용 개발이 진행될 예정입니다.  the manila times fieldstone bio bionexus 국방바이오 산학연협력"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">The Manila Times · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:65c78eaca76e7f" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZ1UU5FTFU5ejhtN1N5SXlSNWttck9HeGdsaXBzMmQxSEU2R2JpSnRZSFZGbWphT1l1ekpJVTlnNE1vYkJjcGx6Rjh3bXNHaUNWZjJYMVNiUWhENF9DM1ZjYXRlTUpOaWtlQWltZlN5MG5QZmhUVUdWcVJlamg3aWYyd3AyR0stZVNIVUZzWlF2aWNRSFF5enhUdnNSem5HLTU2dUpYeE01bFBCSm9lUTBxNTNnU2NiaTRrNzBfcExxMEhNbTlJSk1JR3Z2OHpjcGU2RVktYThhOXplQUFEZUNJRXVlQQ?oc=5" target="_blank" rel="noopener noreferrer">
+            필드스톤 바이오(Fieldstone Bio), 미 육군과의 바이오테크 개발을 위한 BioNexus 어워드 2건 수상
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZ1UU5FTFU5ejhtN1N5SXlSNWttck9HeGdsaXBzMmQxSEU2R2JpSnRZSFZGbWphT1l1ekpJVTlnNE1vYkJjcGx6Rjh3bXNHaUNWZjJYMVNiUWhENF9DM1ZjYXRlTUpOaWtlQWltZlN5MG5QZmhUVUdWcVJlamg3aWYyd3AyR0stZVNIVUZzWlF2aWNRSFF5enhUdnNSem5HLTU2dUpYeE01bFBCSm9lUTBxNTNnU2NiaTRrNzBfcExxMEhNbTlJSk1JR3Z2OHpjcGU2RVktYThhOXplQUFEZUNJRXVlQQ?oc=5" target="_blank" rel="noopener noreferrer">Fieldstone Bio Wins Two BioNexus Awards to Develop Biotechnology With U.S. Army</a>
+        </div>
+
+        <p class="card-summary">필드스톤 바이오가 미 육군(U.S. Army)과 협력하여 바이오기술을 개발하기 위한 BioNexus 어워드 2건을 수상했습니다. 국방 및 바이오 분야에서 민관 협력을 통한 합성생물학·바이오기술 응용 개발이 진행될 예정입니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> 미국 국방 분야의 바이오기술 및 합성생물학 R&amp;D 투자와 스타트업 협력 생태계의 동향을 보여줍니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="Fieldstone Bio">#Fieldstone Bio</button>
+            <button class="tag" type="button" data-tag="BioNexus">#BioNexus</button>
+            <button class="tag" type="button" data-tag="국방바이오">#국방바이오</button>
+            <button class="tag" type="button" data-tag="산학연협력">#산학연협력</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZ1UU5FTFU5ejhtN1N5SXlSNWttck9HeGdsaXBzMmQxSEU2R2JpSnRZSFZGbWphT1l1ekpJVTlnNE1vYkJjcGx6Rjh3bXNHaUNWZjJYMVNiUWhENF9DM1ZjYXRlTUpOaWtlQWltZlN5MG5QZmhUVUdWcVJlamg3aWYyd3AyR0stZVNIVUZzWlF2aWNRSFF5enhUdnNSem5HLTU2dUpYeE01bFBCSm9lUTBxNTNnU2NiaTRrNzBfcExxMEhNbTlJSk1JR3Z2OHpjcGU2RVktYThhOXplQUFEZUNJRXVlQQ?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-6ad7f623b5d3bf"
+        data-id="url:6ad7f623b5d3bf"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="3"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="중국 바이오의약품 cdmo 차임(chime), 프리 ipo 투자 라운드에서 1억 달러 이상 조달 chinese biologics cmdo chime raises over $100m in pre-ipo financing 중국 바이오의약품 위탁개발생산(cdmo) 기업 차임이 프리 ipo(pre-ipo) 자금 조달 라운드에서 1억 달러 이상을 유치했습니다. 바이오의약품 생산 인프라 및 글로벌 cdmo 시장에서의 확장 자금을 확보한 것으로 풀이됩니다.  dealstreetasia cdmo 바이오의약품 투자유치 pre-ipo"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">DealStreetAsia · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:6ad7f623b5d3bf" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzVhel95Qlo4NG5IcEdrSzlIdVBSYjN1OXhUWEhXOXNCMWtYd1JxdHByZzhqelBLTVg0c3dCX0Jzdk5NdXoyOEhmM25PUW9UUUVyUlZEbF9NcFRrMEVBZHU3ckhoLTRHUDdfLXFFSUhhaXVvQ2Q4aFBEY0F4VktlTFJHd3plQzBG?oc=5" target="_blank" rel="noopener noreferrer">
+            중국 바이오의약품 CDMO 차임(Chime), 프리 IPO 투자 라운드에서 1억 달러 이상 조달
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzVhel95Qlo4NG5IcEdrSzlIdVBSYjN1OXhUWEhXOXNCMWtYd1JxdHByZzhqelBLTVg0c3dCX0Jzdk5NdXoyOEhmM25PUW9UUUVyUlZEbF9NcFRrMEVBZHU3ckhoLTRHUDdfLXFFSUhhaXVvQ2Q4aFBEY0F4VktlTFJHd3plQzBG?oc=5" target="_blank" rel="noopener noreferrer">Chinese biologics CMDO Chime raises over $100m in pre-IPO financing</a>
+        </div>
+
+        <p class="card-summary">중국 바이오의약품 위탁개발생산(CDMO) 기업 차임이 프리 IPO(Pre-IPO) 자금 조달 라운드에서 1억 달러 이상을 유치했습니다. 바이오의약품 생산 인프라 및 글로벌 CDMO 시장에서의 확장 자금을 확보한 것으로 풀이됩니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> 바이오의약품 및 합성생물학 기반 치료제의 대량 생산을 뒷받침하는 글로벌 CDMO 시장의 자금 유입을 보여줍니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="CDMO">#CDMO</button>
+            <button class="tag" type="button" data-tag="바이오의약품">#바이오의약품</button>
+            <button class="tag" type="button" data-tag="투자유치">#투자유치</button>
+            <button class="tag" type="button" data-tag="Pre-IPO">#Pre-IPO</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzVhel95Qlo4NG5IcEdrSzlIdVBSYjN1OXhUWEhXOXNCMWtYd1JxdHByZzhqelBLTVg0c3dCX0Jzdk5NdXoyOEhmM25PUW9UUUVyUlZEbF9NcFRrMEVBZHU3ckhoLTRHUDdfLXFFSUhhaXVvQ2Q4aFBEY0F4VktlTFJHd3plQzBG?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-b88723b33bbd15"
+        data-id="url:b88723b33bbd15"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="3"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="노보 노디스크 출신 베테랑들, 제약사의 외부 신약 발굴 파트너를 표방하는 덴마크 ai 바이오텍 합류 novo veterans join danish ai biotech that wants to be pharma’s external discovery arm 노보 노디스크(novo) 출신의 베테랑 연구진들이 제약사의 외부 신약 발굴(discovery) 파트너 역할을 목표로 하는 덴마크 ai 바이오텍 기업에 합류했습니다. ai 기반 신약 개발 모델과 대형 제약사 출신 인재들의 결합이 주목됩니다.  medwatch bio-ai 신약발굴 덴마크 인재영입"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">MedWatch · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 3/5">★ 3</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:b88723b33bbd15" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE90SUY0MFVzaXhVeHVhUFlFbDUxT2pXcGc4aFJGc0lLN2tjbHY0TXJXOURTUldrU1E4Tzk0cTU1TzgtaUZlWGJJVmxUdkJldFVhVVBJOGFfRER5RTJxbnU3UHhfek1PUW9uMXdIeldhOA?oc=5" target="_blank" rel="noopener noreferrer">
+            노보 노디스크 출신 베테랑들, 제약사의 외부 신약 발굴 파트너를 표방하는 덴마크 AI 바이오텍 합류
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMib0FVX3lxTE90SUY0MFVzaXhVeHVhUFlFbDUxT2pXcGc4aFJGc0lLN2tjbHY0TXJXOURTUldrU1E4Tzk0cTU1TzgtaUZlWGJJVmxUdkJldFVhVVBJOGFfRER5RTJxbnU3UHhfek1PUW9uMXdIeldhOA?oc=5" target="_blank" rel="noopener noreferrer">Novo veterans join Danish AI biotech that wants to be pharma’s external discovery arm</a>
+        </div>
+
+        <p class="card-summary">노보 노디스크(Novo) 출신의 베테랑 연구진들이 제약사의 외부 신약 발굴(discovery) 파트너 역할을 목표로 하는 덴마크 AI 바이오텍 기업에 합류했습니다. AI 기반 신약 개발 모델과 대형 제약사 출신 인재들의 결합이 주목됩니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> AI 기반 바이오텍과 전통 제약사의 R&amp;D 분업 및 인재 이동 트렌드를 보여주는 사례입니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="Bio-AI">#Bio-AI</button>
+            <button class="tag" type="button" data-tag="신약발굴">#신약발굴</button>
+            <button class="tag" type="button" data-tag="덴마크">#덴마크</button>
+            <button class="tag" type="button" data-tag="인재영입">#인재영입</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMib0FVX3lxTE90SUY0MFVzaXhVeHVhUFlFbDUxT2pXcGc4aFJGc0lLN2tjbHY0TXJXOURTUldrU1E4Tzk0cTU1TzgtaUZlWGJJVmxUdkJldFVhVVBJOGFfRER5RTJxbnU3UHhfek1PUW9uMXdIeldhOA?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-f0ce6cd75ce672"
+        data-id="url:f0ce6cd75ce672"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="2"
+        data-score="8.0"
+        data-date="2026-12-15"
+        data-search="crispr 유전자 편집 시장, 2035년 52억 3,000만 달러 규모 도달 전망 crispr gene editing market to reach us$5.23 billion by 2035 | openpr.com에 따르면 글로벌 crispr 유전자 편집 시장이 2035년까지 52억 3,000만 달러 규모로 성장할 것으로 전망됩니다. 유전자 편집 기술의 상용화 및 적용 분야 확대에 따른 시장 성장세를 반영한 리포트입니다.  openpr.com crispr 유전자편집 시장전망"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">openPR.com · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:f0ce6cd75ce672" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEpSdTJtTjRIbUJRLXluNG0wUS1rS2lOOGl6ZzgwZzczWVJNX1MzS25rbTh1Q2lrUHpKbnhYYTdTX25meUFkUlkwRGh3aXZvY09URXJoZlZ1TE5Uak9QdU1Pb0xwN21hNzJjTFpQbktfLXMzN3h2T0wzbnNtbzNxZzVmeU9OREY4RWxic1JfTDc0X3pFNWlXZElNdw?oc=5" target="_blank" rel="noopener noreferrer">
+            CRISPR 유전자 편집 시장, 2035년 52억 3,000만 달러 규모 도달 전망
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEpSdTJtTjRIbUJRLXluNG0wUS1rS2lOOGl6ZzgwZzczWVJNX1MzS25rbTh1Q2lrUHpKbnhYYTdTX25meUFkUlkwRGh3aXZvY09URXJoZlZ1TE5Uak9QdU1Pb0xwN21hNzJjTFpQbktfLXMzN3h2T0wzbnNtbzNxZzVmeU9OREY4RWxic1JfTDc0X3pFNWlXZElNdw?oc=5" target="_blank" rel="noopener noreferrer">CRISPR Gene Editing Market to Reach US$5.23 Billion by 2035 |</a>
+        </div>
+
+        <p class="card-summary">openPR.com에 따르면 글로벌 CRISPR 유전자 편집 시장이 2035년까지 52억 3,000만 달러 규모로 성장할 것으로 전망됩니다. 유전자 편집 기술의 상용화 및 적용 분야 확대에 따른 시장 성장세를 반영한 리포트입니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> CRISPR 기반 유전자 편집 기술의 장기적인 시장 확대와 산업적 투자 수요를 가늠할 수 있는 지표입니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="CRISPR">#CRISPR</button>
+            <button class="tag" type="button" data-tag="유전자편집">#유전자편집</button>
+            <button class="tag" type="button" data-tag="시장전망">#시장전망</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEpSdTJtTjRIbUJRLXluNG0wUS1rS2lOOGl6ZzgwZzczWVJNX1MzS25rbTh1Q2lrUHpKbnhYYTdTX25meUFkUlkwRGh3aXZvY09URXJoZlZ1TE5Uak9QdU1Pb0xwN21hNzJjTFpQbktfLXMzN3h2T0wzbnNtbzNxZzVmeU9OREY4RWxic1JfTDc0X3pFNWlXZElNdw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-1408d272b52702"
+        data-id="url:1408d272b52702"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="2"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="아일랜드 mtu, 현지 생명과학 산업 수요에 맞춘 신규 생명과학 학위 과정 개설 new mtu life sciences degree aims to meet ireland’s demands in the space 아일랜드 먼스터 공과대학교(mtu)가 아일랜드 내 생명과학 분야의 인력 수요를 충족하기 위해 새로운 생명과학 학위 과정을 신설했습니다. 바이오·제약 산업 허브로서의 인재 양성 기반을 강화하려는 움직임입니다.  silicon republic 인력양성 생명과학 아일랜드 교육"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">Silicon Republic · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:1408d272b52702" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNQUszVl8xZTg5aUF3TW93QVB3MzdONlRhWkZrSVBBSzRJOVV2SDVkQlcxVGhsR1hWSDZWRUdpU1E0Z1R6QnVIS2FUaDkwZkZtLWY5eVl3cXRJZDdlTGhXYVQ3aC1vVnFOSDZxZTdZM25VUzh0T25CcU1CSkRRdjFRY2RhOGY4OEhpaFhVWTRSSlloeGR6Y21jbDdUclF3Zw?oc=5" target="_blank" rel="noopener noreferrer">
+            아일랜드 MTU, 현지 생명과학 산업 수요에 맞춘 신규 생명과학 학위 과정 개설
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNQUszVl8xZTg5aUF3TW93QVB3MzdONlRhWkZrSVBBSzRJOVV2SDVkQlcxVGhsR1hWSDZWRUdpU1E0Z1R6QnVIS2FUaDkwZkZtLWY5eVl3cXRJZDdlTGhXYVQ3aC1vVnFOSDZxZTdZM25VUzh0T25CcU1CSkRRdjFRY2RhOGY4OEhpaFhVWTRSSlloeGR6Y21jbDdUclF3Zw?oc=5" target="_blank" rel="noopener noreferrer">New MTU life sciences degree aims to meet Ireland’s demands in the space</a>
+        </div>
+
+        <p class="card-summary">아일랜드 먼스터 공과대학교(MTU)가 아일랜드 내 생명과학 분야의 인력 수요를 충족하기 위해 새로운 생명과학 학위 과정을 신설했습니다. 바이오·제약 산업 허브로서의 인재 양성 기반을 강화하려는 움직임입니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> 글로벌 바이오 산업 성장에 따른 전문 인력 양성 및 지역별 바이오 클러스터 강화 추세를 반영합니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="인력양성">#인력양성</button>
+            <button class="tag" type="button" data-tag="생명과학">#생명과학</button>
+            <button class="tag" type="button" data-tag="아일랜드">#아일랜드</button>
+            <button class="tag" type="button" data-tag="교육">#교육</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMingFBVV95cUxNQUszVl8xZTg5aUF3TW93QVB3MzdONlRhWkZrSVBBSzRJOVV2SDVkQlcxVGhsR1hWSDZWRUdpU1E0Z1R6QnVIS2FUaDkwZkZtLWY5eVl3cXRJZDdlTGhXYVQ3aC1vVnFOSDZxZTdZM25VUzh0T25CcU1CSkRRdjFRY2RhOGY4OEhpaFhVWTRSSlloeGR6Y21jbDdUclF3Zw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-05edff697c482a"
+        data-id="url:05edff697c482a"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="2"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="식물 육종 및 crispr 식물 시장 규모, 384억 2,000만 달러 도달 전망 plant breeding and crispr plant market size to reach us$38.42 openpr.com 리포트에 따르면 글로벌 식물 육종 및 crispr 기반 식물 시장 규모가 384억 2,000만 달러에 이를 것으로 전망됩니다. 유전자 편집 기술의 농업 및 작물 개량 분야 적용 확대가 시장 성장을 견인하고 있습니다.  openpr.com crispr 식물육종 그린바이오 시장전망"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">openPR.com · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:05edff697c482a" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNMFNXQ3NjMmNkLUVaUnFTRTNFTlk0Z0dUci1ncW91UW5MQlFjaEhKbUIteWpUUDJ3ZTBOaHY2OGRkRmRTa0pvMjZBdjRVZk5QLTdMQk9KNXlfMTJHY0cycFFYMkRIbnc0MktYN1VWQWpKdUtxQzdYMnB6MWFJUkdMbnJaQmxFb2c4czRvanZmYVRGT3BBR0hZX21zaHJJZw?oc=5" target="_blank" rel="noopener noreferrer">
+            식물 육종 및 CRISPR 식물 시장 규모, 384억 2,000만 달러 도달 전망
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNMFNXQ3NjMmNkLUVaUnFTRTNFTlk0Z0dUci1ncW91UW5MQlFjaEhKbUIteWpUUDJ3ZTBOaHY2OGRkRmRTa0pvMjZBdjRVZk5QLTdMQk9KNXlfMTJHY0cycFFYMkRIbnc0MktYN1VWQWpKdUtxQzdYMnB6MWFJUkdMbnJaQmxFb2c4czRvanZmYVRGT3BBR0hZX21zaHJJZw?oc=5" target="_blank" rel="noopener noreferrer">Plant Breeding and CRISPR Plant Market Size to Reach US$38.42</a>
+        </div>
+
+        <p class="card-summary">openPR.com 리포트에 따르면 글로벌 식물 육종 및 CRISPR 기반 식물 시장 규모가 384억 2,000만 달러에 이를 것으로 전망됩니다. 유전자 편집 기술의 농업 및 작물 개량 분야 적용 확대가 시장 성장을 견인하고 있습니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> CRISPR 기술이 의약품을 넘어 농업 및 식물 합성생물학 시장에서도 대규모 산업적 가치를 창출하고 있음을 시사합니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="CRISPR">#CRISPR</button>
+            <button class="tag" type="button" data-tag="식물육종">#식물육종</button>
+            <button class="tag" type="button" data-tag="그린바이오">#그린바이오</button>
+            <button class="tag" type="button" data-tag="시장전망">#시장전망</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMingFBVV95cUxNMFNXQ3NjMmNkLUVaUnFTRTNFTlk0Z0dUci1ncW91UW5MQlFjaEhKbUIteWpUUDJ3ZTBOaHY2OGRkRmRTa0pvMjZBdjRVZk5QLTdMQk9KNXlfMTJHY0cycFFYMkRIbnc0MktYN1VWQWpKdUtxQzdYMnB6MWFJUkdMbnJaQmxFb2c4czRvanZmYVRGT3BBR0hZX21zaHJJZw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-url-39d9bfdf694b94"
+        data-id="url:39d9bfdf694b94"
+        data-kind="news"
+        data-cat="industry-policy"
+        data-importance="2"
+        data-score="5.0"
+        data-date="2026-12-15"
+        data-search="cas12 단백질 시장, 2030년 46억 5,000만 달러 규모로 성장 전망 the cas12 protein market is projected to grow to $4.65 billion by 2030 openpr.com에 따르면 cas12 단백질 시장이 2030년까지 46억 5,000만 달러 규모로 성장할 것으로 예측됩니다. cas9 외에 다양한 crispr-cas 시스템(cas12 등)의 진단 및 유전자 편집 활용도가 높아지고 있음을 반영합니다.  openpr.com cas12 crispr 단백질시장 시장전망"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind news">NEWS</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #8b5cf6"></span>
+              Industry &amp; Policy
+            </span>
+            <span class="badge-source">openPR.com · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="url:39d9bfdf694b94" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNbDhrSEtxVVNDSXMyTnk2dVVMMWdKdGxRcTZScG9SeFBuN2ZIRXNxblFxMGZEa1BKVWx6bU1pNi1Xa20yemYtNUdFZS04ek1XMmlhSG5udVAyWm80djFxSXZVUHlDZVdQaVBWdTdJMHNZUUxSNjloNU5feGtHeE1vckF2OTA5dkxiNDYyS05IVTZGR3lTTjF4eDNSaU9lZw?oc=5" target="_blank" rel="noopener noreferrer">
+            Cas12 단백질 시장, 2030년 46억 5,000만 달러 규모로 성장 전망
+          </a>
+        </h2>
+
+        <div class="card-orig-title">
+          <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNbDhrSEtxVVNDSXMyTnk2dVVMMWdKdGxRcTZScG9SeFBuN2ZIRXNxblFxMGZEa1BKVWx6bU1pNi1Xa20yemYtNUdFZS04ek1XMmlhSG5udVAyWm80djFxSXZVUHlDZVdQaVBWdTdJMHNZUUxSNjloNU5feGtHeE1vckF2OTA5dkxiNDYyS05IVTZGR3lTTjF4eDNSaU9lZw?oc=5" target="_blank" rel="noopener noreferrer">The Cas12 Protein Market Is Projected to Grow to $4.65 Billion by 2030</a>
+        </div>
+
+        <p class="card-summary">openPR.com에 따르면 Cas12 단백질 시장이 2030년까지 46억 5,000만 달러 규모로 성장할 것으로 예측됩니다. Cas9 외에 다양한 CRISPR-Cas 시스템(Cas12 등)의 진단 및 유전자 편집 활용도가 높아지고 있음을 반영합니다.</p>
+
+        <div class="why-box">
+          <strong>Why it matters:</strong> 유전자 편집 및 분자진단 분야에서 Cas12 기반 도구들의 상업적 수요 증가를 확인할 수 있습니다.
+        </div>
+
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="Cas12">#Cas12</button>
+            <button class="tag" type="button" data-tag="CRISPR">#CRISPR</button>
+            <button class="tag" type="button" data-tag="단백질시장">#단백질시장</button>
+            <button class="tag" type="button" data-tag="시장전망">#시장전망</button>
+          </div>
+          <a class="ext-link" href="https://news.google.com/rss/articles/CBMingFBVV95cUxNbDhrSEtxVVNDSXMyTnk2dVVMMWdKdGxRcTZScG9SeFBuN2ZIRXNxblFxMGZEa1BKVWx6bU1pNi1Xa20yemYtNUdFZS04ek1XMmlhSG5udVAyWm80djFxSXZVUHlDZVdQaVBWdTdJMHNZUUxSNjloNU5feGtHeE1vckF2OTA5dkxiNDYyS05IVTZGR3lTTjF4eDNSaU9lZw?oc=5" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1186-s13068-026-02818-7"
+        data-id="doi:10.1186/s13068-026-02818-7"
+        data-kind="paper"
+        data-cat="metabolic-eng"
+        data-importance="2"
+        data-score="3.5"
+        data-date="2026-12-15"
+        data-search=" clostridium-based biorefineries in sugarcane bioethanol and biodiesel production: metabolic pathways, substrate diversity, and bioproduct yields  background: the global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic biomass, vinasse, and crude glycerol-whose valorization remains both an economic and environmental challenge. within this context, clostridium species emerge as exceptionally versatile biocatalysts, capable of assimilating carbon sources ranging from c1 (co2) to c6 (glucose) and producing a broad spectrum of industrially relevant compounds. despite considerable progress, a comprehensive assessment of how clostridium-based bioprocesses can be integrated into bioethanol and biodiesel biorefineries-covering substrate diversity, metabolic pathways, and comparative bioprocess performance-remains needed. main body: this review examines the role of clostridium species as biocatalysts for valorizing the main byproducts of the bioethanol and biodiesel industries. for the bioethanol sector, we address the fermentation of lignocellulose-derived carbohydrates (c5 and c6 sugars from sugarcane bagasse and straw) and vinasse, detailing the acidogenic and solventogenic metabolic phases and the central biochemical pathways leading to hydrogen, butyric acid, acetic acid, and butanol. for the biodiesel sector, we review the fermentation of crude glycerol by clostridium butyricum, clostridium pasteurianum, and clostridium beijerinckii, covering the reductive and oxidative metabolic branches that yield 1,3-propanediol, hydrogen, and butanol. comparative analysis of yield and productivity data across species, reactor… pubmed · biotechnol biofuels bioprod pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">PubMed · Biotechnol Biofuels Bioprod · 2026-12-15</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1186/s13068-026-02818-7" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43188280/" target="_blank" rel="noopener noreferrer">
+            Clostridium-based biorefineries in sugarcane bioethanol and biodiesel production: metabolic pathways, substrate diversity, and bioproduct yields
+          </a>
+        </h2>
+
+
+        <p class="card-summary">BACKGROUND: The global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. Bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic b…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> de Moraes Altafini R, Bortolucci J, Monico DA, Coca M et al. (+1)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1186/s13068-026-02818-7" target="_blank" rel="noopener noreferrer">10.1186/s13068-026-02818-7</a></div>
+            <div>BACKGROUND: The global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. Bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic biomass, vinasse, and crude glycerol-whose valorization remains both an economic and environmental challenge. Within this context, Clostridium species emerge as exceptionally versatile biocatalysts, capable of assimilating carbon sources ranging from C1 (CO2) to C6 (glucose) and producing a broad spectrum of industrially relevant compounds. Despite considerable progress, a comprehensive assessment of how Clostridium-based bioprocesses can be integrated into bioethanol and biodiesel biorefineries-covering substrate diversity, metabolic pathways, and comparative bioprocess performance-remains needed. MAIN BODY: This review examines the role of Clostridium species as biocatalysts for valorizing the main byproducts of the bioethanol and biodiesel industries. For the bioethanol sector, we address the fermentation of lignocellulose-derived carbohydrates (C5 and C6 sugars from sugarcane bagasse and straw) and vinasse, detailing the acidogenic and solventogenic metabolic phases and the central biochemical pathways leading to hydrogen, butyric acid, acetic acid, and butanol. For the biodiesel sector, we review the fermentation of crude glycerol by Clostridium butyricum, Clostridium pasteurianum, and Clostridium beijerinckii, covering the reductive and oxidative metabolic branches that yield 1,3-propanediol, hydrogen, and butanol. Comparative analysis of yield and productivity data across species, reactor…</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43188280/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1016-j-yexmp-2026-105117"
+        data-id="doi:10.1016/j.yexmp.2026.105117"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="2"
+        data-score="3.5"
+        data-date="2026-12-10"
+        data-search=" natural bioactive components, antitumor activity and molecular mechanisms of asparagus (asparagus officinalis l.): an update  asparagus is an edible and medicinal plant widely cultivated and consumed worldwide. its tender spears and processing by-products are rich in various bioactive components including polysaccharides, steroidal saponins, flavonoids, sulfur-containing amino acids and trace elements. in recent years, numerous in vitro and in vivo experimental studies have demonstrated that active components of asparagus exert prominent anti-proliferative, pro-apoptotic and anti-metastatic effects against multiple malignant tumors. the involved molecular mechanisms cover activation of the mitochondrial apoptotic pathway, enhancement of death receptor signaling, cell cycle arrest, inhibition of pro-survival pathways including pi3k/akt/mtor and nf-κb, bidirectional regulation of mapk signaling, and reversal of immunosuppressive states in the tumor microenvironment. ‌using a unified four-dimensional analytical framework of &#34;component-target-pathway-efficacy&#34;, this review systematically summarizes the chemical characteristics and structure-activity relationships of major active components such as asp, steroidal saponins and flavonoids based on landmark mechanistic studies, compares their differentiated anti-proliferative spectra against tumor cells derived from different tissues, and deeply dissects the progressive molecular mechanism network at three levels: &#34;apoptosis induction - cell cycle arrest - signaling pathway intervention&#34;. it also focuses on the &#34;immuno-chemotherapy&#34; synergistic mode between immune activation mediated by asp and direct cytotoxicity of steroidal saponins, as well as its application potential in chemotherapy sensitization and multidrug resistance reversal. meanwhile, this paper critically examines key bottlenecks in current research, including abundant in vitro… pubmed · exp mol pathol pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Exp Mol Pathol · 2026-12-10</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1016/j.yexmp.2026.105117" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43166458/" target="_blank" rel="noopener noreferrer">
+            Natural bioactive components, antitumor activity and molecular mechanisms of Asparagus (Asparagus officinalis L.): An update
+          </a>
+        </h2>
+
+
+        <p class="card-summary">Asparagus is an edible and medicinal plant widely cultivated and consumed worldwide. Its tender spears and processing by-products are rich in various bioactive components including polysaccharides, steroidal saponins, flavonoids, sulfur-containing amino acids and trace elements. In recent years, numerous in vitro and in vivo experimental studies have demonstrated that active co…</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Zhou J, Ma Y, Jing B, Zhao Q et al. (+8)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1016/j.yexmp.2026.105117" target="_blank" rel="noopener noreferrer">10.1016/j.yexmp.2026.105117</a></div>
+            <div>Asparagus is an edible and medicinal plant widely cultivated and consumed worldwide. Its tender spears and processing by-products are rich in various bioactive components including polysaccharides, steroidal saponins, flavonoids, sulfur-containing amino acids and trace elements. In recent years, numerous in vitro and in vivo experimental studies have demonstrated that active components of asparagus exert prominent anti-proliferative, pro-apoptotic and anti-metastatic effects against multiple malignant tumors. The involved molecular mechanisms cover activation of the mitochondrial apoptotic pathway, enhancement of death receptor signaling, cell cycle arrest, inhibition of pro-survival pathways including PI3K/Akt/mTOR and NF-κB, bidirectional regulation of MAPK signaling, and reversal of immunosuppressive states in the tumor microenvironment. ‌Using a unified four-dimensional analytical framework of &#34;component-target-pathway-efficacy&#34;, this review systematically summarizes the chemical characteristics and structure-activity relationships of major active components such as ASP, steroidal saponins and flavonoids based on landmark mechanistic studies, compares their differentiated anti-proliferative spectra against tumor cells derived from different tissues, and deeply dissects the progressive molecular mechanism network at three levels: &#34;apoptosis induction - cell cycle arrest - signaling pathway intervention&#34;. It also focuses on the &#34;immuno-chemotherapy&#34; synergistic mode between immune activation mediated by ASP and direct cytotoxicity of steroidal saponins, as well as its application potential in chemotherapy sensitization and multidrug resistance reversal. Meanwhile, this paper critically examines key bottlenecks in current research, including abundant in vitro…</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43166458/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-1128-mra-00885-26"
+        data-id="doi:10.1128/mra.00885-26"
+        data-kind="paper"
+        data-cat="genome-crispr"
+        data-importance="2"
+        data-score="3.5"
+        data-date="2026-12-10"
+        data-search=" targeted and untargeted metabolomics with absolute quantification of intracellular metabolites in the hyperthermophilic archaeon pyrococcus furiosus during 2,3-butanediol production  we report targeted and untargeted intracellular metabolomics data sets for the hyperthermophilic archaeon pyrococcus furiosus, comparing a parent strain and a 2,3-butanediol-producing engineered strain. absolute intracellular concentrations were evaluated for 21 metabolites using external calibration curves, providing quantitative metabolic insights into this unique archaeon. pubmed · microbiol resour announc pubmed"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #10b981"></span>
+              Genome &amp; CRISPR
+            </span>
+            <span class="badge-source">PubMed · Microbiol Resour Announc · 2026-12-10</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.1128/mra.00885-26" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://pubmed.ncbi.nlm.nih.gov/43164456/" target="_blank" rel="noopener noreferrer">
+            Targeted and untargeted metabolomics with absolute quantification of intracellular metabolites in the hyperthermophilic archaeon Pyrococcus furiosus during 2,3-butanediol production
+          </a>
+        </h2>
+
+
+        <p class="card-summary">We report targeted and untargeted intracellular metabolomics data sets for the hyperthermophilic archaeon Pyrococcus furiosus, comparing a parent strain and a 2,3-butanediol-producing engineered strain. Absolute intracellular concentrations were evaluated for 21 metabolites using external calibration curves, providing quantitative metabolic insights into this unique archaeon.</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Vailionis JL, O&#39;Quinn HC, Holandez-Lopez KS, Faltane M et al. (+8)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.1128/mra.00885-26" target="_blank" rel="noopener noreferrer">10.1128/mra.00885-26</a></div>
+            <div>We report targeted and untargeted intracellular metabolomics data sets for the hyperthermophilic archaeon Pyrococcus furiosus, comparing a parent strain and a 2,3-butanediol-producing engineered strain. Absolute intracellular concentrations were evaluated for 21 metabolites using external calibration curves, providing quantitative metabolic insights into this unique archaeon.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="PubMed">#PubMed</button>
+          </div>
+          <a class="ext-link" href="https://pubmed.ncbi.nlm.nih.gov/43164456/" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+      <article
+        class="card"
+        id="item-doi-10-64898-2026-10-02-755697"
+        data-id="doi:10.64898/2026.10.02.755697"
+        data-kind="paper"
+        data-cat="metabolic-eng"
+        data-importance="2"
+        data-score="2.0"
+        data-date="2026-12-11"
+        data-search=" interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony  we investigate the dynamics of the spread of the infection due to phage {lambda} during the range expansion of an e. coli colony. we find a rich panoply of spatio-temporal dynamics at large colony-level length scales, arising due to the interplay of mechanical forces, growth and viral infection dynamics at smaller cellular length scales. strikingly, the phages &#34;surf&#34; the front of the growing bacterial colony by hitchhiking on e. coli that are advected due to the growth of bacteria in the colony, resulting in an anisotropic spread of the phages. we identify microscopic processes -- of the phage release during lysis (occurring on short millisecond timescales at length scales close to that of a single bacterium) and local nematic alignment of the rod-like e. coli bacteria (occurring on timescales comparable to the bacterial growth rate and the length scales of a few bacterial cells) -- that enhance the advective effects driving the hitchhiking behaviour. combining our experiments with a mathematical model, we explain the multiple spatio-temporal dynamical regimes -- from the coexistence of uninfected bacteria, resistant (lysogenic) cells and phages, to fixed points where the entire population turns resistant or remains uninfected. our work broaches a new frontier in the investigation of eco-evolutionary processes arising from the mechanical and ecological forces due to the interactions between viruses and their hosts. biorxiv · biophysics e. coli"
+      >
+        <div class="card-top">
+          <div class="badges">
+            <span class="badge-kind paper">PAPER</span>
+            <span class="badge-cat">
+              <span class="cat-dot" style="background: #f59e0b"></span>
+              Metabolic Engineering
+            </span>
+            <span class="badge-source">bioRxiv · Biophysics · 2026-12-11</span>
+          </div>
+          <div class="card-actions">
+            <span class="imp-badge" title="중요도 2/5">★ 2</span>
+            <button class="bookmark-btn" type="button" data-bookmark="doi:10.64898/2026.10.02.755697" title="북마크 저장" aria-label="북마크 저장">☆</button>
+          </div>
+        </div>
+
+        <h2 class="card-ko-title">
+          <a href="https://www.biorxiv.org/content/10.64898/2026.10.02.755697v2" target="_blank" rel="noopener noreferrer">
+            Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony
+          </a>
+        </h2>
+
+
+        <p class="card-summary">We investigate the dynamics of the spread of the infection due to phage {lambda} during the range expansion of an E. coli colony. We find a rich panoply of spatio-temporal dynamics at large colony-level length scales, arising due to the interplay of mechanical forces, growth and viral infection dynamics at smaller cellular length scales. Strikingly, the phages &#34;surf&#34; the front …</p>
+
+
+        <details class="raw-details">
+          <summary>원문 Abstract &amp; 서지정보 펼치기</summary>
+          <div class="raw-body">
+            <div class="raw-meta"><strong>Authors:</strong> Stephenson, G., Nadig, A. S. et al. (+10)</div>
+            <div class="raw-meta"><strong>DOI:</strong> <a href="https://doi.org/10.64898/2026.10.02.755697" target="_blank" rel="noopener noreferrer">10.64898/2026.10.02.755697</a></div>
+            <div>We investigate the dynamics of the spread of the infection due to phage {lambda} during the range expansion of an E. coli colony. We find a rich panoply of spatio-temporal dynamics at large colony-level length scales, arising due to the interplay of mechanical forces, growth and viral infection dynamics at smaller cellular length scales. Strikingly, the phages &#34;surf&#34; the front of the growing bacterial colony by hitchhiking on E. coli that are advected due to the growth of bacteria in the colony, resulting in an anisotropic spread of the phages. We identify microscopic processes -- of the phage release during lysis (occurring on short millisecond timescales at length scales close to that of a single bacterium) and local nematic alignment of the rod-like E. coli bacteria (occurring on timescales comparable to the bacterial growth rate and the length scales of a few bacterial cells) -- that enhance the advective effects driving the hitchhiking behaviour. Combining our experiments with a mathematical model, we explain the multiple spatio-temporal dynamical regimes -- from the coexistence of uninfected bacteria, resistant (lysogenic) cells and phages, to fixed points where the entire population turns resistant or remains uninfected. Our work broaches a new frontier in the investigation of eco-evolutionary processes arising from the mechanical and ecological forces due to the interactions between viruses and their hosts.</div>
+          </div>
+        </details>
+
+        <div class="card-footer">
+          <div class="tags">
+            <button class="tag" type="button" data-tag="e. coli">#e. coli</button>
+          </div>
+          <a class="ext-link" href="https://www.biorxiv.org/content/10.64898/2026.10.02.755697v2" target="_blank" rel="noopener noreferrer">원문 보기 ↗</a>
+        </div>
+      </article>
+    </section>
+
+    <div id="emptyState" class="empty-state" style="display: none;">
+      선택한 필터 조건에 맞는 항목이 없습니다. 필터를 초기화해 보세요.
+    </div>
+
+    <footer class="site-footer">
+      <div>
+        <strong>SynBio Daily</strong> · bioRxiv, Europe PMC, Nature, arXiv &amp; Biotech RSS 자동 수집
+      </div>
+      <div>
+        <a href="../feed.xml">RSS Feed</a> ·
+        <a href="../index.html">최신 브리핑</a>
+      </div>
+    </footer>
+  </main>
+
+  <script>
+    (function () {
+      const ROOT_PREFIX = "../";
+      const LATEST_DATE = "2026-12-16";
+      const STORAGE_BOOKMARKS = "synbio_daily_bookmarks_v1";
+      const STORAGE_THEME = "synbio_daily_theme_v1";
+
+      // Theme init
+      const htmlEl = document.documentElement;
+      const themeBtn = document.getElementById("themeToggle");
+      function applyTheme(t) {
+        htmlEl.setAttribute("data-theme", t);
+        if (themeBtn) themeBtn.textContent = t === "dark" ? "☀️" : "🌙";
+      }
+      const savedTheme = localStorage.getItem(STORAGE_THEME) ||
+        (window.matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      applyTheme(savedTheme);
+      themeBtn?.addEventListener("click", () => {
+        const next = htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark";
+        localStorage.setItem(STORAGE_THEME, next);
+        applyTheme(next);
+      });
+
+      // Archive dropdown navigation
+      const archiveSelect = document.getElementById("archiveSelect");
+      archiveSelect?.addEventListener("change", (e) => {
+        const chosen = e.target.value;
+        if (chosen === LATEST_DATE) {
+          window.location.href = ROOT_PREFIX + "index.html";
+        } else {
+          window.location.href = ROOT_PREFIX + "archive/" + chosen + ".html";
+        }
+      });
+
+      // Bookmarks
+      function loadBookmarks() {
+        try {
+          return new Set(JSON.parse(localStorage.getItem(STORAGE_BOOKMARKS) || "[]"));
+        } catch {
+          return new Set();
+        }
+      }
+      function saveBookmarks(set) {
+        localStorage.setItem(STORAGE_BOOKMARKS, JSON.stringify([...set]));
+      }
+
+      const bookmarks = loadBookmarks();
+      const cardsContainer = document.getElementById("cardsContainer");
+      const allCards = Array.from(cardsContainer.querySelectorAll(".card"));
+      const savedCountEl = document.getElementById("savedCount");
+
+      function syncBookmarksUI() {
+        let onPageSaved = 0;
+        allCards.forEach((card) => {
+          const id = card.dataset.id;
+          const btn = card.querySelector(".bookmark-btn");
+          const isSaved = bookmarks.has(id);
+          if (isSaved) onPageSaved++;
+          if (btn) {
+            btn.classList.toggle("saved", isSaved);
+            btn.textContent = isSaved ? "★" : "☆";
+          }
+        });
+        if (savedCountEl) savedCountEl.textContent = String(onPageSaved);
+      }
+
+      cardsContainer.addEventListener("click", (e) => {
+        const bmBtn = e.target.closest(".bookmark-btn");
+        if (bmBtn) {
+          const id = bmBtn.dataset.bookmark;
+          if (bookmarks.has(id)) bookmarks.delete(id);
+          else bookmarks.add(id);
+          saveBookmarks(bookmarks);
+          syncBookmarksUI();
+          if (state.kind === "saved") render();
+          return;
+        }
+        const tagBtn = e.target.closest(".tag");
+        if (tagBtn) {
+          searchInput.value = tagBtn.dataset.tag;
+          state.query = tagBtn.dataset.tag.toLowerCase();
+          render();
+        }
+      });
+
+      // Filtering & sorting state
+      const state = { kind: "all", cat: "all", query: "", sort: "importance" };
+      const searchInput = document.getElementById("searchInput");
+      const sortSelect = document.getElementById("sortSelect");
+      const visibleCountEl = document.getElementById("visibleCount");
+      const emptyStateEl = document.getElementById("emptyState");
+
+      document.querySelectorAll(".tab-btn").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          document.querySelectorAll(".tab-btn").forEach((b) => b.classList.remove("active"));
+          btn.classList.add("active");
+          state.kind = btn.dataset.kind;
+          render();
+        });
+      });
+
+      document.querySelectorAll(".cat-chip").forEach((chip) => {
+        chip.addEventListener("click", () => {
+          document.querySelectorAll(".cat-chip").forEach((c) => c.classList.remove("active"));
+          chip.classList.add("active");
+          state.cat = chip.dataset.cat;
+          render();
+        });
+      });
+
+      searchInput?.addEventListener("input", (e) => {
+        state.query = e.target.value.trim().toLowerCase();
+        render();
+      });
+
+      sortSelect?.addEventListener("change", (e) => {
+        state.sort = e.target.value;
+        render();
+      });
+
+      function render() {
+        const sorted = [...allCards].sort((a, b) => {
+          if (state.sort === "date") {
+            return b.dataset.date.localeCompare(a.dataset.date) ||
+              Number(b.dataset.importance) - Number(a.dataset.importance);
+          }
+          return (
+            Number(b.dataset.importance) - Number(a.dataset.importance) ||
+            Number(b.dataset.score) - Number(a.dataset.score) ||
+            b.dataset.date.localeCompare(a.dataset.date)
+          );
+        });
+
+        let visible = 0;
+        sorted.forEach((card) => {
+          cardsContainer.appendChild(card);
+          const matchKind =
+            state.kind === "all" ||
+            (state.kind === "saved" ? bookmarks.has(card.dataset.id) : card.dataset.kind === state.kind);
+          const matchCat = state.cat === "all" || card.dataset.cat === state.cat;
+          const matchQuery = !state.query || card.dataset.search.includes(state.query);
+          const show = matchKind && matchCat && matchQuery;
+          card.style.display = show ? "" : "none";
+          if (show) visible++;
+        });
+
+        visibleCountEl.textContent = `총 ${visible}건 표시 중`;
+        emptyStateEl.style.display = visible === 0 ? "" : "none";
+      }
+
+      syncBookmarksUI();
+      render();
+    })();
+  </script>
+</body>
+</html>

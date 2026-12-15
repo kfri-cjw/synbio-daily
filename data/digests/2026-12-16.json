@@ -1,0 +1,970 @@
+{
+  "date": "2026-12-16",
+  "generated_at": "2026-12-16T00:25:49+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "오늘 gemini-4-hydrogen 모델로 총 8건의 합성생물학 논문 및 뉴스를 요약했습니다.",
+    "논문 18편과 뉴스 20건이 카테고리별로 정리되었습니다.",
+    "상단 카테고리 필터와 검색창을 활용해 관심 주제를 빠르게 모아볼 수 있습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1016/j.biortech.2026.136492",
+      "title": "Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose",
+      "reason": "PubMed · Bioresour Technol · 중요도 5/5"
+    },
+    {
+      "item_id": "url:9da4ba735a8276",
+      "title": "CRISPR And CRISPR-Associated Genes Market To 2035 | Clinical Gene Editing, Research Funding and Prime Editing Drive Growth",
+      "reason": "SNS Insider · 중요도 5/5"
+    },
+    {
+      "item_id": "doi:10.1242/dev.205757",
+      "title": "KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits",
+      "reason": "PubMed · Development · 중요도 4/5"
+    }
+  ],
+  "papers": [
+    {
+      "id": "doi:10.1016/j.biortech.2026.136492",
+      "kind": "paper",
+      "title": "Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186773/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-14",
+      "authors": "Jia R, Li M, Han M, Miao M et al. (+1)",
+      "doi": "10.1016/j.biortech.2026.136492",
+      "abstract": "3-Fucosyllactose (3-FL) is an important human milk oligosaccharide with prebiotic and immunomodulatory functions. Despite the application of various metabolic engineering strategies to improve microbial 3-FL biosynthesis, achieving high titers remains challenging. In this study, substrate utilization engineering, heterologous enzyme screening, and genome engineering were combined to construct a high-producing 3-FL E. coli strain. Deletion of ebgAC improved 3-FL production from 7.50 to 8.16 g/L, accompanied by an increase in molar yield on consumed lactose from 0.81 to 0.92 mol 3-FL/mol lactose. A heterologous mannose-6-phosphate isomerase, ManA1, was identified from Ligilactobacillus ruminis ATCC 27782. Ribosome binding site (RBS) engineering of plasmid-based ManA1 expression increased the 3-FL titer to 9.89 g/L, representing a 32% improvement over the initial strain. Coordinating chromosomal ManA1 expression with plasmid-mediated gene dosage enhancement further raised production to 10.57 g/L, corresponding to a 41% increase relative to the parental strain. Subsequently, multicopy genomic integration of the fucosyltransferase-efflux module enabled the engineered strain to produce 11.08 g/L 3-FL in shake-flask cultivation. Finally, strain BEYA100M3-A produced 96.55 g/L 3-FL during fed-batch fermentation in a 3-L bioreactor, with a molar yield of 0.95 mol 3-FL/mol consumed lactose and a volumetric productivity of 0.94 g/L/h. These results demonstrate the potential of coordinating substrate utilization, precursor supply, and functional module gene dosage to enhance microbial 3-FL biosynthesis.",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "genome engineering",
+        "e. coli",
+        "bioreactor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "metabolic engineering",
+        "genome engineering",
+        "e. coli"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1242/dev.205757",
+      "kind": "paper",
+      "title": "KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189102/",
+      "source": "PubMed · Development",
+      "published_date": "2026-12-15",
+      "authors": "Fairweather A, Gonzalez-Suarez E, Slavova Y, Malaguti M",
+      "doi": "10.1242/dev.205757",
+      "abstract": "The establishment of genetic circuits in embryonic stem cells (ESCs) allows to model and manipulate developmental events. However, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. Here, we introduce KELPE: ESCs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow for silencing-resistant constitutive and inducible transgene expression. KELPE cells enable the stable integration of multiple transgenes into the same genomic region, facilitating fair comparisons of genetic circuit components. We demonstrate this by fine-tuning \"synthetic neighbour-labelling\" technologies. We generate optimised PUFFFIN ESCs, which report on cell-cell interactions by fluorescently labelling wild-type neighbours, and new synNotch \"receiver\" ESCs, which can trigger expression of any transgene following interaction with \"sender\" cells of interest. We describe a circuit syntax that abolishes ligand-independent transgene induction in receiver ESCs, and showcase this by synthetically programming cell death in receiver cells engineered to express a toxin following interaction with sender cells. In summary, we describe a new cell line that facilitates silencing-resistant transgene expression and prototyping of synthetic biology tools in a developmentally relevant model.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "genetic circuit"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology",
+        "genetic circuit"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00637",
+      "kind": "paper",
+      "title": "Endogenous Regulatory Elements and Subcellular Markers Expand Genetic Engineering Toolbox for the Centric Diatom Chaetoceros muelleri",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183132/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-14",
+      "authors": "Yin W, Pan Y, Hu Z, Huang Q et al. (+4)",
+      "doi": "10.1021/acssynbio.6c00637",
+      "abstract": "Advancing the centric diatom Chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. Here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity through dual-resistance-gene expression. Four compact promoters (MLRQp_500bp, FCP1p_300bp, EF1Ap_300bp, and ATPCp_800bp) and five native bidirectional promoters (Dp1-Dp5) were identified. Promoter activity was further confirmed using green fluorescent protein (GFP) reporters, which produced robust cytosolic fluorescence and protein accumulation. As a proof of utility, one promoter drove expression of a plastid-targeted Δ12 fatty acid desaturase, increasing the abundance of its corresponding C16 polyunsaturated fatty acid products. In parallel, GFP fusion markers established a fluorescence-based reference framework for major cellular compartments and plastid-associated subcompartments in C. muelleri. Together, these resources provide a foundational genetic expression and localization toolkit for C. muelleri and support future functional-genomics and metabolic engineering in this ecologically and biotechnologically important centric diatom.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "metabolic engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology",
+        "metabolic engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.014",
+      "kind": "paper",
+      "title": "Global metabolic rewiring driven by a heterologous methylmalonyl-CoA pathway elevates malonyl-CoA availability in Pseudomonas putida",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187375/",
+      "source": "PubMed · Trends Biotechnol",
+      "published_date": "2026-12-14",
+      "authors": "Hwang S, Li C, Chen Y, Gin JW et al. (+10)",
+      "doi": "10.1016/j.tibtech.2026.11.014",
+      "abstract": "Pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. To further tailor P. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-CoA (MM-CoA) biosynthetic operon to supply a key extender unit for polyketide assembly. Expression of this operon led to a marked increase in malonate production, which was further amplified upon co-expression with a polyketide synthase (PKS). Given that malonate is a hydrolysis product of malonyl-CoA (M-CoA), this observation indicates that the MM-CoA operon elevates intracellular M-CoA levels, followed by PKS-mediated hydrolysis. Proteomic and transcriptomic analyses and validation experiments further revealed that MM-CoA operon expression globally rewired metabolic fluxes, enhancing M-CoA availability through upregulated fatty acid degradation. This strategy enabled improved production of M-CoA-derived compounds, including flaviolin and 6-methylsalicylic acid, and established a broadly applicable approach to enhance polyketide biosynthesis in P. putida.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "chassis"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "synthetic biology",
+        "chassis"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136493",
+      "kind": "paper",
+      "title": "Metabolic engineering of Escherichia coli for recombinant biosynthesis of mussel foot protein Mfp151 as a multi-substrate adhesive",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186772/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-14",
+      "authors": "Li Q, Pan L, Liu H, Chen Q et al. (+8)",
+      "doi": "10.1016/j.biortech.2026.136493",
+      "abstract": "Mussel foot proteins (Mfps), especially the chimeric protein Mfp151, are promising bioadhesives owing to their exceptional wet adhesion and biocompatibility, yet practical application is severely limited by extremely low natural extraction yields and poor heterologous expression efficiency. Here, Escherichia coli was systematically engineered as an ultra-high-yielding microbial cell factory for Mfp151. Optimization of the expression system at the transcriptional, translational, and structural levels, using a strong T7 promoter, an engineered moderate-strength ribosome-binding site, and a flexible (GGGGS)3 linker, markedly enhanced fusion protein accumulation. To circumvent precursor limitations, native feedback regulation was removed by deleting tyrR (the tyrosine repressor) and putA, while overexpression of the terminal-pathway enzymes lysA, tyrB, and proC enabled autonomous supply of tyrosine, lysine, and proline without exogenous supplementation. Integrating these strategies with medium optimization and a dissolved-oxygen (DO)-feedback fed-batch fermentation strategy in a 5 L bioreactor escalated the Mfp151 titer to 2.23 g/L. Tyrosine residues were then converted into 3,4-dihydroxyphenylalanine (DOPA) by in vitro post-translational modification using a highly active tyrosinase from Verrucomicrobium spinosum (Tyr-VS), and the resulting dMfp151 exhibited markedly improved adhesion strength (up to 0.95 MPa) across diverse substrates, including metals, polymers, and ceramics. This study establishes a scalable, potentially cost-effective bacterial platform for recombinant Mfp production and offers a metabolic-engineering paradigm for synthesizing complex structural proteins.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "bioreactor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "metabolic engineering",
+        "bioreactor"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/femsyr/foag068",
+      "kind": "paper",
+      "title": "Connecting pathways: Energy and redox interplay in methylotrophic yeasts",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183102/",
+      "source": "PubMed · FEMS Yeast Res",
+      "published_date": "2026-12-14",
+      "authors": "Ahlheit D, Mattanovich D, Ata Ö",
+      "doi": "10.1093/femsyr/foag068",
+      "abstract": "Methylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. Methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to CO2. Although this pathway has been studied extensively, the organization of energy metabolism during methylotrophic growth remains incompletely understood. In particular, the contribution of reducing equivalents, ATP generation, and metabolic crosstalk with central carbon metabolism is more complex than suggested by simplified pathway models. Here, we discuss the electron and ATP sources in methylotrophic yeasts growing on methanol, glucose, and glycerol, with emphasis on the interplay of formaldehyde dissimilation, glycolysis, the tricarboxylic acid cycle, and the respiratory chain. We highlight that regulatory principles derived from Saccharomyces cerevisiae cannot be directly generalized to methylotrophic yeasts, and that regulatory networks themselves may differ substantially among methylotrophic species, reflecting species-specific differences in redox balancing and carbon flux regulation. This review shows how these unresolved metabolic features constrain rational strain engineering and it underlines the need for a more integrated understanding of methylotrophic energy metabolism to guide future metabolic engineering and methanol-based bioprocesses.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "saccharomyces cerevisiae",
+        "strain engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "metabolic engineering",
+        "saccharomyces cerevisiae",
+        "strain engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/smll.77154",
+      "kind": "paper",
+      "title": "Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189009/",
+      "source": "PubMed · Small",
+      "published_date": "2026-12-15",
+      "authors": "Siquenique S, Ackerman S, Liang Y, Motso A et al. (+5)",
+      "doi": "10.1002/smll.77154",
+      "abstract": "The ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. Here, synthetic cells (SCs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. Current pharmacological approaches for type 2 diabetes include GLP-1 receptor agonists, such as exenatide, which promote glucose-dependent insulin secretion. Building on this therapeutic paradigm, SCs were engineered to synthesize exenatide-derived proteins, including an Fc-fused variant, and their biological activity was evaluated using human-relevant in vitro and ex vivo models. Results demonstrated that SC-produced proteins retain the ability to activate the GLP-1 receptor, as demonstrated by bioluminescence resonance energy transfer (BRET)-based signaling assays, and maintain functionality after permeation through intestinal epithelial monolayers derived from human intestinal organoids. Importantly, SC-derived antidiabetic proteins induced glucose-dependent insulin secretion in primary human pancreatic islets without compromising islet integrity. These findings demonstrate that SCs can generate bioactive therapeutic proteins and elicit physiologically relevant endocrine responses in human tissue models, establishing a functional link between synthetic biomaterials and complex biological outcomes.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.foodchem.2026.152638",
+      "kind": "paper",
+      "title": "Volatile metabolomics, transcriptomics, and machine learning to develop Bacillus-based whole-cell biosensors for early warning of Aspergillus flavus contamination and AFB1 threshold exceedance in maize",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186295/",
+      "source": "PubMed · Food Chem",
+      "published_date": "2026-12-14",
+      "authors": "Guan Y, Yu X, Ke C, Wang G et al. (+5)",
+      "doi": "10.1016/j.foodchem.2026.152638",
+      "abstract": "Aflatoxin B1 (AFB1) contamination by Aspergillus flavus threatens food safety and public health. Herein, we developed a spore-forming Bacillus-based whole-cell biosensor array for early detection of A. flavus contamination and prediction of subsequent AFB1 threshold exceedance in maize. Volatile metabolomics tentatively identified styrene and 2-hexyl-1-octanol as early A. flavus infection-associated markers across three maize varieties. Guided by transcriptomics, 20 biosensors were constructed and 8 responsive strains were selected for the array. Using 60 samples from one maize variety (30 infected and 30 uninfected), random forest models combining responses at 2 and 3 days post-inoculation (dpi) achieved internal-validation AUCs of 0.957 for infection classification and 0.963 for predicting AFB1 threshold exceedance (5 μg/kg) at 5 dpi. After 1 month of room-temperature storage as spores, the biosensors retained high sensitivity (<1 μg/kg) and concentration-response patterns comparable to those observed before sporulation. However, the limited sample size, single-variety evaluation, and lack of external validation limit generalizability. Future studies should evaluate larger, more diverse maize datasets and independently validate both models.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acsami.6c15366",
+      "kind": "paper",
+      "title": "Functionalized Graphene Oxide Nanocarriers for Plasmid DNA Delivery to Plants: Protoplast, Seedling, and Leaf Transformation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43186133/",
+      "source": "PubMed · ACS Appl Mater Interfaces",
+      "published_date": "2026-12-14",
+      "authors": "Goli N, Gholami A, Roshanzamir F, Sasanian N et al. (+8)",
+      "doi": "10.1021/acsami.6c15366",
+      "abstract": "This study investigates the use of graphene oxide (GO) functionalized with various polymers, polyethylene glycol (PEG), polyethyleneimine (PEI), and chitosan (CS), as carriers for Cas9 protein and plasmid DNA delivery to plants. GO conjugates were synthesized and their size, surface charge, and DNA loading capacity were characterized. The DNA loading efficiency was significantly enhanced in the positively charged polymers, GO-PEI and GO-CS, which could load up to 82% and 90% of gfp-encoding plasmid, respectively. GO-PEG and GO-CS exhibited larger hydrodynamic sizes (12 and 6 µm, respectively) and no clearly detectable GFP expression in preliminary protoplast transfection assays, whereas GO-PEI (920 nm) showed detectable GFP expression and was therefore selected for subsequent experiments. Gene delivery via the graphene nanocarrier was demonstrated in Arabidopsis thaliana (Arabidopsis), Nicotiana benthamiana (benth), and Spinacia oleracea (spinach) protoplasts, seedlings, and leaves by GFP fluorescence and qPCR. Transmission electron microscopy (TEM) revealed electron-dense structures in GO-PEI-treated plant tissues, providing additional morphological observations of potential nanocarrier-plant cell interactions. Furthermore, analysis of stress-responsive biomarker genes and chlorophyll contents in Arabidopsis seedlings treated with GO-PEI-plasmid DNA complexes revealed no significant alterations in their expression and quantity, suggesting minimal treatment-induced cellular stress under the tested conditions. Molecular dynamics simulations further demonstrated that PEI functionalization enhances the structural stability and binding affinity of pectin to GO, supporting the experimentally observed improved interaction of GO-PEI with the plant cell wall. These findings…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c14783",
+      "kind": "paper",
+      "title": "Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43187596/",
+      "source": "PubMed · ACS Nano",
+      "published_date": "2026-12-14",
+      "authors": "Weiß M, Heit AL, Milles LF, Stigler J",
+      "doi": "10.1021/acsnano.6c14783",
+      "abstract": "Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "protein design"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/mlf2.70126",
+      "kind": "paper",
+      "title": "Sinefungin biosynthesis featuring B12-dependent C-adenosylation and cryptic phosphorylation steps",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189964/",
+      "source": "PubMed · mLife",
+      "published_date": "2026-12-15",
+      "authors": "Wang Z, Wang Y, Jin B, Zhang T et al. (+8)",
+      "doi": "10.1002/mlf2.70126",
+      "abstract": "Sinefungin (SFN) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing C-C bond. Here, we decipher the mechanism for SFN biosynthesis. We demonstrate that SfnI, SfnB, SfnH, SfnC, and SfnE individually function as adenosyltransferase, a B12-dependent radical S-adenosylmethionine (SAM) enzyme, phosphotransferase, arginase, and phosphatase, which orchestrate the relay reactions leading to SFN biosythesis. Remarkably, we determine that SfnB (SffB) utilizes an unusual B12-dependent mechanism to catalyze C-C bond construction for C-adenosylation of l-arginine, with adenosylcobalamin (AdoCbl) as the direct precursor of the adenosyl moiety. These results expand the enzymatic knowledge regarding natural product biosynthesis, and set the basis for rational mining of other SFN-related antibiotics.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.3389/fpls.2026.2056304",
+      "kind": "paper",
+      "title": "Editorial: Evolutionary dynamics, functional variation and application of plant organellar genome, volume II",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189400/",
+      "source": "PubMed · Front Plant Sci",
+      "published_date": "2026-12-15",
+      "authors": "Wu Z, Tembrock LR, Bi C",
+      "doi": "10.3389/fpls.2026.2056304",
+      "abstract": "",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.3389/fphar.2026.1946658",
+      "kind": "paper",
+      "title": "Toward an AI-enabled multi-omics-to-design framework for livestock Science",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43189394/",
+      "source": "PubMed · Front Pharmacol",
+      "published_date": "2026-12-15",
+      "authors": "Gong H, Jiang Z, Zheng L",
+      "doi": "10.3389/fphar.2026.1946658",
+      "abstract": "Multi-omics has enabled livestock scientists to map associations among genetic variation, gene expression, microbial functions, metabolites, and economically important traits. However, most multi-omics discoveries remain difficult to translate into molecular interventions because association signals rarely specify causal and designable targets. Here, we propose an AI-enabled Multi-Omics-to-Design (MoD) framework that links multi-omics discovery, causal prioritization, structural interpretation, generative molecular design, and staged experimental validation. MoD is presented as a conceptual and engineering roadmap rather than evidence that an end-to-end livestock pipeline already exists. Its central requirement is an explicit translation chain from association signal to causal target, sequence-defined molecule, designable functional site, candidate intervention, and measurable phenotype. By standardizing these hand-offs, MoD may provide a shared logic for precision breeding, disease control, microbiome engineering, intelligent nutrition, and low-emission livestock production. Because its endpoint is a candidate molecular intervention whose efficacy and safety must be established through staged, drug-development-style assays, MoD is positioned here as a decision-support framework for veterinary pharmacology and food-animal intervention development, not for animal breeding alone. Two independent qualification gates (causal qualification and designability qualification) separate a statistical association from a designable molecular target, and explicit decision gates, uncertainty checkpoints and feedback arcs make every module hand-off auditable.",
+      "relevance_score": 5.5,
+      "matched_keywords": [
+        "microbiome engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "therapeutics-app",
+      "tags": [
+        "microbiome engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/jacs.6c23464",
+      "kind": "paper",
+      "title": "Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43183035/",
+      "source": "PubMed · J Am Chem Soc",
+      "published_date": "2026-12-14",
+      "authors": "Meng H, Zhao L, Liang Q, Li Z et al. (+4)",
+      "doi": "10.1021/jacs.6c23464",
+      "abstract": "Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized Schiff base with Lys ε-amine (Kd = 1.42 × 10-2 M). Then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (SaY) into proteins, two nanobodies, binding green fluorescent protein (GFP) and epidermal growth factor receptor (EGFR), respectively, were remodeled to allow proximity-induced Schiff base formation between the warhead and a specific Lys residue on the respective targets. The introduced Schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/Lys Schiff base formation at PPI interfaces. Moreover, the engineered EGFR nanobody (7D12-E44SaY) shows markedly enhanced cellular activity in inhibiting EGF-induced EGFR autophosphorylation. This work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1186/s13068-026-02818-7",
+      "kind": "paper",
+      "title": "Clostridium-based biorefineries in sugarcane bioethanol and biodiesel production: metabolic pathways, substrate diversity, and bioproduct yields",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43188280/",
+      "source": "PubMed · Biotechnol Biofuels Bioprod",
+      "published_date": "2026-12-15",
+      "authors": "de Moraes Altafini R, Bortolucci J, Monico DA, Coca M et al. (+1)",
+      "doi": "10.1186/s13068-026-02818-7",
+      "abstract": "BACKGROUND: The global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. Bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic biomass, vinasse, and crude glycerol-whose valorization remains both an economic and environmental challenge. Within this context, Clostridium species emerge as exceptionally versatile biocatalysts, capable of assimilating carbon sources ranging from C1 (CO2) to C6 (glucose) and producing a broad spectrum of industrially relevant compounds. Despite considerable progress, a comprehensive assessment of how Clostridium-based bioprocesses can be integrated into bioethanol and biodiesel biorefineries-covering substrate diversity, metabolic pathways, and comparative bioprocess performance-remains needed. MAIN BODY: This review examines the role of Clostridium species as biocatalysts for valorizing the main byproducts of the bioethanol and biodiesel industries. For the bioethanol sector, we address the fermentation of lignocellulose-derived carbohydrates (C5 and C6 sugars from sugarcane bagasse and straw) and vinasse, detailing the acidogenic and solventogenic metabolic phases and the central biochemical pathways leading to hydrogen, butyric acid, acetic acid, and butanol. For the biodiesel sector, we review the fermentation of crude glycerol by Clostridium butyricum, Clostridium pasteurianum, and Clostridium beijerinckii, covering the reductive and oxidative metabolic branches that yield 1,3-propanediol, hydrogen, and butanol. Comparative analysis of yield and productivity data across species, reactor…",
+      "relevance_score": 3.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.yexmp.2026.105117",
+      "kind": "paper",
+      "title": "Natural bioactive components, antitumor activity and molecular mechanisms of Asparagus (Asparagus officinalis L.): An update",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166458/",
+      "source": "PubMed · Exp Mol Pathol",
+      "published_date": "2026-12-10",
+      "authors": "Zhou J, Ma Y, Jing B, Zhao Q et al. (+8)",
+      "doi": "10.1016/j.yexmp.2026.105117",
+      "abstract": "Asparagus is an edible and medicinal plant widely cultivated and consumed worldwide. Its tender spears and processing by-products are rich in various bioactive components including polysaccharides, steroidal saponins, flavonoids, sulfur-containing amino acids and trace elements. In recent years, numerous in vitro and in vivo experimental studies have demonstrated that active components of asparagus exert prominent anti-proliferative, pro-apoptotic and anti-metastatic effects against multiple malignant tumors. The involved molecular mechanisms cover activation of the mitochondrial apoptotic pathway, enhancement of death receptor signaling, cell cycle arrest, inhibition of pro-survival pathways including PI3K/Akt/mTOR and NF-κB, bidirectional regulation of MAPK signaling, and reversal of immunosuppressive states in the tumor microenvironment. ‌Using a unified four-dimensional analytical framework of \"component-target-pathway-efficacy\", this review systematically summarizes the chemical characteristics and structure-activity relationships of major active components such as ASP, steroidal saponins and flavonoids based on landmark mechanistic studies, compares their differentiated anti-proliferative spectra against tumor cells derived from different tissues, and deeply dissects the progressive molecular mechanism network at three levels: \"apoptosis induction - cell cycle arrest - signaling pathway intervention\". It also focuses on the \"immuno-chemotherapy\" synergistic mode between immune activation mediated by ASP and direct cytotoxicity of steroidal saponins, as well as its application potential in chemotherapy sensitization and multidrug resistance reversal. Meanwhile, this paper critically examines key bottlenecks in current research, including abundant in vitro…",
+      "relevance_score": 3.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1128/mra.00885-26",
+      "kind": "paper",
+      "title": "Targeted and untargeted metabolomics with absolute quantification of intracellular metabolites in the hyperthermophilic archaeon Pyrococcus furiosus during 2,3-butanediol production",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43164456/",
+      "source": "PubMed · Microbiol Resour Announc",
+      "published_date": "2026-12-10",
+      "authors": "Vailionis JL, O'Quinn HC, Holandez-Lopez KS, Faltane M et al. (+8)",
+      "doi": "10.1128/mra.00885-26",
+      "abstract": "We report targeted and untargeted intracellular metabolomics data sets for the hyperthermophilic archaeon Pyrococcus furiosus, comparing a parent strain and a 2,3-butanediol-producing engineered strain. Absolute intracellular concentrations were evaluated for 21 metabolites using external calibration curves, providing quantitative metabolic insights into this unique archaeon.",
+      "relevance_score": 3.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.64898/2026.10.02.755697",
+      "kind": "paper",
+      "title": "Interplay of mechanics, growth and viral infection dynamics in a spatially expanding bacterial colony",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.10.02.755697v2",
+      "source": "bioRxiv · Biophysics",
+      "published_date": "2026-12-11",
+      "authors": "Stephenson, G., Nadig, A. S. et al. (+10)",
+      "doi": "10.64898/2026.10.02.755697",
+      "abstract": "We investigate the dynamics of the spread of the infection due to phage {lambda} during the range expansion of an E. coli colony. We find a rich panoply of spatio-temporal dynamics at large colony-level length scales, arising due to the interplay of mechanical forces, growth and viral infection dynamics at smaller cellular length scales. Strikingly, the phages \"surf\" the front of the growing bacterial colony by hitchhiking on E. coli that are advected due to the growth of bacteria in the colony, resulting in an anisotropic spread of the phages. We identify microscopic processes -- of the phage release during lysis (occurring on short millisecond timescales at length scales close to that of a single bacterium) and local nematic alignment of the rod-like E. coli bacteria (occurring on timescales comparable to the bacterial growth rate and the length scales of a few bacterial cells) -- that enhance the advective effects driving the hitchhiking behaviour. Combining our experiments with a mathematical model, we explain the multiple spatio-temporal dynamical regimes -- from the coexistence of uninfected bacteria, resistant (lysogenic) cells and phages, to fixed points where the entire population turns resistant or remains uninfected. Our work broaches a new frontier in the investigation of eco-evolutionary processes arising from the mechanical and ecological forces due to the interactions between viruses and their hosts.",
+      "relevance_score": 2.0,
+      "matched_keywords": [
+        "e. coli"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "e. coli"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    }
+  ],
+  "news": [
+    {
+      "id": "url:9da4ba735a8276",
+      "kind": "news",
+      "title": "CRISPR And CRISPR-Associated Genes Market To 2035 | Clinical Gene Editing, Research Funding and Prime Editing Drive Growth",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNZGtEN0hzX3RiT2l2SnFQN21MQjIzd3Z2aVVaNUFQSE1hT0s3TWJ4cEg1NUpuM2JtUE40VEwxTjdCcE5pTzhUVHZiNm9EdWgyMUR1bDJTSUZkZ1lLeS03M185N09xdjNTTW1qbGZrTEJaTTFsR21rXzlyNFpMNG1RQW82U2N3RlRIOGlMX0ZhTHZwZ0U?oc=5",
+      "source": "SNS Insider",
+      "published_date": "2026-12-14",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 14.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "gene editing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "prime editing",
+        "crispr",
+        "gene editing"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:287613bc3b4ff9",
+      "kind": "news",
+      "title": "The Research Triangle's biomanufacturing capabilities continue to stand out nationally",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQMWduNWNPRUVPWFU0bjZEMUJuWjVVNE5BRGtCQUtEZXhpbjZMNEdqa3ltNi1XMkRicmJRb3ZCMHgxTVczTFVZejZrT0Y1MXFLS2RFZFQxYWlaSmVjcFhFa2VfTTNFNUJpWFE1Qi1BVDE1VWJybU5yM3lUeE5kLWgwdW9IMWhGbzVfYmJsUEF1SVljblpG?oc=5",
+      "source": "Axios",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f13cee722d6bf4",
+      "kind": "news",
+      "title": "Beyond Batch: Continuous Biomanufacturing at Commercial Scale",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5BNmNWc1VhQlV1QnZKV2kyaHh4dWZFVTBoSUxIWVN0cUZ2eS1tb1FKZU5LSk9DVzhfSFo0MHZ2X3NiS1UxTUlUOGlWdmtHbDUyeUYxdTNnTGRfWDZ1X2VIT1JQYw?oc=5",
+      "source": "Fierce Biotech",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:23fd1cde920643",
+      "kind": "news",
+      "title": "PROTEINA Takes AI Biofoundry Business to North America at AET 2026, Unveils PoC With Twist for First Time",
+      "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9vNDR5STU1cllrbURyNTVBNWxUc1lmYUZLNm43TnI0dnhzUlJEQ1FuR1RIdVZHWnlhMDdYY2hZUWVoMGpEbldNQktuYUw0eVE?oc=5",
+      "source": "매일경제",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biofoundry"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "biofoundry"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:72c7126407cb6a",
+      "kind": "news",
+      "title": "FAMU receives $10 million Department of War grant to advance biomanufacturing, strengthen STEM workforce",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPSGZJNklUanVSYjNfZFBxYk9MMDIwNE1BbzZUMW5QUV84X21ycldFenk0ZU83ejdjcHlPbmNyb2hob3pWTUdfcHBod3Y3WFo3SmF3bURLaUpia1Ffa1ZZOUsxeVAzbTlRc2REWW5WWm5aYlJvZFBKRUhPalhVejJjTjZtS2c5aF9mQmVxdHA1anZHaDU1TlBFWVI3MTZLWVZrZEVkbFdBSi1OYlNXdDNlZHhOa05VOUlGYmlRZ1RJUTJSVkp4OTlR?oc=5",
+      "source": "WCTV",
+      "published_date": "2026-12-14",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:9037e17d77553b",
+      "kind": "news",
+      "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 공략…트위스트와 PoC 첫 공개",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1XY1NHUGtOc2M3R1VoRjFnOWgzeVBjVTVHVXM1Q3dIRmFsOG5pSDA2OE9SbHA4M2FURHFNUHhZR0FTNjVJTzJ2WHFUM1U2RE0zMFE?oc=5",
+      "source": "매일경제 마켓",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "바이오파운드리"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d6efa1543f2144",
+      "kind": "news",
+      "title": "프로티나, 美 ‘AET 2026’서 AI 바이오파운드리 서비스 소개",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFMURoVXVlOC14VjZlRDI0T05NS01tTUZHMzhRYV95TTc2Zy1ZeEtBd0FWRmxuYklnaFgxM1NDbHhwWk1IWHJ5ZHdPU1pMQzg2aHlCS3BaZFkzblN3X29PYllyUXJmd2pBUS1wNQ?oc=5",
+      "source": "팜뉴스",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "바이오파운드리"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:a6a7ac3f404956",
+      "kind": "news",
+      "title": "프로티나, 美 항체학회서 AI 바이오파운드리 북미 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzNnNmaGUyTW1CQ0RoYUduZFljUEhBejNFTTZNVVBXZ2JTYUNJTDlBNzk4RWVqcjRpYTNUMzlOcmlXT3pMZVdLQ19DbnI3aTc3LU5wUHNVdENpMFpm?oc=5",
+      "source": "뉴스핌",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "바이오파운드리"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:85282ac7e5b1c8",
+      "kind": "news",
+      "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pT0lpREJGeTJqeXJzazVtdlh6b0lVZkdZLWxqZ0N1b1lnN2FPR080MjAwRFJfTXJ1cURpUFJrellpbVUyQWs3aHdJbFpNR1kzV042QkNIVkp2eXF4NEx6ZEFJc004cUVVaC1ZdNIBcEFVX3lxTE1fajFScWduYzdOWThheF9qNk5DVUF6TWxldjZsb3lSRVFxdktCamktVTVuTEV4SlRQQ19PQ0VyblpGNlBwNnhhc1ZqOEVnSjQyV0JrNDBVOVRTUlJscW5OaDFhUWIzQlNiZzljMk1QRjM?oc=5",
+      "source": "더바이오",
+      "published_date": "2026-12-14",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "바이오파운드리"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:4a05facaa03b4a",
+      "kind": "news",
+      "title": "Professor Emeritus C. Forbes Dewey Jr., remembered for fundamental discoveries in cardiovascular biology, dies at 91",
+      "url": "https://news.mit.edu/2026/professor-emeritus-c-forbes-dewey-jr-fundamental-discoveries-cardiovascular-biology-1214",
+      "source": "MIT Biological Engineering",
+      "published_date": "2026-12-14",
+      "authors": "",
+      "doi": "",
+      "abstract": "A distinguished faculty member in the departments of Mechanical Engineering and Biological Engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.",
+      "relevance_score": 9.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "MIT Biological Engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:bd76b2f9a017fc",
+      "kind": "news",
+      "title": "WPI wins $317K as state awards $3M for Army-focused biotech research",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOaTNBSGtYRTlnZVdSV3lrazEzTnRGTUt2S1V5YnRleEZPWWpOcGdZU2diOXV2ZHY5eUVaYVJ4QkVNWTE1NU5TZEdDNG5PNmxkWE9Yb0htQ09iMWtGYlNHVXRSRGk2ZDA2bnNuX1JLMGdMYmdIWWJYc1lFNWFndG41Nw?oc=5",
+      "source": "This Week in Worcester",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:e504f6fa9f4434",
+      "kind": "news",
+      "title": "Top 5 Biotech Readings for ASH 2026: Kura Oncology's USD 13.9 million Komzifti revenue, ADC Therapeutics' PFS of 6.14 against 4.73 months, Genmab's 0.40 hazard ratio, Disc Medicine's 4.0 to 0.6 phlebotomy decline, CRISPR Therapeutics' 87% response",
+      "url": "https://news.google.com/rss/articles/CBMihANBVV95cUxONWxTZXptd0Z3aWYzUk9CSnFESkMzaWNVaENZd2Z1OVRSMWY5UkNJUDJTUnFCdTRvaEYwWGlHWjhrR1UtQ255aUtoX3JWUTNhNW1hbDdVQTAtWmxqTVpFV1dnY1ZLSS00RW56Zndja0NscmRjcU9Qb1lTOVVFUVZKRXZKNk84UkIxMC1lY0U0TjRoMGt2TnprNnlCNDNvQUcxdEdGT1NmS3pGa0ZlWDFLTzcwY3lpc201UDd5UjRKRXVrNUxSZnp1ZmQ4X2xsLWtkOTcwNWttWHV3MXEwdDIwdWVmWTluOU9iVnpySElqTFhOdVZ0ckUtMU9VVzhheEZ0ZXpwT01Yel9wdjdMN1ViajF6NVR2Y3BPVENqbnlFTHZEeUpJNldIcFlhZnZneDE1N3RGVl9rM09vM2tpRmNhYmdmWWVSV3lsLWZ6aDUyQWVpd3F0emtaVGxxdS01MWc1Z1J2SGtTVEFoVHc4eEJuUTB5WGpJb1liLTFRNEUtR1lDNnNZ?oc=5",
+      "source": "kalkine.ca",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "crispr",
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f0ce6cd75ce672",
+      "kind": "news",
+      "title": "CRISPR Gene Editing Market to Reach US$5.23 Billion by 2035 |",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWEpSdTJtTjRIbUJRLXluNG0wUS1rS2lOOGl6ZzgwZzczWVJNX1MzS25rbTh1Q2lrUHpKbnhYYTdTX25meUFkUlkwRGh3aXZvY09URXJoZlZ1TE5Uak9QdU1Pb0xwN21hNzJjTFpQbktfLXMzN3h2T0wzbnNtbzNxZzVmeU9OREY4RWxic1JfTDc0X3pFNWlXZElNdw?oc=5",
+      "source": "openPR.com",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "gene editing"
+      ],
+      "ko_title": "CRISPR 유전자 편집 시장, 2035년 52억 3,000만 달러 규모 도달 전망",
+      "ko_summary": "openPR.com에 따르면 글로벌 CRISPR 유전자 편집 시장이 2035년까지 52억 3,000만 달러 규모로 성장할 것으로 전망됩니다. 유전자 편집 기술의 상용화 및 적용 분야 확대에 따른 시장 성장세를 반영한 리포트입니다.",
+      "why_it_matters": "CRISPR 기반 유전자 편집 기술의 장기적인 시장 확대와 산업적 투자 수요를 가늠할 수 있는 지표입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "CRISPR",
+        "유전자편집",
+        "시장전망"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:27e667b9f3c6f3",
+      "kind": "news",
+      "title": "Celuragen develops in vivo CAR-T therapies for autoimmune diseases",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPdTA0WUhOc0FpdE9OcXJ4S3l4WVdNbk1rc1Z4SXhjRGw3QUxwVklXYU1XZE11MVpTSm5YZDUzR0ZTMzdkS2M3YUdnSXlIcVdQSDRSM0QxUVM2WUJwRC1ubmw3Q2tkd29FRi1WbUFtT0ZObGd1RjRMN2pMUmJrQm1OeNIBlAFBVV95cUxOOV9jVWtseDBlTlhjQi00ajE4OW1oY1M1U1NlLUllXzlPMzdyNGoxRmFjUkFRNGpaSVJORFpnWXB1NzIxVHBmOExnOVUwN3Q4cUFsWHU2b2x0YXdRN05fMmVzQ2Z3TlZBZllxQXUxdm5hR2pYZkRFbkxGbFgwTXFrZ3c0ZmdxNS1YNEpLSUxUejMwTmJf?oc=5",
+      "source": "Chosunbiz",
+      "published_date": "2026-12-14",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "car-t"
+      ],
+      "ko_title": "셀루라젠(Celuragen), 자가면역질환 대상 체내(in vivo) CAR-T 치료제 개발",
+      "ko_summary": "조선비즈 보도에 따르면 셀루라젠이 자가면역질환을 표적으로 하는 체내(in vivo) CAR-T 치료제를 개발하고 있습니다. 기존 체외(ex vivo) 방식의 한계를 넘어 체내에서 직접 면역세포를 엔지니어링하는 접근법으로 주목됩니다.",
+      "why_it_matters": "합성생물학 및 세포·유전자 치료제 분야에서 in vivo CAR-T 기술이 항암제를 넘어 자가면역질환으로 확장되는 흐름을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CAR-T",
+        "in vivo",
+        "자가면역질환",
+        "세포치료제"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:65c78eaca76e7f",
+      "kind": "news",
+      "title": "Fieldstone Bio Wins Two BioNexus Awards to Develop Biotechnology With U.S. Army",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQenZ1UU5FTFU5ejhtN1N5SXlSNWttck9HeGdsaXBzMmQxSEU2R2JpSnRZSFZGbWphT1l1ekpJVTlnNE1vYkJjcGx6Rjh3bXNHaUNWZjJYMVNiUWhENF9DM1ZjYXRlTUpOaWtlQWltZlN5MG5QZmhUVUdWcVJlamg3aWYyd3AyR0stZVNIVUZzWlF2aWNRSFF5enhUdnNSem5HLTU2dUpYeE01bFBCSm9lUTBxNTNnU2NiaTRrNzBfcExxMEhNbTlJSk1JR3Z2OHpjcGU2RVktYThhOXplQUFEZUNJRXVlQQ?oc=5",
+      "source": "The Manila Times",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "필드스톤 바이오(Fieldstone Bio), 미 육군과의 바이오테크 개발을 위한 BioNexus 어워드 2건 수상",
+      "ko_summary": "필드스톤 바이오가 미 육군(U.S. Army)과 협력하여 바이오기술을 개발하기 위한 BioNexus 어워드 2건을 수상했습니다. 국방 및 바이오 분야에서 민관 협력을 통한 합성생물학·바이오기술 응용 개발이 진행될 예정입니다.",
+      "why_it_matters": "미국 국방 분야의 바이오기술 및 합성생물학 R&D 투자와 스타트업 협력 생태계의 동향을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Fieldstone Bio",
+        "BioNexus",
+        "국방바이오",
+        "산학연협력"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:6ad7f623b5d3bf",
+      "kind": "news",
+      "title": "Chinese biologics CMDO Chime raises over $100m in pre-IPO financing",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPTzVhel95Qlo4NG5IcEdrSzlIdVBSYjN1OXhUWEhXOXNCMWtYd1JxdHByZzhqelBLTVg0c3dCX0Jzdk5NdXoyOEhmM25PUW9UUUVyUlZEbF9NcFRrMEVBZHU3ckhoLTRHUDdfLXFFSUhhaXVvQ2Q4aFBEY0F4VktlTFJHd3plQzBG?oc=5",
+      "source": "DealStreetAsia",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "중국 바이오의약품 CDMO 차임(Chime), 프리 IPO 투자 라운드에서 1억 달러 이상 조달",
+      "ko_summary": "중국 바이오의약품 위탁개발생산(CDMO) 기업 차임이 프리 IPO(Pre-IPO) 자금 조달 라운드에서 1억 달러 이상을 유치했습니다. 바이오의약품 생산 인프라 및 글로벌 CDMO 시장에서의 확장 자금을 확보한 것으로 풀이됩니다.",
+      "why_it_matters": "바이오의약품 및 합성생물학 기반 치료제의 대량 생산을 뒷받침하는 글로벌 CDMO 시장의 자금 유입을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "CDMO",
+        "바이오의약품",
+        "투자유치",
+        "Pre-IPO"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:1408d272b52702",
+      "kind": "news",
+      "title": "New MTU life sciences degree aims to meet Ireland’s demands in the space",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNQUszVl8xZTg5aUF3TW93QVB3MzdONlRhWkZrSVBBSzRJOVV2SDVkQlcxVGhsR1hWSDZWRUdpU1E0Z1R6QnVIS2FUaDkwZkZtLWY5eVl3cXRJZDdlTGhXYVQ3aC1vVnFOSDZxZTdZM25VUzh0T25CcU1CSkRRdjFRY2RhOGY4OEhpaFhVWTRSSlloeGR6Y21jbDdUclF3Zw?oc=5",
+      "source": "Silicon Republic",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "아일랜드 MTU, 현지 생명과학 산업 수요에 맞춘 신규 생명과학 학위 과정 개설",
+      "ko_summary": "아일랜드 먼스터 공과대학교(MTU)가 아일랜드 내 생명과학 분야의 인력 수요를 충족하기 위해 새로운 생명과학 학위 과정을 신설했습니다. 바이오·제약 산업 허브로서의 인재 양성 기반을 강화하려는 움직임입니다.",
+      "why_it_matters": "글로벌 바이오 산업 성장에 따른 전문 인력 양성 및 지역별 바이오 클러스터 강화 추세를 반영합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "인력양성",
+        "생명과학",
+        "아일랜드",
+        "교육"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b88723b33bbd15",
+      "kind": "news",
+      "title": "Novo veterans join Danish AI biotech that wants to be pharma’s external discovery arm",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90SUY0MFVzaXhVeHVhUFlFbDUxT2pXcGc4aFJGc0lLN2tjbHY0TXJXOURTUldrU1E4Tzk0cTU1TzgtaUZlWGJJVmxUdkJldFVhVVBJOGFfRER5RTJxbnU3UHhfek1PUW9uMXdIeldhOA?oc=5",
+      "source": "MedWatch",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "노보 노디스크 출신 베테랑들, 제약사의 외부 신약 발굴 파트너를 표방하는 덴마크 AI 바이오텍 합류",
+      "ko_summary": "노보 노디스크(Novo) 출신의 베테랑 연구진들이 제약사의 외부 신약 발굴(discovery) 파트너 역할을 목표로 하는 덴마크 AI 바이오텍 기업에 합류했습니다. AI 기반 신약 개발 모델과 대형 제약사 출신 인재들의 결합이 주목됩니다.",
+      "why_it_matters": "AI 기반 바이오텍과 전통 제약사의 R&D 분업 및 인재 이동 트렌드를 보여주는 사례입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Bio-AI",
+        "신약발굴",
+        "덴마크",
+        "인재영입"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:05edff697c482a",
+      "kind": "news",
+      "title": "Plant Breeding and CRISPR Plant Market Size to Reach US$38.42",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNMFNXQ3NjMmNkLUVaUnFTRTNFTlk0Z0dUci1ncW91UW5MQlFjaEhKbUIteWpUUDJ3ZTBOaHY2OGRkRmRTa0pvMjZBdjRVZk5QLTdMQk9KNXlfMTJHY0cycFFYMkRIbnc0MktYN1VWQWpKdUtxQzdYMnB6MWFJUkdMbnJaQmxFb2c4czRvanZmYVRGT3BBR0hZX21zaHJJZw?oc=5",
+      "source": "openPR.com",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "식물 육종 및 CRISPR 식물 시장 규모, 384억 2,000만 달러 도달 전망",
+      "ko_summary": "openPR.com 리포트에 따르면 글로벌 식물 육종 및 CRISPR 기반 식물 시장 규모가 384억 2,000만 달러에 이를 것으로 전망됩니다. 유전자 편집 기술의 농업 및 작물 개량 분야 적용 확대가 시장 성장을 견인하고 있습니다.",
+      "why_it_matters": "CRISPR 기술이 의약품을 넘어 농업 및 식물 합성생물학 시장에서도 대규모 산업적 가치를 창출하고 있음을 시사합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "CRISPR",
+        "식물육종",
+        "그린바이오",
+        "시장전망"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:39d9bfdf694b94",
+      "kind": "news",
+      "title": "The Cas12 Protein Market Is Projected to Grow to $4.65 Billion by 2030",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNbDhrSEtxVVNDSXMyTnk2dVVMMWdKdGxRcTZScG9SeFBuN2ZIRXNxblFxMGZEa1BKVWx6bU1pNi1Xa20yemYtNUdFZS04ek1XMmlhSG5udVAyWm80djFxSXZVUHlDZVdQaVBWdTdJMHNZUUxSNjloNU5feGtHeE1vckF2OTA5dkxiNDYyS05IVTZGR3lTTjF4eDNSaU9lZw?oc=5",
+      "source": "openPR.com",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "cas12"
+      ],
+      "ko_title": "Cas12 단백질 시장, 2030년 46억 5,000만 달러 규모로 성장 전망",
+      "ko_summary": "openPR.com에 따르면 Cas12 단백질 시장이 2030년까지 46억 5,000만 달러 규모로 성장할 것으로 예측됩니다. Cas9 외에 다양한 CRISPR-Cas 시스템(Cas12 등)의 진단 및 유전자 편집 활용도가 높아지고 있음을 반영합니다.",
+      "why_it_matters": "유전자 편집 및 분자진단 분야에서 Cas12 기반 도구들의 상업적 수요 증가를 확인할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Cas12",
+        "CRISPR",
+        "단백질시장",
+        "시장전망"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    }
+  ]
+}
