@@ -1,0 +1,1359 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T08:53:12+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "유전자 편집 분야에서는 코돈 축퇴성을 활용해 프라임 에디팅 효율을 극대화한 CodonPrime 연구와 비-CRISPR 차세대 편집 기술에 대한 투자(Pencil Biosciences)가 돋보입니다.",
+    "단백질·대사공학 및 인공세포 분야에서는 효소 원위부 동적 구조 재설계로 탁사디엔 생산량을 50배 이상 높인 성과와 상분리 기반 합성 세포외배출 등 정밀 제어 기술이 주목받았습니다.",
+    "산업·정책 측면에서는 중국 바이오제조 산업의 1,860억 달러 돌파 및 2030년 2배 성장 목표 발표와 함께, AI 바이오파운드리 확장 및 세포 치료제 제조 공정 전환 등 상업화·규모화 움직임이 가속화되고 있습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1038/s41592-026-03364-8",
+      "title": "CodonPrime을 이용한 코딩 변이의 대규모 병렬 분석",
+      "reason": "코돈 축퇴성을 활용해 프라임 에디팅의 설계 공간을 넓히고 암 관련 유전자 변이 편집 효율을 11.4배 끌어올린 획기적인 연구입니다."
+    },
+    {
+      "item_id": "doi:10.1016/j.biortech.2026.136497",
+      "title": "탁사디엔(taxadiene) 생합성 증진을 위한 효소의 원위 동적 구조 재설계",
+      "reason": "효소의 원위부 동적 구조를 계산 기반으로 재설계하는 전략과 대사공학을 결합해 파클리탁셀 전구체 탁사디엔 생산량을 50배 이상 증진시켰습니다."
+    },
+    {
+      "item_id": "url:aced116ff8e6e7",
+      "title": "중국 바이오제조 산업 규모 1,860억 달러 돌파…2030년 2배 성장 목표",
+      "reason": "중국 바이오제조 산업이 1,860억 달러를 돌파하고 2030년 2배 성장을 목표로 내걸며 글로벌 합성생물학 산업의 거대한 시장 확장세를 보여줍니다."
+    }
+  ],
+  "overview_fallback": false,
+  "papers": [
+    {
+      "id": "doi:10.1016/j.biochi.2026.12.011",
+      "kind": "paper",
+      "title": "Protein solubility engineering for biocatalysis: molecular mechanisms, engineering strategies, and AI-driven design",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192834/",
+      "source": "PubMed · Biochimie",
+      "published_date": "2026-12-15",
+      "authors": "Shad M, Din SU, Usman M",
+      "doi": "10.1016/j.biochi.2026.12.011",
+      "abstract": "Protein solubility is a key characteristic essential to recombinant protein production, structure elucidation, and therapeutic and industrial biotechnology applications. Solubility-related factors include protein sequence, folding energetics, conformational dynamics, aggregation mechanisms, and cellular environments. This primer focuses on the development of protein solubility engineering techniques, ranging from empirical optimization of expression and formulation conditions to rational redesign, directed evolution, computational prediction, protein engineering with the help of Artificial Intelligence (AI), and de novo protein design. The key strategies covered are solvent engineering, fusion-assisted expression, molecular chaperone systems, sequence optimization, structural modification, molecular dynamics simulations, machine learning prediction, and generative protein design. Environmental and formulation strategies enhance protein-solvent interactions and stability, while genetic and structural engineering enable permanent optimization of the protein sequence to achieve higher levels of protein folding and soluble expression. Combining protein design algorithms with synthetic biology, robotics, and an automated design-build-test-learn (DBTL) cycle is creating a new era of autonomous protein design. Synergistic integration of protein language models, molecular simulations, synthetic biology, and automation will be necessary to enable future protein design of highly soluble, stable, functional, manufacturable proteins beyond natural evolutionary capabilities.",
+      "relevance_score": 26.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "de novo protein",
+        "protein design",
+        "directed evolution",
+        "protein engineering",
+        "biocatalysis"
+      ],
+      "ko_title": "생물촉매를 위한 단백질 용해도 공학: 분자 메커니즘, 공학 전략 및 AI 기반 설계",
+      "ko_summary": "재조합 단백질 생산과 산업적 활용에 필수적인 단백질 용해도(solubility)를 높이기 위한 다양한 공학 기법을 정리한 리뷰입니다. 용매 공학, 융합 발현, 샤페론 시스템 같은 전통적 방법부터 분자 동역학 시뮬레이션, 머신러닝, 생성형 AI 기반의 de novo 단백질 설계까지 포괄적으로 다룹니다. 특히 단백질 언어 모델과 자동화된 DBTL(설계-구축-시험-학습) 사이클의 결합이 자율적 단백질 설계 시대를 열고 있음을 강조합니다.",
+      "why_it_matters": "단백질 발현 및 정제 효율을 극대화하는 AI 기반 DBTL 워크플로우 구축에 유용한 가이드라인을 제공합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Protein Solubility",
+        "AI Protein Design",
+        "Biocatalysis",
+        "DBTL"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.7717/peerj.22053",
+      "kind": "paper",
+      "title": "CRISPR variants with altered affinities to DNA targets containing epigenetically modified and unmodified PAMs",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195793/",
+      "source": "PubMed · PeerJ",
+      "published_date": "2026-12-16",
+      "authors": "Han L, Keung AJ",
+      "doi": "10.7717/peerj.22053",
+      "abstract": "The recognition of the protospacer adjacent motif (PAM) is a vital initial step in the binding of Cas9 to specific DNA sequences. Early and continuing efforts in the field have sought to expand the PAM promiscuity of CRISPR systems towards the goal of being able to universally target any site in any genome. Conversely, there are also applications in which enhancing or tuning the discrimination of CRISPR systems towards specific PAMs could be useful, including in molecular diagnostics and synthetic biology circuits. Here we investigate how new structure guided Cas9 mutations alter their relative and absolute binding affinities to DNA targets containing different PAMs. Given the importance of epigenetic modifications in homeostatic mechanisms as well as their altered states in pathological conditions, we expand our analysis to assess binding affinities to DNA targets containing epigenetically modified PAMs. Supporting this work, we report a fluorescence polarization (FP)-based assay optimized to reduce background non-specific binding. Using this assay, we first quantify the binding affinities of SpCas9 and four high fidelity variants to canonical and non-canonical PAMs in the context of these DNA targets, finding that increasing fidelity reduces overall binding affinities to all PAMs. We then engineer thirteen new Cas9 variants and measure their affinities to DNA targets containing PAMs including methylated and hydroxymethylated PAMs. Our results reveal that residues 1,320 and 1,322 are critical for PAM recognition and DNA target binding, with residue 1,323 further modulating these effects. Substituting alanine with arginine at these positions significantly enhances binding affinities, whereas substituting with glutamic acid drastically reduces affinities. The…",
+      "relevance_score": 14.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "후성유전적 변형 및 비변형 PAM을 포함한 DNA 표적에 대한 결합 친화도가 변화된 CRISPR 변이체",
+      "ko_summary": "분자 진단이나 합성생물학 회로에서 특정 PAM(protospacer adjacent motif)을 정밀하게 구별하기 위해 Cas9 변이체의 결합 친화도를 조절한 연구입니다. 형광 편광(FP) 기반 분석법을 최적화하여 기존 고충실도 SpCas9 변이체들의 PAM 결합 친화도를 정량화하고, 구조 기반 돌연변이를 통해 13종의 신규 Cas9 변이체를 제작했습니다. 이를 통해 후성유전적 변형이 포함된 PAM에 대한 결합력 차이까지 규명했습니다.",
+      "why_it_matters": "후성유전적 상태나 특정 PAM 서열을 정밀하게 인식하는 합성 유전자 회로 및 진단 도구 개발에 활용될 수 있습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "PAM",
+        "Epigenetics",
+        "Protein Engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/nph.71791",
+      "kind": "paper",
+      "title": "A comprehensive epidermal map from a poplar single-cell shoot atlas reveals new trichome-specific genes",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196382/",
+      "source": "PubMed · New Phytol",
+      "published_date": "2026-12-16",
+      "authors": "Giabardo A, Wood JC, Pandey SP, Brose J et al. (+12)",
+      "doi": "10.1111/nph.71791",
+      "abstract": "Poplar (Populus spp.) is a model system for tree biology. Specifically, P. tremula × P. alba INRA 717-1B4 (hereafter 'poplar 717') has become a platform for functional genomics and synthetic biology. Here, we present a single-cell RNA-seq atlas of the poplar 717 shoot, including apical meristem, primary and secondary stems, and three stages of leaf development. Analysis of c. 159 000 cells resolved 40 transcriptionally distinct clusters representing seven major cell types, providing a high-resolution view of shoot development and tissue organization. We focused on the epidermis, which constituted > 15% of cells in the shoot atlas, for in-depth characterization of epidermal heterogeneity. We annotated epidermal cell subclusters corresponding to developmental stages, spatial location, and specialized cell types, including a distinct population of nonglandular trichomes. Coupling the single-cell RNA-seq atlas with bulk transcriptome data from glabrous mutants enabled the identification of novel trichome markers. Experimental validation of a representative trichome-specific promoter established a tool with potential to support cell type-targeted-metabolic engineering. We provide the poplar 717 atlas to the community through the BioPoplar Atlas Viewer (http://bio-poplar-atlas.com), providing a platform to explore the poplar transcriptome at single-cell resolution and a foundation for data-driven cell type-aware genetic engineering strategies in poplar.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "metabolic engineering"
+      ],
+      "ko_title": "포플러 단일세포 줄기 아틀라스를 통한 표피 지도 구축 및 신규 모용(trichome) 특이적 유전자 규명",
+      "ko_summary": "수목 생물학 및 합성생물학의 모델 식물인 포플러 717의 줄기, 잎 등 약 15만 9천 개 세포를 단일세포 RNA 시퀀싱(scRNA-seq)으로 분석해 40개 세포 클러스터로 구성된 고해상도 아틀라스를 구축했습니다. 특히 표피 세포와 비선상 모용(trichome) 세포군을 심층 분석하고 무모 돌연변이체 데이터와 결합해 새로운 모용 특이적 마커를 발굴했습니다. 대표적인 모용 특이적 프로모터의 기능을 실험적으로 검증해 세포 유형 표적 대사공학 도구를 제시했습니다.",
+      "why_it_matters": "식물 합성생물학에서 특정 조직(모용 등)에만 대사 경로를 발현시키는 정밀 유전자 발현 제어 도구를 제공합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Single-Cell Atlas",
+        "Poplar",
+        "Promoter",
+        "Plant Synthetic Biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/sumbio/qvag046",
+      "kind": "paper",
+      "title": "Microbial endophytes biosurfactants: potential biomolecules for sustainable green cleaning in households and industries",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196005/",
+      "source": "PubMed · Sustain Microbiol",
+      "published_date": "2026-12-16",
+      "authors": "Fagbemi OI, Adebami GE, Abiala MA",
+      "doi": "10.1093/sumbio/qvag046",
+      "abstract": "Microbial endophytes are bacteria and fungi that live symbiotically within plant tissues without causing disease. These microorganisms produce biosurfactants, amphiphilic biomolecules with strong surface-active and antimicrobial properties that serve as sustainable alternatives to conventional chemical cleaners. This review presents current advances in endophyte-derived biosurfactants, particularly rhamnolipids and sophorolipids, which effectively reduce surface tension by 30-50 mN/m and exhibit potent activity against multidrug-resistant pathogens such as Staphylococcus aureus and Pseudomonas aeruginosa. In contrast to synthetic cleaners, which contribute to ~5% of indoor volatile organic compound emissions and are associated with health risks including allergic contact dermatitis and respiratory issues, biosurfactants are biodegradable, nontoxic, and environmentally friendly. Recent advances in synthetic biology, including CRISPR/Cas9-mediated engineering of biosynthetic gene clusters, have improved production yields by 10%-20%, addressing key scalability challenges. While previous reviews have broadly examined microbial biosurfactants, this work specifically highlights the underexplored potential of endophyte-sourced biosurfactants, integrating their unique ecological origins, dual cleaning-antimicrobial mechanisms, comparative performance against chemical cleaners, and CRISPR-based engineering strategies for scalable green cleaning applications in the households and industries.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "미생물 내생균 유래 생물계면활성제: 가정 및 산업용 친환경 세정제를 위한 잠재적 생체분자",
+      "ko_summary": "식물 조직 내에 공생하는 미생물 내생균(endophytes)이 생산하는 람노리피드, 소포로리피드 등 생물계면활성제의 친환경 세정제 활용 가능성을 조망한 리뷰입니다. 내생균 유래 생물계면활성제는 표면장력을 효과적으로 낮출 뿐만 아니라 다제내성균에 대한 항균 활성도 지녀 기존 화학 세정제의 대안으로 주목받습니다. 특히 CRISPR/Cas9을 이용한 생합성 유전자 클러스터 공학으로 생산 수율을 10~20% 향상시킨 최근 합성생물학 성과도 소개합니다.",
+      "why_it_matters": "유전자 편집을 통해 식물 공생 미생물의 생물계면활성제 생산성을 높여 친환경 바이오소재 상용화를 앞당길 수 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Biosurfactants",
+        "Endophytes",
+        "CRISPR-Cas9",
+        "Green Chemistry"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109140",
+      "kind": "paper",
+      "title": "Yeast suicide systems for industrial biotechnology: designing containment and process control as one trade-off",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192617/",
+      "source": "PubMed · Biotechnol Adv",
+      "published_date": "2026-12-15",
+      "authors": "Xie Y, Liu A, Wan Y, Lin Z et al. (+3)",
+      "doi": "10.1016/j.biotechadv.2026.109140",
+      "abstract": "Engineered yeasts now produce fuels, chemicals, proteins and living medicines at industrial scale, and a strain that escapes its intended environment is a real liability rather than a theoretical risk. Keeping such strains under control has therefore shifted from a regulatory formality to a design requirement that strain developers must build in from the outset. The published work, however, remains scattered. Synthetic biology, yeast cell death and metabolic engineering have developed overlapping toolkits yet rarely cite one another, and the same safeguard is often tested in one strain while the yield it is meant to protect is measured in another. This review argues that the field should be organized around one pair of numbers: how often cells escape when the safeguard is switched on, set against how much growth and yield it costs when it is switched off. Treating the two as one trade-off, rather than as separate questions, is what makes designs comparable.We review the six families of lethal effector available to a yeast cell, of which five are cell autonomous and one, the killer toxins, acts on neighbouring cells rather than on the producer, group the circuits built from them into four architectural families and a fifth family that is a mechanistic variant of one of them, and draw out the rules the data support. The clearest is that how well a strain is contained depends on the number of layers that fail independently, rather than on how powerful any single killer is, provided the failure mechanisms are genuinely independent, and sequencing the DNA of escaped cells has shown which parts of each design are vulnerable. A second argument runs through the review: because these killing mechanisms are ordinary genetic parts, the same machinery that contains a strain can…",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "metabolic engineering"
+      ],
+      "ko_title": "산업 바이오테크놀로지를 위한 효모 자살 시스템: 생물학적 봉쇄와 공정 제어의 트레이드오프 설계",
+      "ko_summary": "산업 규모로 활용되는 유전자 변형 효모의 환경 유출을 막기 위한 자살 시스템(생물학적 봉쇄)의 설계 원칙을 다룬 리뷰입니다. 연구진은 6가지 치사 이펙터(effector)와 이를 조합한 유전자 회로 구조를 분류하고, 봉쇄가 작동할 때의 탈출 빈도와 꺼졌을 때의 성장·수율 손실이라는 두 가지 지표를 하나의 트레이드오프(trade-off)로 통합 평가해야 한다고 제안합니다. 이를 통해 서로 다른 균주와 연구 간에 흩어져 있던 안전장치 성능을 객관적으로 비교할 수 있는 기준을 제시합니다.",
+      "why_it_matters": "산업용 대사공학 균주 개발 초기 단계부터 생물안전성(biocontainment)과 생산 수율을 동시에 최적화하는 표준화된 회로 설계 지침을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Biocontainment",
+        "Yeast",
+        "Kill Switch",
+        "Genetic Circuit"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1080/15257770.2026.2776334",
+      "kind": "paper",
+      "title": "Programmable bio-nano systems for autonomous diabetes management: Converging synthetic biology, intelligent nanomedicine, and precision metabolic control",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191794/",
+      "source": "PubMed · Nucleosides Nucleotides Nucleic Acids",
+      "published_date": "2026-12-15",
+      "authors": "Tiwari R, Aher VD, Singhai A, Tawale HR et al. (+5)",
+      "doi": "10.1080/15257770.2026.2776334",
+      "abstract": "Diabetes mellitus involves complex metabolic dysregulation that cannot be fully characterized by blood glucose levels alone. Advances in synthetic biology and nanomedicine have created opportunities to develop programmable therapeutic systems that couple molecular sensing, regulatory control, and targeted delivery. This critical narrative review examines the mechanistic principles and translational evidence for synthetic gene circuits, programmable nanocarriers, CRISPR-based regulation, multi-omics-guided precision medicine, artificial intelligence, and closed-loop glucose management. It distinguishes established clinical applications, including continuous glucose monitoring and automated insulin delivery, from experimental approaches such as glucose-responsive gene circuits, engineered therapeutic cells, and programmable nanocarriers. Emerging concepts-including DNA-based molecular computation, molecular robotics, bioelectronic interfaces, and digital-biological twins-are evaluated in terms of their potential applications and current limitations. Particular attention is given to delivery efficiency, biosafety, genetic stability, off-target effects, manufacturing reproducibility, regulatory requirements, and the need for disease-specific validation. The central contribution of this review is an integrated framework for assessing how synthetic biology and nanomedicine may complement existing diabetes therapies, while distinguishing demonstrated capabilities from proposed technological integration. Although these approaches offer opportunities for more responsive and personalized metabolic management, fully integrated autonomous bio-nano systems remain investigational and require further preclinical and clinical validation.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "crispr"
+      ],
+      "ko_title": "자율적 당뇨병 관리를 위한 프로그래밍 가능 바이오-나노 시스템: 합성생물학, 지능형 나노의학 및 정밀 대사 제어의 융합",
+      "ko_summary": "단순 혈당 측정을 넘어 복합적인 대사 조절 장애를 관리하기 위해 합성생물학과 나노의학을 결합한 프로그래밍 가능 치료 시스템을 고찰한 리뷰입니다. 포도당 반응형 유전자 회로, 공학 치료 세포, 프로그래밍 가능 나노전달체 등 실험적 접근법과 기존의 연속 혈당 모니터링 및 자동 인슐린 전달 시스템을 비교 분석합니다. 또한 DNA 기반 분자 컴퓨팅과 생체전자 인터페이스 같은 신기술의 전달 효율, 생물안전성, 규제 과제 등을 종합적으로 평가합니다.",
+      "why_it_matters": "폐쇄 루프(closed-loop) 방식의 자율형 세포 치료제 및 스마트 약물 전달 시스템의 임상적 번역 가능성과 한계를 짚어줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Bio-Nano Systems",
+        "Diabetes",
+        "Gene Circuits",
+        "Nanomedicine"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.fochx.2026.104915",
+      "kind": "paper",
+      "title": "From metabolic network to flavor remodeling: construction and regulatory mechanisms of acetoin microbial cell factories in fermented foods",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195622/",
+      "source": "PubMed · Food Chem X",
+      "published_date": "2026-12-16",
+      "authors": "Long Y, Ban S, Wang F, Xie Y et al. (+3)",
+      "doi": "10.1016/j.fochx.2026.104915",
+      "abstract": "Acetoin,originally a fermented food flavor byproduct, now acts as a vital metabolic hub linking sensory traits and bioactivities.Uncontrolled spontaneous fermentation hinders its targeted regulation.This review comprehensively examines the paradigm shift from passive accumulation to the active,systems-level orchestration of acetoin.We first delineate advanced bioengineering strategies,including the targeted gene manipulation rewires carbon flux in chassis cells,the exploitation of atypical physicochemical stresses to force metabolic shifts,and the rational design of synthetic microbiomes for cross-kingdom metabolic complementation.Furthermore, we decode the application-specific mechanisms across diverse food matrices:the precise sensory \"threshold game\" in alcoholic beverages,the highly efficient acetoin to tetramethylpyrazine (TTMP) metabolic funnel in open solid-state systems,and the physical entrapment and release kinetics governed by macromolecular emulsions.Ultimately,we propose an interdisciplinary roadmap synergizing synthetic biology, multi-omics, and food physical chemistry.This transdisciplinary approach will propel the rational design of next-generation functional foods,achieving precise spatiotemporal control over acetoin to seamlessly harmonize bespoke flavor profiles with advanced health-promoting properties.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "chassis"
+      ],
+      "ko_title": "대사 네트워크에서 풍미 리모델링까지: 발효 식품 내 아세토인(acetoin) 미생물 세포 공장의 구축 및 조절 메커니즘",
+      "ko_summary": "발효 식품의 풍미와 생리활성을 결정짓는 핵심 대사산물인 아세토인(acetoin)을 미생물 세포 공장을 통해 능동적으로 생산·조절하는 최신 전략을 정리했습니다. 섀시 세포의 탄소 흐름 재설계, 물리화학적 스트레스 활용, 이종 간 대사 보완을 위한 합성 마이크로바이옴 설계 등 고급 대사공학 기법을 다룹니다. 또한 알코올 음료나 고체 발효 등 다양한 식품 매트릭스에서의 대사 경로 제어와 다중오믹스 기반의 차세대 기능성 식품 설계 로드맵을 제시합니다.",
+      "why_it_matters": "전통 발효 식품을 넘어 합성 마이크로바이옴과 대사공학을 결합한 정밀 식품 바이오테크놀로지의 확장성을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Acetoin",
+        "Food Biotechnology",
+        "Synthetic Microbiome",
+        "Metabolic Engineering"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1080/21691401.2026.2760185",
+      "kind": "paper",
+      "title": "Synthetic biology and next-generation therapeutics: from biological engineering to therapeutic control",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191115/",
+      "source": "PubMed · Artif Cells Nanomed Biotechnol",
+      "published_date": "2026-12-15",
+      "authors": "Misra RDK",
+      "doi": "10.1080/21691401.2026.2760185",
+      "abstract": "",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "합성생물학과 차세대 치료제: 생물학적 공학에서 치료적 제어까지",
+      "ko_summary": "생물학적 공학 기술이 정밀한 치료적 제어로 발전하는 차세대 합성생물학 기반 치료제의 흐름을 다룬 논문입니다. (초록 미제공으로 제목 및 출처 기반 요약)",
+      "why_it_matters": "합성생물학이 단순 생체 부품 설계를 넘어 실제 임상적 치료 제어 수단으로 진화하고 있음을 시사합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Next-Gen Therapeutics",
+        "Synthetic Biology",
+        "Therapeutic Control"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acsptsci.6c00507",
+      "kind": "paper",
+      "title": "Natural Cytoskeleton and Programmable Filaments: Bridging Biology, Synthetic Design, and Artificial Cellular Systems",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195639/",
+      "source": "PubMed · ACS Pharmacol Transl Sci",
+      "published_date": "2026-12-16",
+      "authors": "Zhou X, Weng Z, Lu B, Lang X et al. (+1)",
+      "doi": "10.1021/acsptsci.6c00507",
+      "abstract": "Protein filaments, comprising microtubules, actin, and intermediate filaments, form the eukaryotic cytoskeleton through dynamic self-assembly governed by noncovalent interactions. These structures orchestrate cellular mechanics, architecture, and critical functions, including motility, division, and transport, through precise spatiotemporal regulation of their polymerization cycles. Recent advances in synthetic biology have established synthetic cytoskeletal systems using programmable building blocks that recapitulate or extend native filament functionalities, including controllable assembly and disassembly, directional cargo transport, and mechanochemical signal transduction. This review examines the evolutionary parallels and design divergences between natural and synthetic filaments, emphasizing how biological self-assembly principles can guide the engineering of programmable architectures. Comparative analysis identifies four interconnected design principles for next-generation synthetic filaments: tunable mechanical properties, reversible and energy-coupled nonequilibrium assembly, efficient directional transport or force generation, and feedback-controlled coupling between chemical signals and supramolecular organization. Despite substantial progress, synthetic systems still lag behind natural cytoskeletons in integrating these properties within a single autonomous platform. Bridging this gap will require the convergence of biophysics, synthetic biology, AI-guided molecular design, and automated Design-Build-Test-Learn workflows to connect molecular-scale engineering with adaptive cellular-scale function.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "천연 세포골격과 프로그래밍 가능 필라멘트: 생물학, 합성 설계 및 인공 세포 시스템의 가교",
+      "ko_summary": "진핵세포의 미세소관이나 액틴 같은 천연 세포골격의 동적 자기조립 원리를 모방한 합성 필라멘트 시스템의 최신 연구를 분석한 리뷰입니다. 조절 가능한 조립·해체, 방향성 화물 수송, 기계화학적 신호 전달을 구현하기 위해 조절 가능한 기계적 물성, 비평형 에너지 결합 조립, 피드백 제어 결합 등 4가지 핵심 설계 원칙을 도출했습니다. 아직은 단일 자율 플랫폼에 이 모든 특성을 통합하는 데 한계가 있어 향후 인공 세포 연구의 과제로 제시합니다.",
+      "why_it_matters": "인공 세포(artificial cell) 구축에 필수적인 동적 구조체 및 세포 내 수송 시스템의 설계 청사진을 제공합니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Synthetic Cytoskeleton",
+        "Artificial Cells",
+        "Self-Assembly",
+        "Programmable Materials"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/adma.76120",
+      "kind": "paper",
+      "title": "Engineered Living Materials: Emerging Applications and the Road to Translation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194459/",
+      "source": "PubMed · Adv Mater",
+      "published_date": "2026-12-16",
+      "authors": "Kozlowski MT, Kumar VSH, Dukundane IR, Sugianto W et al. (+4)",
+      "doi": "10.1002/adma.76120",
+      "abstract": "Engineered living materials (ELMs) integrate living cells with natural or synthetic matrices to enable sensing, adaptation, self-repair, and bioproduction. By combining synthetic biology with materials science and biofabrication, ELMs offer programmable functions across diverse applications. This perspective examines advances in biosensing, light-responsive and photonic materials, biohybrid robotics, industrial biotechnology, building materials, therapeutic delivery, and environmental remediation. Common design strategies include cellular encapsulation, self-assembling extracellular matrices, engineered microbial consortia, and genetic control of material function. These approaches enable autonomous regeneration, adaptive behavior, distributed sensing, and metabolically driven fabrication. Translation requires scalable and reproducible manufacturing, sustained biological and genetic stability, reliable operation under variable environmental conditions, effective biocontainment, and pathways to regulatory approval and public acceptance. The relative importance of these requirements depends on the application: therapeutic systems prioritize reproducible potency and patient safety, whereas building materials emphasize cost, mechanical performance, and durability. By connecting biological capabilities and material design to application-specific demands, this perspective identifies opportunities and barriers to deployment and highlights the coordinated advances in synthetic biology, materials engineering, manufacturing, and regulation needed to bring ELMs into practical use.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "공학 살아있는 재료(Engineered Living Materials): 신흥 응용 분야와 실용화로의 길",
+      "ko_summary": "살아있는 세포와 천연·합성 매트릭스를 결합해 감지, 적응, 자가치유, 생물생산을 수행하는 공학 살아있는 재료(ELMs)의 실용화 과제를 다룬 전망 논문입니다. 바이오센싱, 광반응 소재, 바이오하이브리드 로봇, 건축 자재, 치료제 전달 등 다양한 응용 분야와 세포 캡슐화, 공학 미생물 컨소시엄 같은 설계 전략을 소개합니다. 상용화를 위해서는 확장 가능한 제조 공정, 유전적 안정성, 생물안전성 확보 및 응용 분야별 맞춤형 규제 승인이 필수적임을 강조합니다.",
+      "why_it_matters": "합성생물학과 재료과학의 융합체인 ELMs가 실험실을 넘어 산업·의료·건축 현장으로 나아가기 위한 구체적인 상용화 요건을 제시합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Engineered Living Materials",
+        "Biofabrication",
+        "Translation",
+        "Biocontainment"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136494",
+      "kind": "paper",
+      "title": "A multi-enzyme cascade perspective: advances in the construction and application of semi-synthetic systems for natural flavonoids",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192735/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-15",
+      "authors": "Zhang B, Li A, Lai C, Yong Q et al. (+2)",
+      "doi": "10.1016/j.biortech.2026.136494",
+      "abstract": "Flavonoid natural products are plant-derived polyphenols with a typical C6-C3-C6 scaffold and broad application potential in pharmaceuticals, functional foods, and natural pigments. Recent advances in pathway elucidation, enzyme characterization, microbial cell factories, multi-enzyme cascades, and protein engineering have provided new technical foundations for the production of rare flavonoids and their derivatives, while computational methods and artificial intelligence (AI) offer complementary tools for candidate-enzyme screening, mutation design, and pathway planning. However, flavonoid synthesis still faces challenges, including low natural abundance, complex chemical routes, insufficient cofactor and donor supply, limited compatibility among heterologous enzyme modules, and difficulties in scale-up. In this review, flavonoid semi-synthesis refers to the production of target flavonoids and their derivatives through selective enzymatic or chemoenzymatic transformations of pre-existing flavonoid scaffolds supplied as starting substrates. From a multi-enzyme cascade perspective, this review summarizes recent advances in natural flavonoid biosynthetic networks, key enzyme modules and their engineering strategies, in vivo and in vitro cascade systems, non-conventional host platforms, and AI-assisted design, with particular emphasis on the functional integration of scaffold supply and selective modification. Existing studies demonstrate that computationally assisted enzyme engineering can improve the catalytic properties of specific flavonoid-modifying enzymes, whereas its effects on the performance of assembled semi-synthetic cascades, transferability across systems, and process scalability require further validation. Future research should focus on the supply of…",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "protein engineering",
+        "enzyme engineering"
+      ],
+      "ko_title": "다중 효소 캐스케이드 관점: 천연 플라보노이드를 위한 반합성 시스템의 구축 및 응용 발전",
+      "ko_summary": "의약품과 기능성 식품에 널리 쓰이는 식물 유래 플라보노이드의 희귀 유도체를 생산하기 위한 다중 효소 캐스케이드 기반 반합성 시스템을 정리한 리뷰입니다. 기존 골격 기질에 선택적 효소 변환을 가하는 생체 내(in vivo) 및 생체 외(in vitro) 캐스케이드 시스템, 비전통적 숙주 플랫폼, 그리고 후보 효소 스크리닝과 경로 설계를 돕는 AI 기반 도구를 다룹니다. 보조인자 공급 부족과 이종 효소 모듈 간 호환성 문제를 해결하는 통합 전략을 강조합니다.",
+      "why_it_matters": "복잡한 식물 천연물의 대량 생산을 위해 다중 효소 반응과 AI 기반 경로 설계를 결합하는 실용적 접근법을 제공합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Flavonoids",
+        "Multi-Enzyme Cascade",
+        "AI-Assisted Design",
+        "Biocatalysis"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136497",
+      "kind": "paper",
+      "title": "Distal dynamic conformational remodeling of enzyme for enhanced taxadiene biosynthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192737/",
+      "source": "PubMed · Bioresour Technol",
+      "published_date": "2026-12-15",
+      "authors": "Zhang X, Wang Y, Zhang X, Cui Y et al. (+3)",
+      "doi": "10.1016/j.biortech.2026.136497",
+      "abstract": "Enzyme engineering of plant-derived biocatalysts is often hindered by low mutational tolerance at active sites and poor signal-to-noise ratio in distal regions, where beneficial mutations are obscured by neutral or deleterious variants. To address this distal bottleneck, we here propose a distal dynamic conformational remodeling (DDCR) strategy, a computation-driven pipeline integrating conservation analysis, co-evolutionary mapping, and surface-entropy reduction. This multitier filtering enables high-throughput enrichment of functional distal mutations from vast sequence space. We validated DDCR on taxadiene synthase (TS) and geranylgeranyl pyrophosphate synthase (BTS1), two key enzymes in taxol precursor biosynthesis. The optimal TS mutant (N263Y/N785T) increased taxadiene titer by 1.02-fold relative to wild type via π-π stacking and loop rigidification, while the best BTS1 variant (D145E/Q276E) further enhanced production by 1.36-fold than that of BTS1 wild type. Notably, distal remodeling (Q276E) establishes a superior structural framework that allows the active-site mutation D145E to reach full catalytic potential. Combined with pathway metabolic engineering, this strategy ultimately yielded a taxadiene titer increased by 50.23-fold over initial strain. Our findings offer a powerful and efficient approach for tailoring plant-derived enzymes to advance microbial natural product synthesis.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "enzyme engineering"
+      ],
+      "ko_title": "탁사디엔(taxadiene) 생합성 증진을 위한 효소의 원위 동적 구조 재설계",
+      "ko_summary": "식물 유래 효소의 활성 부위 돌연변이 내성이 낮고 원위부(distal) 유익 변이를 찾기 어려운 한계를 극복하기 위해 계산 기반 파이프라인인 '원위 동적 구조 재설계(DDCR)' 전략을 제안했습니다. 보존성 분석, 공진화 매핑, 표면 엔트로피 감소를 결합해 파클리탁셀 전구체 생합성 핵심 효소인 TS와 BTS1의 최적 변이체를 발굴했습니다. 이를 경로 대사공학과 결합한 결과 초기 균주 대비 탁사디엔 생산량이 50.23배 증가했습니다.",
+      "why_it_matters": "활성 부위 외의 원위부 변이를 정밀하게 공학해 식물 유래 난해성 효소의 촉매 효율을 극대화하는 새로운 단백질 공학 파이프라인을 입증했습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Enzyme Engineering",
+        "Taxadiene",
+        "Computational Design",
+        "Metabolic Engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1080/20002297.2026.2774541",
+      "kind": "paper",
+      "title": "Oral microbiome-based therapeutics: clinical evidence, translational barriers, and potential systemic implications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195956/",
+      "source": "PubMed · J Oral Microbiol",
+      "published_date": "2026-12-16",
+      "authors": "Ismail H, Al-Daoud F, Mushtaq G",
+      "doi": "10.1080/20002297.2026.2774541",
+      "abstract": "BACKGROUND: The oral microbiome maintains mucosal, dental and periodontal health; its disturbance contributes to caries, periodontal and peri-implant diseases, halitosis, endodontic infection and some mucosal disorders, and has also been associated with systemic inflammatory and metabolic conditions, although causality remains uncertain. OBJECTIVE: To examine probiotics, postbiotics, prebiotics, synbiotics, bacteriophages and lysins, predatory bacteria, oral microbiota transplantation (OMT), and engineered live biotherapeutics. DESIGN: A structured narrative review with systematic literature identification and evidence mapping. RESULTS: Probiotics have the strongest human evidence, mainly as short-term adjuncts to nonsurgical periodontal therapy and, with greater uncertainty, in selected pediatric caries-prevention settings. Evidence for postbiotics, prebiotics and synbiotics is limited by product heterogeneity, short follow-up and surrogate outcomes. Oral phage therapy shows consistent preclinical activity, especially against Enterococcus faecalis biofilms, but no completed human therapeutic trial was identified. Predatory bacteria and OMT remain experimental. Engineered local-delivery platforms such as AG013 have reached human clinical evaluation without established efficacy, whereas ecological-replacement and CRISPR-based approaches remain predominantly preclinical. CONCLUSIONS: Translation requires indication-specific trials, standardized products, effective local delivery, durable outcomes, genome-level safety assessment, manufacturing control and clear regulatory pathways. Whether oral microbiome modification improves systemic outcomes remains to be established; direct human evidence is limited, and trials must distinguish microbiome-specific effects from…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "구강 마이크로바이옴 기반 치료제: 임상적 근거, 번역 장벽 및 잠재적 전신 영향",
+      "ko_summary": "충치, 치주 질환 등과 연관된 구강 마이크로바이옴을 표적으로 하는 프로바이오틱스, 박테리오파지, 공학 생균 치료제(LBPs) 등의 임상적 근거를 체계적으로 분석한 리뷰입니다. 프로바이오틱스가 가장 많은 인체 적용 근거를 보유한 반면, 구강 파지 치료제는 전임상에서 바이오필름 억제 효과를 보였으나 완료된 인체 임상이 없었습니다. AG013 같은 공학 국소 전달 플랫폼은 인체 임상에 진입했으나 효능 입증에는 아직 이르지 못했고, CRISPR 기반 접근법은 전임상 단계에 머물러 있습니다.",
+      "why_it_matters": "구강 마이크로바이옴 분야의 공학 생균 치료제 및 파지 치료제가 임상 상용화로 넘어가기 위해 해결해야 할 근거 부족과 규제 장벽을 명확히 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Oral Microbiome",
+        "Live Biotherapeutics",
+        "Phage Therapy",
+        "Clinical Evidence"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.hlife.2026.09.001",
+      "kind": "paper",
+      "title": "Targeted bacteriophage therapy alleviates enteroaggregative Escherichia coli-associated renal injury in diabetic kidney disease",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195160/",
+      "source": "PubMed · Hlife",
+      "published_date": "2026-12-16",
+      "authors": "Wang T, Sun J, Cheng F, Wang G et al. (+11)",
+      "doi": "10.1016/j.hlife.2026.09.001",
+      "abstract": "Bacterial infection is a clinically relevant complication of diabetes, but whether gut-derived pathobionts aggravate infection-associated renal injury in diabetic kidney disease (DKD) and can be selectively targeted remains unclear. Here, we analyzed fecal microbiota from 20 patients with DKD and 20 healthy controls (HCs) by 16S ribosomal RNA (rRNA) sequencing and culturomics, with validation in a public cohort of 223 patients with end-stage renal disease (ESRD) and 69 controls (public data from ClinicalTrials.gov, NCT03010696). Black Kaliss J (BKS) and leptin receptor-deficient diabetic mice (db/db) mice (n = 10) were also compared. Enteroaggregative Escherichia coli (EAEC) isolates (∼1 × 108 colony-forming units [CFUs]) derived from mice or patients or EAEC-specific bacteriophages (EAWsc9, ∼1 × 108 plaque-forming units [PFUs]) were administered orally in db/db groups (n = 8-10). Bacterial translocation was assessed by isolation, transmission electron microscopy, fluorescence in situ hybridization, full-length 16S rRNA sequencing, and green fluorescent protein tracing experiments. Intestinal permeability, renal pathology, bacterial burden, metabolites, and inflammation were quantified. We demonstrated that patients and mice with DKD showed enrichment of E. coli/Escherichia - Shigella. Live EAEC crossed a compromised gut barrier and colonized the kidneys. Mouse- or patient-derived EAEC increased renal bacterial burden and aggravated infection-associated renal injury. EAWsc9 lacked known virulence or antimicrobial resistance genes and reduced renal EAEC burden, serum creatinine, blood urea nitrogen, indoxyl sulfate, lipopolysaccharide, inflammation, and renal fibrosis, without detectable adverse effects on body weight, liver and kidney function, or glucose homeostasis.…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "e. coli"
+      ],
+      "ko_title": "표적 박테리오파지 치료를 통한 당뇨병성 신장 질환의 장병원성 대장균(EAEC) 연관 신장 손상 완화",
+      "ko_summary": "당뇨병성 신장 질환(DKD) 환자 및 마우스 모델에서 장내 유래 장응집성 대장균(EAEC)이 손상된 장벽을 넘어 신장에 정착해 염증과 신장 손상을 악화시킴을 규명했습니다. 연구진은 DKD 환자 코호트 분석과 당뇨병 마우스(db/db) 모델 실험을 통해 EAEC 특이적 박테리오파지(EAWsc9)를 경구 투여했을 때 신장 내 세균 부하와 염증이 감소함을 확인했습니다. 이는 장-신장 축을 통한 감염성 신장 합병증에서 표적 파지 치료의 가능성을 제시합니다.",
+      "why_it_matters": "특정 병원균만을 정밀 제거하는 박테리오파지 치료제가 만성 대사 질환의 합병증 완화에도 효과적으로 적용될 수 있음을 입증했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Bacteriophage",
+        "Diabetic Kidney Disease",
+        "EAEC",
+        "Microbiome"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1099/mic.0.001809",
+      "kind": "paper",
+      "title": "Plasmid competition: an overlooked driver of plasmid ecology and evolution",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191535/",
+      "source": "PubMed · Microbiology (Reading)",
+      "published_date": "2026-12-15",
+      "authors": "Ares-Arroyo M, Benz F",
+      "doi": "10.1099/mic.0.001809",
+      "abstract": "Plasmids are mobile genetic elements with a central role in bacterial adaptation, particularly known for disseminating antimicrobial resistance (AMR) genes. Yet plasmids are subject to selective pressures distinct from those of their bacterial hosts and one frequently overlooked outcome is competition between plasmids. Because they move between cells, plasmids regularly encounter one another and those sharing a host or a population compete for persistence. Here, we synthesize current knowledge on plasmid co-occurrence and on the mechanisms through which plasmids interact, complemented by an analysis of 19,317 plasmids from the best-represented bacterial species in RefSeq. We argue that the known repertoire of plasmid competition systems, such as fertility inhibition, restriction-modification and type IV CRISPR-Cas, represents a small fraction of what exists. Given the rapid expansion of the bacterial defence arsenal, and the abundance of defence systems on plasmids, we propose that a hidden diversity of plasmid-encoded systems has evolved to compete with co-occurring plasmids. Uncovering such systems is key to understanding plasmid ecology and evolution, including how AMR plasmids persist and spread.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "플라스미드 경쟁: 플라스미드 생태학과 진화의 간과된 동인",
+      "ko_summary": "항생제 내성(AMR) 유전자 전파의 주역인 플라스미드가 숙주 세균과 별개의 선택 압력을 받으며 공존하는 다른 플라스미드와 생존 경쟁을 벌인다는 점에 주목한 리뷰입니다. RefSeq의 19,317개 플라스미드 데이터를 분석한 결과, 기존에 알려진 접합 억제나 Type IV CRISPR-Cas 외에도 플라스미드에 다수의 방어 시스템이 존재함을 확인했습니다. 저자들은 아직 밝혀지지 않은 플라스미드 암호화 경쟁 시스템의 다양성을 규명하는 것이 AMR 플라스미드의 확산과 진화를 이해하는 핵심이라고 제안합니다.",
+      "why_it_matters": "합성생물학에서 다중 플라스미드 시스템을 설계할 때 발생할 수 있는 플라스미드 간 간섭과 경쟁 메커니즘을 이해하는 데 기초적인 통찰을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Plasmid Competition",
+        "CRISPR-Cas",
+        "AMR",
+        "Microbial Ecology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41420-026-03321-6",
+      "kind": "paper",
+      "title": "Potential of β-catenin inhibitors as a novel therapeutic strategy for PIK3CA/CTNNB1 double-mutant endometrial cancer",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193493/",
+      "source": "PubMed · Cell Death Discov",
+      "published_date": "2026-12-15",
+      "authors": "Nakao T, Kamata R, Saito H, Yamamoto G et al. (+14)",
+      "doi": "10.1038/s41420-026-03321-6",
+      "abstract": "Endometrial cancer (EC) is one of the most prevalent gynecological malignancies. EC is characterized by limited therapeutic options and a substantial unmet medical need, particularly in advanced or metastatic stages. Although a high prevalence of concurrent PIK3CA and CTNNB1 mutations has been reported in patients with EC, the functional interplay between the phosphatidylinositol 3-kinase (PI3K)/AKT/mammalian target of rapamycin (mTOR) and Wnt/β-catenin signaling pathways remains unclear. In this study, we investigated the therapeutic potential of targeting these pathways in PIK3CA and CTNNB1 double-mutant ECs. In vitro growth assays across 11 EC cell lines evaluated the Wnt/β-catenin inhibitor ICG-001, the AKT inhibitor ipatasertib, and the mTOR inhibitor rapamycin. Notably, ICG-001, but not the PI3K/AKT/mTOR pathway inhibitors, exhibited potent antiproliferative activity specifically in CTNNB1/PIK3CA double-mutant cells. Transcriptomic profiling revealed that a series of canonical β-catenin target genes were downregulated, while signature genes related to proteotoxic stress and proteostasis disruption were significantly enriched in the ICG-001-treated CTNNB1/PIK3CA double-mutant cells. Mechanistically, ICG-001 induced de novo protein synthesis, autophagosome formation (LC3B-II accumulation), endoplasmic reticulum expansion, and the accumulation of ubiquitinated proteins, indicating severe proteostasis collapse. Furthermore, daily administration of ICG-001 demonstrated robust antitumor efficacy in CTNNB1/PIK3CA double-mutant EC xenograft models, accompanied by marked ubiquitin accumulation within xenograft tissues. Collectively, these preclinical findings highlight the vulnerability of PIK3CA/CTNNB1 double-mutant ECs to β-catenin inhibition and establish…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "de novo protein"
+      ],
+      "ko_title": "PIK3CA/CTNNB1 이중 변이 자궁내막암의 새로운 치료 전략으로서 β-catenin 억제제의 가능성",
+      "ko_summary": "자궁내막암(EC)에서 빈번히 동반되는 PIK3CA와 CTNNB1 이중 변이의 치료 표적 가능성을 규명한 연구입니다. 11개 세포주에서 Wnt/β-catenin 억제제 ICG-001이 PI3K/AKT/mTOR 억제제와 달리 이중 변이 세포에서만 강력한 항증식 효과를 보였으며, 전사체 분석 결과 단백질 독성 스트레스와 단백질 항상성 붕괴를 유도함이 확인되었습니다.",
+      "why_it_matters": "이중 변이 암세포의 신호전달 취약성과 단백질 항상성(proteostasis) 붕괴 기전을 규명하여 정밀 표적 치료제 설계에 단서를 제공합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "자궁내막암",
+        "β-catenin 억제제",
+        "표적치료",
+        "단백질 항상성"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155630",
+      "kind": "paper",
+      "title": "Screening of high-producing exopolysaccharide strain via the combination of ARTP mutagenesis and FT-IR model and transcriptomics analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192717/",
+      "source": "PubMed · Int J Biol Macromol",
+      "published_date": "2026-12-15",
+      "authors": "Mo W, Liu Y, He H, Ding Y et al. (+4)",
+      "doi": "10.1016/j.ijbiomac.2026.155630",
+      "abstract": "As the natural polymers, microbial exopolysaccharides has garnered significant attention due to the excellent functional properties, but suffered from the low yield. In this study, mutant Y3B3 with superior fermentation performance was successfully screened with the combination of fermentation optimization, FT-IR spectroscopy model and ARTP technology, making the yield of EPS increased to 213.26 g/L, representing a 51.24% increase compared with the parent strain D189. Meanwhile, the chemical structure and bioactive properties of EPS were also investigated, in which EPS was mainly composed of fructose and exhibited a molecular weight of 3.36 × 103 Da. Bioactivity assays revealed that EPS exhibited significant inhibitory effects on α-amylase and α-glucosidase enzymes, with IC50 values were 6.23 and 7.58 mg/mL, respectively. Furthermore, transcriptomic analysis revealed that Y3B3 primarily upregulated genes associated with PTS system, precursor synthesis and energy supply to significantly increase EPS production, providing the genes potentially governing EPS synthesis for metabolic engineering and industrial production.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "metabolic engineering"
+      ],
+      "ko_title": "ARTP 돌연변이 유발, FT-IR 모델 및 전사체 분석 결합을 통한 고생산성 세포외다당류 균주 스크리닝",
+      "ko_summary": "미생물 세포외다당류(EPS)의 낮은 수율 문제를 해결하기 위해 발효 최적화, FT-IR 분광 모델 및 ARTP 돌연변이 기술을 결합하여 고생산성 균주 Y3B3을 선별했습니다. Y3B3은 모균주 대비 51.24% 증가한 213.26 g/L의 EPS를 생산했으며, 전사체 분석을 통해 PTS 시스템 및 전구체 합성, 에너지 공급 관련 유전자의 상향 조절을 확인했습니다.",
+      "why_it_matters": "대사공학 및 산업적 EPS 생산을 위한 핵심 유전자 타깃과 고속 스크리닝·발효 최적화 전략을 제시합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "세포외다당류(EPS)",
+        "ARTP 돌연변이",
+        "전사체 분석",
+        "대사공학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41592-026-03375-5",
+      "kind": "paper",
+      "title": "Codon degeneracy expands the design space for prime editing",
+      "url": "https://www.nature.com/articles/s41592-026-03375-5",
+      "source": "Nature Methods",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "10.1038/s41592-026-03375-5",
+      "abstract": "Nature Methods, Published online: 16 December 2026; doi:10.1038/s41592-026-03375-5 We developed CodonPrime, which exploits synonymous codon flexibility to expand the design space for prime editing, facilitating efficient and precise installation of amino acid substitutions. Applied at scale, it enables functional characterization of coding mutations, revealing previously uncharacterized functional variants, dominant effects in paralogous genes and convergence of mutant phenotypes in functional pathways.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "prime editing"
+      ],
+      "ko_title": "코돈 축퇴성을 활용해 프라임 에디팅(Prime Editing) 설계 공간을 확장하는 CodonPrime",
+      "ko_summary": "동의 코돈(synonymous codon)의 유연성을 활용하여 프라임 에디팅(prime editing)의 설계 공간을 확장하고 아미노산 치환을 효율적이고 정밀하게 도입하는 CodonPrime을 개발했습니다. 이를 대규모로 적용해 코딩 변이의 기능을 규명함으로써, 기존에 알려지지 않았던 기능적 변이와 상동 유전자 내 우성 효과, 기능적 경로에서의 표현형 수렴을 밝혀냈습니다.",
+      "why_it_matters": "코돈 축퇴성을 이용해 프라임 에디팅의 표적 가능 범위와 효율을 크게 넓혀 대규모 유전체 기능 연구를 가속화합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "CodonPrime",
+        "코돈 축퇴성",
+        "유전체 편집"
+      ],
+      "importance": 5,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02424-6",
+      "kind": "paper",
+      "title": "Targeting ribosomal frameshifting",
+      "url": "https://www.nature.com/articles/s41589-026-02424-6",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-16",
+      "authors": "Yiyun Song",
+      "doi": "10.1038/s41589-026-02424-6",
+      "abstract": "",
+      "relevance_score": 6.5,
+      "matched_keywords": [],
+      "ko_title": "리보솜 프레임시프팅(Ribosomal frameshifting) 표적화",
+      "ko_summary": "Nature Synthetic Biology에 게재된 논문으로, 리보솜 프레임시프팅(ribosomal frameshifting)을 표적화하는 연구를 다룹니다.",
+      "why_it_matters": "번역 수준에서의 유전자 발현 조절 및 리보솜 공학적 표적화 가능성을 시사합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "리보솜 프레임시프팅",
+        "번역 조절",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41586-026-11398-3",
+      "kind": "paper",
+      "title": "Computational design of a zero-radius proximity labelling enzyme",
+      "url": "https://www.nature.com/articles/s41586-026-11398-3",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-16",
+      "authors": "Shizhong A. Dai, Peter E. Cavanagh, Albert Qiang, Qixiang Geng et al. (+18)",
+      "doi": "10.1038/s41586-026-11398-3",
+      "abstract": "",
+      "relevance_score": 6.5,
+      "matched_keywords": [],
+      "ko_title": "제로 반경(Zero-radius) 근접 표지 효소의 컴퓨터 기반 설계",
+      "ko_summary": "Nature Synthetic Biology에 게재된 연구로, 제로 반경(zero-radius) 근접 표지(proximity labelling) 효소를 컴퓨터 기반으로 설계한 내용을 다룹니다.",
+      "why_it_matters": "초고해상도 단백질 상호작용 매핑을 위한 차세대 근접 표지 효소 설계 기술을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "단백질 설계",
+        "근접 표지",
+        "컴퓨터 설계",
+        "효소 공학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41592-026-03364-8",
+      "kind": "paper",
+      "title": "Massively parallel analysis of coding mutations with CodonPrime",
+      "url": "https://www.nature.com/articles/s41592-026-03364-8",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-14",
+      "authors": "Xiaoyu Zhao, Isabella Panagiotou, Rachel Collier, Catalina Fogg et al. (+13)",
+      "doi": "10.1038/s41592-026-03364-8",
+      "abstract": "Abstract Most coding mutations are of unknown function, limiting their biological and therapeutic interpretation. While prime editing enables precise genomic alterations, mutations often reside in sequence contexts unfavorable to current prime-editing guide RNA (pegRNA) designs. Here we develop CodonPrime, a prime-editing framework that exploits codon degeneracy surrounding a mutation site to substantially expand its targeting set of pegRNAs. We use CodonPrime to screen ~2,500 amino acid mutations spanning 298 cancer-associated genes, increasing per-mutation editing efficiency 11.4-fold and expanding targetable substitutions by >50% over conventional pegRNA designs. Approximately 10% of these mutations enhance cell growth, validating oncogenic hotspots and uncovering 30 previously uncharacterized mutations with oncogenic potential (for example HNF1A R272C ). Our analysis uncovers dominant effects in paralogous genes (for example RHOBTB1/2 ) and organization of mutant phenotypes in functional pathways (for example PI3K–MTOR signaling). We present a transformer-based toolkit for design of codon-optimized pegRNAs, enabling scalable interrogation of human coding variants.",
+      "relevance_score": 6.5,
+      "matched_keywords": [],
+      "ko_title": "CodonPrime을 이용한 코딩 변이의 대규모 병렬 분석",
+      "ko_summary": "기존 pegRNA 설계에 불리한 서열 맥락을 극복하기 위해 변이 부위 주변의 코돈 축퇴성을 활용하는 프라임 에디팅 프레임워크 CodonPrime을 개발했습니다. 298개 암 관련 유전자의 약 2,500개 아미노산 변이를 스크리닝해 변이당 편집 효율을 11.4배 높이고 표적 가능 치환을 50% 이상 확장했으며, 트랜스포머 기반 코돈 최적화 pegRNA 설계 툴킷도 함께 제시했습니다.",
+      "why_it_matters": "AI 기반 pegRNA 설계와 코돈 축퇴성 활용을 결합해 인간 코딩 변이의 대규모 기능적 해석을 가능하게 합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CodonPrime",
+        "Prime Editing",
+        "pegRNA 설계",
+        "대규모 스크리닝"
+      ],
+      "importance": 5,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/adma.76153",
+      "kind": "paper",
+      "title": "Nano-Buffering-Enabled Full‑Size Perovskite Solar Modules",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196315/",
+      "source": "PubMed · Adv Mater",
+      "published_date": "2026-12-16",
+      "authors": "Li Q, Chu S, Zhang S, Xu J et al. (+9)",
+      "doi": "10.1002/adma.76153",
+      "abstract": "The scalable fabrication of high-performance, full-size perovskite solar modules requires homogeneous perovskite film deposition over large-area substrates. This objective is critically hindered by the use of pre-deposited self-assembled molecular layers, which, despite their excellent performance in small-area devices, fail to provide uniform coverage over meter-scale areas and thereby preclude homogeneous perovskite crystallization on top. Current strategies heavily rely on a sputtered NiOx interlayer to enable scalable processing, yet this comes at the expense of device stability. Here we introduce a nano-buffering mechanism that fundamentally bypasses this dilemma. By incorporating colloidal structures of silica nanoparticles and hole-selective molecules directly into the perovskite precursor solution, we induced a local electrostatic confinement that delayed cation nucleation and regulated crystallization kinetics during large-area film deposition. This approach enabled homogeneous perovskite film formation on full-size, meter-scale substrates without any pre‑deposited hole‑selective molecular layer. The fabricated large-area modules with aperture areas of 0.6231 square meters achieved a certified power conversion efficiency of 19.1%, representing one of the highest efficiencies reported for full-size, meter-scale perovskite solar modules.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "나노 버퍼링(Nano-buffering) 기반 대형 페로브스카이트 태양전지 모듈",
+      "ko_summary": "대면적 페로브스카이트 태양전지 모듈 제작 시 균일한 박막 형성을 방해하던 기존 자가조립 단분자층의 한계를 극복하기 위해 나노 버퍼링 메커니즘을 도입했습니다. 실리카 나노입자와 정공 선택성 분자의 콜로이드 구조를 전구체 용액에 직접 첨가해 결정화 동역학을 제어함으로써, 0.6231 m² 개구 면적에서 19.1%의 공인 광전변환효율을 달성했습니다.",
+      "why_it_matters": "합성생물학 직접 연구는 아니지만, 나노입자 기반 계면 제어와 대면적 균일 공정 기술은 바이오소재·센서 패터닝에도 참고할 만합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "페로브스카이트",
+        "나노 버퍼링",
+        "대면적 공정",
+        "태양전지"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/synbio/ysag013",
+      "kind": "paper",
+      "title": "Mechanistic insights into antithetic integral feedback controller and its design constraints",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43196052/",
+      "source": "PubMed · Synth Biol (Oxf)",
+      "published_date": "2026-12-16",
+      "authors": "Shoaib SS, Hong S, Kim J, Tang X et al. (+1)",
+      "doi": "10.1093/synbio/ysag013",
+      "abstract": "Antithetic integral feedback (AIF) controllers have emerged as a promising design for achieving perfect adaptation in synthetic biological systems. Analysis of simplified mathematical models that present only the essential structure of the AIF controllers suggests its capability of achieving perfect adaptation is independent of the kinetic parameters involved in the system. However, these models normally neglect biochemical processes that are native to the host cells, such as transcription and translation, and to what extent do these biochemical processes compromise the adaptation capability remains an open question. In this study, we probe this question by analyzing a set of AIF controller models with increasing biochemical complexity, starting from a classical sigma factor-based AIF controller. We found that additional biochemical reactions and finite promoter availability can impose constraints on the existence of an adapted steady-state, even when the underlying integral feedback relationship is preserved. In the most detailed model, adaptation becomes strongly dependent on kinetic parameters and is no longer guaranteed by the controller architecture alone. We further investigate two RNA-based implementations of AIF controllers that revealed similar findings, suggesting that the kinetic parameter dependence of controller performance is a potentially general property not confined to the specific realization of the controller. These findings further suggest that to ensure an AIF controller with adaptation in practical applications, the specific biochemical details of the system should be considered.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "반대성 적분 피드백(Antithetic integral feedback) 제어기의 기전적 통찰과 설계 제약",
+      "ko_summary": "합성생물학 시스템에서 완벽한 적응(perfect adaptation)을 구현하는 반대성 적분 피드백(AIF) 제어기에 전사·번역 등 숙주 세포 내 생화학적 과정이 미치는 영향을 분석했습니다. 시그마 인자 기반 및 RNA 기반 AIF 제어기 모델을 분석한 결과, 생화학적 반응과 유한한 프로모터 가용성이 더해지면 제어기 구조만으로는 적응이 보장되지 않고 동역학 파라미터에 강하게 의존함을 밝혔습니다.",
+      "why_it_matters": "생체 내 유전자 회로 설계 시 단순 수학 모델을 넘어 숙주 세포의 생화학적 제약을 반드시 고려해야 함을 일깨워줍니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "유전자 회로",
+        "AIF 제어기",
+        "완벽한 적응",
+        "시스템 생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.hlife.2026.06.003",
+      "kind": "paper",
+      "title": "Integrating new approach methodologies into human-relevant preclinical research",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43195155/",
+      "source": "PubMed · Hlife",
+      "published_date": "2026-12-16",
+      "authors": "Tong L, Zhao H, Baldran-Groves L, Wang K et al. (+7)",
+      "doi": "10.1016/j.hlife.2026.06.003",
+      "abstract": "",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "인간 관련 전임상 연구에 새로운 접근법(NAMs) 통합",
+      "ko_summary": "Hlife에 게재된 논문으로, 인간 관련 전임상 연구에 새로운 접근법(New Approach Methodologies, NAMs)을 통합하는 방안을 다룹니다.",
+      "why_it_matters": "동물실험을 대체하거나 보완하는 인간 기반 전임상 평가 모델 및 오가노이드·칩 기술의 적용 맥락을 이해하는 데 유용합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "전임상 연구",
+        "NAMs",
+        "대체시험법"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/advs.79343",
+      "kind": "paper",
+      "title": "A High-Throughput Plasmon Resonance Platform for Live-Cell Immunophenotyping and Functional Probiotic Screening",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194790/",
+      "source": "PubMed · Adv Sci (Weinh)",
+      "published_date": "2026-12-16",
+      "authors": "Zhang Y, Lu Q, Cheng W, Wang Y et al. (+5)",
+      "doi": "10.1002/advs.79343",
+      "abstract": "Conventional flow cytometry-based phenotyping of macrophage polarization is typically performed as an endpoint assay following antibody staining, limiting live-cell functional analysis and dynamic monitoring of macrophage states. Here, we developed a high-throughput metasurface plasmon resonance macrophage polarization platform (MetaSPRMP), a plasmonic live-cell screening technology for immune classification that enables real-time profiling of macrophage polarization in a single step. By integrating antibodies targeting the macrophage surface markers CD80, CD86, CD206, and CD163, the MetaSPRMP platform enabled simultaneous profiling of macrophage polarization states (M0, M1, and M2) and classification of polarization levels (negative, low, medium, and high). To demonstrate its high-throughput screening capability, 44 probiotic strains were profiled using the MetaSPRMP platform across two 96-well plates, completing the full screen within 30 min and identifying four top candidates exhibiting the most potent inhibitory effects on M1 polarization. In vivo validation in a mouse model of allergic rhinitis (AR) was consistent with in vitro MetaSPRMP screening, showing that treatment with the identified probiotics significantly reduced local inflammation by decreasing the M1/M2 ratio and suppressing M1 macrophage infiltration in the nasal mucosa, suggesting a previously uncharacterized mechanism for probiotic-mediated AR therapy. This study establishes MetaSPRMP as a rapid label-free platform that extends macrophage immunophenotyping from single-sample endpoint assays to real-time functional analysis and high-throughput screening.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "생세포 면역표현형 분석 및 기능성 프로바이오틱스 스크리닝을 위한 고속 플라즈몬 공명 플랫폼",
+      "ko_summary": "기존 유세포 분석의 종말점(endpoint) 측정 한계를 극복하기 위해 대식세포 분극화(M0, M1, M2)를 실시간 단일 단계로 프로파일링하는 메타표면 플라즈몬 공명 플랫폼(MetaSPRMP)을 개발했습니다. 이를 통해 44개 프로바이오틱스 균주를 30분 내에 스크리닝해 M1 분극화 억제 효과가 뛰어난 4개 균주를 발굴했으며, 알레르기 비염 마우스 모델에서도 염증 완화 효과를 검증했습니다.",
+      "why_it_matters": "생세포 기반 고속 스크리닝 플랫폼을 통해 기능성 미생물 및 면역조절 치료제 후보 발굴 속도를 크게 높일 수 있습니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "플라즈몬 공명",
+        "생세포 스크리닝",
+        "대식세포 분극화",
+        "프로바이오틱스"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/adma.76163",
+      "kind": "paper",
+      "title": "Inside Job: Synthetic Exocytosis Driven by In Situ Coacervation in Polymersome Artificial Cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194747/",
+      "source": "PubMed · Adv Mater",
+      "published_date": "2026-12-16",
+      "authors": "Ahranjani RN, Bacha S, Bagherabadi M, Kulkarni KD et al. (+4)",
+      "doi": "10.1002/adma.76163",
+      "abstract": "Synthetic cells can be engineered to synthesize macromolecular products; however, to date, they lack mechanisms for their controlled export. Whether phase separation alone can drive macromolecular transit across a compartment boundary, without the membrane-fusion machinery that biological secretion requires, remains untested. Here, we report the spontaneous export of a macromolecule synthesized in situ within a polymeric artificial cell, without detectable membrane disruption. Export is triggered by SHMP addition, which shifts the cargo's phase state from soluble to condensed. Within polymersome compartments the synthesized polycation accumulated at the membrane in a frustrated-wetting-like configuration; polyanion-induced coacervation was followed by externalization of the resulting condensates while overall vesicle morphology was preserved. The externalized condensates showed no optically resolvable membrane-derived envelope, consistent with the release of a dense polymer-rich phase rather than membrane-wrapped daughter compartments. Time-resolved imaging revealed localized changes in membrane contour and curvature during condensate transit, followed by partial geometric recovery, with small residual deviations from the pre-transit configuration. Subsequent alkaline phosphatase treatment induced progressive shrinkage of the externalized condensates, consistent with enzymatic destabilization of the polyphosphate-containing condensed phase. The condensate externalization pathway - from intravesicular accumulation through membrane-associated intermediates to external release - was reconstructed from sequential imaging of discrete stages; the proposed transmembrane transit mechanism integrates these observations within an elastocapillary framework that yields…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "폴리머좀 인공세포 내 현장 코아세르베이션을 통한 합성 세포외배출(Synthetic Exocytosis)",
+      "ko_summary": "생물학적 막 융합 기구 없이 상분리만으로 인공세포 내부에서 합성된 고분자 물질을 외부로 방출할 수 있는지 검증한 연구입니다. 폴리머좀(polymersome) 내부에서 합성된 양이온성 고분자에 SHMP를 첨가해 코아세르베이션을 유도한 결과, 베시클 막 파괴 없이 응축물 형태로 외부로 자발적 배출되는 합성 세포외배출을 구현했습니다.",
+      "why_it_matters": "인공세포(synthetic cell)에서 막 융합 단백질 없이도 상분리를 이용해 거대분자를 제어 방출할 수 있는 새로운 설계 원리를 제시합니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "인공세포",
+        "코아세르베이션",
+        "상분리",
+        "폴리머좀"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1177/00220345261503532",
+      "kind": "paper",
+      "title": "Engineered Lysins Reduce Porphyromonas gingivalis in Polymicrobial Biofilms",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194576/",
+      "source": "PubMed · J Dent Res",
+      "published_date": "2026-12-16",
+      "authors": "Yao F, He J, Chen F, Chu T et al. (+2)",
+      "doi": "10.1177/00220345261503532",
+      "abstract": "Periodontitis is a chronic inflammatory disease driven by complex subgingival multispecies biofilms, in which Porphyromonas gingivalis plays a central role in coordinating microbial interactions. Together with host-associated factors, these microbial communities create dual constraints that limit antimicrobial efficacy. In this study, we engineered a library of recombinant lysins by fusing membrane-active peptides to the periodontal pathogen-derived lysin LysPd078 and identified 4 optimized variants (PlyPd06, PlyPd19, PlyPd27, and PlyPd44) with enhanced salt tolerance, environmental stability, and bactericidal activity. In a patient-derived polymicrobial oral biofilm, PlyPd44 at only 25 μg/mL reduced 96.6% of P. gingivalis. In a mouse periodontitis model incorporating patient-derived subgingival microbiota, selected PlyPds attenuated histopathological signs of periodontal inflammation and significantly inhibited alveolar bone loss compared with LysPd078 and minocycline. Collectively, these results establish membrane-active peptide-enabled lysins as a promising platform for developing microenvironment-adapted antimicrobials for periodontitis.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "다중미생물 바이오필름 내 Porphyromonas gingivalis를 감소시키는 공학 라이신(Engineered Lysins)",
+      "ko_summary": "치주염의 핵심 병원균인 P. gingivalis가 포함된 복합 바이오필름을 표적화하기 위해, 라이신 LysPd078에 막 활성 펩타이드를 융합한 재조합 라이신 라이브러리를 공학적으로 설계했습니다. 최적화된 변이체 PlyPd44는 환자 유래 구강 바이오필름에서 P. gingivalis를 96.6% 감소시켰으며, 마우스 치주염 모델에서도 염증 및 치조골 소실을 유의미하게 억제했습니다.",
+      "why_it_matters": "미세환경에 적응된 공학 라이신 플랫폼이 난치성 바이오필름 및 항생제 내성 감염병 치료제로 활용될 수 있음을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "공학 라이신",
+        "바이오필름",
+        "항균 치료제",
+        "단백질 공학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41467-026-79280-4",
+      "kind": "paper",
+      "title": "The modular evolution of chitinases is governed by coevolution of auxiliary and catalytic domains",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193483/",
+      "source": "PubMed · Nat Commun",
+      "published_date": "2026-12-15",
+      "authors": "Pulsford SB, Dalton JAT, Smith OB, Horton J et al. (+4)",
+      "doi": "10.1038/s41467-026-79280-4",
+      "abstract": "The modular architecture of multi-domain enzymes is a key source of functional diversity. GH18 chitinases exemplify this, possessing a variety of auxiliary domains that have been postulated to underpin their role as essential global nutrient cyclers. However, there is no evolutionary framework that accounts for the vast assortment of domain compositions observed across the protein family. Here, we map the sequence space of prokaryotic chitinases, integrating phylogenetics with a quantitative analysis of domain promiscuity to decode their evolutionary history. We reveal that diversification follows distinct trajectories: enzymes necessary for environmental chitin scavenging evolve via high modular plasticity and structural elaboration of the catalytic core, whereas sequences required for specialized, essential developmental roles fix their domain architecture to fulfil lineage-specific physiological roles. By resolving how domain accretion co-evolves with catalytic scaffolds, this work provides a framework for understanding how multi-domain enzymes adapt to complex environments.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "보조 도메인과 촉매 도메인의 공진화에 의해 지배되는 키티나제(Chitinase)의 모듈형 진화",
+      "ko_summary": "다중 도메인 효소인 원핵생물 GH18 키티나제의 서열 공간을 매핑하고 계통발생학 및 도메인 혼잡도 분석을 결합해 진화적 역사를 해독했습니다. 환경 내 키틴 분해에 필요한 효소는 높은 모듈 가소성과 촉매 코어의 구조적 정교화를 통해 진화하는 반면, 특수 발달 기능에 필수적인 효소는 도메인 구조를 고정하는 뚜렷한 진화 궤적을 보였습니다.",
+      "why_it_matters": "다중 도메인 효소의 보조 도메인과 촉매 스캐폴드 간 공진화 원리를 규명해 합리적 효소 공학 및 모듈 재설계에 통찰을 제공합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "키티나제",
+        "모듈형 진화",
+        "도메인 공진화",
+        "효소 공학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155639",
+      "kind": "paper",
+      "title": "Programming of bio-inorganic hybrids via enzyme-driven interconnected biochemical networks in a liquid-liquid phase separation system",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43192715/",
+      "source": "PubMed · Int J Biol Macromol",
+      "published_date": "2026-12-15",
+      "authors": "Yuan H, Chen J, Pan Y, Sun M et al. (+3)",
+      "doi": "10.1016/j.ijbiomac.2026.155639",
+      "abstract": "The synergistic integration of fragile biomolecules within robust inorganic matrices to construct spatially compartmentalized bio-inorganic hybrids represents a transformative paradigm for developing ultra-stable artificial biosystems. However, traditional fabrication approaches suffer from a fundamental kinetic mismatch between inorganic nucleation and biomolecule assembly, which inherently leads to disordered architectures, low encapsulation efficiencies, and a lack of defined mass transfer channels, thereby severely restricting their overall functional performance and versatility in advanced applications. Herein, we propose a liquid-liquid phase separation (LLPS)-programmed and enzyme-mediated strategy to construct spatially compartmentalized biomolecule-inorganic biohybrids with synchronized kinetic control. Using calcium carbonate (CaCO₃) as a model matrix, we utilized LLPS to precisely condense urease and target biomolecules. The highly enriched urease acts as in situ nucleation sites, driving the kinetically matched co-assembly of CaCO₃ nanoparticles and biomolecules. This approach creates continuous and uniform nanoscale mass transfer pathways and achieves an exceptional enzyme encapsulation efficiency of 97% with minimal leaching (<6%). Furthermore, by employing sequential biomineralization, we successfully localized different enzymes into distinct core and shell regions, respectively. Benefiting from the unprecedented enzyme loading, precise spatial segregation, and interconnected diffusion channels, this compartmentalized system exhibited a remarkable 41.9-fold enhancement in cascade reaction rate-the highest reported for inorganic multienzyme compartments. Additionally, the biohybrids demonstrated superior operational robustness, retaining 60.98% activity…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "액체-액체 상분리(LLPS) 시스템에서 효소 구동 상호연결 생화학 네트워크를 통한 바이오-무기 하이브리드 프로그래밍",
+      "ko_summary": "무기 핵형성과 생체분자 조립 간의 동역학 불일치 문제를 해결하기 위해 액체-액체 상분리(LLPS)와 효소 매개 전략을 결합한 바이오-무기 하이브리드 제작법을 제안했습니다. 탄산칼슘(CaCO₃) 매트릭스 내에서 LLPS로 우레아제와 표적 생체분자를 응축시켜 동역학적으로 일치된 공동 조립을 유도한 결과, 97%의 높은 효소 포집 효율과 6% 미만의 최소 용출을 달성했습니다.",
+      "why_it_matters": "LLPS를 이용해 초안정성 인공 바이오시스템 및 코어-쉘 다중 효소 고정화 플랫폼을 정밀하게 구축하는 새로운 방법을 제시합니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "LLPS",
+        "바이오-무기 하이브리드",
+        "효소 고정화",
+        "생체모방"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1371/journal.pcbi.1015003",
+      "kind": "paper",
+      "title": "Mutation-informed sequence learning reveals a proteome-scale grammar of molecular interactions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191761/",
+      "source": "PubMed · PLoS Comput Biol",
+      "published_date": "2026-12-15",
+      "authors": "Lombardi G, Carbone A",
+      "doi": "10.1371/journal.pcbi.1015003",
+      "abstract": "Understanding how mutations reshape protein interactions is essential for uncovering the evolutionary logic of molecular recognition, yet experimental characterization of binding effects remains limited. We present MuLAN, a mutation-informed deep learning framework trained on binding affinity changes (ΔΔG). Crucially, MuLAN is supervised on one task-predicting mutation-induced binding-affinity changes-but its attention mechanism provides a residue-level signal for a distinct task: identifying molecular interaction sites directly from sequence. Across 224,888 protein chains from bacteria, archaea, eukaryotes, and viruses, MuLAN achieves stable interface-prediction accuracy over vast evolutionary distances, including rapidly evolving viral proteomes, indicating that the learned interaction signal reflects deeply conserved rules of molecular recognition. Although trained exclusively on protein-protein complexes, MuLAN identifies protein residues involved in nucleic-acid and small-molecule recognition, indicating that mutation-informed learning captures transferable sequence-encoded determinants shared across molecular recognition contexts. The model further highlights functional interface residues beyond classical conservation signals, including residues within flexible and intrinsically disordered regions. Unlike structure- or alignment-dependent approaches, MuLAN operates on single protein sequences at proteome scale within minutes to under an hour, while also enabling prediction of binding affinity changes and reconstruction of partner-specific mutational landscapes. We release MuLAN analyses of the human proteome and all chains in the Protein Data Bank, establishing MuLAN as a post-genomic framework for converting protein sequence variation into proteome-scale…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "변이 정보 기반 서열 학습을 통해 규명한 프로테옴 규모의 분자 상호작용 문법",
+      "ko_summary": "돌연변이에 의한 결합 친화도 변화(ΔΔG)를 학습하는 딥러닝 프레임워크 MuLAN을 개발하여, 어텐션 메커니즘을 통해 서열만으로 분자 상호작용 부위를 직접 식별할 수 있음을 입증했습니다. 단백질-단백질 복합체 데이터로만 학습했음에도 세균·진핵생물·바이러스 등 22만여 개 단백질 사슬에서 핵산 및 저분자 인식 부위와 무질서 영역(IDR) 내 기능적 계면 잔기까지 정확히 예측했습니다.",
+      "why_it_matters": "구조나 다중서열정렬 없이 단일 서열만으로 다양한 분자 상호작용 부위를 예측할 수 있어 단백질 설계 및 변이 해석에 폭넓게 활용될 수 있습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "MuLAN",
+        "Bio-AI",
+        "분자 상호작용",
+        "서열 기반 예측"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    }
+  ],
+  "news": [
+    {
+      "id": "url:e281906b35cb00",
+      "kind": "news",
+      "title": "WPI Receives $317,349 BioNexus Grant to Advance Biomanufacturing for National Defense",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSHR5YVBRY3VrTFRpdFNSc182OGRJZi1BdkdjQkVCRThTRlJPSGJ4VDFnUFYxc0RtYUgzWWt0R21ic3pvakZ5b01NQzAxNXJsTm91TzVBblA2aDJUQmpKbDloM2hBZlhPT1FXVDlsd0NzTC1kVEIwN2gtbTFyb0xzTTJram15TUpmZVN2dFlrQnhFcWF4Ui1uSHNicldYOXBxZlgw?oc=5",
+      "source": "Worcester Polytechnic Institute (WPI)",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "WPI, 국방용 바이오제조 발전을 위해 317,349달러 BioNexus 보조금 수주",
+      "ko_summary": "우스터 폴리테크닉 대학교(WPI)가 국방 분야의 바이오제조(biomanufacturing) 역량 강화를 위해 317,349달러 규모의 BioNexus 보조금을 지원받았습니다. 이번 지원금은 국방 관련 바이오 소재 및 생산 기술 개발에 활용될 예정입니다.",
+      "why_it_matters": "국방 분야에서도 합성생물학 기반 바이오제조 기술에 대한 공공 투자가 이어지고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing",
+        "국방",
+        "BioNexus",
+        "WPI"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b5e53397983f2c",
+      "kind": "news",
+      "title": "WPI, SpadXTech get state funding to advance military biomanufacturing",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOHVsT1VpNTg4bkxUUENVenFCWVFOZV93UmxOVi16aHNzLVBqeDlpOWFIaHl5ZmNkNXpONk4ybnR1Q2pQbXgtVkl3NUxINDBxaHhyN3dvZnMtQ01KaVlLaG5RNU1GYWRaTHB3UG1pRWFRSnFicWlyTUphSW5mTl9XeXFyLTVGeVlnbHdDUnVjS0x0ZFZlZzNBSTVzaks4ZVBG?oc=5",
+      "source": "Worcester Business Journal",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "WPI와 SpadXTech, 군사용 바이오제조 발전을 위한 주정부 자금 확보",
+      "ko_summary": "우스터 폴리테크닉 대학교(WPI)와 SpadXTech가 군사용 바이오제조 기술 고도화를 위해 주정부로부터 자금을 지원받았습니다. 양 기관의 협력을 통해 국방 응용 분야의 바이오제조 공정이 추진될 전망입니다.",
+      "why_it_matters": "학계와 스타트업이 협력해 국방용 바이오제조 상용화를 추진하는 사례입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing",
+        "국방",
+        "WPI",
+        "SpadXTech"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:96e755792846b7",
+      "kind": "news",
+      "title": "Cal Poly Biochemistry Team Wins Gold At International Synthetic Biology Competition",
+      "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQcUlkeTVUMk5sMUdZaXBZSy11OXJXdWVNWi1zQjBPTlBNWk5rdldwcC1zdmp0UDAxbG42cTBBNzYtVEdpSFJ5VVhtYlFwaUdRclVNNU9uc1JFTnNSUm1Wb29JcXRCN21IZk1JUjQ5TlpueE5pb0hKWVRwTEMyU3k3MTlVVWhnR0x1QUxBbk1aMUhDT25CSFNXTUtJYUEzV3JQaTNwRUdaa1A0NXZuckRrTFRRcFdHVzlKQlBZSWVES0R3U19TZmE1eUplUGNjNEYxc3p6U0NTUQ?oc=5",
+      "source": "News Channel 3-12",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "Cal Poly 생화학 팀, 국제 합성생물학 경연대회서 금메달 수상",
+      "ko_summary": "캘리포니아 폴리테크닉 주립대(Cal Poly) 생화학 팀이 국제 합성생물학 경연대회에서 금메달을 수상했습니다. 대학생 연구팀의 합성생물학 프로젝트 성과가 국제 무대에서 인정받았습니다.",
+      "why_it_matters": "차세대 합성생물학 인재 양성과 학부생 주도 연구의 성과를 보여주는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학",
+        "국제대회",
+        "Cal Poly",
+        "인재양성"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:aced116ff8e6e7",
+      "kind": "news",
+      "title": "CORPWATCH: China's biomanufacturing industry tops $186bn as Beijing targets doubling by 2030",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOLVVuNWRwYmFIZHc4RGNwd0x1d1FWRmM3Q1QwU1pLS19jQXFJS1pzVU1OaE0xMkVxLUhIZTViVkVHNmhGdTMyc3Vqa3ZCMURYVVUyaDlNOU92cjVIRmdGekFIZVdOQURJU1FMNjlhS05tUVlVZDBya1dLRTZMTHl2UGVzcV8yMU9FWG5JZXhNSEU2azFKRU0yVXNhWmJiX1hsZkIwRjJYOEVfcWJPaTU1RlJmdHFHOC0wZ2c?oc=5",
+      "source": "IntelliNews",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "중국 바이오제조 산업 규모 1,860억 달러 돌파…2030년 2배 성장 목표",
+      "ko_summary": "중국 바이오제조 산업 규모가 1,860억 달러를 넘어섰으며, 중국 정부는 2030년까지 이를 두 배로 확대한다는 목표를 세웠습니다. 국가 차원의 대규모 육성 정책 속에 중국 내 바이오제조 시장이 빠르게 팽창하고 있습니다.",
+      "why_it_matters": "글로벌 바이오제조 시장에서 중국의 비중과 정부 주도의 공격적인 확장세를 확인할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "중국",
+        "biomanufacturing",
+        "산업규모",
+        "바이오경제"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:4f99536a8f083f",
+      "kind": "news",
+      "title": "China's biomanufacturing industry scale exceeds 1.25 trillion yuan",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNSXhRU3RYbUhTS0E5R2VKQlp6TlZMa2J1eU5qaUlreUF4OTJLdXpGcjVhU1B4ZGw5WVhRZHNYQjB1TkpZRU9rVk9XZnd0VEEzenlETG9VRUZjNXJjd0dDNkx4ZllvbHhXOFZKUDR2d3B3VFhkSk9hcDBLSW1Sd2FrZUxLdTZENWNaZ21TN2FKbm43MlFXaE5NeUdwbTFEU2RHUGZWSGQ3bV9iUURLcW5ZanpsaUYxLUln?oc=5",
+      "source": "巴士的報",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "중국 바이오제조 산업 규모 1조 2,500억 위안 돌파",
+      "ko_summary": "중국의 바이오제조 산업 규모가 1조 2,500억 위안을 넘어선 것으로 집계되었습니다. 중국 내 바이오 기반 제조 및 합성생물학 응용 산업의 외연이 지속적으로 확대되고 있음을 보여줍니다.",
+      "why_it_matters": "중국의 바이오제조 산업이 거대 내수 시장을 바탕으로 빠르게 성장하고 있음을 시사합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "중국",
+        "biomanufacturing",
+        "산업통계"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7f05d731d86967",
+      "kind": "news",
+      "title": "EU biomanufacturing today",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB4aTVob0hlRTg1bDBlQ1ZkUU1RdERJcXdzQ2ZGLVp0bkowbjFJMmJmZndEUTktSDB2aTg4OEF3WEJIM0pBUm1VWnZrak9QUlFqeG9NRjZRTFN6UnFpbzR4TFd0cGdfWjhlRG1vdDJ3?oc=5",
+      "source": "World Bio Market Insights",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "오늘날의 EU 바이오제조 현황",
+      "ko_summary": "World Bio Market Insights가 현재 유럽연합(EU)의 바이오제조 산업 현황을 조명했습니다. 유럽 지역의 바이오제조 생태계와 주요 동향을 다룬 기사입니다.",
+      "why_it_matters": "유럽 지역의 바이오제조 정책 및 산업 흐름을 파악하는 데 참고할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "EU",
+        "biomanufacturing",
+        "산업동향"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:79abfc744362ae",
+      "kind": "news",
+      "title": "Biotechnology Bulletin | Creating low sensitivity soybeans using CRISPR-Cas9 gene editing technology",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1JM0RJeThLd3BtS2ZEbmhTMldYSHNhdHBOck4yTkQ3eWdaUzd0ZVlzUjJDTnhPdGZKQ1pZNmtuOTlOelhlR2pWRC1UWXdWdGZZc3FOZUcyZ1JZN1lC?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing"
+      ],
+      "ko_title": "CRISPR-Cas9 유전자 편집 기술을 이용한 저감작성 대두 개발",
+      "ko_summary": "CRISPR-Cas9 유전자 편집 기술을 활용해 알레르기 유발 등 감작성이 낮은 대두를 개발한 연구 소식이 EurekAlert!를 통해 소개되었습니다. 정밀 유전자 편집을 통해 작물의 특성을 개량한 응용 사례입니다.",
+      "why_it_matters": "CRISPR 기반 작물 개량 기술이 식품 알레르기 저감 등 실용적 농업·식품 분야로 확장되고 있음을 보여줍니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "유전자편집",
+        "대두",
+        "작물개량"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:00a36691278f36",
+      "kind": "news",
+      "title": "[모닝 리포트] \"프로티나, AI 바이오파운드리 사업 확대\"",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5VbE9tamFBdkpfenAxS3VqWDJwaDJBLTNhREhqT3BvQ2JnT1hfUHZzYlFXWGFtSl9tc08xMkhJN3NjeFRmVXpld29sNGxzQUQ2S1RBa01YeTVZS3du?oc=5",
+      "source": "뉴스핌",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 바이오파운드리 사업 확대",
+      "ko_summary": "국내 바이오 기업 프로티나가 AI 기반 바이오파운드리(biofoundry) 사업을 확대하고 있다는 리포트가 보도되었습니다. AI와 바이오파운드리 기술을 결합한 사업 확장이 주목받고 있습니다.",
+      "why_it_matters": "국내에서도 AI와 바이오파운드리를 결합한 신약개발 및 단백질 분석 플랫폼 사업화가 본격화되고 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "프로티나",
+        "AI",
+        "biofoundry",
+        "국내기업"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c226b564e802e9",
+      "kind": "news",
+      "title": "\"프로티나, AI 신약개발 핵심 병목 해결…바이오파운드리 수주 경쟁력 부각\"",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE91aWZWVDI2TFVUdXg3UmVaYkxiS1ZRaXJtbXpTM21fdlhjR1N3ODdRb3hJcUdMdlhkMElmaS1PbGtEZnlJa0RXRTl0U2FsT0J6R29IZ21fTWpXMlhzTGVFZEdLclFybjJ3QWlvdlZEb0FPWEwyMmx3cEd3?oc=5",
+      "source": "약업신문",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 신약개발 핵심 병목 해결…바이오파운드리 수주 경쟁력 부각",
+      "ko_summary": "프로티나가 AI 신약개발 과정의 핵심 병목을 해결하며 바이오파운드리 수주 경쟁력을 높이고 있다는 분석이 나왔습니다. AI 기반 신약개발 지원 역량이 시장에서 부각되고 있습니다.",
+      "why_it_matters": "AI 신약개발의 실험적 검증 병목을 바이오파운드리 기술로 해소하려는 산업적 접근을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "프로티나",
+        "AI신약개발",
+        "biofoundry"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:357a9d00b9604c",
+      "kind": "news",
+      "title": "한국투자증권 \"프로티나, AI 바이오파운드리 사업 기대\"",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOOFdLOGNEd18wS2Z6c2xUVWZPOHNSNHRmLTlKMFhTd050ajI1ajRqYUFsUkxKOWw2Wm0wdU9ULWF4TVhvSGlyLWhnT0R1cUVaREl4WmN0d0RpajJXYjZxM0VUY1BSN3Fuem1lRE1xaFZVb0tNWDBpVV8wcWY2WF9yeGhLZWc?oc=5",
+      "source": "글로벌이코노믹",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "한국투자증권 \"프로티나, AI 바이오파운드리 사업 기대\"",
+      "ko_summary": "한국투자증권이 프로티나의 AI 바이오파운드리 사업에 대한 기대감을 표명했습니다. 국내 증권가에서도 AI 기반 바이오파운드리 비즈니스 모델의 성장 가능성에 주목하고 있습니다.",
+      "why_it_matters": "국내 자본시장에서 AI 바이오파운드리 분야의 사업성과 성장성이 긍정적으로 평가받고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "프로티나",
+        "AI",
+        "biofoundry",
+        "투자"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:defeba38358022",
+      "kind": "news",
+      "title": "“프로티나, AI 신약개발 병목 해소…바이오파운드리 수주 경쟁력 부각”",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QOEN4MTl5Q1F0S0tZZWRVOWN4cUE5UGctRmNxSHpQNDRZc2ZIQzFwV2FZZTlub1N0Zk83Q1J2VkhYSURuVkFLUHFkX294cXdlM0hsMGtNWll4b3hmUTdnbU1PLWFteHpjSFFxcdIBcEFVX3lxTFBzU0h2TE9fZDMwY1dndk5zdk5IM1pKX0w2MFlpajlZRFZFWlU2VVAwNXRiQVFobW9QMmpYbUxpamJPSWpiX2NoM1QxTGc5bTZnSEdqQk03S2x2RkNLNDBlcmtFcHdmbHNlSXBIaWFoNFo?oc=5",
+      "source": "더바이오",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "바이오파운드리"
+      ],
+      "ko_title": "프로티나, AI 신약개발 병목 해소…바이오파운드리 수주 경쟁력 부각",
+      "ko_summary": "프로티나가 AI 신약개발의 병목 현상을 해소하며 바이오파운드리 분야의 수주 경쟁력을 확보하고 있다는 보도가 이어졌습니다. AI와 결합된 바이오파운드리 플랫폼의 활용도가 강조되고 있습니다.",
+      "why_it_matters": "바이오파운드리 기술이 AI 신약개발 파이프라인의 실질적인 경쟁력으로 작용하고 있음을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "프로티나",
+        "biofoundry",
+        "AI신약개발"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c040b1aca59b2c",
+      "kind": "news",
+      "title": "가장 빠른 효소활성을 지닌 인공단백질 설계",
+      "url": "https://news.google.com/rss/articles/CBMi9AJBVV95cUxNcXpuS3dqck9sVWFNaVRMbWlobWRJRmlpWG95ZkNadVpRQko5dG5pYUxYQ2loLWNRUzd6bVphZEZDdFVUV2NiNEwzbXNncjJ1M2xDV1NkTnYxSkhsb2hrcGVnX24wMXRhb3hQbEhlbUw0TWwxS1RuNXhTd0JWRVlVRXRMbGZEc181eW5rdzBKNTF3SzdlZVdpdDlFeGxJWXlTZkNJdW5wa1lFdlhNcXpFQ1JpaVRWZ1NhMFFjMFJGand3aWJDNEE1YV9EZUl4TTJET2ZQU01zRmJPbEVERlVvWXc0dzU5aVZuM1VxaEVkQUpVQ0F2TV9Md20xYjdIY0NaTHpadlNoWU1ZWEVteWZXRXVONUVxTFdNaTM4eHJrbVBKbG91V1BMZFhUNk9sNjhDaktnWHI0UmVyUHFFRWRZaHI0eWFwUjFpdzNhTEFMUVVaWGdXV0NqNkRwRHV3UUVSc0VVb1VTbkxuOXZtQjFTVmhUaTA?oc=5",
+      "source": "BRIC",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "단백질 설계"
+      ],
+      "ko_title": "가장 빠른 효소활성을 지닌 인공단백질 설계",
+      "ko_summary": "BRIC을 통해 가장 빠른 효소 활성을 지닌 인공단백질 설계 연구 소식이 전해졌습니다. 자연계 효소를 뛰어넘거나 필적하는 고활성 인공 효소 설계 성과로 주목됩니다.",
+      "why_it_matters": "인공단백질 설계 기술이 촉매 속도 등 기능적 한계를 돌파하며 산업적 활용 가능성을 높이고 있습니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "인공단백질",
+        "단백질설계",
+        "효소활성"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7fbe65f96421ba",
+      "kind": "news",
+      "title": "한-영국 유망 합성생물학 기술 협력…비즈니스 파트너링 개최",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPMGNlU3Bwcnc3aVl0cktnUG05Qy00RldsOUdwMk5Cd0RmcjNUSDRjTmQwbHJrMXZKNmNjYmh4b1FJRDltMUxkeUJuWVRERHFDTEN1aldmYzZsX2NWWDdMbGxFTk4zX2VGcVNXTENLVnFQN09XRVNSZ3dxTGU5SzlQa2RCWkFnWHFhY1Z2RndfQQ?oc=5",
+      "source": "사이언스타임즈",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "한-영국 유망 합성생물학 기술 협력…비즈니스 파트너링 개최",
+      "ko_summary": "한국과 영국 간 유망 합성생물학 기술 협력을 위한 비즈니스 파트너링 행사가 개최되었습니다. 양국 연구자 및 기업 간 합성생물학 분야의 기술 교류와 사업 협력 기회를 모색하는 자리입니다.",
+      "why_it_matters": "합성생물학 선도국인 영국과의 국제 협력 및 국내 기업의 글로벌 파트너링 확대 계기가 됩니다.",
+      "category": "industry-policy",
+      "tags": [
+        "한영협력",
+        "합성생물학",
+        "파트너링"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:218b5f3d77e5da",
+      "kind": "news",
+      "title": "Pencil Biosciences raises £4.25m to advance non-CRISPR gene editing",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNHJUWGplUjkzSDU1RXF4ZWZfd2xkQlVSZ19TZzMyZU5iVHBPN1J4bXZzeXZHeEZiWk9CbDFRNEdFOTdKaFdrdG9MalNmNDdOZ0d2WXk5dTQ4RnVPd3JONWhhbEF3VUxMdEhMYWRpNlliWFR3V2xwZllFaWR1cUFOcVZBT25RZDRmdW42a0xvbw?oc=5",
+      "source": "Manufacturing Chemist",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "gene editing"
+      ],
+      "ko_title": "Pencil Biosciences, 비-CRISPR 유전자 편집 기술 고도화를 위해 425만 파운드 투자 유치",
+      "ko_summary": "영국 바이오 기업 Pencil Biosciences가 비-CRISPR(non-CRISPR) 기반 유전자 편집 기술 개발을 위해 425만 파운드 규모의 투자를 유치했습니다. 기존 CRISPR 기술의 한계를 보완하거나 대체할 수 있는 차세대 유전자 편집 플랫폼 개발에 자금이 투입될 예정입니다.",
+      "why_it_matters": "CRISPR 외의 새로운 유전자 편집 모달리티에 대한 벤처 투자와 기술 다변화 흐름을 보여줍니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "non-CRISPR",
+        "유전자편집",
+        "투자유치",
+        "Pencil Biosciences"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:fd3259eaef2132",
+      "kind": "news",
+      "title": "Biotech in 2026: A retrospective",
+      "url": "https://www.labiotech.eu/trends-news/biotech-2026-retrospective/",
+      "source": "Labiotech.eu",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "As 2026 comes to an end, we wanted to take a look at how the biotech industry has evolved over the past 12 months. The post Biotech in 2026: A retrospective appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "2026년 바이오테크 회고",
+      "ko_summary": "Labiotech.eu가 2026년 한 해 동안 바이오테크 산업이 어떻게 진화했는지 되돌아보는 연말 회고 기사를 게재했습니다. 지난 12개월간의 주요 바이오 산업 변화와 트렌드를 조망하는 콘텐츠입니다.",
+      "why_it_matters": "한 해 동안의 글로벌 바이오테크 산업 흐름을 정리하고 내년 전략을 가늠하는 데 유용합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "바이오테크",
+        "2026회고",
+        "산업동향"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:349d810cc66cd4",
+      "kind": "news",
+      "title": "Oncology biotech news: Key moves to watch in December 2026",
+      "url": "https://www.labiotech.eu/trends-news/oncology-biotech-news-key-move-december-2026/",
+      "source": "Labiotech.eu",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "As the ASH conference in New Orleans ended yesterday, oncology news in December include highlights from ASH, deals, and more. The post Oncology biotech news: Key moves to watch in December 2026 appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "종양학 바이오텍 뉴스: 2026년 12월 주목해야 할 주요 움직임",
+      "ko_summary": "뉴올리언스에서 열린 미국혈액학회(ASH) 컨퍼런스 폐막에 맞춰 2026년 12월 종양학 바이오텍 분야의 주요 소식과 거래 동향을 정리했습니다. 학회 주요 발표 하이라이트와 함께 연말 항암제 개발 기업들의 핵심 움직임을 다룹니다.",
+      "why_it_matters": "혈액암 및 종양학 분야의 최신 임상과 파트너십 동향을 파악해 차세대 세포·유전자 치료제 응용 방향을 가늠할 수 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Oncology",
+        "ASH",
+        "Biotech Deals"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d923efe9f44116",
+      "kind": "news",
+      "title": "MIT Consulting Group has undergrads solving real business problems for leading companies",
+      "url": "https://news.mit.edu/2026/mit-consulting-group-club-has-undergrads-solving-real-business-problems-leading-companies-1215",
+      "source": "MIT Biological Engineering",
+      "published_date": "2026-12-15",
+      "authors": "",
+      "doi": "",
+      "abstract": "MIT undergraduate students seeking practical, real-world experience with prominent regional and national companies are invited to join the MIT Consulting Group (MCG) — a cohort of 60 students who work on case projects for companies ranging from local startups and Fortune 500 organizations to alumni-owned companies and government entities. Founded in 2008, MCG is open to undergraduate students from any major, and no prior experience is necessary. The nonprofit club provides teams of five to six students with the opportunity to solve real business problems for their partner companies. Past case study sponsors include Puma, Bose, HubSpot, Spotify, Khan Academy, and local nonprofits, among many others.",
+      "relevance_score": 7.0,
+      "matched_keywords": [],
+      "ko_title": "MIT 컨설팅 그룹, 학부생들이 주요 기업의 실제 비즈니스 문제를 해결하도록 지원",
+      "ko_summary": "MIT 학부생 60명으로 구성된 비영리 동아리 MIT 컨설팅 그룹(MCG)이 지역 스타트업부터 포춘 500대 기업, 정부 기관까지 다양한 파트너사의 실제 비즈니스 과제를 해결하고 있습니다. 2008년 설립된 이 프로그램은 전공이나 사전 경험에 관계없이 참여 가능하며, 5~6명 규모의 팀을 꾸려 실무 경험을 쌓는 기회를 제공합니다.",
+      "why_it_matters": "생물공학 등 이공계 학부생들이 산업계 실무 문제 해결에 참여하는 산학 협력 인재 양성 모델의 일환입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "MIT",
+        "Education",
+        "Consulting"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:cb76018164b0b1",
+      "kind": "news",
+      "title": "월 1회 비만약ㆍ유전자편집ㆍ맞춤 항암제…내년 임상 ‘핫 이슈’",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1mYTJrTExPY2U2YVFUQVhmUGNMM3A1YnpBbE5QakhrM1V6QVZrNWh4WWxhc2E4Z1VWeDBscVhOQzFWaGdIbkxwdEpIYXRwMzFyc1Z2S2liNEdjbDVFMVQ4QjVkUHdlNFNBUGNZbXFqNWxWU1HSAXZBVV95cUxNWjdBSTE0aGI0QnZfSHljS2RpU0x3RDF0TjVvVlhwazV4eFhObHVwektWUG5kZFhRZFpQbDJxNEdHcUpuck4zTlNFeXdReDFzR3ZHV2xrOWdHVzJGcTBDRWtSQ2RZd3ZlNVVFZFFybGpfVGxxcm93?oc=5",
+      "source": "메디소비자뉴스",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "유전자편집"
+      ],
+      "ko_title": "월 1회 비만약·유전자편집·맞춤 항암제…내년 임상 ‘핫 이슈’",
+      "ko_summary": "내년 임상시험 분야에서 월 1회 투여하는 비만 치료제, 유전자편집 기술, 맞춤형 항암제가 주요 핵심 이슈로 부상할 전망입니다. 메디소비자뉴스를 통해 차기 임상 트렌드의 주요 키워드가 제시되었습니다.",
+      "why_it_matters": "유전자편집과 맞춤형 항암제가 내년 주요 임상 이슈로 꼽히며 합성생물학 기반 치료제의 임상 진입 가속화를 시사합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "유전자편집",
+        "맞춤 항암제",
+        "임상시험"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:4a9853e22c5163",
+      "kind": "news",
+      "title": "TD Cowen, Precision BioSciences에 매수 의견…유전자 편집 기술 주목",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE4xcFFLMFhUVmhSM3dtV1NJLWVoNngxbXBqN191R1FlVnFDSWZRbnZDSzBOSWlwbWFvdEtmQkN4ZG5UZGY5X1UyWWJXRFRNNHdHbFRTSG1PMldfWDE3WkZaWmhYZVBaTFBOeFFQZWZNdU1LU1Ji?oc=5",
+      "source": "Investing.com 한국어",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "유전자 편집"
+      ],
+      "ko_title": "TD Cowen, Precision BioSciences에 매수 의견…유전자 편집 기술 주목",
+      "ko_summary": "투자은행 TD Cowen이 유전자 편집 기업 Precision BioSciences에 대해 매수 의견을 제시했습니다. 해당 기업의 유전자 편집 기술력이 시장에서 주목받고 있음을 보여줍니다.",
+      "why_it_matters": "유전자 편집 플랫폼 기업의 기술적 가치가 금융·투자 시장에서도 긍정적으로 평가받고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Precision BioSciences",
+        "유전자 편집",
+        "투자"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d238118f64b342",
+      "kind": "news",
+      "title": "T Cell Receptor Therapy Developer Balances Scalability with Manufacturability",
+      "url": "https://www.genengnews.com/topics/bioprocessing/t-cell-receptor-therapy-developer-balances-scalability-with-manufacturability/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "A developer of T cell receptor–based therapies has invested in in-house manufacturing facilities and is moving away from lentivirus-based gene editing to aid its early-phase production before producing product at scale. The post T Cell Receptor Therapy Developer Balances Scalability with Manufacturability appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "gene editing"
+      ],
+      "ko_title": "T세포 수용체 치료제 개발사, 확장성과 제조 가능성 사이의 균형 모색",
+      "ko_summary": "한 T세포 수용체(TCR) 기반 치료제 개발사가 자체 제조 시설에 투자하며 대규모 생산에 앞서 초기 단계 생산을 지원하기 위해 렌티바이러스(lentivirus) 기반 유전자 편집 방식에서 벗어나고 있습니다. 이는 세포 치료제의 상업적 확장성과 공정 제조 효율성을 동시에 확보하려는 전략적 전환입니다.",
+      "why_it_matters": "렌티바이러스 의존도를 낮춘 비바이러스성 유전자 편집 및 자체 공정 구축은 세포 치료제의 대량 생산과 원가 절감을 위한 핵심 과제입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "TCR Therapy",
+        "Gene Editing",
+        "Biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    }
+  ]
+}
