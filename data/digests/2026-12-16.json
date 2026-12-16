@@ -1,29 +1,30 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T00:25:49+09:00",
+  "generated_at": "2026-12-16T16:21:51+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "오늘 gemini-4-hydrogen 모델로 총 8건의 합성생물학 논문 및 뉴스를 요약했습니다.",
-    "논문 18편과 뉴스 20건이 카테고리별로 정리되었습니다.",
-    "상단 카테고리 필터와 검색창을 활용해 관심 주제를 빠르게 모아볼 수 있습니다."
+    "대사공학 및 합성세포 분야에서는 대장균 다중 모듈 엔지니어링을 통한 3-푸코실락토오스(3-FL) 고효율 생산과 인간 조직 모델에서 활성을 띤 GLP-1 유사체 생산용 합성세포 플랫폼 연구가 주목받았습니다.",
+    "유전자 회로 및 바이오센서 도구 측면에서는 배아줄기세포(ESC) 내 이중 랜딩 패드 기반 유전자 회로 스크리닝 시스템(KELPE)과 머신러닝을 결합한 바실러스 기반 전세포 바이오센서가 제시되었습니다.",
+    "산업계에서는 프로티나의 AI 바이오파운드리 북미 시장 공략 및 트위스트와의 PoC 공개, CRISPR Therapeutics의 임상 성과, 상업적 규모의 연속 바이오제조(Continuous Biomanufacturing) 전환 흐름이 두드러졌습니다."
   ],
   "top_picks": [
     {
       "item_id": "doi:10.1016/j.biortech.2026.136492",
       "title": "Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose",
-      "reason": "PubMed · Bioresour Technol · 중요도 5/5"
+      "reason": "다중 모듈 대사공학을 통해 대장균에서 고부가가치 모유 올리고당인 3-푸코실락토오스(3-FL)를 고효율로 생산한 오늘의 최고 중요도 논문입니다."
     },
     {
-      "item_id": "url:9da4ba735a8276",
-      "title": "CRISPR And CRISPR-Associated Genes Market To 2035 | Clinical Gene Editing, Research Funding and Prime Editing Drive Growth",
-      "reason": "SNS Insider · 중요도 5/5"
+      "item_id": "doi:10.1002/smll.77154",
+      "title": "Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models",
+      "reason": "합성세포(Synthetic Cells)를 자율적 생산 플랫폼으로 활용해 인간 조직 모델에서 생리활성을 입증한 GLP-1 유사체를 생산한 혁신적인 연구입니다."
     },
     {
-      "item_id": "doi:10.1242/dev.205757",
-      "title": "KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits",
-      "reason": "PubMed · Development · 중요도 4/5"
+      "item_id": "url:23fd1cde920643",
+      "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략…트위스트와 PoC 첫 공개",
+      "reason": "국내 기업 프로티나가 AET 2026에서 AI 바이오파운드리 서비스와 트위스트 바이오사이언스와의 PoC 결과를 최초 공개하며 북미 시장 진출을 본격화한 주요 산업 뉴스입니다."
     }
   ],
+  "overview_fallback": false,
   "papers": [
     {
       "id": "doi:10.1016/j.biortech.2026.136492",
@@ -406,15 +407,18 @@
       "abstract": "Asparagus is an edible and medicinal plant widely cultivated and consumed worldwide. Its tender spears and processing by-products are rich in various bioactive components including polysaccharides, steroidal saponins, flavonoids, sulfur-containing amino acids and trace elements. In recent years, numerous in vitro and in vivo experimental studies have demonstrated that active components of asparagus exert prominent anti-proliferative, pro-apoptotic and anti-metastatic effects against multiple malignant tumors. The involved molecular mechanisms cover activation of the mitochondrial apoptotic pathway, enhancement of death receptor signaling, cell cycle arrest, inhibition of pro-survival pathways including PI3K/Akt/mTOR and NF-κB, bidirectional regulation of MAPK signaling, and reversal of immunosuppressive states in the tumor microenvironment. ‌Using a unified four-dimensional analytical framework of \"component-target-pathway-efficacy\", this review systematically summarizes the chemical characteristics and structure-activity relationships of major active components such as ASP, steroidal saponins and flavonoids based on landmark mechanistic studies, compares their differentiated anti-proliferative spectra against tumor cells derived from different tissues, and deeply dissects the progressive molecular mechanism network at three levels: \"apoptosis induction - cell cycle arrest - signaling pathway intervention\". It also focuses on the \"immuno-chemotherapy\" synergistic mode between immune activation mediated by ASP and direct cytotoxicity of steroidal saponins, as well as its application potential in chemotherapy sensitization and multidrug resistance reversal. Meanwhile, this paper critically examines key bottlenecks in current research, including abundant in vitro…",
       "relevance_score": 3.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "아스파라거스(Asparagus officinalis L.)의 천연 생리활성 성분, 항종양 활성 및 분자 기전: 최신 리뷰",
+      "ko_summary": "아스파라거스에 풍부한 다당류, 스테로이드성 사포닌, 플라보노이드 등 주요 생리활성 성분의 항종양 효과와 분자 기전을 체계적으로 정리한 리뷰 논문입니다. 성분-표적-경로-효능으로 이어지는 4차원 분석 프레임워크를 통해 세포사멸 유도, 세포주기 정지, PI3K/Akt/mTOR 및 NF-κB 억제, 종양미세환경 면역억제 완화 등 다층적 기전을 비교 분석했습니다.",
+      "why_it_matters": "식물 유래 천연물의 구조-활성 관계와 다중 표적 항암 기전 데이터는 대사공학을 통한 고부가가치 생리활성 물질 생산 및 치료제 발굴에 기초 자료로 활용될 수 있습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "PubMed"
+        "천연물",
+        "항종양 기전",
+        "아스파라거스",
+        "생리활성 성분"
       ],
       "importance": 2,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1128/mra.00885-26",
@@ -428,15 +432,18 @@
       "abstract": "We report targeted and untargeted intracellular metabolomics data sets for the hyperthermophilic archaeon Pyrococcus furiosus, comparing a parent strain and a 2,3-butanediol-producing engineered strain. Absolute intracellular concentrations were evaluated for 21 metabolites using external calibration curves, providing quantitative metabolic insights into this unique archaeon.",
       "relevance_score": 3.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "2,3-부탄다이올 생산 중 초호열성 고세균 Pyrococcus furiosus의 세포 내 대사체 절대 정량 및 표적·비표적 대사체학 분석",
+      "ko_summary": "초호열성 고세균 Pyrococcus furiosus의 모균주와 2,3-부탄다이올(2,3-butanediol) 생산 공학 균주를 비교한 표적 및 비표적 세포 내 대사체학 데이터셋을 보고했습니다. 외부 검량선을 이용해 21개 대사체의 세포 내 절대 농도를 측정함으로써 극한 미생물의 대사 흐름에 대한 정량적 통찰을 제공합니다.",
+      "why_it_matters": "고온 공정에 유리한 초호열성 고세균 기반의 2,3-부탄다이올 바이오생산 공정을 최적화하고 대사 병목을 해소하는 데 필요한 정량적 대사체 기준 데이터를 제공합니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "PubMed"
+        "Pyrococcus furiosus",
+        "2,3-부탄다이올",
+        "대사체학",
+        "대사공학"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.64898/2026.10.02.755697",
@@ -452,15 +459,18 @@
       "matched_keywords": [
         "e. coli"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "공간적으로 확장하는 세균 군집에서 역학, 성장 및 바이러스 감염 동역학의 상호작용",
+      "ko_summary": "대장균(E. coli) 군집이 공간적으로 확장할 때 람다 파지(phage λ) 감염이 어떻게 전파되는지 실험과 수리 모델로 규명했습니다. 파지는 군집 성장에 의해 밀려나는 세균에 편승해 군집 전선을 따라 이방성으로 확산하며, 용해 시 파지 방출과 막대형 세균의 국소적 네마틱 정렬이 이러한 확산 효과를 증폭시킵니다.",
+      "why_it_matters": "미생물 군집 내 물리적·생태학적 상호작용을 이해함으로써 합성 미생물 컨소시엄 설계나 파지 기반 제어 전략의 공간적 동역학을 예측하는 데 기여합니다.",
+      "category": "genome-crispr",
       "tags": [
-        "e. coli"
+        "박테리오파지",
+        "세균 군집",
+        "생물물리학",
+        "감염 동역학"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     }
   ],
   "news": [
@@ -480,17 +490,18 @@
         "crispr",
         "gene editing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "2035년 CRISPR 및 관련 유전자 시장 전망: 임상 유전자 편집, 연구 자금 및 프라임 에디팅이 성장 견인",
+      "ko_summary": "SNS Insider는 임상 유전자 편집 적용 확대, 연구 자금 증가, 프라임 에디팅(Prime Editing) 기술 발전에 힘입어 CRISPR 및 관련 유전자 시장이 2035년까지 성장할 것으로 전망했습니다.",
+      "why_it_matters": "차세대 유전자 편집 기술인 프라임 에디팅과 임상 파이프라인이 CRISPR 산업의 핵심 성장 동력으로 자리 잡고 있음을 보여줍니다.",
       "category": "industry-policy",
       "tags": [
-        "prime editing",
-        "crispr",
-        "gene editing"
+        "CRISPR",
+        "Prime Editing",
+        "시장 전망",
+        "유전자 편집"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:287613bc3b4ff9",
@@ -506,15 +517,17 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "미국 리서치 트라이앵글 지역의 바이오제조 역량, 전국적 경쟁력 지속 입증",
+      "ko_summary": "Axios는 미국 노스캐롤라이나 리서치 트라이앵글(Research Triangle) 지역의 바이오제조(biomanufacturing) 역량이 미국 내에서 지속적으로 두각을 나타내고 있다고 보도했습니다.",
+      "why_it_matters": "글로벌 바이오제조 허브의 인프라와 클러스터 경쟁력 동향을 파악할 수 있는 지역 산업 소식입니다.",
+      "category": "industry-policy",
       "tags": [
-        "biomanufacturing"
+        "바이오제조",
+        "Research Triangle",
+        "바이오클러스터"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:f13cee722d6bf4",
@@ -530,15 +543,17 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "배치 공정을 넘어: 상업적 규모의 연속 바이오제조(Continuous Biomanufacturing)",
+      "ko_summary": "Fierce Biotech은 기존의 배치(batch) 공정을 넘어 상업적 규모로 확장되고 있는 연속 바이오제조(continuous biomanufacturing) 기술을 조명했습니다.",
+      "why_it_matters": "합성생물학 기반 의약품 및 바이오소재의 대량 생산 효율과 비용 경쟁력을 높이는 핵심 공정 전환 트렌드입니다.",
       "category": "metabolic-eng",
       "tags": [
-        "biomanufacturing"
+        "연속 바이오제조",
+        "공정 스케일업",
+        "바이오파운드리"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "url:23fd1cde920643",
@@ -554,15 +569,18 @@
       "matched_keywords": [
         "biofoundry"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략…트위스트와 PoC 첫 공개",
+      "ko_summary": "프로티나(PROTEINA)가 미국 항체공학학회(AET 2026)에서 AI 바이오파운드리(AI Biofoundry) 비즈니스를 선보이며 북미 시장 공략에 나섰고, 트위스트 바이오사이언스(Twist)와의 개념증명(PoC) 결과를 처음 공개했습니다.",
+      "why_it_matters": "국내 바이오 기업이 AI 기반 항체·단백질 설계 및 바이오파운드리 역량을 글로벌 DNA 합성 선도기업과의 협업을 통해 북미 시장에서 검증받는 사례입니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "biofoundry"
+        "프로티나",
+        "AI 바이오파운드리",
+        "Twist",
+        "AET 2026"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:72c7126407cb6a",
@@ -578,15 +596,18 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "FAMU, 바이오제조 고도화 및 STEM 인력 양성을 위해 미 국방부로부터 1,000만 달러 지원금 수주",
+      "ko_summary": "플로리다 A&M 대학교(FAMU)가 바이오제조 역량 강화와 STEM 인력 양성을 목적으로 미국 국방부(Department of War)로부터 1,000만 달러 규모의 연구 지원금을 확보했습니다.",
+      "why_it_matters": "미국 정부가 국방 및 안보 관점에서 바이오제조 인프라와 전문 인력 확보에 대규모 투자를 지속하고 있음을 보여줍니다.",
       "category": "industry-policy",
       "tags": [
-        "biomanufacturing"
+        "바이오제조",
+        "연구지원금",
+        "STEM 인력",
+        "미국 국방부"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "url:9037e17d77553b",
@@ -602,15 +623,18 @@
       "matched_keywords": [
         "바이오파운드리"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 공략…트위스트와 PoC 첫 공개",
+      "ko_summary": "프로티나가 ‘AET 2026’에서 AI 바이오파운드리 서비스를 앞세워 북미 시장 공략에 나서며 트위스트(Twist)와 진행한 개념증명(PoC) 결과를 최초로 공개했습니다.",
+      "why_it_matters": "AI 기반 단백질 분석·설계 플랫폼과 자동화된 바이오파운드리 워크플로우의 상업적 적용 가능성을 보여주는 국내 기업의 글로벌 행보입니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "바이오파운드리"
+        "프로티나",
+        "AI 바이오파운드리",
+        "Twist",
+        "AET 2026"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "url:d6efa1543f2144",
@@ -626,15 +650,17 @@
       "matched_keywords": [
         "바이오파운드리"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "프로티나, 美 ‘AET 2026’서 AI 바이오파운드리 서비스 소개",
+      "ko_summary": "프로티나가 미국에서 열린 ‘AET 2026’ 학회에 참가해 자사의 AI 바이오파운드리 서비스를 소개했습니다.",
+      "why_it_matters": "국내 AI 바이오파운드리 기술의 북미 항체·단백질 공학 시장 진출 동향을 확인할 수 있습니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "바이오파운드리"
+        "프로티나",
+        "AI 바이오파운드리",
+        "AET 2026"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:a6a7ac3f404956",
@@ -650,15 +676,17 @@
       "matched_keywords": [
         "바이오파운드리"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "프로티나, 美 항체학회서 AI 바이오파운드리 북미 시장 공략",
+      "ko_summary": "프로티나가 미국 항체학회(AET 2026)에 참가해 AI 바이오파운드리 플랫폼을 선보이며 북미 시장 공략에 나섰습니다.",
+      "why_it_matters": "항체 공학 분야에서 AI와 바이오파운드리의 결합이 주요 사업 모델로 부상하고 있음을 보여줍니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "바이오파운드리"
+        "프로티나",
+        "AI 바이오파운드리",
+        "항체공학"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:85282ac7e5b1c8",
@@ -674,15 +702,17 @@
       "matched_keywords": [
         "바이오파운드리"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략",
+      "ko_summary": "프로티나가 ‘AET 2026’에서 AI 바이오파운드리 기술을 공개하며 북미 시장 진출을 본격화했습니다.",
+      "why_it_matters": "국내 기업의 AI 바이오파운드리 서비스가 글로벌 학회를 통해 북미 파트너십 확대를 모색하고 있습니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "바이오파운드리"
+        "프로티나",
+        "AI 바이오파운드리",
+        "AET 2026"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:4a05facaa03b4a",
@@ -696,15 +726,17 @@
       "abstract": "A distinguished faculty member in the departments of Mechanical Engineering and Biological Engineering, Dewey helped bridge traditional engineering disciplines with the field of biological engineering.",
       "relevance_score": 9.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "심혈관 생물학의 기초적 발견을 이끈 MIT C. Forbes Dewey Jr. 명예교수, 91세로 별세",
+      "ko_summary": "MIT 기계공학과 및 생물공학과 교수로 재직하며 전통 공학 분야와 생물공학(biological engineering)을 잇는 데 기여한 C. Forbes Dewey Jr. 명예교수가 향년 91세로 별세했습니다.",
+      "why_it_matters": "공학 원리를 생명과학에 접목해 현대 생물공학의 기틀을 다진 원로 연구자의 학문적 유산을 기리는 소식입니다.",
       "category": "industry-policy",
       "tags": [
-        "MIT Biological Engineering"
+        "MIT",
+        "생물공학",
+        "부고"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:bd76b2f9a017fc",
@@ -720,15 +752,17 @@
       "matched_keywords": [
         "biotech"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "우스터 폴리테크닉 대학교(WPI), 미 육군 중심 바이오텍 연구 주 정부 지원금 300만 달러 중 31.7만 달러 수주",
+      "ko_summary": "우스터 폴리테크닉 대학교(WPI)가 매사추세츠 주 정부가 미 육군(Army) 중심 바이오테크 연구를 위해 배정한 총 300만 달러 규모의 지원금 중 31만 7,000달러를 수주했습니다.",
+      "why_it_matters": "방위·국방 분야와 연계된 바이오테크 및 합성생물학 연구에 대한 미국 주 정부 차원의 지원 사례입니다.",
       "category": "industry-policy",
       "tags": [
-        "biotech"
+        "WPI",
+        "국방 바이오텍",
+        "연구지원금"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:e504f6fa9f4434",
@@ -745,16 +779,18 @@
         "crispr",
         "biotech"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "ASH 2026 주요 바이오텍 뉴스 5선: CRISPR Therapeutics 87% 반응률 등 주요 임상 성과",
+      "ko_summary": "2026년 미국혈액학회(ASH 2026)에서 주목받은 주요 바이오텍 5개사의 성과가 정리됐으며, 여기에는 CRISPR Therapeutics의 87% 반응률 달성과 Kura Oncology, ADC Therapeutics, Genmab, Disc Medicine의 임상 및 매출 데이터가 포함되었습니다.",
+      "why_it_matters": "CRISPR 기반 유전자 편집 치료제가 혈액학 임상 현장에서 높은 반응률을 입증하며 상업적·임상적 가치를 높이고 있습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "crispr",
-        "biotech"
+        "ASH 2026",
+        "CRISPR Therapeutics",
+        "임상 결과",
+        "유전자 치료"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:f0ce6cd75ce672",
