@@ -5,77 +5,33 @@
     <link>https://kfri-cjw.github.io/synbio-daily/</link>
     <description>Automated daily synthetic biology paper &amp; industry news digest summarized in Korean by Gemini 4 Hydrogen.</description>
     <language>ko</language>
-    <lastBuildDate>Wed, 16 Dec 2026 07:23:55 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 10:14:18 +0000</lastBuildDate>
     <atom:link href="https://kfri-cjw.github.io/synbio-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[논문] Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43186773/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.biortech.2026.136492</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Bioresour Technol (2026-12-14)</p>
-        <p>3-Fucosyllactose (3-FL) is an important human milk oligosaccharide with prebiotic and immunomodulatory functions. Despite the application of various metabolic engineering strategies to improve microbial 3-FL biosynthesis, achieving high titers remains challenging. In this study, substrate utilization engineering, heterologous enzyme screening, and genome engineering were combined to construct a high-producing 3-FL E. coli strain. Deletion of ebgAC improved 3-FL production from 7.50 to 8.16 g/L, accompanied by an increase in molar yield on consumed lactose from 0.81 to 0.92 mol 3-FL/mol lactose. A heterologous mannose-6-phosphate isomerase, ManA1, was identified from Ligilactobacillus ruminis ATCC 27782. Ribosome binding site (RBS) engineering of plasmid-based ManA1 expression increased the 3-FL titer to 9.89 g/L, representing a 32% improvement over the initial strain. Coordinating chromosomal ManA1 expression with plasmid-mediated gene dosage enhancement further raised production to 10.57 g/L, corresponding to a 41% increase relative to the parental strain. Subsequently, multicopy genomic integration of the fucosyltransferase-efflux module enabled the engineered strain to produce 11.08 g/L 3-FL in shake-flask cultivation. Finally, strain BEYA100M3-A produced 96.55 g/L 3-FL during fed-batch fermentation in a 3-L bioreactor, with a molar yield of 0.95 mol 3-FL/mol consumed lactose and a volumetric productivity of 0.94 g/L/h. These results demonstrate the potential of coordinating substrate utilization, precursor supply, and functional module gene dosage to enhance microbial 3-FL biosynthesis.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits</title>
+      <title>[논문] KELPE: 합성 유전자 회로의 효율적 스크리닝을 가능하게 하는 넉인 교환형 이중 랜딩 패드 배아줄기세포</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43189102/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1242/dev.205757</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Genome &amp; CRISPR</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · Development (2026-12-15)</p>
-        <p>The establishment of genetic circuits in embryonic stem cells (ESCs) allows to model and manipulate developmental events. However, prototyping complex circuitry remains challenging, due to limitations in screening circuit components and transgene silencing. Here, we introduce KELPE: ESCs with two insulated genomic landing pads targeted to genomic safe harbour sites, which allow for silencing-resistant constitutive and inducible transgene expression. KELPE cells enable the stable integration of multiple transgenes into the same genomic region, facilitating fair comparisons of genetic circuit components. We demonstrate this by fine-tuning &#34;synthetic neighbour-labelling&#34; technologies. We generate optimised PUFFFIN ESCs, which report on cell-cell interactions by fluorescently labelling wild-type neighbours, and new synNotch &#34;receiver&#34; ESCs, which can trigger expression of any transgene following interaction with &#34;sender&#34; cells of interest. We describe a circuit syntax that abolishes ligand-independent transgene induction in receiver ESCs, and showcase this by synthetically programming cell death in receiver cells engineered to express a toxin following interaction with sender cells. In summary, we describe a new cell line that facilitates silencing-resistant transgene expression and prototyping of synthetic biology tools in a developmentally relevant model.</p>
+        <p><em>KELPE: knock-in exchangeable dual landing pad embryonic stem cells enable efficient screening of synthetic gene circuits</em></p>
+        <p>배아줄기세포(ESC)에서 유전자 침묵(silencing) 없이 안정적으로 합성 유전자 회로를 프로토타이핑하기 위해 두 개의 절연된 유전체 랜딩 패드를 갖춘 KELPE 세포주를 개발했습니다. 이를 통해 세포 간 상호작용을 보고하는 PUFFFIN ESC와 리간드 비의존적 발현을 없앤 새로운 synNotch 수용체 ESC를 최적화했습니다. 또한 송신자 세포와의 상호작용 시 독소를 발현해 세포 사멸을 유도하는 합성 회로 구문을 성공적으로 시연했습니다.</p>
+        <p><strong>Why it matters:</strong> 발생학적으로 유의미한 줄기세포 모델에서 유전자 회로를 공정하고 안정적으로 비교·스크리닝할 수 있는 표준 플랫폼을 제공합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] Endogenous Regulatory Elements and Subcellular Markers Expand Genetic Engineering Toolbox for the Centric Diatom Chaetoceros muelleri</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43183132/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1021/acssynbio.6c00637</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-14)</p>
-        <p>Advancing the centric diatom Chaetoceros muelleri as a synthetic biology platform requires validated endogenous regulatory elements for controlled gene expression. Here, we evaluated upstream regions of highly expressed genes as candidate promoters using antibiotic-resistance marker genes and screened short head-to-head intergenic regions for bidirectional promoter activity through dual-resistance-gene expression. Four compact promoters (MLRQp_500bp, FCP1p_300bp, EF1Ap_300bp, and ATPCp_800bp) and five native bidirectional promoters (Dp1-Dp5) were identified. Promoter activity was further confirmed using green fluorescent protein (GFP) reporters, which produced robust cytosolic fluorescence and protein accumulation. As a proof of utility, one promoter drove expression of a plastid-targeted Δ12 fatty acid desaturase, increasing the abundance of its corresponding C16 polyunsaturated fatty acid products. In parallel, GFP fusion markers established a fluorescence-based reference framework for major cellular compartments and plastid-associated subcompartments in C. muelleri. Together, these resources provide a foundational genetic expression and localization toolkit for C. muelleri and support future functional-genomics and metabolic engineering in this ecologically and biotechnologically important centric diatom.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Global metabolic rewiring driven by a heterologous methylmalonyl-CoA pathway elevates malonyl-CoA availability in Pseudomonas putida</title>
+      <title>[논문] 이종 메틸말로닐-CoA 경로에 의한 전역적 대사 재구성을 통해 Pseudomonas putida의 말로닐-CoA 가용성 향상</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43187375/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1016/j.tibtech.2026.11.014</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Metabolic Engineering</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · Trends Biotechnol (2026-12-14)</p>
-        <p>Pseudomonas putida is a highly promising host for polyketide production owing to its ability to utilize renewable feedstocks and the availability of synthetic biology tools. To further tailor P. putida as an efficient chassis for polyketide biosynthesis, we introduced a heterologous methylmalonyl-CoA (MM-CoA) biosynthetic operon to supply a key extender unit for polyketide assembly. Expression of this operon led to a marked increase in malonate production, which was further amplified upon co-expression with a polyketide synthase (PKS). Given that malonate is a hydrolysis product of malonyl-CoA (M-CoA), this observation indicates that the MM-CoA operon elevates intracellular M-CoA levels, followed by PKS-mediated hydrolysis. Proteomic and transcriptomic analyses and validation experiments further revealed that MM-CoA operon expression globally rewired metabolic fluxes, enhancing M-CoA availability through upregulated fatty acid degradation. This strategy enabled improved production of M-CoA-derived compounds, including flaviolin and 6-methylsalicylic acid, and established a broadly applicable approach to enhance polyketide biosynthesis in P. putida.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Metabolic engineering of Escherichia coli for recombinant biosynthesis of mussel foot protein Mfp151 as a multi-substrate adhesive</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43186772/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.biortech.2026.136493</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Bioresour Technol (2026-12-14)</p>
-        <p>Mussel foot proteins (Mfps), especially the chimeric protein Mfp151, are promising bioadhesives owing to their exceptional wet adhesion and biocompatibility, yet practical application is severely limited by extremely low natural extraction yields and poor heterologous expression efficiency. Here, Escherichia coli was systematically engineered as an ultra-high-yielding microbial cell factory for Mfp151. Optimization of the expression system at the transcriptional, translational, and structural levels, using a strong T7 promoter, an engineered moderate-strength ribosome-binding site, and a flexible (GGGGS)3 linker, markedly enhanced fusion protein accumulation. To circumvent precursor limitations, native feedback regulation was removed by deleting tyrR (the tyrosine repressor) and putA, while overexpression of the terminal-pathway enzymes lysA, tyrB, and proC enabled autonomous supply of tyrosine, lysine, and proline without exogenous supplementation. Integrating these strategies with medium optimization and a dissolved-oxygen (DO)-feedback fed-batch fermentation strategy in a 5 L bioreactor escalated the Mfp151 titer to 2.23 g/L. Tyrosine residues were then converted into 3,4-dihydroxyphenylalanine (DOPA) by in vitro post-translational modification using a highly active tyrosinase from Verrucomicrobium spinosum (Tyr-VS), and the resulting dMfp151 exhibited markedly improved adhesion strength (up to 0.95 MPa) across diverse substrates, including metals, polymers, and ceramics. This study establishes a scalable, potentially cost-effective bacterial platform for recombinant Mfp production and offers a metabolic-engineering paradigm for synthesizing complex structural proteins.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Connecting pathways: Energy and redox interplay in methylotrophic yeasts</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43183102/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1093/femsyr/foag068</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · FEMS Yeast Res (2026-12-14)</p>
-        <p>Methylotrophic yeasts are unique among budding yeasts in their ability to use methanol as a carbon and energy source, making them promising hosts for sustainable biotechnology. Methanol metabolism in these organisms is initiated by peroxisomal oxidation of methanol to formaldehyde, followed by assimilation through the xylulose monophosphate cycle and dissimilation to CO2. Although this pathway has been studied extensively, the organization of energy metabolism during methylotrophic growth remains incompletely understood. In particular, the contribution of reducing equivalents, ATP generation, and metabolic crosstalk with central carbon metabolism is more complex than suggested by simplified pathway models. Here, we discuss the electron and ATP sources in methylotrophic yeasts growing on methanol, glucose, and glycerol, with emphasis on the interplay of formaldehyde dissimilation, glycolysis, the tricarboxylic acid cycle, and the respiratory chain. We highlight that regulatory principles derived from Saccharomyces cerevisiae cannot be directly generalized to methylotrophic yeasts, and that regulatory networks themselves may differ substantially among methylotrophic species, reflecting species-specific differences in redox balancing and carbon flux regulation. This review shows how these unresolved metabolic features constrain rational strain engineering and it underlines the need for a more integrated understanding of methylotrophic energy metabolism to guide future metabolic engineering and methanol-based bioprocesses.</p>
+        <p><em>Global metabolic rewiring driven by a heterologous methylmalonyl-CoA pathway elevates malonyl-CoA availability in Pseudomonas putida</em></p>
+        <p>폴리케타이드 생산 숙주인 Pseudomonas putida에 이종 메틸말로닐-CoA(MM-CoA) 생합성 오페론을 도입하여 세포 내 말로닐-CoA(M-CoA) 수준을 높였습니다. 다중오믹스 분석 결과, MM-CoA 오페론 발현이 지방산 분해를 상향 조절하여 대사 흐름을 전역적으로 재구성함으로써 M-CoA 가용성을 증대시키는 것으로 나타났습니다. 이를 통해 플라비올린과 6-메틸살리실산 등 M-CoA 유래 화합물의 생산성이 향상되었습니다.</p>
+        <p><strong>Why it matters:</strong> 이종 경로 도입을 통한 전역적 대사 재구성으로 폴리케타이드 전구체 공급을 극대화하는 새로운 대사공학 전략을 보여줍니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -94,26 +50,86 @@
       ]]></description>
     </item>
     <item>
-      <title>[논문] Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models</title>
+      <title>[논문] 인간 조직 모델에서 기능적 활성을 갖는 생체활성 GLP-1 유사체 생산 플랫폼으로서의 합성 세포</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43189009/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1002/smll.77154</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Cell-Free &amp; Tools</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · Small (2026-12-15)</p>
-        <p>The ability to engineer synthetic systems that autonomously produce bioactive molecules represents a central goal in advanced materials and synthetic biology. Here, synthetic cells (SCs) are explored as autonomous, cell-free platforms capable of producing antidiabetic proteins that functionally interact with human tissues. Current pharmacological approaches for type 2 diabetes include GLP-1 receptor agonists, such as exenatide, which promote glucose-dependent insulin secretion. Building on this therapeutic paradigm, SCs were engineered to synthesize exenatide-derived proteins, including an Fc-fused variant, and their biological activity was evaluated using human-relevant in vitro and ex vivo models. Results demonstrated that SC-produced proteins retain the ability to activate the GLP-1 receptor, as demonstrated by bioluminescence resonance energy transfer (BRET)-based signaling assays, and maintain functionality after permeation through intestinal epithelial monolayers derived from human intestinal organoids. Importantly, SC-derived antidiabetic proteins induced glucose-dependent insulin secretion in primary human pancreatic islets without compromising islet integrity. These findings demonstrate that SCs can generate bioactive therapeutic proteins and elicit physiologically relevant endocrine responses in human tissue models, establishing a functional link between synthetic biomaterials and complex biological outcomes.</p>
+        <p><em>Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models</em></p>
+        <p>무세포(cell-free) 기반의 합성 세포(SC)를 공학적으로 설계하여 제2형 당뇨병 치료제인 GLP-1 수용체 작용제(엑세나타이드 및 Fc 융합 변이체)를 자율적으로 생산하도록 했습니다. 합성 세포가 생산한 단백질은 인간 장 오가노이드 유래 상피 단층을 투과한 후에도 GLP-1 수용체 활성화 기능을 유지했으며, 일차 인간 췌장 소도에서 포도당 의존적 인슐린 분비를 유도했습니다.</p>
+        <p><strong>Why it matters:</strong> 합성 세포가 단순 단백질 합성을 넘어 인간 조직 모델에서 실제 생리학적 내분비 반응을 유도할 수 있는 치료용 플랫폼임을 입증했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] Volatile metabolomics, transcriptomics, and machine learning to develop Bacillus-based whole-cell biosensors for early warning of Aspergillus flavus contamination and AFB1 threshold exceedance in maize</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43186295/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.foodchem.2026.152638</guid>
+      <title>[논문] 유전적으로 암호화된 살리실알데하이드 탄두를 이용한 가역적 공유결합 단백질-단백질 상호작용 공학</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43183035/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1021/jacs.6c23464</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
+      <category>Protein &amp; Bio-AI</category>
       <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Food Chem (2026-12-14)</p>
-        <p>Aflatoxin B1 (AFB1) contamination by Aspergillus flavus threatens food safety and public health. Herein, we developed a spore-forming Bacillus-based whole-cell biosensor array for early detection of A. flavus contamination and prediction of subsequent AFB1 threshold exceedance in maize. Volatile metabolomics tentatively identified styrene and 2-hexyl-1-octanol as early A. flavus infection-associated markers across three maize varieties. Guided by transcriptomics, 20 biosensors were constructed and 8 responsive strains were selected for the array. Using 60 samples from one maize variety (30 infected and 30 uninfected), random forest models combining responses at 2 and 3 days post-inoculation (dpi) achieved internal-validation AUCs of 0.957 for infection classification and 0.963 for predicting AFB1 threshold exceedance (5 μg/kg) at 5 dpi. After 1 month of room-temperature storage as spores, the biosensors retained high sensitivity (&lt;1 μg/kg) and concentration-response patterns comparable to those observed before sporulation. However, the limited sample size, single-variety evaluation, and lack of external validation limit generalizability. Future studies should evaluate larger, more diverse maize datasets and independently validate both models.</p>
+        <p><strong>출처:</strong> PubMed · J Am Chem Soc (2026-12-14)</p>
+        <p><em>Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead</em></p>
+        <p>기존의 비가역적 공유결합 단백질 약물의 한계를 넘어, 근접 유도 가역적 공유결합 단백질-단백질 상호작용(PPI)을 구현했습니다. 살리실알데하이드 기반 비정규 아미노산(SaY)을 유전적으로 도입해 GFP 및 EGFR 결합 나노바디를 재설계한 결과, 표적 라이신 잔기와의 가역적 쉬프 염기(Schiff base) 형성을 통해 특이성 손실 없이 결합 친화도를 약 100배 향상시켰습니다.</p>
+        <p><strong>Why it matters:</strong> 비정규 아미노산을 이용해 단백질 상호작용의 친화도와 지속 시간을 정밀하게 제어할 수 있는 가역적 공유결합 단백질 공학 기술을 제시했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 락토오스로부터 효율적인 3-푸코실락토오스 생산을 위한 대장균의 다중 모듈 대사공학</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186773/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.biortech.2026.136492</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Bioresour Technol (2026-12-14)</p>
+        <p><em>Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose</em></p>
+        <p>대장균에서 프리바이오틱스 및 면역조절 기능을 가진 모유 올리고당 3-푸코실락토오스(3-FL)의 생산성을 높이기 위해 기질 이용, 이종 효소 선별, 유전체 공학을 결합했습니다. ebgAC 결실, 신규 ManA1 효소의 RBS 최적화, 푸코실트랜스퍼라아제-유출 모듈의 다중 복제 유전체 통합 등을 순차적으로 적용했습니다. 최종 균주 BEYA100M3-A는 3L 발효조 유가식 배양에서 96.55 g/L의 3-FL과 0.95 mol/mol의 높은 수율을 달성했습니다.</p>
+        <p><strong>Why it matters:</strong> 기능성 모유 올리고당인 3-FL의 산업적 대량 생산을 위한 고효율 미생물 세포공장 구축 전략을 제시합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 중심 규조류 Chaetoceros muelleri의 유전공학 툴박스를 확장하는 내인성 조절 요소 및 세포 소기관 마커</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43183132/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1021/acssynbio.6c00637</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · ACS Synth Biol (2026-12-14)</p>
+        <p><em>Endogenous Regulatory Elements and Subcellular Markers Expand Genetic Engineering Toolbox for the Centric Diatom Chaetoceros muelleri</em></p>
+        <p>규조류 Chaetoceros muelleri를 합성생물학 플랫폼으로 활용하기 위해 4종의 소형 프로모터와 5종의 양방향 프로모터(Dp1-Dp5)를 발굴하고 검증했습니다. 발굴된 프로모터를 이용해 엽록체 표적 Δ12 지방산 불포화효소를 발현시켜 C16 다중불포화지방산 생산을 증가시켰으며, 주요 세포 소기관을 구별할 수 있는 GFP 융합 마커 프레임워크도 구축했습니다.</p>
+        <p><strong>Why it matters:</strong> 생태적·산업적으로 중요한 미세조류인 규조류의 대사공학 및 기능유전체학 연구를 위한 기초 유전공학 도구를 확장했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 다중 기질 접착제로서 홍합 족사 단백질 Mfp151의 재조합 생합성을 위한 대장균 대사공학</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186772/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.biortech.2026.136493</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Bioresour Technol (2026-12-14)</p>
+        <p><em>Metabolic engineering of Escherichia coli for recombinant biosynthesis of mussel foot protein Mfp151 as a multi-substrate adhesive</em></p>
+        <p>생체접착제인 홍합 족사 단백질 Mfp151을 고수율로 생산하기 위해 전사·번역·구조적 발현 최적화와 함께 아미노산(티로신, 라이신, 프롤린) 자가 공급 대사공학을 대장균에 적용했습니다. 5L 발효조에서 용존산소 피드백 유가식 배양을 통해 2.23 g/L의 Mfp151을 생산했으며, 이후 티로시나아제 처리를 통해 DOPA로 전환된 dMfp151의 향상된 접착력을 확인했습니다.</p>
+        <p><strong>Why it matters:</strong> 자연 추출 수율이 극히 낮은 고부가가치 생체접착 소재 단백질의 미생물 기반 대량 생산 가능성을 입증했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 경로 연결: 메탄올 자화 효모의 에너지 및 산화환원 상호작용</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43183102/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1093/femsyr/foag068</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · FEMS Yeast Res (2026-12-14)</p>
+        <p><em>Connecting pathways: Energy and redox interplay in methylotrophic yeasts</em></p>
+        <p>메탄올을 탄소원 및 에너지원으로 사용하는 메탄올 자화 효모의 에너지 대사, 환원력(NADH 등) 및 ATP 생성과 중심 탄소 대사 간의 복잡한 상호작용을 고찰한 리뷰입니다. 모델 효모인 Saccharomyces cerevisiae의 조절 원리를 메탄올 자화 효모에 그대로 일반화할 수 없으며, 종별 산화환원 균형과 탄소 흐름 조절 네트워크의 차이가 존재함을 강조합니다.</p>
+        <p><strong>Why it matters:</strong> 지속 가능한 바이오공정의 핵심 숙주인 메탄올 자화 효모의 합리적 균주 설계를 위해 반드시 고려해야 할 에너지·산화환원 대사 특성을 정리했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -142,6 +158,20 @@
         <p><em>FAMU receives $10 million Department of War grant to advance biomanufacturing, strengthen STEM workforce</em></p>
         <p>플로리다 A&amp;M 대학교(FAMU)가 바이오제조 역량 강화와 STEM 인력 양성을 목적으로 미국 국방부(Department of War)로부터 1,000만 달러 규모의 연구 지원금을 확보했습니다.</p>
         <p><strong>Why it matters:</strong> 미국 정부가 국방 및 안보 관점에서 바이오제조 인프라와 전문 인력 확보에 대규모 투자를 지속하고 있음을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 옥수수 내 Aspergillus flavus 오염 및 AFB1 기준치 초과 조기 경보를 위한 바실러스 기반 전세포 바이오센서 개발</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43186295/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1016/j.foodchem.2026.152638</guid>
+      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Food Chem (2026-12-14)</p>
+        <p><em>Volatile metabolomics, transcriptomics, and machine learning to develop Bacillus-based whole-cell biosensors for early warning of Aspergillus flavus contamination and AFB1 threshold exceedance in maize</em></p>
+        <p>휘발성 대사체학, 전사체학 및 머신러닝을 결합하여 옥수수의 아플라톡신 B1(AFB1) 오염을 조기에 탐지하는 포자 형성 바실러스 기반 전세포 바이오센서 어레이를 개발했습니다. 8종의 반응성 균주를 선별해 랜덤 포레스트 모델에 적용한 결과, 감염 분류(AUC 0.957)와 기준치 초과 예측(AUC 0.963)에서 높은 정확도를 보였으며 포자 상태로 실온에서 1개월 보관 후에도 민감도를 유지했습니다.</p>
+        <p><strong>Why it matters:</strong> 실온 보관이 가능한 포자 기반 전세포 바이오센서와 AI 모델을 결합해 현장 적용성이 높은 식품 안전 조기 경보 시스템을 제시했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -187,74 +217,58 @@
       ]]></description>
     </item>
     <item>
-      <title>[논문] Functionalized Graphene Oxide Nanocarriers for Plasmid DNA Delivery to Plants: Protoplast, Seedling, and Leaf Transformation</title>
+      <title>[논문] 식물 플라스미드 DNA 전달을 위한 기능화된 산화그래핀 나노전달체: 원형질체, 유묘 및 잎 형질전환</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43186133/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1021/acsami.6c15366</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Genome &amp; CRISPR</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · ACS Appl Mater Interfaces (2026-12-14)</p>
-        <p>This study investigates the use of graphene oxide (GO) functionalized with various polymers, polyethylene glycol (PEG), polyethyleneimine (PEI), and chitosan (CS), as carriers for Cas9 protein and plasmid DNA delivery to plants. GO conjugates were synthesized and their size, surface charge, and DNA loading capacity were characterized. The DNA loading efficiency was significantly enhanced in the positively charged polymers, GO-PEI and GO-CS, which could load up to 82% and 90% of gfp-encoding plasmid, respectively. GO-PEG and GO-CS exhibited larger hydrodynamic sizes (12 and 6 µm, respectively) and no clearly detectable GFP expression in preliminary protoplast transfection assays, whereas GO-PEI (920 nm) showed detectable GFP expression and was therefore selected for subsequent experiments. Gene delivery via the graphene nanocarrier was demonstrated in Arabidopsis thaliana (Arabidopsis), Nicotiana benthamiana (benth), and Spinacia oleracea (spinach) protoplasts, seedlings, and leaves by GFP fluorescence and qPCR. Transmission electron microscopy (TEM) revealed electron-dense structures in GO-PEI-treated plant tissues, providing additional morphological observations of potential nanocarrier-plant cell interactions. Furthermore, analysis of stress-responsive biomarker genes and chlorophyll contents in Arabidopsis seedlings treated with GO-PEI-plasmid DNA complexes revealed no significant alterations in their expression and quantity, suggesting minimal treatment-induced cellular stress under the tested conditions. Molecular dynamics simulations further demonstrated that PEI functionalization enhances the structural stability and binding affinity of pectin to GO, supporting the experimentally observed improved interaction of GO-PEI with the plant cell wall. These findings…</p>
+        <p><em>Functionalized Graphene Oxide Nanocarriers for Plasmid DNA Delivery to Plants: Protoplast, Seedling, and Leaf Transformation</em></p>
+        <p>PEG, PEI, 키토산 등으로 기능화된 산화그래핀(GO) 나노전달체를 합성하여 식물에 Cas9 단백질과 플라스미드 DNA를 전달하는 효율을 평가했습니다. 양전하를 띤 GO-PEI(920 nm)는 82%의 높은 DNA 담지 효율을 보였으며, 애기장대, 담배, 시금치의 원형질체·유묘·잎에서 유의미한 스트레스 반응 없이 성공적인 GFP 유전자 전달 및 발현을 입증했습니다.</p>
+        <p><strong>Why it matters:</strong> 식물 유전체 편집 및 형질전환에서 기존 전달 방식의 한계를 극복할 수 있는 생체적합성 나노물질 기반 전달 도구를 제시했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein</title>
+      <title>[논문] 신규 설계 반복 단백질에서 접힘 역학 및 기계적 안정성을 제어하는 단백질 내 계면</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43187596/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1021/acsnano.6c14783</guid>
       <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Protein &amp; Bio-AI</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · ACS Nano (2026-12-14)</p>
-        <p>Protein design has made it possible to generate stable structures with high accuracy, but the principles that determine how designed proteins fold and respond to force remain less understood. Repeat proteins provide a powerful test case because their stability is distributed across modular structural units and nearest-neighbor interfaces rather than concentrated in a single hydrophobic core. Here, we used single-molecule optical tweezers, intramolecular cross-linking, and molecular dynamics simulations to dissect the folding landscape of DHR14R, a de novo designed helical repeat protein with a deep-learning-redesigned sequence. By introducing site-specific intramolecular cross-links, we imposed defined boundary conditions on the repeat array and directly manipulated its mechanical folding pathway. DHR14R unfolds reversibly from its mechanically weakest boundary, the N-terminus, through a series of discrete intermediates. Refolding begins with the formation of a three-helix seed rather than a complete two-helix repeat, showing that the structural repeat is not the elementary cooperative folding unit. Preformed terminal interfaces accelerate folding, indicating that seed formation is rate-limiting. Stabilizing both termini eliminates the low-force terminal-fraying pathway and forces disruption of internal interfaces, increasing mechanical stability more than 2-fold. Together, these results show that mechanical stability in a modular repeat protein is pathway-limited rather than simply determined by local structure stability. Eliminating weak boundary pathways can reroute the pathway and expose a much higher mechanical rupture barrier. This establishes intramolecular cross-linking as a strategy for rationally reshaping folding landscapes in designed proteins.</p>
+        <p><em>Intra-Protein Interfaces Control Folding Dynamics and Mechanical Stability in a De Novo Designed Repeat Protein</em></p>
+        <p>단일분자 광학 핀셋, 분자 내 가교 및 분자동역학 시뮬레이션을 이용해 딥러닝으로 재설계된 반복 단백질 DHR14R의 접힘 경로와 기계적 안정성을 분석했습니다. N-말단에서 시작되는 가역적 풀림과 3-나선 시드(seed) 형성으로 시작되는 재접힘 메커니즘을 규명했으며, 양 말단 계면을 안정화했을 때 기계적 안정성이 2배 이상 증가함을 확인했습니다.</p>
+        <p><strong>Why it matters:</strong> AI로 설계된 단백질의 구조적 안정성과 기계적 힘에 대한 반응 원리를 분자 수준에서 규명하여 정밀 단백질 설계의 기반을 다졌습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] Sinefungin biosynthesis featuring B12-dependent C-adenosylation and cryptic phosphorylation steps</title>
+      <title>[논문] 비타민 B12 의존적 C-아데노실화 및 숨겨진 인산화 단계를 특징으로 하는 시네펀진 생합성</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43189964/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.1002/mlf2.70126</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
       <category>Metabolic Engineering</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · mLife (2026-12-15)</p>
-        <p>Sinefungin (SFN) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing C-C bond. Here, we decipher the mechanism for SFN biosynthesis. We demonstrate that SfnI, SfnB, SfnH, SfnC, and SfnE individually function as adenosyltransferase, a B12-dependent radical S-adenosylmethionine (SAM) enzyme, phosphotransferase, arginase, and phosphatase, which orchestrate the relay reactions leading to SFN biosythesis. Remarkably, we determine that SfnB (SffB) utilizes an unusual B12-dependent mechanism to catalyze C-C bond construction for C-adenosylation of l-arginine, with adenosylcobalamin (AdoCbl) as the direct precursor of the adenosyl moiety. These results expand the enzymatic knowledge regarding natural product biosynthesis, and set the basis for rational mining of other SFN-related antibiotics.</p>
+        <p><em>Sinefungin biosynthesis featuring B12-dependent C-adenosylation and cryptic phosphorylation steps</em></p>
+        <p>항진균·항바이러스 활성을 지닌 천연물 시네펀진(SFN)의 생합성 경로와 관여 효소들(SfnI, SfnB, SfnH, SfnC, SfnE)의 기능을 규명했습니다. 특히 SfnB가 아데노실코발라민(AdoCbl)을 직접적인 전구체로 사용하는 독특한 비타민 B12 의존적 라디칼 SAM 메커니즘을 통해 L-아르기닌의 C-아데노실화(C-C 결합 형성)를 촉매함을 밝혔습니다.</p>
+        <p><strong>Why it matters:</strong> 독특한 C-C 결합을 형성하는 신규 B12 의존적 효소 메커니즘을 규명하여 관련 항생제 생합성 경로 발굴 및 효소 공학의 토대를 마련했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] Editorial: Evolutionary dynamics, functional variation and application of plant organellar genome, volume II</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43189400/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.3389/fpls.2026.2056304</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Front Plant Sci (2026-12-15)</p>
-        <p></p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Toward an AI-enabled multi-omics-to-design framework for livestock Science</title>
+      <title>[논문] 축산 과학을 위한 AI 기반 다중오믹스-설계(MoD) 프레임워크를 향하여</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43189394/</link>
       <guid isPermaLink="false">2026-12-16:doi:10.3389/fphar.2026.1946658</guid>
       <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Front Pharmacol (2026-12-15)</p>
-        <p>Multi-omics has enabled livestock scientists to map associations among genetic variation, gene expression, microbial functions, metabolites, and economically important traits. However, most multi-omics discoveries remain difficult to translate into molecular interventions because association signals rarely specify causal and designable targets. Here, we propose an AI-enabled Multi-Omics-to-Design (MoD) framework that links multi-omics discovery, causal prioritization, structural interpretation, generative molecular design, and staged experimental validation. MoD is presented as a conceptual and engineering roadmap rather than evidence that an end-to-end livestock pipeline already exists. Its central requirement is an explicit translation chain from association signal to causal target, sequence-defined molecule, designable functional site, candidate intervention, and measurable phenotype. By standardizing these hand-offs, MoD may provide a shared logic for precision breeding, disease control, microbiome engineering, intelligent nutrition, and low-emission livestock production. Because its endpoint is a candidate molecular intervention whose efficacy and safety must be established through staged, drug-development-style assays, MoD is positioned here as a decision-support framework for veterinary pharmacology and food-animal intervention development, not for animal breeding alone. Two independent qualification gates (causal qualification and designability qualification) separate a statistical association from a designable molecular target, and explicit decision gates, uncertainty checkpoints and feedback arcs make every module hand-off auditable.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Engineering Reversible Covalent Protein-Protein Interactions with a Genetically Encoded Salicylaldehyde Warhead</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43183035/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1021/jacs.6c23464</guid>
-      <pubDate>Mon, 14 Dec 2026 00:00:00 +0000</pubDate>
       <category>Protein &amp; Bio-AI</category>
       <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Am Chem Soc (2026-12-14)</p>
-        <p>Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized Schiff base with Lys ε-amine (Kd = 1.42 × 10-2 M). Then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (SaY) into proteins, two nanobodies, binding green fluorescent protein (GFP) and epidermal growth factor receptor (EGFR), respectively, were remodeled to allow proximity-induced Schiff base formation between the warhead and a specific Lys residue on the respective targets. The introduced Schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/Lys Schiff base formation at PPI interfaces. Moreover, the engineered EGFR nanobody (7D12-E44SaY) shows markedly enhanced cellular activity in inhibiting EGF-induced EGFR autophosphorylation. This work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance.</p>
+        <p><strong>출처:</strong> PubMed · Front Pharmacol (2026-12-15)</p>
+        <p><em>Toward an AI-enabled multi-omics-to-design framework for livestock Science</em></p>
+        <p>다중오믹스 데이터를 인과관계 우선순위화, 구조적 해석, 생성형 분자 설계 및 단계적 실험 검증으로 연결하는 AI 기반 &#39;다중오믹스-설계(MoD)&#39; 프레임워크를 제안했습니다. 단순한 육종을 넘어 정밀 육종, 질병 통제, 마이크로바이옴 공학 및 저탄소 축산 등 수의약학 및 식품 동물 개입 개발을 위한 의사결정 지원 로드맵을 제시합니다.</p>
+        <p><strong>Why it matters:</strong> 다중오믹스 발견을 실제 설계 가능한 분자적 개입으로 전환하기 위한 AI 기반 바이오디자인 파이프라인의 개념적 틀을 제공합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -297,6 +311,20 @@
         <p><em>Novo veterans join Danish AI biotech that wants to be pharma’s external discovery arm</em></p>
         <p>노보 노디스크(Novo) 출신의 베테랑 연구진들이 제약사의 외부 신약 발굴(discovery) 파트너 역할을 목표로 하는 덴마크 AI 바이오텍 기업에 합류했습니다. AI 기반 신약 개발 모델과 대형 제약사 출신 인재들의 결합이 주목됩니다.</p>
         <p><strong>Why it matters:</strong> AI 기반 바이오텍과 전통 제약사의 R&amp;D 분업 및 인재 이동 트렌드를 보여주는 사례입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 사탕수수 바이오에탄올 및 바이오디젤 생산에서의 클로스트리디움 기반 바이오리파이너리: 대사 경로, 기질 다양성 및 바이오제품 수율</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43188280/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.1186/s13068-026-02818-7</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Metabolic Engineering</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Biotechnol Biofuels Bioprod (2026-12-15)</p>
+        <p><em>Clostridium-based biorefineries in sugarcane bioethanol and biodiesel production: metabolic pathways, substrate diversity, and bioproduct yields</em></p>
+        <p>바이오에탄올 및 바이오디젤 산업에서 대량 발생하는 부산물(목질계 바이오매스, 비나스, 조글리세롤 등)을 고부가가치 화합물로 전환하는 클로스트리디움(Clostridium) 기반 바이오리파이너리를 고찰한 리뷰입니다. C1부터 C6까지 다양한 탄소원을 동화하는 클로스트리디움의 산 생성 및 용매 생성 대사 경로와 공정 성능을 비교 분석했습니다.</p>
+        <p><strong>Why it matters:</strong> 바이오연료 산업 폐기물의 자원화와 지속 가능한 순환 바이오경제 구현을 위한 클로스트리디움 생물공정의 잠재력을 정리했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -438,6 +466,20 @@
       ]]></description>
     </item>
     <item>
+      <title>[논문] 사설: 식물 세포소기관 유전체의 진화적 역학, 기능적 변이 및 응용, 제2권</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43189400/</link>
+      <guid isPermaLink="false">2026-12-16:doi:10.3389/fpls.2026.2056304</guid>
+      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Front Plant Sci (2026-12-15)</p>
+        <p><em>Editorial: Evolutionary dynamics, functional variation and application of plant organellar genome, volume II</em></p>
+        <p>Frontiers in Plant Science에 게재된 사설로, 식물 세포소기관(엽록체, 미토콘드리아 등) 유전체의 진화적 역학, 기능적 변이 및 생명공학적 응용에 관한 특집호(제2권)의 핵심 맥락을 소개합니다.</p>
+        <p><strong>Why it matters:</strong> 식물 합성생물학 및 대사공학에서 중요한 역할을 하는 세포소기관 유전체 연구의 최신 동향을 조망합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[뉴스] 아일랜드 MTU, 현지 생명과학 산업 수요에 맞춘 신규 생명과학 학위 과정 개설</title>
       <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNQUszVl8xZTg5aUF3TW93QVB3MzdONlRhWkZrSVBBSzRJOVV2SDVkQlcxVGhsR1hWSDZWRUdpU1E0Z1R6QnVIS2FUaDkwZkZtLWY5eVl3cXRJZDdlTGhXYVQ3aC1vVnFOSDZxZTdZM25VUzh0T25CcU1CSkRRdjFRY2RhOGY4OEhpaFhVWTRSSlloeGR6Y21jbDdUclF3Zw?oc=5</link>
       <guid isPermaLink="false">2026-12-16:url:1408d272b52702</guid>
@@ -476,18 +518,6 @@
         <p><em>The Cas12 Protein Market Is Projected to Grow to $4.65 Billion by 2030</em></p>
         <p>openPR.com에 따르면 Cas12 단백질 시장이 2030년까지 46억 5,000만 달러 규모로 성장할 것으로 예측됩니다. Cas9 외에 다양한 CRISPR-Cas 시스템(Cas12 등)의 진단 및 유전자 편집 활용도가 높아지고 있음을 반영합니다.</p>
         <p><strong>Why it matters:</strong> 유전자 편집 및 분자진단 분야에서 Cas12 기반 도구들의 상업적 수요 증가를 확인할 수 있습니다.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Clostridium-based biorefineries in sugarcane bioethanol and biodiesel production: metabolic pathways, substrate diversity, and bioproduct yields</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43188280/</link>
-      <guid isPermaLink="false">2026-12-16:doi:10.1186/s13068-026-02818-7</guid>
-      <pubDate>Tue, 15 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Biotechnol Biofuels Bioprod (2026-12-15)</p>
-        <p>BACKGROUND: The global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. Bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic biomass, vinasse, and crude glycerol-whose valorization remains both an economic and environmental challenge. Within this context, Clostridium species emerge as exceptionally versatile biocatalysts, capable of assimilating carbon sources ranging from C1 (CO2) to C6 (glucose) and producing a broad spectrum of industrially relevant compounds. Despite considerable progress, a comprehensive assessment of how Clostridium-based bioprocesses can be integrated into bioethanol and biodiesel biorefineries-covering substrate diversity, metabolic pathways, and comparative bioprocess performance-remains needed. MAIN BODY: This review examines the role of Clostridium species as biocatalysts for valorizing the main byproducts of the bioethanol and biodiesel industries. For the bioethanol sector, we address the fermentation of lignocellulose-derived carbohydrates (C5 and C6 sugars from sugarcane bagasse and straw) and vinasse, detailing the acidogenic and solventogenic metabolic phases and the central biochemical pathways leading to hydrogen, butyric acid, acetic acid, and butanol. For the biodiesel sector, we review the fermentation of crude glycerol by Clostridium butyricum, Clostridium pasteurianum, and Clostridium beijerinckii, covering the reductive and oxidative metabolic branches that yield 1,3-propanediol, hydrogen, and butanol. Comparative analysis of yield and productivity data across species, reactor…</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-16.html">SynBio Daily 2026-12-16 브리핑에서 보기</a></p>
       ]]></description>
     </item>

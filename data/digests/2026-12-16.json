@@ -1,27 +1,27 @@
 {
   "date": "2026-12-16",
-  "generated_at": "2026-12-16T16:21:51+09:00",
+  "generated_at": "2026-12-16T19:13:54+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "대사공학 및 합성세포 분야에서는 대장균 다중 모듈 엔지니어링을 통한 3-푸코실락토오스(3-FL) 고효율 생산과 인간 조직 모델에서 활성을 띤 GLP-1 유사체 생산용 합성세포 플랫폼 연구가 주목받았습니다.",
-    "유전자 회로 및 바이오센서 도구 측면에서는 배아줄기세포(ESC) 내 이중 랜딩 패드 기반 유전자 회로 스크리닝 시스템(KELPE)과 머신러닝을 결합한 바실러스 기반 전세포 바이오센서가 제시되었습니다.",
-    "산업계에서는 프로티나의 AI 바이오파운드리 북미 시장 공략 및 트위스트와의 PoC 공개, CRISPR Therapeutics의 임상 성과, 상업적 규모의 연속 바이오제조(Continuous Biomanufacturing) 전환 흐름이 두드러졌습니다."
+    "단백질 및 세포 공학 분야에서는 가역적 공유결합 기반 단백질-단백질 상호작용(PPI) 설계, 배아줄기세포용 이중 랜딩 패드(KELPE), 무세포 합성 세포 기반 GLP-1 생산 등 정밀 제어 플랫폼 연구가 두드러졌습니다.",
+    "대사공학 분야에서는 Pseudomonas putida의 전역적 대사 재구성을 통한 말로닐-CoA 증대, 대장균을 활용한 고수율 3-푸코실락토오스 및 홍합 접착 단백질 생산 등 산업적 생산성 향상 성과가 이어졌습니다.",
+    "산업계에서는 프로티나의 AI 바이오파운드리 북미 진출 및 트위스트와의 PoC 공개, 연속 바이오제조의 상업화, 국방·임상 분야의 바이오텍 투자 및 성과가 주목받았습니다."
   ],
   "top_picks": [
     {
-      "item_id": "doi:10.1016/j.biortech.2026.136492",
-      "title": "Multi-module metabolic engineering of Escherichia coli for efficient 3-fucosyllactose production from lactose",
-      "reason": "다중 모듈 대사공학을 통해 대장균에서 고부가가치 모유 올리고당인 3-푸코실락토오스(3-FL)를 고효율로 생산한 오늘의 최고 중요도 논문입니다."
+      "item_id": "doi:10.1021/jacs.6c23464",
+      "title": "유전적으로 암호화된 살리실알데하이드 탄두를 이용한 가역적 공유결합 단백질-단백질 상호작용 공학",
+      "reason": "비정규 아미노산 도입을 통해 특이성 손실 없이 단백질 결합 친화도를 약 100배 향상시킨 가역적 공유결합 PPI 공학 기술입니다."
     },
     {
       "item_id": "doi:10.1002/smll.77154",
-      "title": "Synthetic Cells as Platforms for Production of Bioactive GLP-1 Analogs With Functional Activity in Human Tissue Models",
-      "reason": "합성세포(Synthetic Cells)를 자율적 생산 플랫폼으로 활용해 인간 조직 모델에서 생리활성을 입증한 GLP-1 유사체를 생산한 혁신적인 연구입니다."
+      "title": "인간 조직 모델에서 기능적 활성을 갖는 생체활성 GLP-1 유사체 생산 플랫폼으로서의 합성 세포",
+      "reason": "무세포 기반 합성 세포로 당뇨병 치료제 GLP-1 유사체를 자율 생산하고 인간 장 오가노이드 및 췌장 소도에서 실제 생체 활성을 입증한 혁신적 연구입니다."
     },
     {
       "item_id": "url:23fd1cde920643",
       "title": "프로티나, ‘AET 2026’서 AI 바이오파운드리 북미 시장 공략…트위스트와 PoC 첫 공개",
-      "reason": "국내 기업 프로티나가 AET 2026에서 AI 바이오파운드리 서비스와 트위스트 바이오사이언스와의 PoC 결과를 최초 공개하며 북미 시장 진출을 본격화한 주요 산업 뉴스입니다."
+      "reason": "프로티나가 AET 2026에서 AI 바이오파운드리 플랫폼과 트위스트 바이오사이언스와의 개념증명(PoC) 결과를 공개하며 북미 시장 공략을 본격화했습니다."
     }
   ],
   "overview_fallback": false,
@@ -43,17 +43,18 @@
         "e. coli",
         "bioreactor"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "락토오스로부터 효율적인 3-푸코실락토오스 생산을 위한 대장균의 다중 모듈 대사공학",
+      "ko_summary": "대장균에서 프리바이오틱스 및 면역조절 기능을 가진 모유 올리고당 3-푸코실락토오스(3-FL)의 생산성을 높이기 위해 기질 이용, 이종 효소 선별, 유전체 공학을 결합했습니다. ebgAC 결실, 신규 ManA1 효소의 RBS 최적화, 푸코실트랜스퍼라아제-유출 모듈의 다중 복제 유전체 통합 등을 순차적으로 적용했습니다. 최종 균주 BEYA100M3-A는 3L 발효조 유가식 배양에서 96.55 g/L의 3-FL과 0.95 mol/mol의 높은 수율을 달성했습니다.",
+      "why_it_matters": "기능성 모유 올리고당인 3-FL의 산업적 대량 생산을 위한 고효율 미생물 세포공장 구축 전략을 제시합니다.",
+      "category": "metabolic-eng",
       "tags": [
+        "3-FL",
+        "E. coli",
         "metabolic engineering",
-        "genome engineering",
-        "e. coli"
+        "HMO"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1242/dev.205757",
@@ -70,16 +71,18 @@
         "synthetic biology",
         "genetic circuit"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "KELPE: 합성 유전자 회로의 효율적 스크리닝을 가능하게 하는 넉인 교환형 이중 랜딩 패드 배아줄기세포",
+      "ko_summary": "배아줄기세포(ESC)에서 유전자 침묵(silencing) 없이 안정적으로 합성 유전자 회로를 프로토타이핑하기 위해 두 개의 절연된 유전체 랜딩 패드를 갖춘 KELPE 세포주를 개발했습니다. 이를 통해 세포 간 상호작용을 보고하는 PUFFFIN ESC와 리간드 비의존적 발현을 없앤 새로운 synNotch 수용체 ESC를 최적화했습니다. 또한 송신자 세포와의 상호작용 시 독소를 발현해 세포 사멸을 유도하는 합성 회로 구문을 성공적으로 시연했습니다.",
+      "why_it_matters": "발생학적으로 유의미한 줄기세포 모델에서 유전자 회로를 공정하고 안정적으로 비교·스크리닝할 수 있는 표준 플랫폼을 제공합니다.",
       "category": "genome-crispr",
       "tags": [
-        "synthetic biology",
-        "genetic circuit"
+        "synthetic gene circuit",
+        "ESC",
+        "landing pad",
+        "synNotch"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acssynbio.6c00637",
@@ -96,16 +99,18 @@
         "synthetic biology",
         "metabolic engineering"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "중심 규조류 Chaetoceros muelleri의 유전공학 툴박스를 확장하는 내인성 조절 요소 및 세포 소기관 마커",
+      "ko_summary": "규조류 Chaetoceros muelleri를 합성생물학 플랫폼으로 활용하기 위해 4종의 소형 프로모터와 5종의 양방향 프로모터(Dp1-Dp5)를 발굴하고 검증했습니다. 발굴된 프로모터를 이용해 엽록체 표적 Δ12 지방산 불포화효소를 발현시켜 C16 다중불포화지방산 생산을 증가시켰으며, 주요 세포 소기관을 구별할 수 있는 GFP 융합 마커 프레임워크도 구축했습니다.",
+      "why_it_matters": "생태적·산업적으로 중요한 미세조류인 규조류의 대사공학 및 기능유전체학 연구를 위한 기초 유전공학 도구를 확장했습니다.",
       "category": "genome-crispr",
       "tags": [
-        "synthetic biology",
-        "metabolic engineering"
+        "diatom",
+        "promoter",
+        "genetic toolbox",
+        "Chaetoceros muelleri"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.tibtech.2026.11.014",
@@ -122,16 +127,18 @@
         "synthetic biology",
         "chassis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "이종 메틸말로닐-CoA 경로에 의한 전역적 대사 재구성을 통해 Pseudomonas putida의 말로닐-CoA 가용성 향상",
+      "ko_summary": "폴리케타이드 생산 숙주인 Pseudomonas putida에 이종 메틸말로닐-CoA(MM-CoA) 생합성 오페론을 도입하여 세포 내 말로닐-CoA(M-CoA) 수준을 높였습니다. 다중오믹스 분석 결과, MM-CoA 오페론 발현이 지방산 분해를 상향 조절하여 대사 흐름을 전역적으로 재구성함으로써 M-CoA 가용성을 증대시키는 것으로 나타났습니다. 이를 통해 플라비올린과 6-메틸살리실산 등 M-CoA 유래 화합물의 생산성이 향상되었습니다.",
+      "why_it_matters": "이종 경로 도입을 통한 전역적 대사 재구성으로 폴리케타이드 전구체 공급을 극대화하는 새로운 대사공학 전략을 보여줍니다.",
       "category": "metabolic-eng",
       "tags": [
-        "synthetic biology",
-        "chassis"
+        "Pseudomonas putida",
+        "polyketide",
+        "malonyl-CoA",
+        "metabolic rewiring"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.biortech.2026.136493",
@@ -148,16 +155,18 @@
         "metabolic engineering",
         "bioreactor"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "다중 기질 접착제로서 홍합 족사 단백질 Mfp151의 재조합 생합성을 위한 대장균 대사공학",
+      "ko_summary": "생체접착제인 홍합 족사 단백질 Mfp151을 고수율로 생산하기 위해 전사·번역·구조적 발현 최적화와 함께 아미노산(티로신, 라이신, 프롤린) 자가 공급 대사공학을 대장균에 적용했습니다. 5L 발효조에서 용존산소 피드백 유가식 배양을 통해 2.23 g/L의 Mfp151을 생산했으며, 이후 티로시나아제 처리를 통해 DOPA로 전환된 dMfp151의 향상된 접착력을 확인했습니다.",
+      "why_it_matters": "자연 추출 수율이 극히 낮은 고부가가치 생체접착 소재 단백질의 미생물 기반 대량 생산 가능성을 입증했습니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "metabolic engineering",
-        "bioreactor"
+        "Mfp151",
+        "bioadhesive",
+        "E. coli",
+        "metabolic engineering"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1093/femsyr/foag068",
@@ -175,17 +184,18 @@
         "saccharomyces cerevisiae",
         "strain engineering"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "경로 연결: 메탄올 자화 효모의 에너지 및 산화환원 상호작용",
+      "ko_summary": "메탄올을 탄소원 및 에너지원으로 사용하는 메탄올 자화 효모의 에너지 대사, 환원력(NADH 등) 및 ATP 생성과 중심 탄소 대사 간의 복잡한 상호작용을 고찰한 리뷰입니다. 모델 효모인 Saccharomyces cerevisiae의 조절 원리를 메탄올 자화 효모에 그대로 일반화할 수 없으며, 종별 산화환원 균형과 탄소 흐름 조절 네트워크의 차이가 존재함을 강조합니다.",
+      "why_it_matters": "지속 가능한 바이오공정의 핵심 숙주인 메탄올 자화 효모의 합리적 균주 설계를 위해 반드시 고려해야 할 에너지·산화환원 대사 특성을 정리했습니다.",
       "category": "metabolic-eng",
       "tags": [
-        "metabolic engineering",
-        "saccharomyces cerevisiae",
-        "strain engineering"
+        "methylotrophic yeast",
+        "methanol metabolism",
+        "redox balance",
+        "energy metabolism"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1002/smll.77154",
@@ -201,15 +211,18 @@
       "matched_keywords": [
         "synthetic biology"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "인간 조직 모델에서 기능적 활성을 갖는 생체활성 GLP-1 유사체 생산 플랫폼으로서의 합성 세포",
+      "ko_summary": "무세포(cell-free) 기반의 합성 세포(SC)를 공학적으로 설계하여 제2형 당뇨병 치료제인 GLP-1 수용체 작용제(엑세나타이드 및 Fc 융합 변이체)를 자율적으로 생산하도록 했습니다. 합성 세포가 생산한 단백질은 인간 장 오가노이드 유래 상피 단층을 투과한 후에도 GLP-1 수용체 활성화 기능을 유지했으며, 일차 인간 췌장 소도에서 포도당 의존적 인슐린 분비를 유도했습니다.",
+      "why_it_matters": "합성 세포가 단순 단백질 합성을 넘어 인간 조직 모델에서 실제 생리학적 내분비 반응을 유도할 수 있는 치료용 플랫폼임을 입증했습니다.",
       "category": "cell-free-tools",
       "tags": [
-        "synthetic biology"
+        "synthetic cells",
+        "cell-free",
+        "GLP-1",
+        "human organoids"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.foodchem.2026.152638",
@@ -225,15 +238,18 @@
       "matched_keywords": [
         "biosensor"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "cell-free-tools",
+      "ko_title": "옥수수 내 Aspergillus flavus 오염 및 AFB1 기준치 초과 조기 경보를 위한 바실러스 기반 전세포 바이오센서 개발",
+      "ko_summary": "휘발성 대사체학, 전사체학 및 머신러닝을 결합하여 옥수수의 아플라톡신 B1(AFB1) 오염을 조기에 탐지하는 포자 형성 바실러스 기반 전세포 바이오센서 어레이를 개발했습니다. 8종의 반응성 균주를 선별해 랜덤 포레스트 모델에 적용한 결과, 감염 분류(AUC 0.957)와 기준치 초과 예측(AUC 0.963)에서 높은 정확도를 보였으며 포자 상태로 실온에서 1개월 보관 후에도 민감도를 유지했습니다.",
+      "why_it_matters": "실온 보관이 가능한 포자 기반 전세포 바이오센서와 AI 모델을 결합해 현장 적용성이 높은 식품 안전 조기 경보 시스템을 제시했습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "biosensor"
+        "whole-cell biosensor",
+        "Bacillus",
+        "machine learning",
+        "aflatoxin"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acsami.6c15366",
@@ -249,15 +265,18 @@
       "matched_keywords": [
         "cas9"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "식물 플라스미드 DNA 전달을 위한 기능화된 산화그래핀 나노전달체: 원형질체, 유묘 및 잎 형질전환",
+      "ko_summary": "PEG, PEI, 키토산 등으로 기능화된 산화그래핀(GO) 나노전달체를 합성하여 식물에 Cas9 단백질과 플라스미드 DNA를 전달하는 효율을 평가했습니다. 양전하를 띤 GO-PEI(920 nm)는 82%의 높은 DNA 담지 효율을 보였으며, 애기장대, 담배, 시금치의 원형질체·유묘·잎에서 유의미한 스트레스 반응 없이 성공적인 GFP 유전자 전달 및 발현을 입증했습니다.",
+      "why_it_matters": "식물 유전체 편집 및 형질전환에서 기존 전달 방식의 한계를 극복할 수 있는 생체적합성 나노물질 기반 전달 도구를 제시했습니다.",
       "category": "genome-crispr",
       "tags": [
-        "cas9"
+        "graphene oxide",
+        "plant transformation",
+        "nanocarrier",
+        "gene delivery"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acsnano.6c14783",
@@ -273,15 +292,18 @@
       "matched_keywords": [
         "protein design"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "신규 설계 반복 단백질에서 접힘 역학 및 기계적 안정성을 제어하는 단백질 내 계면",
+      "ko_summary": "단일분자 광학 핀셋, 분자 내 가교 및 분자동역학 시뮬레이션을 이용해 딥러닝으로 재설계된 반복 단백질 DHR14R의 접힘 경로와 기계적 안정성을 분석했습니다. N-말단에서 시작되는 가역적 풀림과 3-나선 시드(seed) 형성으로 시작되는 재접힘 메커니즘을 규명했으며, 양 말단 계면을 안정화했을 때 기계적 안정성이 2배 이상 증가함을 확인했습니다.",
+      "why_it_matters": "AI로 설계된 단백질의 구조적 안정성과 기계적 힘에 대한 반응 원리를 분자 수준에서 규명하여 정밀 단백질 설계의 기반을 다졌습니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "protein design"
+        "de novo protein design",
+        "repeat protein",
+        "folding dynamics",
+        "optical tweezers"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1002/mlf2.70126",
@@ -295,15 +317,18 @@
       "abstract": "Sinefungin (SFN) harbors remarkable antifungal, antiviral, and antiparasitic activities, and features a distinctive structure, in which the l-ornithine moiety is linked to adenosine via an intriguing C-C bond. Here, we decipher the mechanism for SFN biosynthesis. We demonstrate that SfnI, SfnB, SfnH, SfnC, and SfnE individually function as adenosyltransferase, a B12-dependent radical S-adenosylmethionine (SAM) enzyme, phosphotransferase, arginase, and phosphatase, which orchestrate the relay reactions leading to SFN biosythesis. Remarkably, we determine that SfnB (SffB) utilizes an unusual B12-dependent mechanism to catalyze C-C bond construction for C-adenosylation of l-arginine, with adenosylcobalamin (AdoCbl) as the direct precursor of the adenosyl moiety. These results expand the enzymatic knowledge regarding natural product biosynthesis, and set the basis for rational mining of other SFN-related antibiotics.",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "비타민 B12 의존적 C-아데노실화 및 숨겨진 인산화 단계를 특징으로 하는 시네펀진 생합성",
+      "ko_summary": "항진균·항바이러스 활성을 지닌 천연물 시네펀진(SFN)의 생합성 경로와 관여 효소들(SfnI, SfnB, SfnH, SfnC, SfnE)의 기능을 규명했습니다. 특히 SfnB가 아데노실코발라민(AdoCbl)을 직접적인 전구체로 사용하는 독특한 비타민 B12 의존적 라디칼 SAM 메커니즘을 통해 L-아르기닌의 C-아데노실화(C-C 결합 형성)를 촉매함을 밝혔습니다.",
+      "why_it_matters": "독특한 C-C 결합을 형성하는 신규 B12 의존적 효소 메커니즘을 규명하여 관련 항생제 생합성 경로 발굴 및 효소 공학의 토대를 마련했습니다.",
       "category": "metabolic-eng",
       "tags": [
-        "PubMed"
+        "sinefungin",
+        "biosynthesis",
+        "B12-dependent enzyme",
+        "natural product"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.3389/fpls.2026.2056304",
@@ -317,15 +342,17 @@
       "abstract": "",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "사설: 식물 세포소기관 유전체의 진화적 역학, 기능적 변이 및 응용, 제2권",
+      "ko_summary": "Frontiers in Plant Science에 게재된 사설로, 식물 세포소기관(엽록체, 미토콘드리아 등) 유전체의 진화적 역학, 기능적 변이 및 생명공학적 응용에 관한 특집호(제2권)의 핵심 맥락을 소개합니다.",
+      "why_it_matters": "식물 합성생물학 및 대사공학에서 중요한 역할을 하는 세포소기관 유전체 연구의 최신 동향을 조망합니다.",
       "category": "genome-crispr",
       "tags": [
-        "PubMed"
+        "plant organellar genome",
+        "evolution",
+        "editorial"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.3389/fphar.2026.1946658",
@@ -341,15 +368,18 @@
       "matched_keywords": [
         "microbiome engineering"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "therapeutics-app",
+      "ko_title": "축산 과학을 위한 AI 기반 다중오믹스-설계(MoD) 프레임워크를 향하여",
+      "ko_summary": "다중오믹스 데이터를 인과관계 우선순위화, 구조적 해석, 생성형 분자 설계 및 단계적 실험 검증으로 연결하는 AI 기반 '다중오믹스-설계(MoD)' 프레임워크를 제안했습니다. 단순한 육종을 넘어 정밀 육종, 질병 통제, 마이크로바이옴 공학 및 저탄소 축산 등 수의약학 및 식품 동물 개입 개발을 위한 의사결정 지원 로드맵을 제시합니다.",
+      "why_it_matters": "다중오믹스 발견을 실제 설계 가능한 분자적 개입으로 전환하기 위한 AI 기반 바이오디자인 파이프라인의 개념적 틀을 제공합니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "microbiome engineering"
+        "AI",
+        "multi-omics",
+        "generative design",
+        "livestock science"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/jacs.6c23464",
@@ -363,15 +393,18 @@
       "abstract": "Proximity-induced covalency is an extremely useful strategy to stabilize protein-protein interactions (PPIs) and has fostered the emergence of covalent protein drugs. However, the engineered covalency in this scenario remains limited to the irreversible mode. Here, we report our efforts in engineering proximity-induced reversible covalent PPIs. First, a theoretical deduction is performed to predict the affinity-enhancing potential of a given reversible covalent warhead, particularly salicylaldehyde, which could form a stabilized Schiff base with Lys ε-amine (Kd = 1.42 × 10-2 M). Then, through genetically encoding a salicylaldehyde-bearing noncanonical amino acid (SaY) into proteins, two nanobodies, binding green fluorescent protein (GFP) and epidermal growth factor receptor (EGFR), respectively, were remodeled to allow proximity-induced Schiff base formation between the warhead and a specific Lys residue on the respective targets. The introduced Schiff base formation is found to be capable of generating real-time ∼100-fold affinity enhancement through prolonging the life span of formed protein complexes without impairing specificity, and notably the magnitude of the obtained affinity enhancement aligns well with the theoretical calculation of proximity-induced salicylaldehyde/Lys Schiff base formation at PPI interfaces. Moreover, the engineered EGFR nanobody (7D12-E44SaY) shows markedly enhanced cellular activity in inhibiting EGF-induced EGFR autophosphorylation. This work should pave the way for utilizing reversible covalent chemistry to design protein-based binders for improved performance.",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "유전적으로 암호화된 살리실알데하이드 탄두를 이용한 가역적 공유결합 단백질-단백질 상호작용 공학",
+      "ko_summary": "기존의 비가역적 공유결합 단백질 약물의 한계를 넘어, 근접 유도 가역적 공유결합 단백질-단백질 상호작용(PPI)을 구현했습니다. 살리실알데하이드 기반 비정규 아미노산(SaY)을 유전적으로 도입해 GFP 및 EGFR 결합 나노바디를 재설계한 결과, 표적 라이신 잔기와의 가역적 쉬프 염기(Schiff base) 형성을 통해 특이성 손실 없이 결합 친화도를 약 100배 향상시켰습니다.",
+      "why_it_matters": "비정규 아미노산을 이용해 단백질 상호작용의 친화도와 지속 시간을 정밀하게 제어할 수 있는 가역적 공유결합 단백질 공학 기술을 제시했습니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "PubMed"
+        "covalent PPI",
+        "noncanonical amino acid",
+        "nanobody",
+        "protein engineering"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1186/s13068-026-02818-7",
@@ -385,15 +418,18 @@
       "abstract": "BACKGROUND: The global transition toward sustainable energy systems has intensified interest in biorefineries capable of converting renewable feedstocks and industrial residues into fuels and value-added chemicals. Bioethanol and biodiesel represent the two largest biofuel industries worldwide, collectively generating massive quantities of byproducts-including lignocellulosic biomass, vinasse, and crude glycerol-whose valorization remains both an economic and environmental challenge. Within this context, Clostridium species emerge as exceptionally versatile biocatalysts, capable of assimilating carbon sources ranging from C1 (CO2) to C6 (glucose) and producing a broad spectrum of industrially relevant compounds. Despite considerable progress, a comprehensive assessment of how Clostridium-based bioprocesses can be integrated into bioethanol and biodiesel biorefineries-covering substrate diversity, metabolic pathways, and comparative bioprocess performance-remains needed. MAIN BODY: This review examines the role of Clostridium species as biocatalysts for valorizing the main byproducts of the bioethanol and biodiesel industries. For the bioethanol sector, we address the fermentation of lignocellulose-derived carbohydrates (C5 and C6 sugars from sugarcane bagasse and straw) and vinasse, detailing the acidogenic and solventogenic metabolic phases and the central biochemical pathways leading to hydrogen, butyric acid, acetic acid, and butanol. For the biodiesel sector, we review the fermentation of crude glycerol by Clostridium butyricum, Clostridium pasteurianum, and Clostridium beijerinckii, covering the reductive and oxidative metabolic branches that yield 1,3-propanediol, hydrogen, and butanol. Comparative analysis of yield and productivity data across species, reactor…",
       "relevance_score": 3.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "사탕수수 바이오에탄올 및 바이오디젤 생산에서의 클로스트리디움 기반 바이오리파이너리: 대사 경로, 기질 다양성 및 바이오제품 수율",
+      "ko_summary": "바이오에탄올 및 바이오디젤 산업에서 대량 발생하는 부산물(목질계 바이오매스, 비나스, 조글리세롤 등)을 고부가가치 화합물로 전환하는 클로스트리디움(Clostridium) 기반 바이오리파이너리를 고찰한 리뷰입니다. C1부터 C6까지 다양한 탄소원을 동화하는 클로스트리디움의 산 생성 및 용매 생성 대사 경로와 공정 성능을 비교 분석했습니다.",
+      "why_it_matters": "바이오연료 산업 폐기물의 자원화와 지속 가능한 순환 바이오경제 구현을 위한 클로스트리디움 생물공정의 잠재력을 정리했습니다.",
       "category": "metabolic-eng",
       "tags": [
-        "PubMed"
+        "Clostridium",
+        "biorefinery",
+        "biofuel byproducts",
+        "metabolic pathways"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.yexmp.2026.105117",
