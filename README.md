@@ -84,8 +84,10 @@ PYTHONPATH=src .venv/bin/python -m synbio_daily --repair --date 2026-12-16
      gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest -F client_payload[skip_if_exists]=true
 
      # Gemini 장애로 요약이 빠진 호만 다시 요약 (수집 없음; date 생략 시 오늘)
-     gh workflow run daily.yml --repo kfri-cjw/synbio-daily -f repair=true
-     gh workflow run daily.yml --repo kfri-cjw/synbio-daily -f repair=true -f date=2026-12-15
+     # contents:write PAT로는 workflow_dispatch가 403이므로 repository_dispatch 사용
+     gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest -F client_payload[repair]=true
+     gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest -F client_payload[repair]=true -f client_payload[date]=2026-12-15
+     # (actions 권한이 있는 토큰·웹 UI에서는) gh workflow run daily.yml -f repair=true -f date=2026-12-15
      ```
    - GitHub Actions 크론 지연에 대비해 매일 한국시간 `06:13`, `06:41`, `07:17`, `07:47`, `08:23`, `10:19` 총 6회 분산 예약되어 있으며, 당일 다이제스트가 발행되면 이후 시도는 3초 만에 자동 스킵됩니다. 단, Gemini가 일부 항목이나 3줄 브리핑을 요약하지 못한 호는 이후 시도가 `--repair`로 다시 요약합니다 (`src/synbio_daily/repair_check.py`가 판정).
 

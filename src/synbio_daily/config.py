@@ -29,6 +29,9 @@ class LLMConfig(BaseModel):
     # Stop starting new per-item batch calls after this many seconds so a Gemini
     # outage cannot push the Actions job past its timeout (the overview call still runs).
     time_budget_sec: int = 600
+    # Per-request HTTP timeout. An overloaded Gemini held one request open for 25+ minutes
+    # (2026-12-16), which no retry budget can interrupt. The slowest success seen took ~191s.
+    request_timeout_sec: int = 240
 
 
 class LimitsConfig(BaseModel):

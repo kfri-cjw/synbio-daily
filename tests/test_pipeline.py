@@ -171,8 +171,11 @@ def test_gemini_hydrogen_summarizer_config_and_output(monkeypatch):
         SimpleNamespace(parsed=overview_resp, text=None),
     ]
 
-    with patch("google.genai.Client", return_value=mock_client):
+    with patch("google.genai.Client", return_value=mock_client) as client_cls:
         model_used, exec_summary, picks, overview_fallback = summarize_with_gemini([item], cfg, use_llm=True)
+
+    # Every request is bounded (HttpOptions.timeout is in milliseconds)
+    assert client_cls.call_args.kwargs["http_options"].timeout == cfg.llm.request_timeout_sec * 1000
 
     assert model_used == "gemini-4-hydrogen"
     assert overview_fallback is False

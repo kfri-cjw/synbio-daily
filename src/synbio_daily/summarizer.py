@@ -327,7 +327,7 @@ def _call_gemini_structured(
     raise RuntimeError(f"Gemini API failed after {attempts} attempt(s): {last_err}")
 
 
-def _new_gemini_client(use_llm: bool):
+def _new_gemini_client(cfg: AppConfig, use_llm: bool):
     """Return (client, "") when Gemini can be used, else (None, fallback label for model_used)."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not use_llm or not api_key:
@@ -336,10 +336,13 @@ def _new_gemini_client(use_llm: bool):
         return None, "fallback (no-llm)"
     try:
         from google import genai
+        from google.genai import types
     except ImportError as exc:
         logger.error("google-genai is not installed: %s", exc)
         return None, "fallback (sdk-missing)"
-    return genai.Client(api_key=api_key), ""
+    # HttpOptions.timeout is in milliseconds; the SDK also sends it to the server as X-Server-Timeout
+    http_options = types.HttpOptions(timeout=cfg.llm.request_timeout_sec * 1000)
+    return genai.Client(api_key=api_key, http_options=http_options), ""
 
 
 def _summarize_batches(client, cfg: AppConfig, items: list[FeedItem], deadline: float) -> int:
@@ -523,7 +526,7 @@ def summarize_with_gemini(
             False,
         )
 
-    client, fallback_label = _new_gemini_client(use_llm)
+    client, fallback_label = _new_gemini_client(cfg, use_llm)
     # Every item gets fallback defaults first, in case the LLM fails or omits an item
     summary, picks = apply_fallback_enrichment(items)
     if client is None:
@@ -559,7 +562,7 @@ def repair_with_gemini(
         logger.info("Digest %s is fully summarized; nothing to repair.", digest.date)
         return None
 
-    client, _ = _new_gemini_client(use_llm)
+    client, _ = _new_gemini_client(cfg, use_llm)
     if client is None:
         return None
 
