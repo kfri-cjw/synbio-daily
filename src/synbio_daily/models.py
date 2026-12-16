@@ -55,6 +55,10 @@ class DailyDigest(BaseModel):
         description="3-bullet Korean overview of today's synthetic biology trends",
     )
     top_picks: list[HighlightPick] = Field(default_factory=list)
+    overview_fallback: bool = Field(
+        default=False,
+        description="True when the Gemini overview call failed and executive_summary/top_picks are heuristic",
+    )
     papers: list[FeedItem] = Field(default_factory=list)
     news: list[FeedItem] = Field(default_factory=list)
 

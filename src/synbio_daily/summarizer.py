@@ -6,12 +6,13 @@ import json
 import logging
 import os
 import time
-from typing import Literal
+from typing import Literal, NamedTuple
 
 from pydantic import BaseModel, Field
 
 from .config import AppConfig
-from .models import FeedItem, HighlightPick
+from .models import DailyDigest, FeedItem, HighlightPick
+from .repair_check import overview_is_fallback
 
 logger = logging.getLogger(__name__)
 
@@ -242,14 +243,34 @@ def apply_fallback_enrichment(
     return summary, picks
 
 
+class SummaryResult(NamedTuple):
+    """What the summarization stage decided for a digest's header section."""
+
+    model_used: str
+    executive_summary: list[str]
+    top_picks: list[HighlightPick]
+    overview_fallback: bool
+
+
+# Waits between attempts of one Gemini call. "503 high demand" spikes outlast a few
+# seconds, so back off harder than the old 2s/4s.
+_RETRY_WAITS_SEC = (10, 30)
+# The overview call gets its own short budget so it still runs after a slow stage 1.
+_OVERVIEW_BUDGET_SEC = 300
+
+
 def _call_gemini_structured(
     client,
     cfg: AppConfig,
     prompt: str,
     response_schema: type[BaseModel],
     max_retries: int = 3,
+    deadline: float | None = None,
 ):
-    """Call Gemini 4 Hydrogen with structured JSON output and exponential backoff."""
+    """Call Gemini 4 Hydrogen with structured JSON output, retrying with backoff.
+
+    `deadline` is a time.monotonic() value: no attempt or wait starts after it.
+    """
     from google.genai import types
 
     config = types.GenerateContentConfig(
@@ -263,7 +284,11 @@ def _call_gemini_structured(
     )
 
     last_err: Exception | None = None
+    attempts = 0
     for attempt in range(1, max_retries + 1):
+        if deadline is not None and time.monotonic() >= deadline:
+            break
+        attempts = attempt
         try:
             response = client.models.generate_content(
                 model=cfg.llm.model,
@@ -277,58 +302,64 @@ def _call_gemini_structured(
             raise ValueError("Empty response from Gemini API")
         except Exception as exc:
             last_err = exc
-            wait_sec = 2**attempt
+            if attempt == max_retries:
+                logger.warning("Gemini API call failed (attempt %d/%d): %s", attempt, max_retries, exc)
+                break
+            wait_sec = _RETRY_WAITS_SEC[min(attempt, len(_RETRY_WAITS_SEC)) - 1]
+            if deadline is not None and time.monotonic() + wait_sec >= deadline:
+                logger.warning(
+                    "Gemini API call failed (attempt %d/%d): %s. LLM time budget exhausted; not retrying.",
+                    attempt,
+                    max_retries,
+                    exc,
+                )
+                break
             logger.warning(
                 "Gemini API call failed (attempt %d/%d): %s. Retrying in %ds...",
                 attempt,
                 max_retries,
                 exc,
+                wait_sec,
             )
-            if attempt < max_retries:
-                time.sleep(wait_sec)
-    raise RuntimeError(f"Gemini API failed after {max_retries} attempts: {last_err}")
+            time.sleep(wait_sec)
+    if last_err is None:
+        raise TimeoutError("LLM time budget exhausted before Gemini could be called")
+    raise RuntimeError(f"Gemini API failed after {attempts} attempt(s): {last_err}")
 
 
-def summarize_with_gemini(
-    items: list[FeedItem],
-    cfg: AppConfig,
-    use_llm: bool = True,
-) -> tuple[str, list[str], list[HighlightPick]]:
-    """Enrich items in-place with Korean summaries via Gemini 4 Hydrogen, with graceful fallback."""
-    if not items:
-        return (
-            "none",
-            ["오늘은 새로 수집된 합성생물학 논문이나 뉴스가 없습니다."],
-            [],
-        )
-
+def _new_gemini_client(use_llm: bool):
+    """Return (client, "") when Gemini can be used, else (None, fallback label for model_used)."""
     api_key = os.getenv("GEMINI_API_KEY", "").strip()
     if not use_llm or not api_key:
         reason = "--no-llm flag" if not use_llm else "GEMINI_API_KEY not set"
         logger.info("Skipping Gemini summarization (%s); applying fallback enrichment.", reason)
-        summary, picks = apply_fallback_enrichment(items)
-        return "fallback (no-llm)", summary, picks
-
+        return None, "fallback (no-llm)"
     try:
         from google import genai
     except ImportError as exc:
         logger.error("google-genai is not installed: %s", exc)
-        summary, picks = apply_fallback_enrichment(items)
-        return "fallback (sdk-missing)", summary, picks
+        return None, "fallback (sdk-missing)"
+    return genai.Client(api_key=api_key), ""
 
-    client = genai.Client(api_key=api_key)
+
+def _summarize_batches(client, cfg: AppConfig, items: list[FeedItem], deadline: float) -> int:
+    """Summarize `items` in place, batch by batch. Returns how many items Gemini summarized."""
     cat_desc = "\n".join(
         f'- "{c.id}": {c.label} ({c.ko_label})' for c in cfg.categories
     )
-
-    # First ensure every item has fallback defaults in case any single item is omitted by LLM
-    apply_fallback_enrichment(items)
     items_by_id = {item.id: item for item in items}
-
     batch_size = max(1, cfg.llm.batch_size)
     summarized_count = 0
 
     for start in range(0, len(items), batch_size):
+        if time.monotonic() >= deadline:
+            logger.error(
+                "LLM time budget (%ds) exhausted; items %d-%d keep fallback text.",
+                cfg.llm.time_budget_sec,
+                start + 1,
+                len(items),
+            )
+            break
         batch = items[start : start + batch_size]
         payload = [
             {
@@ -359,7 +390,7 @@ def summarize_with_gemini(
 """
         try:
             result: BatchSummaryResponse = _call_gemini_structured(
-                client, cfg, prompt, BatchSummaryResponse
+                client, cfg, prompt, BatchSummaryResponse, deadline=deadline
             )
             for out in result.items:
                 target = items_by_id.get(out.item_id)
@@ -382,12 +413,14 @@ def summarize_with_gemini(
             )
         except Exception as exc:
             logger.error("Batch %d summarization failed, keeping fallback: %s", start, exc)
+    return summarized_count
 
-    if summarized_count == 0:
-        summary, picks = apply_fallback_enrichment(items)
-        return f"fallback ({cfg.llm.model} error)", summary, picks
 
-    # Stage 2: Generate the daily executive summary & Top 3 Picks across all items
+def _generate_overview(
+    client, cfg: AppConfig, items: list[FeedItem]
+) -> tuple[list[str], list[HighlightPick]] | None:
+    """Stage 2: Gemini-written 3 bullets + Top 3 across all items, or None if that fails."""
+    items_by_id = {item.id: item for item in items}
     overview_input = [
         {
             "item_id": it.id,
@@ -410,38 +443,157 @@ def summarize_with_gemini(
 """
     try:
         overview: DailyOverviewResponse = _call_gemini_structured(
-            client, cfg, overview_prompt, DailyOverviewResponse
+            client,
+            cfg,
+            overview_prompt,
+            DailyOverviewResponse,
+            deadline=time.monotonic() + _OVERVIEW_BUDGET_SEC,
         )
-        picks: list[HighlightPick] = []
-        for p in overview.top_picks[:3]:
-            matched = items_by_id.get(p.item_id)
-            if matched:
-                picks.append(
-                    HighlightPick(
-                        item_id=matched.id,
-                        title=matched.ko_title or matched.title,
-                        reason=p.reason.strip(),
-                    )
-                )
-        exec_summary = [s.strip() for s in overview.executive_summary if s.strip()][:3]
-        if exec_summary:
-            return cfg.llm.model, exec_summary, picks
     except Exception as exc:
         logger.warning("Executive overview generation failed, using heuristic top picks: %s", exc)
+        return None
 
-    # Heuristic overview if stage 2 fails
-    ranked = sorted(items, key=lambda x: (x.importance, x.relevance_score), reverse=True)
+    picks: list[HighlightPick] = []
+    for p in overview.top_picks[:3]:
+        matched = items_by_id.get(p.item_id)
+        if matched:
+            picks.append(
+                HighlightPick(
+                    item_id=matched.id,
+                    title=matched.ko_title or matched.title,
+                    reason=p.reason.strip(),
+                )
+            )
+    exec_summary = [s.strip() for s in overview.executive_summary if s.strip()][:3]
+    if not exec_summary:
+        logger.warning("Gemini returned an empty executive summary; using heuristic overview.")
+        return None
+    return exec_summary, picks
+
+
+def _heuristic_overview(items: list[FeedItem]) -> tuple[list[str], list[HighlightPick]]:
+    """Status bullets + provisional Top 3 when Gemini could not write the overview."""
+    total = len(items)
+    done = sum(1 for it in items if it.summarized_by_llm)
+    paper_cnt = sum(1 for it in items if it.kind == "paper")
+    news_cnt = total - paper_cnt
+    if done < total:
+        summary = [
+            f"Gemini API 일시 장애(과부하)로 오늘 수집된 {total}건(논문 {paper_cnt}편 · 뉴스 {news_cnt}건) 중 {done}건만 한국어로 요약되었습니다.",
+            "요약되지 않은 항목은 원문 제목과 초록으로 표시되며, 이후 예약 실행에서 다시 요약을 시도합니다.",
+        ]
+    else:
+        summary = [
+            f"오늘 수집된 {total}건(논문 {paper_cnt}편 · 뉴스 {news_cnt}건)은 모두 한국어로 요약되었지만, 오늘의 흐름 요약은 Gemini API 일시 장애로 만들지 못했습니다.",
+            "흐름 요약과 Top Picks는 이후 예약 실행에서 다시 생성을 시도합니다.",
+        ]
+    summary.append(
+        "아래 Top Picks는 Gemini 요약이 끝난 항목 중 중요도 순으로 임시 선정했습니다."
+        if done
+        else "아래 Top Picks는 키워드 관련도 점수 순으로 임시 선정했습니다."
+    )
+    # Unsummarized items carry a keyword-score importance, so they must not outrank summarized ones.
+    ranked = sorted(
+        items,
+        key=lambda x: (x.summarized_by_llm, x.importance, x.relevance_score),
+        reverse=True,
+    )
     picks = [
         HighlightPick(
             item_id=it.id,
             title=it.ko_title or it.title,
-            reason=it.why_it_matters or f"{it.source} · 중요도 {it.importance}/5",
+            reason=it.why_it_matters or f"{it.source} · 키워드 관련도 점수 {it.relevance_score:.1f}",
         )
         for it in ranked[:3]
     ]
-    exec_summary = [
-        f"오늘 {cfg.llm.model} 모델로 총 {summarized_count}건의 합성생물학 논문 및 뉴스를 요약했습니다.",
-        f"논문 {sum(1 for i in items if i.kind == 'paper')}편과 뉴스 {sum(1 for i in items if i.kind == 'news')}건이 카테고리별로 정리되었습니다.",
-        "상단 카테고리 필터와 검색창을 활용해 관심 주제를 빠르게 모아볼 수 있습니다.",
-    ]
-    return cfg.llm.model, exec_summary, picks
+    return summary, picks
+
+
+def summarize_with_gemini(
+    items: list[FeedItem],
+    cfg: AppConfig,
+    use_llm: bool = True,
+) -> SummaryResult:
+    """Enrich items in-place with Korean summaries via Gemini 4 Hydrogen, with graceful fallback."""
+    if not items:
+        return SummaryResult(
+            "none",
+            ["오늘은 새로 수집된 합성생물학 논문이나 뉴스가 없습니다."],
+            [],
+            False,
+        )
+
+    client, fallback_label = _new_gemini_client(use_llm)
+    # Every item gets fallback defaults first, in case the LLM fails or omits an item
+    summary, picks = apply_fallback_enrichment(items)
+    if client is None:
+        return SummaryResult(fallback_label, summary, picks, False)
+
+    deadline = time.monotonic() + cfg.llm.time_budget_sec
+    summarized_count = _summarize_batches(client, cfg, items, deadline)
+    if summarized_count == 0:
+        summary, picks = _heuristic_overview(items)
+        return SummaryResult(f"fallback ({cfg.llm.model} error)", summary, picks, True)
+
+    overview = _generate_overview(client, cfg, items)
+    if overview is not None:
+        return SummaryResult(cfg.llm.model, overview[0], overview[1], False)
+    summary, picks = _heuristic_overview(items)
+    return SummaryResult(cfg.llm.model, summary, picks, True)
+
+
+def repair_with_gemini(
+    digest: DailyDigest,
+    cfg: AppConfig,
+    use_llm: bool = True,
+) -> SummaryResult | None:
+    """Retry Gemini for items an earlier run left unsummarized, then refresh the overview.
+
+    Items Gemini already summarized are left as they are. Returns None when nothing
+    improved, so the caller can leave the saved digest untouched.
+    """
+    items = digest.all_items
+    pending = [it for it in items if not it.summarized_by_llm]
+    overview_fallback = overview_is_fallback(digest.model_dump())
+    if not pending and not overview_fallback:
+        logger.info("Digest %s is fully summarized; nothing to repair.", digest.date)
+        return None
+
+    client, _ = _new_gemini_client(use_llm)
+    if client is None:
+        return None
+
+    newly = 0
+    if pending:
+        logger.info(
+            "Re-summarizing %d/%d items that have no Gemini summary yet.",
+            len(pending),
+            len(items),
+        )
+        newly = _summarize_batches(
+            client, cfg, pending, time.monotonic() + cfg.llm.time_budget_sec
+        )
+    if newly == 0 and not overview_fallback:
+        return None
+    if not any(it.summarized_by_llm for it in items):
+        return None
+
+    overview = _generate_overview(client, cfg, items)
+    if overview is not None:
+        return SummaryResult(cfg.llm.model, overview[0], overview[1], False)
+    if newly == 0:
+        return None
+    if not overview_fallback:
+        # Keep the earlier Gemini overview; only refresh pick titles that were untranslated.
+        by_id = {it.id: it for it in items}
+        picks = [
+            p.model_copy(update={"title": by_id[p.item_id].ko_title or p.title})
+            if p.item_id in by_id
+            else p
+            for p in digest.top_picks
+        ]
+        return SummaryResult(
+            digest.model_used or cfg.llm.model, digest.executive_summary, picks, False
+        )
+    summary, picks = _heuristic_overview(items)
+    return SummaryResult(cfg.llm.model, summary, picks, True)

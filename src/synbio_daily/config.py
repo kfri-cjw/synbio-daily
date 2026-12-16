@@ -26,6 +26,9 @@ class LLMConfig(BaseModel):
     batch_size: int = 12
     max_output_tokens: int = 16384
     temperature: float = 0.2
+    # Stop starting new per-item batch calls after this many seconds so a Gemini
+    # outage cannot push the Actions job past its timeout (the overview call still runs).
+    time_budget_sec: int = 600
 
 
 class LimitsConfig(BaseModel):

@@ -3,7 +3,8 @@ name: Daily SynBio Digest
 on:
   schedule:
     # Staggered off-peak morning KST attempts (06:13, 06:41, 07:17, 07:47, 08:23, 10:19 KST)
-    # to absorb GitHub Actions cron delays/drops; once today's issue exists, later runs skip in ~3s.
+    # to absorb GitHub Actions cron delays/drops; once today's issue exists, later runs skip in ~3s,
+    # unless Gemini left it partly unsummarized (e.g. 503 high demand): then they run --repair.
     - cron: "13 21 * * *"
     - cron: "41 21 * * *"
     - cron: "17 22 * * *"
@@ -26,6 +27,14 @@ on:
         description: "Rebuild today's digest from scratch ignoring today's seen entries (true/false)"
         required: false
         default: "false"
+      repair:
+        description: "No fetching: retry Gemini for today's unsummarized items and the 3-line overview (true/false)"
+        required: false
+        default: "false"
+      date:
+        description: "Digest date YYYY-MM-DD (KST) to build or repair; empty = today"
+        required: false
+        default: ""
 
 permissions:
   contents: write
@@ -37,7 +46,7 @@ concurrency:
 jobs:
   build-and-publish:
     runs-on: ubuntu-latest
-    timeout-minutes: 20
+    timeout-minutes: 30
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
@@ -53,9 +62,16 @@ jobs:
         id: check-digest
         run: |
           DATE_KST=$(TZ=Asia/Seoul date +%F)
-          if [[ -s "data/digests/${DATE_KST}.json" && -s "docs/archive/${DATE_KST}.html" ]]; then
-            echo "Digest for ${DATE_KST} is already committed."
-            echo "exists=true" >> "$GITHUB_OUTPUT"
+          DIGEST="data/digests/${DATE_KST}.json"
+          if [[ -s "$DIGEST" && -s "docs/archive/${DATE_KST}.html" ]]; then
+            # Stdlib-only check, so it runs on the runner's Python before dependencies are installed
+            if python3 src/synbio_daily/repair_check.py "$DIGEST"; then
+              echo "Digest for ${DATE_KST} is committed but Gemini left parts unsummarized; retrying with --repair."
+              echo "repair=true" >> "$GITHUB_OUTPUT"
+            else
+              echo "Digest for ${DATE_KST} is already committed."
+              echo "exists=true" >> "$GITHUB_OUTPUT"
+            fi
           fi
 
       - name: Set up Python 3.12
@@ -80,21 +96,37 @@ jobs:
           INPUT_DAYS: ${{ github.event.inputs.days || github.event.client_payload.days || '' }}
           INPUT_NO_LLM: ${{ github.event.inputs.no_llm || github.event.client_payload.no_llm || '' }}
           INPUT_FRESH: ${{ github.event.inputs.fresh || github.event.client_payload.fresh || '' }}
+          INPUT_REPAIR: ${{ steps.check-digest.outputs.repair || github.event.inputs.repair || github.event.client_payload.repair || '' }}
+          INPUT_DATE: ${{ github.event.inputs.date || '' }}
         run: |
           ARGS=()
-          if [[ -n "$INPUT_DAYS" && "$INPUT_DAYS" != "0" ]]; then
-            ARGS+=(--days "$INPUT_DAYS")
+          if [[ -n "$INPUT_DATE" ]]; then
+            if [[ ! "$INPUT_DATE" =~ ^[0-9]{4}-[0-9]{2}-[0-9]{2}$ ]]; then
+              echo "::error::date input must be YYYY-MM-DD (got: $INPUT_DATE)"
+              exit 1
+            fi
+            ARGS+=(--date "$INPUT_DATE")
+          fi
+          if [[ "$INPUT_REPAIR" == "true" ]]; then
+            ARGS+=(--repair)
+          else
+            if [[ -n "$INPUT_DAYS" && "$INPUT_DAYS" != "0" ]]; then
+              ARGS+=(--days "$INPUT_DAYS")
+            fi
+            if [[ "$INPUT_FRESH" == "true" ]]; then
+              ARGS+=(--fresh)
+            fi
           fi
           if [[ "$INPUT_NO_LLM" == "true" ]]; then
             ARGS+=(--no-llm)
-          fi
-          if [[ "$INPUT_FRESH" == "true" ]]; then
-            ARGS+=(--fresh)
           fi
           python -m synbio_daily ${ARGS[@]+"${ARGS[@]}"}
 
       - name: Commit & push updated digest to GitHub Pages (docs/)
         if: steps.check-digest.outputs.exists != 'true'
+        env:
+          INPUT_REPAIR: ${{ steps.check-digest.outputs.repair || github.event.inputs.repair || github.event.client_payload.repair || '' }}
+          INPUT_DATE: ${{ github.event.inputs.date || '' }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -103,9 +135,13 @@ jobs:
             echo "No changes to commit."
             exit 0
           fi
-          DATE_KST=$(TZ=Asia/Seoul date +%Y-%m-%d)
+          DATE_KST=${INPUT_DATE:-$(TZ=Asia/Seoul date +%Y-%m-%d)}
           TARGET_BRANCH="${GITHUB_REF_NAME:-main}"
-          git commit -m "chore(digest): update SynBio Daily for ${DATE_KST}"
+          if [[ "$INPUT_REPAIR" == "true" ]]; then
+            git commit -m "chore(digest): repair SynBio Daily summaries for ${DATE_KST}"
+          else
+            git commit -m "chore(digest): update SynBio Daily for ${DATE_KST}"
+          fi
           for attempt in 1 2 3; do
             if git push origin "HEAD:${TARGET_BRANCH}"; then
               exit 0

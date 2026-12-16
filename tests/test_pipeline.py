@@ -13,12 +13,15 @@ from synbio_daily.config import load_config
 from synbio_daily.fetchers.papers import parse_pubmed_xml
 from synbio_daily.filter import load_seen, save_seen, score_and_select
 from synbio_daily.main import _merge_items
+from synbio_daily.main import main as cli_main
 from synbio_daily.models import DailyDigest, FeedItem
+from synbio_daily.repair_check import needs_repair, overview_is_fallback
 from synbio_daily.summarizer import (
     BatchSummaryResponse,
     DailyOverviewResponse,
     SummarizedItemOutput,
     TopPickOutput,
+    repair_with_gemini,
     summarize_with_gemini,
 )
 
@@ -169,9 +172,10 @@ def test_gemini_hydrogen_summarizer_config_and_output(monkeypatch):
     ]
 
     with patch("google.genai.Client", return_value=mock_client):
-        model_used, exec_summary, picks = summarize_with_gemini([item], cfg, use_llm=True)
+        model_used, exec_summary, picks, overview_fallback = summarize_with_gemini([item], cfg, use_llm=True)
 
     assert model_used == "gemini-4-hydrogen"
+    assert overview_fallback is False
     assert item.summarized_by_llm is True
     assert item.category == "metabolic-eng"
     assert item.importance == 5
@@ -310,3 +314,189 @@ def test_parse_pubmed_xml():
     assert "BACKGROUND:" in it.abstract and "5-fold higher yield" in it.abstract
     assert it.authors == "Kim JW, Lee SH"
     assert it.relevance_score == 5.5
+
+
+# --- Gemini outage handling (2026-12-16: 503 high demand left 30/38 items and the overview unsummarized) ---
+
+
+def _gemini_503() -> Exception:
+    return RuntimeError("503 UNAVAILABLE. This model is currently experiencing high demand.")
+
+
+def _summary_out(item_id: str, ko_title: str, importance: int = 3) -> SummarizedItemOutput:
+    return SummarizedItemOutput(
+        item_id=item_id,
+        ko_title=ko_title,
+        ko_summary=f"{ko_title} 요약입니다.",
+        why_it_matters=f"{ko_title}이(가) 중요한 이유입니다.",
+        category="metabolic-eng",
+        tags=["Synthetic Biology", "Test"],
+        importance=importance,
+    )
+
+
+def _outage_items() -> tuple[FeedItem, FeedItem]:
+    paper = FeedItem(
+        id="doi:10.1016/j.biortech.2026.136492",
+        kind="paper",
+        title="Multi-module metabolic engineering of Escherichia coli for 3-fucosyllactose production",
+        url="https://doi.org/10.1016/j.biortech.2026.136492",
+        source="PubMed · Bioresour Technol",
+        published_date="2026-12-15",
+        abstract="We engineered E. coli for 3-FL production.",
+        relevance_score=15.5,
+    )
+    news = FeedItem(
+        id="url:celuragen",
+        kind="news",
+        title="Celuragen develops in vivo CAR-T for autoimmune disease",
+        url="https://example.org/celuragen",
+        source="GEN",
+        published_date="2026-12-15",
+        abstract="Celuragen announced an in vivo CAR-T program.",
+        relevance_score=4.0,
+    )
+    return paper, news
+
+
+def test_partial_gemini_outage_gives_honest_overview(monkeypatch, caplog):
+    cfg = load_config(PROJECT_ROOT / "config.yaml")
+    cfg.llm.batch_size = 1
+    monkeypatch.setenv("GEMINI_API_KEY", "test-fake-key")
+    monkeypatch.setattr("synbio_daily.summarizer.time.sleep", lambda _s: None)
+    paper, news = _outage_items()
+
+    mock_client = MagicMock()
+    mock_client.models.generate_content.side_effect = [
+        _gemini_503(), _gemini_503(), _gemini_503(),  # batch 1 (paper): all attempts fail
+        SimpleNamespace(parsed=BatchSummaryResponse(items=[_summary_out(news.id, "셀루라젠 체내 CAR-T")]), text=None),
+        _gemini_503(), _gemini_503(), _gemini_503(),  # overview: all attempts fail
+    ]
+    with patch("google.genai.Client", return_value=mock_client):
+        result = summarize_with_gemini([paper, news], cfg, use_llm=True)
+
+    assert result.model_used == "gemini-4-hydrogen"
+    assert result.overview_fallback is True
+    assert news.summarized_by_llm is True and paper.summarized_by_llm is False
+    # The bullets state what actually happened instead of "N건을 요약했습니다"
+    assert "2건" in result.executive_summary[0] and "1건만" in result.executive_summary[0]
+    # A keyword-score importance (paper: 15.5 -> 5/5) must not outrank a Gemini-summarized item
+    assert [p.item_id for p in result.top_picks] == [news.id, paper.id]
+    assert result.top_picks[0].title == "셀루라젠 체내 CAR-T"
+    assert "키워드 관련도 점수" in result.top_picks[1].reason
+    # Retry log lines must format cleanly (the old call passed 3 args for 4 placeholders)
+    messages = [r.getMessage() for r in caplog.records]
+    assert any("Retrying in 10s" in m for m in messages)
+
+
+def test_llm_time_budget_stops_new_batches(monkeypatch):
+    cfg = load_config(PROJECT_ROOT / "config.yaml")
+    cfg.llm.time_budget_sec = 0
+    monkeypatch.setenv("GEMINI_API_KEY", "test-fake-key")
+    paper, news = _outage_items()
+
+    mock_client = MagicMock()
+    with patch("google.genai.Client", return_value=mock_client):
+        result = summarize_with_gemini([paper, news], cfg, use_llm=True)
+
+    mock_client.models.generate_content.assert_not_called()
+    assert result.model_used == "fallback (gemini-4-hydrogen error)"
+    assert result.overview_fallback is True
+
+
+def test_repair_resummarizes_only_pending_items(monkeypatch):
+    cfg = load_config(PROJECT_ROOT / "config.yaml")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-fake-key")
+    paper, news = _outage_items()
+    news.ko_title = "셀루라젠 체내 CAR-T"
+    news.summarized_by_llm = True
+    digest = DailyDigest(
+        date="2026-12-16",
+        generated_at="2026-12-16T00:25:49+09:00",
+        model_used="gemini-4-hydrogen",
+        # Placeholder written by the pre-fix code, without an overview_fallback flag
+        executive_summary=["오늘 gemini-4-hydrogen 모델로 총 1건의 합성생물학 논문 및 뉴스를 요약했습니다."],
+        papers=[paper],
+        news=[news],
+    )
+    assert overview_is_fallback(digest.model_dump()) is True
+    assert needs_repair(digest.model_dump()) is True
+
+    overview_resp = DailyOverviewResponse(
+        executive_summary=["대장균 3-FL 생산 대사공학", "체내 CAR-T 개발", "합성생물학 산업 동향"],
+        top_picks=[TopPickOutput(item_id=paper.id, reason="3-FL 생산성을 크게 높인 대사공학 연구입니다.")],
+    )
+    mock_client = MagicMock()
+    mock_client.models.generate_content.side_effect = [
+        SimpleNamespace(parsed=BatchSummaryResponse(items=[_summary_out(paper.id, "대장균 3-FL 생산", 5)]), text=None),
+        SimpleNamespace(parsed=overview_resp, text=None),
+    ]
+    with patch("google.genai.Client", return_value=mock_client):
+        result = repair_with_gemini(digest, cfg)
+
+    assert result is not None and result.overview_fallback is False
+    assert paper.summarized_by_llm is True and paper.ko_title == "대장균 3-FL 생산"
+    assert news.ko_title == "셀루라젠 체내 CAR-T"  # already summarized: untouched
+    batch_prompt = mock_client.models.generate_content.call_args_list[0].kwargs["contents"]
+    assert paper.id in batch_prompt and news.id not in batch_prompt
+    assert result.top_picks[0].title == "대장균 3-FL 생산"
+
+    digest.model_used, digest.executive_summary, digest.top_picks, digest.overview_fallback = result
+    assert needs_repair(digest.model_dump()) is False
+
+
+def test_repair_check_skips_complete_and_no_llm_digests():
+    complete = {"model_used": "gemini-4-hydrogen", "executive_summary": ["흐름 요약"],
+                "papers": [{"summarized_by_llm": True}], "news": []}
+    no_llm = {"model_used": "fallback (no-llm)", "executive_summary": ["..."],
+              "papers": [{"summarized_by_llm": False}], "news": []}
+    all_failed = {"model_used": "fallback (gemini-4-hydrogen error)", "executive_summary": ["..."],
+                  "papers": [{"summarized_by_llm": False}], "news": []}
+    assert needs_repair(complete) is False
+    assert needs_repair(no_llm) is False
+    assert needs_repair(all_failed) is True
+
+
+def test_cli_repair_updates_digest_without_fetching(tmp_path: Path, monkeypatch):
+    (tmp_path / "config.yaml").write_text((PROJECT_ROOT / "config.yaml").read_text(encoding="utf-8"), encoding="utf-8")
+    monkeypatch.setenv("GEMINI_API_KEY", "test-fake-key")
+    paper, news = _outage_items()
+    digest = DailyDigest(
+        date="2026-12-16",
+        generated_at="2026-12-16T00:25:49+09:00",
+        model_used="gemini-4-hydrogen",
+        executive_summary=["상태 안내"],
+        overview_fallback=True,
+        papers=[paper],
+        news=[news],
+    )
+    save_digest_json(digest, tmp_path / "data" / "digests")
+
+    mock_client = MagicMock()
+    mock_client.models.generate_content.side_effect = [
+        SimpleNamespace(
+            parsed=BatchSummaryResponse(
+                items=[_summary_out(paper.id, "대장균 3-FL 생산", 5), _summary_out(news.id, "셀루라젠 체내 CAR-T")]
+            ),
+            text=None,
+        ),
+        SimpleNamespace(
+            parsed=DailyOverviewResponse(
+                executive_summary=["첫째 흐름", "둘째 흐름", "셋째 흐름"],
+                top_picks=[TopPickOutput(item_id=paper.id, reason="핵심 논문입니다.")],
+            ),
+            text=None,
+        ),
+    ]
+    with patch("google.genai.Client", return_value=mock_client), \
+            patch("synbio_daily.main.fetch_all_papers") as fetch_papers:
+        rc = cli_main(["--config", str(tmp_path / "config.yaml"), "--date", "2026-12-16", "--repair"])
+
+    assert rc == 0
+    fetch_papers.assert_not_called()
+    saved = DailyDigest.model_validate_json((tmp_path / "data" / "digests" / "2026-12-16.json").read_text(encoding="utf-8"))
+    assert saved.overview_fallback is False
+    assert saved.executive_summary == ["첫째 흐름", "둘째 흐름", "셋째 흐름"]
+    assert all(it.summarized_by_llm for it in saved.all_items)
+    assert "첫째 흐름" in (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
+    assert not (tmp_path / "data" / "seen.json").exists()

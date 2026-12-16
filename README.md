@@ -17,6 +17,7 @@
   - 1M 컨텍스트 배치 호출 + `thinking_level="LOW"`로 속도·비용 최적화
   - 오늘의 핵심 3줄 브리핑 + Top 3 Picks + 항목별 한국어 제목/요약/Why it matters/카테고리/중요도
   - `GEMINI_API_KEY` 미설정 또는 API 오류 시 원문 기반 자동 fallback
+  - API 과부하(503 등)로 일부 항목이나 3줄 브리핑이 요약되지 못하면, 당일 이후 예약 실행이 `--repair`로 미요약 항목만 다시 요약하고 3줄 브리핑·Top Picks를 새로 만듭니다
 - **GitHub Pages 정적 웹 뷰어 (`docs/`)**
   - `docs/index.html` (최신호), `docs/archive/YYYY-MM-DD.html` (날짜별 아카이브), `docs/feed.xml` (RSS 2.0)
   - 논문/뉴스/북마크 탭, 6대 카테고리 필터, 실시간 키워드 검색, 다크모드, 원문 Abstract 펼치기
@@ -47,6 +48,13 @@ python3 -m http.server 8000 --directory docs
 PYTHONPATH=src .venv/bin/python -m synbio_daily --rebuild-only
 ```
 
+Gemini 장애로 오늘 다이제스트 일부가 요약되지 않았다면, 새로 수집하지 않고 미요약 항목과 3줄 브리핑만 다시 생성할 수 있습니다 (`data/seen.json`은 바뀌지 않음):
+
+```bash
+PYTHONPATH=src .venv/bin/python -m synbio_daily --repair            # 오늘 날짜
+PYTHONPATH=src .venv/bin/python -m synbio_daily --repair --date 2026-12-16
+```
+
 ---
 
 ## GitHub Pages 자동 배포 설정 (3단계)
@@ -74,8 +82,12 @@ PYTHONPATH=src .venv/bin/python -m synbio_daily --rebuild-only
 
      # 외부 크론 연동 시 (오늘 호가 이미 있으면 자동 스킵)
      gh api repos/kfri-cjw/synbio-daily/dispatches -f event_type=daily-digest -F client_payload[skip_if_exists]=true
+
+     # Gemini 장애로 요약이 빠진 호만 다시 요약 (수집 없음; date 생략 시 오늘)
+     gh workflow run daily.yml --repo kfri-cjw/synbio-daily -f repair=true
+     gh workflow run daily.yml --repo kfri-cjw/synbio-daily -f repair=true -f date=2026-12-15
      ```
-   - GitHub Actions 크론 지연에 대비해 매일 한국시간 `06:13`, `06:41`, `07:17`, `07:47`, `08:23`, `10:19` 총 6회 분산 예약되어 있으며, 당일 다이제스트가 발행되면 이후 시도는 3초 만에 자동 스킵됩니다.
+   - GitHub Actions 크론 지연에 대비해 매일 한국시간 `06:13`, `06:41`, `07:17`, `07:47`, `08:23`, `10:19` 총 6회 분산 예약되어 있으며, 당일 다이제스트가 발행되면 이후 시도는 3초 만에 자동 스킵됩니다. 단, Gemini가 일부 항목이나 3줄 브리핑을 요약하지 못한 호는 이후 시도가 `--repair`로 다시 요약합니다 (`src/synbio_daily/repair_check.py`가 판정).
 
 ---
 

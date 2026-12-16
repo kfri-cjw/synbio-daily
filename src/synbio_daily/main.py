@@ -20,7 +20,8 @@ from .fetchers import (
 from .fetchers.utils import title_fingerprint
 from .filter import load_seen, save_seen, score_and_select
 from .models import DailyDigest, FeedItem
-from .summarizer import summarize_with_gemini
+from .repair_check import overview_is_fallback
+from .summarizer import repair_with_gemini, summarize_with_gemini
 
 logger = logging.getLogger("synbio_daily")
 
@@ -48,6 +49,49 @@ def _merge_items(existing: list[FeedItem], incoming: list[FeedItem]) -> list[Fee
         if fp:
             known_fps.add(fp)
     return merged
+
+
+def _repair_digest(
+    cfg,
+    today_json: Path,
+    digests_dir: Path,
+    docs_dir: Path,
+    now: datetime,
+    use_llm: bool,
+) -> int:
+    """Retry Gemini on an existing digest without fetching; seen.json stays as it is."""
+    try:
+        digest = DailyDigest.model_validate_json(today_json.read_text(encoding="utf-8"))
+    except Exception as exc:
+        logger.error("Could not load %s for repair: %s", today_json, exc)
+        return 1
+
+    pending = sum(1 for it in digest.all_items if not it.summarized_by_llm)
+    logger.info(
+        "Repairing digest %s: %d/%d items without a Gemini summary, overview fallback=%s",
+        digest.date,
+        pending,
+        digest.total_count,
+        overview_is_fallback(digest.model_dump()),
+    )
+    result = repair_with_gemini(digest, cfg, use_llm=use_llm)
+    if result is None:
+        logger.info("Nothing improved for %s; leaving the digest unchanged.", digest.date)
+        return 0
+
+    digest.model_used, digest.executive_summary, digest.top_picks, digest.overview_fallback = result
+    digest.generated_at = now.isoformat(timespec="seconds")
+    json_path = save_digest_json(digest, digests_dir)
+    still_pending = sum(1 for it in digest.all_items if not it.summarized_by_llm)
+    logger.info(
+        "Saved repaired digest to %s (%d/%d items still without a Gemini summary, overview fallback=%s)",
+        json_path,
+        still_pending,
+        digest.total_count,
+        digest.overview_fallback,
+    )
+    build_site(cfg, digests_dir, docs_dir)
+    return 0
 
 
 def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
@@ -83,10 +127,17 @@ def _parse_args(argv: list[str] | None = None) -> argparse.Namespace:
         action="store_true",
         help="Do not update data/seen.json (useful for repeated local tests)",
     )
-    parser.add_argument(
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument(
         "--fresh",
         action="store_true",
         help="Overwrite today's digest from scratch (ignores today's entries in seen.json and existing today snapshot)",
+    )
+    mode.add_argument(
+        "--repair",
+        action="store_true",
+        help="No fetching: retry Gemini for items in today's digest that an earlier run left unsummarized, "
+        "and regenerate the 3-line overview/Top Picks",
     )
     parser.add_argument(
         "--rebuild-only",
@@ -134,9 +185,14 @@ def main(argv: list[str] | None = None) -> int:
         args.fresh,
     )
 
+    today_json = digests_dir / f"{target_iso}.json"
+    if args.repair:
+        if today_json.exists():
+            return _repair_digest(cfg, today_json, digests_dir, docs_dir, now, use_llm=not args.no_llm)
+        logger.warning("--repair: no digest for %s yet; running the normal pipeline instead.", target_iso)
+
     seen = load_seen(seen_path)
     existing_today: DailyDigest | None = None
-    today_json = digests_dir / f"{target_iso}.json"
 
     if args.fresh:
         # Ignore entries first seen today so today's digest can be rebuilt cleanly from scratch
@@ -196,7 +252,7 @@ def main(argv: list[str] | None = None) -> int:
     enrich_news_snippets(news, cfg)
 
     # 3. Summarize newly selected items with Gemini 4 Hydrogen (or fallback)
-    model_used, exec_summary, top_picks = summarize_with_gemini(
+    model_used, exec_summary, top_picks, overview_fallback = summarize_with_gemini(
         combined,
         cfg,
         use_llm=not args.no_llm,
@@ -205,11 +261,14 @@ def main(argv: list[str] | None = None) -> int:
     if existing_today is not None:
         merged_papers = _merge_items(existing_today.papers, papers)
         merged_news = _merge_items(existing_today.news, news)
-        # Keep the richer overview/top_picks between existing and incoming batches
-        if existing_today.total_count > len(combined) and existing_today.executive_summary:
+        # Keep the richer overview/top_picks: a Gemini-written one beats a heuristic fallback,
+        # then the one covering more items wins
+        existing_rank = (not overview_is_fallback(existing_today.model_dump()), existing_today.total_count)
+        if existing_today.executive_summary and existing_rank > (not overview_fallback, len(combined)):
             exec_summary = existing_today.executive_summary
             top_picks = existing_today.top_picks or top_picks
             model_used = existing_today.model_used or model_used
+            overview_fallback = not existing_rank[0]
         final_papers = merged_papers
         final_news = merged_news
     else:
@@ -222,6 +281,7 @@ def main(argv: list[str] | None = None) -> int:
         model_used=model_used,
         executive_summary=exec_summary,
         top_picks=top_picks,
+        overview_fallback=overview_fallback,
         papers=final_papers,
         news=final_news,
     )
