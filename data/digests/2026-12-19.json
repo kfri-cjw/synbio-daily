@@ -1,0 +1,1394 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T07:32:43+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "Science지에 게재된 III-E형 CRISPR-Cas 프로테아제 기반 공극 형성 방어 기전 공학화와 인간 유전체 내 재조합효소 'for-루프' 회로 구현 등 정밀 유전자 제어 및 합성 회로 기술이 한 단계 도약했습니다.",
+    "DNA 파운데이션 모델(Evo 1/2)을 활용한 전체 유전체 생성적 설계와 대사 가상 세포 모델링이 주목받는 가운데, 리보솜 동면 인자(RHF) 결실을 통한 바이오생산 수율 극대화 등 AI·대사공학 융합 연구가 활발합니다.",
+    "이상엽 KAIST 교수의 아시아합성생물학회(ASBA) 초대 업적상 수상 소식과 함께, 미국 바이오제조 리쇼어링 및 2040 우주 바이오경제 로드맵 등 글로벌 산업·정책적 확장이 이어지고 있습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1126/science.aej0732",
+      "title": "공극 형성 항파지 방어 기전을 활성화하는 RNA 유도 III-E형 CRISPR-Cas 프로테아제",
+      "reason": "III-E형 CRISPR-Cas 시스템이 표적 RNA를 인식해 세포막 공극을 형성하는 새로운 항파지 방어 기전을 규명하고, 이를 프로그래밍 가능한 세포 사멸 시스템으로 공학화한 Science 게재 연구입니다."
+    },
+    {
+      "item_id": "doi:10.1038/s41467-026-81117-z",
+      "title": "인간 유전체에서 for-루프 시뮬레이션: 3까지 세는 재조합효소(Recombinase) 유전자 프로그램 설계 및 평가",
+      "reason": "인간 유전체 내에서 컴퓨터 프로그래밍의 'for-루프'를 모사해 3까지 세는 재조합효소 기반 유전자 회로를 구현함으로써 차세대 합성생물학 회로 설계의 지평을 넓혔습니다."
+    },
+    {
+      "item_id": "url:081754e7cc2e05",
+      "title": "이상엽 KAIST 교수, 아시아 합성생물학회 초대 업적상 수상",
+      "reason": "시스템대사공학의 창시자인 이상엽 KAIST 교수가 아시아합성생물학회(ASBA) 초대 업적상을 수상하며 한국 합성생물학의 국제적 리더십을 입증한 주요 소식입니다."
+    }
+  ],
+  "overview_fallback": false,
+  "papers": [
+    {
+      "id": "doi:10.16288/j.yczz.26-198",
+      "kind": "paper",
+      "title": "From genome reading and writing to genome generation: artificial intelligence in genome design and synthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205911/",
+      "source": "PubMed · Yi Chuan",
+      "published_date": "2026-12-17",
+      "authors": "Huang Y, Xu HX, Xie JP",
+      "doi": "10.16288/j.yczz.26-198",
+      "abstract": "Advances in DNA sequencing, genome editing, chemical synthesis and large-fragment assembly have provided increasingly powerful capabilities to read and write genetic information at the genome scale. However, compared with the rapidly improving ability to synthesize DNA, the rational design of complete genomes from desired biological functions remains a major challenge in synthetic biology. Genome function emerges from multiscale interactions among coding sequences, regulatory elements, noncoding regions, genome architecture, epistasis and host environments, rather than from a simple combination of individual genes. Recent advances in artificial intelligence (AI), particularly DNA foundation models and genomic language models, offer a new paradigm in which statistical and evolutionary constraints can be learned directly from massive collections of natural genomic sequences. AI-enabled genome engineering has consequently progressed from sequence-function prediction toward generative design of regulatory elements, multigene systems and genome-scale sequences. In 2026, King et al. used the genomic language models Evo 1 and Evo 2 to generate complete bacteriophage genomes guided by the ΦX174 genome. Computational selection followed by DNA synthesis and experimental screening yielded 16 viable designed phages, establishing an integrated loop from generative AI and genome design to DNA synthesis and functional validation. This review takes that study as a starting point and summarizes major advances in artificial intelligence for DNA sequence modeling, functional element generation, multigene system design, and complete genome design. It analyzes the trend of integrating AI with DNA synthesis, assembly, and the design-build-test-learn cycle, and discusses key issues…",
+      "relevance_score": 15.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "dna synthesis",
+        "genome engineering"
+      ],
+      "ko_title": "유전체 해독 및 작성에서 유전체 생성으로: 유전체 설계 및 합성에서의 인공지능",
+      "ko_summary": "DNA 염기서열 분석과 합성 기술이 발전함에 따라, 원하는 생물학적 기능에 맞춰 전체 유전체를 합리적으로 설계하는 것이 합성생물학의 주요 과제로 떠올랐습니다. 최근 DNA 파운데이션 모델과 유전체 언어 모델 같은 AI 기술은 자연 유전체 서열의 진화적 제약을 학습하여 조절 요소부터 다중 유전자 시스템, 나아가 전체 유전체 수준의 생성적 설계를 가능하게 합니다. 실제로 2026년 King 등의 연구에서는 Evo 1 및 Evo 2 모델을 활용해 박테리오파지 ΦX174 기반의 완전한 유전체를 생성하고, 합성과 스크리닝을 거쳐 16종의 생존 가능한 파지를 구현하는 데 성공했습니다.",
+      "why_it_matters": "단순한 서열-기능 예측을 넘어 AI 기반의 생성적 유전체 설계 및 합성 루프가 실제로 작동함을 보여주는 중요한 이정표입니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Genome Design",
+        "Genomic Language Models",
+        "AI",
+        "Synthetic Genomes"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s42004-026-02200-6",
+      "kind": "paper",
+      "title": "De novo designed binders suppress aggregation of Cu/Zn-superoxide dismutase implicated in amyotrophic lateral sclerosis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206469/",
+      "source": "PubMed · Commun Chem",
+      "published_date": "2026-12-17",
+      "authors": "Takahashi M, Muraki N, Sue K, Kubo T et al. (+2)",
+      "doi": "10.1038/s42004-026-02200-6",
+      "abstract": "Protein aggregation represents a pathological hallmark of many neurodegenerative disorders and constitutes a therapeutic target. However, the development of molecules capable of modulating pathological aggregation has remained elusive. Recent advances in computational protein engineering, particularly using machine-learning frameworks, have enabled the de novo design of proteins that specifically bind target proteins. Here, we applied this strategy to design de novo binders against Cu/Zn-superoxide dismutase (SOD1), whose aberrant aggregation is implicated in amyotrophic lateral sclerosis caused by SOD1 mutations. SOD1 functions as a homodimer, whereas disease-linked mutations shift the equilibrium toward an aberrant monomer prone to aggregation; accordingly, we sought binders that recognize monomeric SOD1. Among the designed candidates, binder #313 displayed selective binding to monomeric SOD1. Through iterative optimization, we improved its binding affinity to yield an enhanced variant, #313-604. The crystal structure of the complex between #313-604 and SOD1 monomer closely matched the model predicted by AlphaFold2, confirming the designed interface. Importantly, whereas a monomeric SOD1 variant spontaneously forms oligomers and amyloid-like fibrils over time, #313-604 suppressed the SOD1 aggregation in vitro. Taken together, these results demonstrate that machine-learning-based de novo protein design can generate functional binders capable of directly modulating disease-linked aggregation processes.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "de novo protein",
+        "protein design",
+        "protein engineering"
+      ],
+      "ko_title": "근위축성 측삭경화증(ALS) 관련 Cu/Zn-초과산화물 불균등화효소 응집을 억제하는 De novo 설계 바인더",
+      "ko_summary": "단백질 응집은 신경퇴행성 질환의 주요 병리적 특징이지만, 이를 정밀하게 조절하는 분자 개발은 어려웠습니다. 연구진은 머신러닝 기반의 de novo 단백질 설계를 통해 ALS 질환과 연관된 단량체 형태의 SOD1에 선택적으로 결합하는 바인더(#313-604)를 개발했습니다. 결정 구조 분석으로 AlphaFold2 예측 모델과의 일치성을 확인했으며, 이 바인더가 시험관 내에서 SOD1의 올리고머화 및 아밀로이드성 피브릴 응집을 효과적으로 억제함을 입증했습니다.",
+      "why_it_matters": "머신러닝 기반 de novo 단백질 설계가 난치성 단백질 응집 질환의 치료제 후보 물질 발굴에 직접 적용될 수 있음을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "De novo Protein Design",
+        "ALS",
+        "SOD1",
+        "AlphaFold2"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/anie.6104899",
+      "kind": "paper",
+      "title": "Orthogonal Enzyme-Light Control of Synthetic Nucleic Acid Functions Enables Programmable OFF-ON-OFF Gene Silencing in Living Cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207107/",
+      "source": "PubMed · Angew Chem Int Ed Engl",
+      "published_date": "2026-12-17",
+      "authors": "Zhang N, Sheng C, Qi L, Li Y et al. (+1)",
+      "doi": "10.1002/anie.6104899",
+      "abstract": "Precise, orthogonally controlled regulation of RNA activity is essential for dissecting gene networks and advancing RNA-targeted therapeutics. We present a dual-responsive nucleic acid framework that integrates orthogonal biochemical and photochemical triggers to achieve bidirectional (OFF-ON-OFF) control of RNA cleavage in living mammalian cells. The design couples enzyme-mediated activation with light-triggered deactivation, linking endogenous biochemical recognition with user-defined optical termination to enable spatiotemporally resolved RNA regulation. This concept was first validated using an RNA-cleaving DNAzyme (APE1-DZ-PC) targeting survivin mRNA, where cleavage by the DNA repair enzyme apurinic/apyrimidinic endonuclease 1 (APE1)-overexpressed in many cancer cells-unlocks catalytic activity and subsequent UV irradiation of an embedded photocleavable linker terminates mRNA cleavage. The same logic was extended to an antisense oligonucleotide (APE1-A/PC-ASO) system targeting Bcl-2 mRNA, in which APE1-mediated activation enables RNase H-dependent RNA degradation, while light-induced photolysis disrupts the ASO/mRNA duplex and halts RNA cleavage. We further integrated APE1-DZ-PC with upconversion nanoparticles, enabling near-infrared-triggered photodeactivation for improved physiological applicability. Together, these results establish a chemically modular, genetically minimal strategy for programmable RNA regulation, providing a blueprint for next-generation nucleic acid therapeutics and synthetic biology tools that achieve cancer-selective, bidirectional modulation of RNA function in living cells.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "mrna"
+      ],
+      "ko_title": "살아있는 세포에서 프로그래밍 가능한 OFF-ON-OFF 유전자 침묵을 구현하는 합성 핵산 기능의 직교 효소-빛 제어",
+      "ko_summary": "연구진은 생화학적 자극과 광화학적 자극을 결합해 살아있는 포유류 세포 내에서 RNA 절단을 양방향(OFF-ON-OFF)으로 정밀 제어하는 이중 반응형 핵산 프레임워크를 개발했습니다. 암세포에 과발현된 효소(APE1)에 의해 DNAzyme(APE1-DZ-PC) 또는 안티센스 올리고뉴클레오타이드(ASO)가 활성화(ON)되고, 이후 자외선이나 근적외선 조사를 통해 광절단성 링커를 끊어 기능을 정지(OFF)시키는 방식입니다. 이를 통해 표적 mRNA(survivin, Bcl-2)의 분해를 시공간적으로 정밀하게 조절하는 데 성공했습니다.",
+      "why_it_matters": "내인성 효소와 외부 빛 신호를 직교적으로 결합하여 RNA 치료제 및 유전자 네트워크 조절의 시공간적 정밀도를 높인 새로운 화학적 제어 전략입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "RNA Regulation",
+        "DNAzyme",
+        "Optogenetics",
+        "Gene Silencing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1093/gpbjnl/qzag123",
+      "kind": "paper",
+      "title": "Resolving the Hidden Complexity of rAAV Integrations at CRISPR-induced Double-strand Breaks In Vivo",
+      "url": "https://doi.org/10.1093/gpbjnl/qzag123",
+      "source": "Genomics Proteomics Bioinformatics",
+      "published_date": "2026-12-17",
+      "authors": "Bilbao-Arribas M, Torella L, Torrens-Baile J, Santana-Gonzalez N et al. (+3)",
+      "doi": "10.1093/gpbjnl/qzag123",
+      "abstract": "Recombinant adeno-associated viral (rAAV) vectors are highly efficient for in vivo CRISPR-Cas9 delivery, yet unintended integration of viral sequences at on-target double-strand breaks raises significant safety concerns. Evaluating these integrations remains analytically challenging. We have observed that standard short-read sequencing underestimates complex insertions and cannot capture large structural events, particularly when staggered ends are generated. Here, we establish a comprehensive dual-sequencing framework combining optimized alignment scoring parameters for amplicon sequencing (Amp-seq) with PCR-free long-read Nanopore Cas9-targeted sequencing (nCATS) to map the complete structural landscape of integrated rAAVs in the mouse liver. This approach revealed a previously underestimated prevalence of rearrangements, concatemers, and full-length rAAV integrations. Applying this pipeline, we demonstrate that staggered ends created by paired Cas9 nickases reduce both inverted terminal repeat (ITR) insertions and large rAAV genome integrations compared to nuclease-induced blunt-end cuts. Ultimately, this dual sequencing framework overcomes critical methodological biases, providing the rigorous genomic safety profiling required to advance clinical gene editing therapies.",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing"
+      ],
+      "ko_title": "생체 내 CRISPR 유도 이중가닥 절단 부위에서 발생하는 rAAV 통합의 숨겨진 복잡성 규명",
+      "ko_summary": "생체 내 CRISPR-Cas9 전달에 널리 쓰이는 rAAV 벡터는 표적 절단 부위에 의도치 않게 통합되어 안전성 우려를 낳지만, 기존 단편 염기서열 분석으로는 복잡한 삽입을 정확히 파악하기 어려웠습니다. 연구진은 앰플리콘 시퀀싱(Amp-seq)과 PCR-free 장거리 나노포어 시퀀싱(nCATS)을 결합한 이중 시퀀싱 프레임워크를 구축하여 마우스 간에서 rAAV 통합의 전체 구조적 양상을 규명했습니다. 그 결과, 일반 뉴클레아제 대신 Cas9 니카아제(nickase) 쌍으로 엇갈린 말단(staggered ends)을 만들면 ITR 삽입과 대규모 rAAV 유전체 통합이 현저히 감소함을 입증했습니다.",
+      "why_it_matters": "임상 유전자 편집 치료제의 안전성 평가를 위해 필수적인 정밀 유전체 통합 프로파일링 기법과 부작용 감소 전략을 제시했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "rAAV",
+        "Genomic Safety",
+        "Nanopore Sequencing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155615",
+      "kind": "paper",
+      "title": "Cell-free siRNA-mRNA binding measurements can guide allele-selective siRNA design",
+      "url": "https://doi.org/10.1016/j.ijbiomac.2026.155615",
+      "source": "Int J Biol Macromol",
+      "published_date": "2026-12-17",
+      "authors": "Casiraghi L, Carzaniga T, Ciana P, Priori S et al. (+3)",
+      "doi": "10.1016/j.ijbiomac.2026.155615",
+      "abstract": "Selective silencing of mutant alleles using siRNA is a major therapeutic objective, but rational siRNA design remains challenging because single-nucleotide differences can produce large and unpredictable changes in efficacy. By using the Reflective Phantom Interface (RPI) label-free microarray biosensor technology, we quantified the cell-free in vitro binding affinity and kinetic parameters of 13 siRNA candidates targeting a point mutation in the RYR2 gene associated with catecholaminergic polymorphic ventricular tachycardia. Despite differing by only one base, the candidates exhibited marked, non-monotonic variability in binding affinities to the wild-type and mutant RYR2 targets, in line with previously reported in-vivo silencing outcomes. Consistent with prior literature, this variability could stem from competition between siRNA-mRNA hybridization and their internal folding, but we show that secondary-structure-based predictions remain inadequate. By selecting siRNA with the lowest affinity to the wild-type sequence and largest mutant-to-wild-type affinity ratio, we could narrow the panel of candidates to three, a short list that includes the siRNA exhibiting the best in-vivo performance. This study highlights that cell-free quantitative binding measurements, combined with heuristic rules related to RISC function, can provide practical guidance in allele-selective siRNA development, where theoretical predictions alone remain insufficiently reliable.",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "biosensor",
+        "mrna"
+      ],
+      "ko_title": "대립유전자 선택적 siRNA 설계를 안내할 수 있는 무세포(Cell-free) siRNA-mRNA 결합 측정",
+      "ko_summary": "단일 뉴클레오타이드 차이만 있는 돌연변이 대립유전자를 선택적으로 침묵시키는 siRNA 설계는 효능 예측이 어려워 난제로 남아있습니다. 연구진은 비표지 마이크로어레이 바이오센서(RPI)를 사용해 심장 질환(CPVT) 관련 RYR2 점 돌연변이를 표적하는 13개 siRNA 후보의 무세포(cell-free) 결합 친화도와 동역학을 정량화했습니다. 야생형 대비 돌연변이 결합 친화도 비율이 가장 높은 후보군을 선별한 결과, 실제 생체 내(in vivo)에서 가장 뛰어난 성능을 보인 siRNA를 성공적으로 좁혀낼 수 있었습니다.",
+      "why_it_matters": "정량적인 무세포(cell-free) 결합 측정이 기존 2차 구조 예측의 한계를 보완하여 대립유전자 선택적 siRNA 개발의 실용적 가이드라인이 될 수 있음을 보여줍니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free",
+        "siRNA Design",
+        "Biosensor",
+        "Allele-Selective"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1126/science.aej0732",
+      "kind": "paper",
+      "title": "RNA-guided type III-E CRISPR-Cas protease activates a pore-forming antiphage defense",
+      "url": "https://doi.org/10.1126/science.aej0732",
+      "source": "Science",
+      "published_date": "2026-12-17",
+      "authors": "An J, Zhang J, Chihara K, Isayama Y et al. (+5)",
+      "doi": "10.1126/science.aej0732",
+      "abstract": "Type III-E CRISPR-Cas systems couple target RNA recognition to Csx29-mediated proteolysis, but how this activity triggers antiphage defense remains unclear. In this study, we identify a previously uncharacterized type III-E pathway in which the Cas7-11:Csx29 complex from a Desulfobacteraceae bacterium cleaves the CRISPR-associated hemolysin-like protein CahL in a target-RNA-dependent manner. Cryo-electron microscopy structures and biochemical reconstitution show that cleaved CahL oligomerizes into a large membrane-permeabilizing pore termed Craspore. In heterologously reconstituted bacteria, Craspore formation induces host-cell death and reduces phage propagation. We further engineered this RNA-guided protease-pore pathway into a programmable cell-killing system that can be redirected toward defined transcripts. These findings define a type III-E defense pathway that converts RNA-guided proteolysis into pore-forming abortive infection, highlighting the functional diversity of type III-E CRISPR proteases.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "공극 형성 항파지 방어 기전을 활성화하는 RNA 유도 III-E형 CRISPR-Cas 프로테아제",
+      "ko_summary": "연구진은 Desulfobacteraceae 세균의 III-E형 CRISPR-Cas 시스템(Cas7-11:Csx29 복합체)이 표적 RNA를 인식하면 CRISPR 연관 용혈소 유사 단백질(CahL)을 절단한다는 사실을 규명했습니다. 극저온 전자현미경(Cryo-EM)과 생화학적 재구성을 통해, 절단된 CahL이 올리고머화되어 세포막에 거대한 구멍(Craspore)을 뚫어 숙주 세포 사멸과 파지 증식 억제를 유도함을 밝혔습니다. 나아가 연구진은 이 RNA 유도 프로테아제-공극 경로를 특정 전사체에 반응하는 프로그래밍 가능한 세포 사멸 시스템으로 공학화했습니다.",
+      "why_it_matters": "RNA 인식을 막 공극 형성 및 세포 사멸로 연결하는 새로운 CRISPR 방어 메커니즘을 밝히고, 이를 프로그래밍 가능한 합성생물학 도구로 확장했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas",
+        "Type III-E",
+        "Antiphage Defense",
+        "Cryo-EM"
+      ],
+      "importance": 5,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/jipb.70490",
+      "kind": "paper",
+      "title": "Engineering imazapyr resistance in sugarcane with prime editing",
+      "url": "https://doi.org/10.1111/jipb.70490",
+      "source": "J Integr Plant Biol",
+      "published_date": "2026-12-17",
+      "authors": "Pinoti VF, Zani NC, Neris DM, Araújo P et al. (+2)",
+      "doi": "10.1111/jipb.70490",
+      "abstract": "Using prime editing, efficiently modified multiple copies of a sugarcane gene, producing plants resistant to the herbicide imazapyr. This breakthrough opens new opportunities for improving sugarcane, facilitating weed management and developing other valuable traits.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "prime editing"
+      ],
+      "ko_title": "프라임 에디팅(Prime Editing)을 이용한 사탕수수의 이마자피르(Imazapyr) 제초제 저항성 공학",
+      "ko_summary": "연구진은 프라임 에디팅(prime editing) 기술을 사용하여 사탕수수 유전자의 다중 복제본을 효율적으로 교정함으로써 제초제 이마자피르(imazapyr)에 저항성을 갖는 식물을 생산했습니다. 이번 성과는 사탕수수의 잡초 관리 효율을 높이고 향후 다양한 유용 형질을 개발할 수 있는 새로운 품종 개량 기회를 제공합니다.",
+      "why_it_matters": "복잡한 배수체 유전체를 가진 주요 산업 작물인 사탕수수에서 프라임 에디팅의 다중 유전자 교정 효율을 입증한 사례입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "Sugarcane",
+        "Herbicide Resistance",
+        "Plant Engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.jbiosc.2026.11.010",
+      "kind": "paper",
+      "title": "Metabolic shift on deletion of creA associated with enhanced pentose phosphate pathway activity, improving growth, enzyme production, and reducing ethanol formation in Aspergillusoryzae",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206201/",
+      "source": "PubMed · J Biosci Bioeng",
+      "published_date": "2026-12-17",
+      "authors": "Baihaqqi F, Wakai S, Nusantara Putra FJ, Suzuki T et al. (+3)",
+      "doi": "10.1016/j.jbiosc.2026.11.010",
+      "abstract": "Aspergillus oryzae is an important host for industrial enzyme production. However, carbon catabolite repression (CCR) mediated by the transcription factor CreA often limits productivity under glucose-rich conditions. To investigate the role of CreA in enzyme production, a creA deletion strain (ΔcreA) and derivative strains expressing PamyB-creA or a truncated creA114 were constructed. The ΔcreA strain exhibited up to a 4-fold higher α-amylase production and a 40% increased mycelial biomass compared to RIB40 strains, indicating a derepression effect and enhanced cell growth. Paradoxically, the glucose uptake rate in the ΔcreA strain was reduced by approximately 2.3-fold. Constitutive expression of either PamyB-creA or creA114 restored glucose assimilation and exhibited phenotypes similar to RIB40, supporting a role for CreA in central glucose metabolism beyond CCR. Comparative LC-MS/MS metabolomic profiling and qPCR gene expression analysis indicated that loss of CreA was associated with a metabolic shift away from the EMP pathway and increased activity of pentose phosphate pathway. Furthermore, overexpression of a recombinant isoprimeverose-producing enzyme (IpeA) in the ΔcreA background increased both IpeA activity and biomass accumulation. Under glucose-rich conditions, the ΔcreA-IpeA strain consumed glucose steadily while producing less ethanol than the WT-IpeA and PamyB-creA-IpeA strains, indicating improved carbon-to-product conversion efficiency and reduced fermentative overflow metabolism. These findings reveal that CreA-mediated CCR regulates both glucose assimilation and biosynthetic capacity in A. oryzae, and that CreA deletion represents a highly effective metabolic engineering strategy to simultaneously improve recombinant protein production and metabolic…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "metabolic engineering"
+      ],
+      "ko_title": "Aspergillus oryzae에서 creA 결실에 따른 오탄당 인산 경로 활성 증가 및 대사 전환을 통한 성장, 효소 생산 향상 및 에탄올 생성 감소",
+      "ko_summary": "산업용 효소 생산 숙주인 Aspergillus oryzae는 포도당이 풍부한 환경에서 전사인자 CreA에 의한 탄소 이화물 억제(CCR)로 인해 생산성이 제한됩니다. 연구진은 creA 결실 균주(ΔcreA)를 제작해 야생형 대비 α-아밀라아제 생산량이 최대 4배, 균사체 바이오매스가 40% 증가했음을 확인했습니다. 대사체 및 유전자 발현 분석 결과, CreA 손실이 EMP 경로에서 오탄당 인산 경로로의 대사 전환을 유도하여 에탄올 부산물 생성을 줄이고 재조합 효소(IpeA) 생산성을 높이는 것으로 나타났습니다.",
+      "why_it_matters": "산업용 사상균에서 탄소 이화물 억제 인자 제어를 통해 중심 탄소 대사를 재편하고 효소 생산 수율을 극대화하는 대사공학적 전략을 제시합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Metabolic Engineering",
+        "Aspergillus oryzae",
+        "Enzyme Production",
+        "Pentose Phosphate Pathway"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155681",
+      "kind": "paper",
+      "title": "Rapid-curing elastomeric adhesive protein hydrogel for mechanically recoverable wet tissue adhesion",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43205678/",
+      "source": "PubMed · Int J Biol Macromol",
+      "published_date": "2026-12-17",
+      "authors": "Hahm J, Cho SK, Lee S, Jeon EY et al. (+1)",
+      "doi": "10.1016/j.ijbiomac.2026.155681",
+      "abstract": "Bioadhesives for interfaces with substantial modulus mismatches, such as tendon-to-bone insertions, require both robust wet adhesion and recovery from repeated deformation. To meet these requirements, a hybrid elastomeric adhesive protein (Res-MAP) was engineered by genetically fusing the minimal elastomeric consensus repeat motif of insect resilin with a mussel adhesive protein (MAP)-derived repeat block. A non-chromatographic, heat-assisted salting-out purification strategy that exploits the innate heat tolerance of resilin enabled efficient recovery of soluble Res-MAP. Under ruthenium/persulfate-mediated visible light irradiation, Res-MAP rapidly formed a dityrosine-crosslinked elastic hydrogel. Compared with the established MAP hydrogel, the Res-MAP hydrogel retained measurable wet tissue adhesion while exhibiting high energy recovery over 10 repeated compression cycles. These findings support an elastomeric adhesive protein design that combines rapid photocuring, wet tissue adhesion, and cyclic recoverability.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "기계적 회복력을 갖춘 습윤 조직 접착용 속경화 탄성 접착 단백질 하이드로겔",
+      "ko_summary": "힘줄-뼈 접합부처럼 탄성률 차이가 큰 생체 계면에는 강한 습윤 접착력과 반복 변형 후의 회복력을 모두 갖춘 생체 접착제가 필요합니다. 연구진은 곤충 레실린(resilin)의 탄성 모티프와 홍합 접착 단백질(MAP) 반복 블록을 유전적으로 융합한 하이브리드 탄성 접착 단백질(Res-MAP)을 설계하고, 열 보조 염석 정제법으로 회수했습니다. 가시광선 조사 시 빠르게 다이타이로신 가교 하이드로겔을 형성하며, 10회 반복 압축 후에도 높은 에너지 회복률과 우수한 습윤 조직 접착력을 유지했습니다.",
+      "why_it_matters": "두 가지 기능성 단백질 모티프의 융합과 비크로마토그래피 정제법을 결합해 고성능 생체 의료용 접착 소재를 구현했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Bioadhesive",
+        "Hydrogel",
+        "Protein Engineering",
+        "Resilin"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.3389/fcell.2026.2004207",
+      "kind": "paper",
+      "title": "Metabolomics-driven AI modeling of cellular metabolism: multi-omics integration and biomedical applications toward metabolic virtual cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43201847/",
+      "source": "PubMed · Front Cell Dev Biol",
+      "published_date": "2026-12-17",
+      "authors": "Han S, Cao J, Yang J, Kong D et al. (+5)",
+      "doi": "10.3389/fcell.2026.2004207",
+      "abstract": "Metabolomics provides a direct snapshot of cellular biochemical states and disease-associated phenotypes, reporting shifts in energy turnover, redox homeostasis, biosynthesis, signalling and stress adaptation. While virtual cell modelling has advanced for predicting cellular behaviours, dominant approaches suffer from complementary limitations: purely data-driven AI often violates fundamental biochemical rules, whereas classical metabolic models are constrained by steady-state approximations and poor identifiability of kinetic parameters. This review frames metabolomics-driven metabolic virtual cell modelling as a metabolism-centric, end-to-end mechanistic-AI workflow for biomedical inquiry. Within this paradigm, metabolomics functions not merely as another multi-omics input, but as a dynamic constraint layer that calibrates hybrid models, enforces biochemical consistency, tests perturbation responses, and establishes interpretable links between molecular profiles and phenotypic outcomes. We systematically outline integration strategies for genome-scale reconstructions, kinetic descriptions, neural ordinary differential equations and differentiable modelling, together with multi-omics and perturbation assay data. We further describe the standardised implementation workflow, tiered validation, benchmarking protocols, and representative biomedical use cases spanning disease mechanism dissection, drug response forecasting, biomarker prioritisation, metabolic engineering and patient-tailored therapeutic strategies. We finally delineate persistent barriers including metabolite annotation uncertainty, quantitative bias, interpretability gaps, poor reproducibility, and bottlenecks limiting clinical translation.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "metabolic engineering"
+      ],
+      "ko_title": "대사체학 기반 세포 대사 AI 모델링: 대사 가상 세포를 향한 다중 오믹스 통합 및 생의학 응용",
+      "ko_summary": "순수 데이터 기반 AI는 생화학적 규칙을 위반하기 쉽고, 고전적 대사 모델은 정상 상태 가정과 동역학 파라미터 식별의 한계를 가집니다. 본 리뷰는 대사체학(metabolomics)을 단순 입력 데이터가 아닌 하이브리드 모델의 보정 및 생화학적 일관성을 강제하는 동적 제약 계층으로 활용하는 '대사 가상 세포(metabolic virtual cell)' 모델링 워크플로우를 제시합니다. 유전체 규모 재구성, 신경 상미분방정식(neural ODE), 미분 가능 모델링을 다중 오믹스 및 섭동 데이터와 통합하는 전략과 벤치마킹 프로토콜을 체계적으로 정리했습니다.",
+      "why_it_matters": "기계론적 대사 모델과 최신 AI 기법을 결합하여 세포 대사를 정밀하게 예측하는 차세대 가상 세포(Virtual Cell) 구축의 로드맵을 제공합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Virtual Cell",
+        "Metabolomics",
+        "Hybrid AI",
+        "Systems Biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1073/pnas.2617054123",
+      "kind": "paper",
+      "title": "The role of ribosome hibernation factors on physiology and bioproduction: Beyond ribosomal dormancy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43197619/",
+      "source": "PubMed · Proc Natl Acad Sci U S A",
+      "published_date": "2026-12-16",
+      "authors": "Díaz-Ramírez J, Miranda-Neri A, Díaz-Méndez R, Rosas-Santiago P et al. (+1)",
+      "doi": "10.1073/pnas.2617054123",
+      "abstract": "Ribosome hibernation factors (RHF) reversibly inactivate ribosomes under stress to promote survival, but their regulation and physiological role during active growth remain poorly understood. We found that RHF are expressed during growth, not just at stationary phase, with expression levels dependent on growth rate and nutrient quality. RHF promoter activity was transient in rich media but sustained in poor carbon sources, linking hibernation to nutrient limitation. Growth profiling in many carbon sources showed that Δrmf strain exhibited fitness benefits, whereas ΔraiA mutants displayed condition-dependent effects, indicating distinct regulatory roles. We also analyzed data from bioproduction showing that RHF expression is affected by protein identity, displaying an increased expression in hard to express proteins. Furthermore, RHF expression is elevated during industrially relevant fed batch cultivation and during nutrient starvation in scale-down experiments. Motivated by the apparent constraint in bioproduction from RHF expression, we showed that the deletion of raiA or rmf in Escherichia coli increased translational capacity, improving heterologous protein yields up to twofold and metabolite production up to 62%. Transcriptomic analysis of ΔraiA revealed a metabolic shift from stress-responsive to growth-promoting programs, with RpoS downregulation and CRP-cAMP activation that redirect resources from stress responses to translation. Extending this approach, RHF inactivation enhanced protein production in Pseudomonas putida and Saccharomyces cerevisiae, demonstrating conservation of this constraint across domains. These findings identify ribosome hibernation as a constraint on the proteome budget available for heterologous expression and establish RHF deletion as…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "생리학 및 바이오생산에서 리보솜 동면 인자(RHF)의 역할: 리보솜 휴면을 넘어",
+      "ko_summary": "스트레스 상황에서 리보솜을 비활성화하는 리보솜 동면 인자(RHF)가 활발한 세포 성장기나 산업적 바이오생산 과정에서도 발현된다는 사실이 밝혀졌습니다. 연구진은 대장균(E. coli)에서 RHF 유전자(raiA 또는 rmf)를 결실시키면 번역 능력이 향상되어 이종 단백질 수율이 최대 2배, 대사산물 생산이 최대 62%까지 증가함을 입증했습니다. 전사체 분석 결과, ΔraiA 균주는 스트레스 반응(RpoS)을 하향 조절하고 성장 촉진 프로그램(CRP-cAMP)을 활성화하는 대사 전환을 보였습니다.",
+      "why_it_matters": "단순한 스트레스 생존 인자로 여겨졌던 리보솜 동면 인자를 제거함으로써 세포 공장의 단백질 및 대사산물 생산성을 크게 높일 수 있음을 보여주었습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Bioproduction",
+        "Ribosome Hibernation",
+        "E. coli",
+        "Translational Capacity"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.analchem.6c06310",
+      "kind": "paper",
+      "title": "A Positional Mismatch Checkpoint Governs Cas9 Trans-Nuclease Activation for Generalizable SNV Detection",
+      "url": "https://doi.org/10.1021/acs.analchem.6c06310",
+      "source": "Anal Chem",
+      "published_date": "2026-12-17",
+      "authors": "Chang L, Wang X, Xue Y, Wang Y et al. (+9)",
+      "doi": "10.1021/acs.analchem.6c06310",
+      "abstract": "The recent discovery of Cas9 trans-nuclease activity offers new opportunities for CRISPR-based diagnostics, yet its specificity determinants and application to clinical SNV (Single-nucleotide variant) detection remain underexplored. Here, we identify a positional checkpoint governing Cas9 trans-cleavage: a single mismatch between target and crRNA at nucleotide -14 (upstream of the PAM) markedly suppresses activity across diverse sequence contexts. Biochemical binding and kinetic analyses suggest that mismatches at this position impair productive trans-nuclease activation. Leveraging this intrinsic positional sensitivity and single-stranded DNA pre-amplification, we established a broadly applicable platform for SNV detection, named SMITH (Single Mismatch Intolerance based Trans-cleavage High-fidelity reporting). Systematic screening of high-fidelity Cas9 variants and crRNA/tracrRNA configurations further improved specificity; the R691A variant and an 18 nt truncated crRNA achieved accurate detection of KRASG12D mutations in pancreatic ductal adenocarcinoma clinical samples, outperforming DETECTR and SHERLOCK systems and other Cas12a and Cas13a-based SNV detection systems. Additionally, reduced ionic strength enhanced trans-nuclease activity, relaxed target-length constraints, and enabled compatibility with long-amplicon recombinase polymerase amplification (RPA) for rapid testing. Collectively, these findings establish a new biochemical principle for Cas9 trans-activation and offer a broadly applicable framework for high-specificity CRISPR-based diagnostics.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "범용 SNV 검출을 위한 Cas9 트랜스-뉴클레아제 활성화를 제어하는 위치 불일치 체크포인트",
+      "ko_summary": "연구진은 Cas9의 트랜스-절단(trans-cleavage) 활성이 PAM 상류 -14번 뉴클레오타이드 위치의 단일 염기 불일치에 의해 현저히 억제되는 '위치 체크포인트'를 발견했습니다. 이러한 위치 민감성과 단일 가닥 DNA 사전 증폭을 결합하여 단일 뉴클레오타이드 변이(SNV) 검출 플랫폼인 SMITH를 구축했습니다. 고충실도 Cas9 변이체(R691A)와 단축된 crRNA를 적용한 결과, 췌장암 임상 시료에서 KRAS G12D 돌연변이를 기존 DETECTR 및 SHERLOCK 시스템보다 더 정확하게 검출해 냈습니다.",
+      "why_it_matters": "Cas9의 새로운 트랜스-절단 메커니즘을 규명하고, 이를 활용해 기존 Cas12/13 기반 진단 플랫폼을 능가하는 고감도 SNV 진단 기술을 개발했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR Diagnostics",
+        "Cas9",
+        "SNV Detection",
+        "SMITH"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1039/d6an01467d",
+      "kind": "paper",
+      "title": "Nanomaterial-enabled colorimetric CRISPR sensing: mechanisms, design principles, and emerging opportunities",
+      "url": "https://doi.org/10.1039/d6an01467d",
+      "source": "Analyst",
+      "published_date": "2026-12-16",
+      "authors": "Schalper KT, Liu C.",
+      "doi": "10.1039/d6an01467d",
+      "abstract": "The demand for simple, rapid, and sensitive nucleic acid diagnostics has intensified in the wake of global health crises, driving significant interest in CRISPR-based sensing platforms. While CRISPR technologies offer exceptional sequence specificity and isothermal operation, their translation into truly accessible point-of-care tools critically depends on robust, naked-eye signal transduction strategies that allow these platforms to move beyond laboratory-bound assays. Nanomaterial chemistry has emerged as a cornerstone of this effort, enabling the conversion of CRISPR-generated molecular events into vivid, user-interpretable colorimetric outputs without complicated laboratory instrumentation. This review explores the fundamental chemical principles that govern nanomaterial-enabled colorimetric CRISPR detection. We examine the molecular mechanisms by which CRISPR collateral cleavage (Cas12a and Cas13a) and target-binding modalities (such as Cas9-family systems) interface with plasmonic nanoparticles, nanozymes, quantum dots, metal-organic frameworks, and hybrid nanostructures to generate colorimetric signals, including those suitable for naked-eye detection. Topics include colloidal nanoparticle phenomena, catalytic modulation of nanozyme activity, advanced surface chemistry and interface engineering, and the integration of these systems into devices such as lateral flow and paper-based formats. By examining the chemical origins of current limitations in complex matrices and highlighting promising hybrid approaches, this review offers a chemistry-centric perspective on key design principles and translational opportunities for next-generation, equipment-independent CRISPR diagnostic platforms.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "나노소재 기반 비색 CRISPR 센싱: 메커니즘, 설계 원리 및 새로운 기회",
+      "ko_summary": "CRISPR 기반 핵산 진단 기술이 실험실을 넘어 현장진단(POC) 도구로 활용되려면 복잡한 장비 없이 육안으로 결과를 판독할 수 있는 신호 변환 전략이 필수적입니다. 본 리뷰는 Cas12a, Cas13a의 부수적 절단(collateral cleavage) 및 Cas9의 표적 결합이 플라즈몬 나노입자, 나노자임, 양자점, 금속-유기 골격체(MOF)와 결합하여 비색(colorimetric) 신호를 생성하는 화학적 원리를 다룹니다. 또한 측면 유동 분석(lateral flow) 등 실제 진단 기기와의 통합 방안을 심층적으로 조망합니다.",
+      "why_it_matters": "CRISPR 진단 기술의 상용화와 현장진단 적용을 가속화하는 나노소재 기반 비색 신호 증폭 및 기기 통합 원리를 포괄적으로 정리했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR Sensing",
+        "Nanomaterials",
+        "Colorimetric",
+        "Point-of-Care"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41467-026-81117-z",
+      "kind": "paper",
+      "title": "Simulating a for-loop in the human genome: Design and evaluation of recombinase genetic programs that count to three",
+      "url": "https://www.nature.com/articles/s41467-026-81117-z",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-18",
+      "authors": "George Chao, Esther Mintzer, Evan Appleton, Clair S. Gutierrez et al. (+4)",
+      "doi": "10.1038/s41467-026-81117-z",
+      "abstract": "",
+      "relevance_score": 6.5,
+      "matched_keywords": [],
+      "ko_title": "인간 유전체에서 for-루프 시뮬레이션: 3까지 세는 재조합효소(Recombinase) 유전자 프로그램 설계 및 평가",
+      "ko_summary": "Nature에 게재된 이 연구는 인간 유전체 내에서 컴퓨터 프로그래밍의 'for-루프(반복문)'를 모사하는 유전자 회로를 다룹니다. 연구진은 3까지 숫자를 셀 수 있는 재조합효소(recombinase) 기반의 유전자 프로그램을 설계하고 그 성능을 평가했습니다.",
+      "why_it_matters": "인간 세포 내에서 횟수를 기억하고 제어하는 정교한 유전자 논리 회로(상태 기계) 구축 가능성을 확장한 연구입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Genetic Circuits",
+        "Recombinase",
+        "Synthetic Biology",
+        "Human Genome"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.accounts.6c00832",
+      "kind": "paper",
+      "title": "Remake a Key or Rekey a Lock? Engineering of Substrate-Enzyme Anchoring for P450 Reaction Space Expansion",
+      "url": "https://doi.org/10.1021/acs.accounts.6c00832",
+      "source": "Acc Chem Res",
+      "published_date": "2026-12-18",
+      "authors": "Jiang Y, Li Z, Li S.",
+      "doi": "10.1021/acs.accounts.6c00832",
+      "abstract": "Cytochrome P450 enzymes (P450s or CYPs) are among the most versatile biocatalysts in nature and are capable of mediating a broad range of C-H functionalization and many other oxidative transformations with remarkable activity and selectivity under mild conditions. Their fascinating substrate scope and catalytic versatility have attracted long-standing and extensive interest in exploiting these metalloenzymes for diverse synthetic, pharmaceutical, and biotechnological applications. However, translating the natural versatility into predictable non-native reactivity remains challenging because the current engineering of P450s still largely relies on directed evolution involving heavy mutagenesis and screening efforts and laborious case-by-case optimization. In particular, a successful approach developed for one enzyme or substrate class is often not transferable to others. Our continuing studies of P450s in the past two decades have revealed a recurring observation: productive P450 catalysis often depends on a limited number of substrate-enzyme anchoring-like interactions that can position and orient the substrate within the active site ready for reaction(s) at the heme-iron reactive center. Herein, \"anchoring\" refers to specific interaction(s) between a small portion of substrate structure (anchor) and a number of key enzyme residues at a partial substrate binding site (anchoring object). In some cases, these anchoring elements are spatially remote from the oxidation site(s) yet exert strong control over substrate binding, regioselectivity, stereoselectivity, and hence overall catalytic outcome. This insight has led us to formulate Engineering of Substrate-Enzyme Anchoring (ESEA) as a conceptual strategy for expanding P450 reaction space through the manipulation of…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "directed evolution"
+      ],
+      "ko_title": "열쇠를 다시 만들 것인가, 자물쇠를 다시 맞출 것인가? P450 반응 공간 확장을 위한 기질-효소 앵커링 공학",
+      "ko_summary": "시토크롬 P450 효소는 다양한 C-H 기능화가 가능한 다재다능한 생체촉매이지만, 비자연적 반응성을 예측 가능하게 공학화하는 것은 대규모 방향성 진화에 의존해야 하는 어려움이 있었습니다. 저자들은 지난 20년간의 연구를 바탕으로, 기질의 작은 부분(앵커)과 효소 활성 부위의 핵심 잔기 간의 특정 '앵커링(anchoring)' 상호작용이 기질을 헴-철 반응 중심에 올바르게 배치하는 데 결정적임을 제시합니다. 이 앵커링 공학 원리를 통해 사례별 최적화의 한계를 넘어 P450의 반응 공간을 체계적으로 확장할 수 있음을 설명합니다.",
+      "why_it_matters": "무작위 스크리닝에 의존하던 P450 효소 공학을 '기질-효소 앵커링'이라는 합리적 설계 원리로 전환할 수 있는 통찰을 제공합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Cytochrome P450",
+        "Biocatalysis",
+        "Enzyme Engineering",
+        "Substrate Anchoring"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.jafc.6c09025",
+      "kind": "paper",
+      "title": "ZmZFP2 Confers Drought Tolerance in Maize by Regulating ZmTAR4 and Modulating Auxin Homeostasis",
+      "url": "https://doi.org/10.1021/acs.jafc.6c09025",
+      "source": "J Agric Food Chem",
+      "published_date": "2026-12-18",
+      "authors": "Li S, Zheng H, Wang H, Han Z et al. (+3)",
+      "doi": "10.1021/acs.jafc.6c09025",
+      "abstract": "Drought stress severely limits global crop production. Here, we identify ZmZFP2, a C2H2-type transcription factor, as a positive regulator of drought tolerance in maize. Overexpression of ZmZFP2 enhances drought resistance, whereas CRISPR/Cas9-mediated knockout line exhibits heightened sensitivity. Physiologically, ZmZFP2 improves antioxidant capacity, chlorophyll stability, and auxin dynamics. Integrating RNA-seq, DAP-seq data and biochemical assays (yeast one-hybrid, dual-luciferase, and EMSA), we demonstrate that ZmZFP2 directly binds to the ZmTAR4 promoter. Notably, ZmZFP2 exerts a dual, contrasting regulatory effect on ZmTAR4 transcription, driving differential indole-3-acetic acid (IAA) accumulation between leaves and roots under drought: it promotes ZmTAR4 expression and elevates IAA in leaves, potentially supporting chlorophyll retention and antioxidant defense, while repressing its transcription to reduce IAA in roots, which may contribute to root membrane integrity and drought acclimation. Our findings highlight a novel ZmZFP2-ZmTAR4 regulatory module that orchestrates auxin homeostasis to confer drought resilience, offering a promising molecular-breeding target for breeding climate-resilient crops.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "ZmTAR4 조절과 옥신 항상성 유지를 통해 옥수수 가뭄 내성을 부여하는 ZmZFP2",
+      "ko_summary": "본 연구는 옥수수에서 C2H2형 전사인자 ZmZFP2가 가뭄 내성의 양성 조절인자임을 규명했습니다. CRISPR/Cas9 녹아웃 및 생화학적 분석 결과, ZmZFP2는 ZmTAR4 프로모터에 직접 결합하여 잎에서는 발현을 촉진하고 뿌리에서는 억제함으로써 조직별 옥신(IAA) 축적을 정밀하게 조절했습니다. 이러한 이중 조절 모듈은 항산화 방어와 뿌리 막 안정성을 높여 기후 탄력적 작물 육종의 유망한 표적을 제시합니다.",
+      "why_it_matters": "식물 합성생물학에서 조직 특이적 호르몬 항상성을 정밀 제어할 수 있는 전사 조절 모듈을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "옥수수",
+        "가뭄 내성",
+        "전사인자"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acschembio.6c00892",
+      "kind": "paper",
+      "title": "Beyond the Thiol: Empowering Phage Display through Chemical, Enzymatic, and Genetic Alterations of Diverse Functional Groups",
+      "url": "https://doi.org/10.1021/acschembio.6c00892",
+      "source": "ACS Chem Biol",
+      "published_date": "2026-12-18",
+      "authors": "Chau B, Gao J.",
+      "doi": "10.1021/acschembio.6c00892",
+      "abstract": "Peptide drug discovery is vastly dominated by high-throughput screening platforms. By taking advantage of directed evolution, genetically encoded peptide libraries with millions to quadrillion members can be rapidly screened to identify peptide ligands for diverse biological targets. Phage display is a widely used directed evolution screening system and has seen a new wave of advances over the past 10-15 years. From simple linear or disulfide-cyclized peptides to non-natural peptide structures, these new developments in peptide phage library generation have enhanced chemical and structural diversity, also providing favorable druglike properties, like enhanced metabolic stability, greater potency, and resistance to reducing conditions. Chemical phage modifications have heretofore largely relied on chemistries of cysteine thiols, although a number of new methods have emerged in recent literature to allow phage library alteration at noncysteine residues. This expanded capacity for phage library engineering results from the clever use of chemoselective reactions, enzyme-mediated ligation and macrocyclization chemistries, and noncanonical amino acid incorporations. This contribution seeks to review these novel methods that allow phage library alteration at diverse functional groups beyond thiol. Special focus is placed on the design principles as well as potential limitations of pertinent methods to best advise their applications by nonexpert groups.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "directed evolution"
+      ],
+      "ko_title": "티올을 넘어서: 다양한 작용기의 화학적, 효소적, 유전적 변형을 통한 파지 디스플레이(Phage Display) 고도화",
+      "ko_summary": "본 리뷰는 펩타이드 약물 발굴을 위한 파지 디스플레이 라이브러리 공학의 최신 발전상을 다룹니다. 기존 시스테인 티올기 의존적 변형에서 벗어나, 화학선택적 반응, 효소 매개 라이게이션 및 거대고리화, 비천연 아미노산 도입을 통해 비시스테인 잔기를 변형하는 최신 기법들을 소개합니다. 이를 통해 대사 안정성과 효능이 향상된 비천연 펩타이드 리간드 스크리닝의 설계 원칙과 한계를 정리했습니다.",
+      "why_it_matters": "방향적 진화(directed evolution) 기반 펩타이드 치료제 발굴에서 화학적·구조적 다양성을 극대화하는 핵심 공학 전략을 제시합니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Phage Display",
+        "펩타이드 공학",
+        "비천연 아미노산",
+        "방향적 진화"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/nph.71842",
+      "kind": "paper",
+      "title": "A CRA2-CEPD shoot module promotes root nodulation competence in elevated CO 2 ",
+      "url": "https://doi.org/10.1111/nph.71842",
+      "source": "New Phytol",
+      "published_date": "2026-12-17",
+      "authors": "Su Y, Teyssendier de la Serve J, Huault E, Ma X et al. (+5)",
+      "doi": "10.1111/nph.71842",
+      "abstract": "In legumes, elevated CO2 (eCO2) enhances nitrogen (N)-fixing symbiotic nodule formation, but how this occurs remains unknown. Here, we show that eCO2 promotes nodulation in Medicago truncatula through the Compact Root Architecture 2 (CRA2) systemic signaling pathway. The effect of eCO2 on nodulation was investigated in wild-type (WT), cra2, and CRISPR-Cas9-generated cepd1/cepd2 mutants thanks to a combination of transcriptomic and metabolomic analyses as well as stable promoter-β-glucuronidase reporter lines. The eCO2 promotion of nodulation observed in WT plants is abolished in cra2 mutants, demonstrating that CRA2 is required for nodulation plasticity in response to CO2 availability. eCO2 rapidly and specifically induces the shoot expression of CEP Downstream 1 (CEPD1) and CEPD2 in a CRA2-dependent manner. These genes encode phloem-expressed proteins previously characterized as shoot-to-root N signaling components in Arabidopsis. We showed that CEPD1 and CEPD2 are essential to mediate the eCO2 increase in nodule number, while the eCO2-stimulated lateral root formation remained unaffected. Metabolomic analyses revealed that eCO2 alters shoot carbohydrate metabolism through CRA2, and that sucrose induces CEPD gene expression. Altogether, these results reveal a previously unrecognized CRA2-CEPD shoot-to-root signaling module integrating carbon availability into the systemic regulation of N-fixing nodulation, which could contribute to legume resilience to climate change.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "고농도 CO2 조건에서 뿌리혹 형성 능력을 촉진하는 CRA2-CEPD 지상부 신호 모듈",
+      "ko_summary": "콩과 식물에서 고농도 이산화탄소(eCO2)가 질소 고정 뿌리혹 형성을 촉진하는 분자 기전을 규명한 연구입니다. CRISPR-Cas9으로 제작한 돌연변이체와 대사체 분석을 통해, eCO2가 지상부의 자당 대사를 변화시키고 CRA2 경로 의존적으로 CEPD1 및 CEPD2 발현을 유도함을 확인했습니다. 이 연구는 탄소 가용성과 질소 고정 공생을 연결하는 새로운 지상부-지하부(shoot-to-root) 신호 전달 모듈을 밝혔습니다.",
+      "why_it_matters": "식물-미생물 공생 및 질소 고정 효율을 높이는 합성생물학적 작물 설계에 중요한 신호전달 표적을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "질소 고정",
+        "신호전달",
+        "대사체학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.micpath.2026.108964",
+      "kind": "paper",
+      "title": "Characterization of Three Zinc-Containing Alcohol Dehydrogenases in Acinetobacter baumannii",
+      "url": "https://doi.org/10.1016/j.micpath.2026.108964",
+      "source": "Microb Pathog",
+      "published_date": "2026-12-17",
+      "authors": "Lin MH, Lin GH.",
+      "doi": "10.1016/j.micpath.2026.108964",
+      "abstract": "A. baumannii is a multidrug-resistant pathogen. Alcohol exposure enhances its stress responses and virulence, with alcohol dehydrogenases (ADHs) playing a key role in this process. This study establishes a comprehensive functional model for three zinc-containing ADHs (Zn-ADHs)-ADH1, ADH2, and ADH7-revealing a clear evolutionary and physiological division of labor. On a phylogenetic and kinetic basis, ADH2 is an inducible, plant-like cinnamyl alcohol dehydrogenase (CAD) that serves as the primary detoxification enzyme, exhibiting the highest catalytic efficiency for cinnamaldehyde. In contrast, ADH7 acts as a constitutive, yeast-like ADH providing continuous housekeeping support, while ADH1 acts synergistically to facilitate the processing of aromatic substrates. From an ecological perspective, this conserved CAD-like activity allows A. baumannii to metabolize plant-derived aromatic compounds, highlighting a crucial link between bacterial adaptation and the plant rhizosphere. Physiologically, this coordinated enzymatic network finely regulates the intracellular NADH/NAD+ homeostasis. Monitoring this ratio using a peredox-mCherry biosensor revealed that under inorganic oxidative stress, ADH2-retaining strains maintained higher NADH/NAD+ ratios than ADH2-deficient mutants. Importantly, the collective disruption of these Zn-ADHs creates a profound physiological trade-off. While reduced metabolic activity confers aminoglycoside resistance, the imbalance simultaneously compromises antioxidant defenses. Finally, despite having lower catalytic efficiency than plant CADs, the remarkable stability and thermotolerance of these bacterial enzymes highlight their potential as robust biocatalysts for the sustainable production of aromatic alcohols in industrial applications.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "아시네토박터 바우마니(Acinetobacter baumannii)의 아연 함유 알코올 탈수소효소 3종 특성 규명",
+      "ko_summary": "다제내성 병원균인 A. baumannii에서 스트레스 반응과 독성에 관여하는 3종의 아연 함유 알코올 탈수소효소(ADH1, ADH2, ADH7)의 기능적 분업을 규명했습니다. Peredox-mCherry 바이오센서를 이용해 모니터링한 결과, 이 효소 네트워크는 식물 유래 방향족 화합물을 대사하고 세포 내 NADH/NAD+ 항상성을 정밀하게 조절했습니다. 특히 유도성 ADH2는 산화 스트레스 하에서 세포 내 산화환원 균형을 유지하는 핵심 해독 효소로 작용했습니다.",
+      "why_it_matters": "미생물의 산화환원(NADH/NAD+) 균형 조절 메커니즘과 바이오센서 기반 대사 모니터링 사례를 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "알코올 탈수소효소",
+        "NADH/NAD+",
+        "바이오센서",
+        "대사 네트워크"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.stemcr.2026.103174",
+      "kind": "paper",
+      "title": "Upregulated lncRNA XACT rewires pluripotency and blocks developmental program in human stem cells",
+      "url": "https://doi.org/10.1016/j.stemcr.2026.103174",
+      "source": "Stem Cell Reports",
+      "published_date": "2026-12-17",
+      "authors": "Izumi K, Motosugi N, Sugiyama A, Kurosaki N et al. (+12)",
+      "doi": "10.1016/j.stemcr.2026.103174",
+      "abstract": "Long noncoding RNAs (lncRNAs) are dynamically regulated during development, yet their functions remain incompletely understood. Here, we investigated XACT, an X-linked lncRNA transiently expressed during early human embryogenesis. In human pluripotent stem cells (hPSCs), CRISPR activation-mediated XACT overexpression sustained self-renewal and delayed lineage commitment without exogenous bFGF or activin. XACT upregulation increased OCT4 and NANOG protein levels despite reduced 3' untranslated region (UTR) transcript levels, suggesting altered post-transcriptional regulation. Transcriptomic analyses revealed culture-dependent naive-like or seminoma-like transcriptional features. In hPSC-based models of post-implantation development, XACT expression normally declined, whereas sustained expression disrupted morphology and lineage specification. XACT depletion produced minimal observable effects in these models. Analysis of human post-implantation embryo transcriptomes further revealed positive correlations between XACT expression and pluripotency-associated gene networks. Together, these findings show that sustained XACT upregulation promotes pluripotency maintenance and perturbs differentiation, highlighting the consequences of its dysregulation in human stem cells.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "transcriptional regulation"
+      ],
+      "ko_title": "인간 줄기세포에서 만능성을 재편하고 발생 프로그램을 차단하는 상향조절된 lncRNA XACT",
+      "ko_summary": "초기 인간 배아 발생에서 일시적으로 발현되는 X-연관 긴 비암호화 RNA(lncRNA)인 XACT의 기능을 인간 만능줄기세포(hPSC)에서 조사했습니다. CRISPR 활성화(CRISPRa)를 통해 XACT를 과발현한 결과, 외부 성장인자 없이도 자가재생이 유지되고 계통 분화가 지연되며 OCT4 및 NANOG 단백질 수준이 증가했습니다. 이는 XACT의 지속적인 상향조절이 전사 후 조절을 통해 만능성 네트워크를 교란하고 정상적인 배아 발달을 방해함을 시사합니다.",
+      "why_it_matters": "CRISPRa를 활용해 비암호화 RNA 기반의 줄기세포 운명 및 만능성 제어 회로를 규명한 연구입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPRa",
+        "lncRNA",
+        "줄기세포",
+        "만능성"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1161/hypertensionaha.126.28019",
+      "kind": "paper",
+      "title": "NaX Channel Does Not Mediate Central NaCl or DOCA-Salt Hypertension in Rats",
+      "url": "https://doi.org/10.1161/hypertensionaha.126.28019",
+      "source": "Hypertension",
+      "published_date": "2026-12-17",
+      "authors": "Ferreira CB, Miller MP, Straub AC, Stocker SD.",
+      "doi": "10.1161/hypertensionaha.126.28019",
+      "abstract": "Elevated extracellular sodium chloride (NaCl) concentrations increase sympathetic nerve activity and arterial blood pressure (ABP) through specialized cells in the lamina terminalis. In mice, the NaX (Scn7a) channel functions as a Na+ sensor, and deletion of Scn7a attenuates ABP responses to central hypertonic NaCl infusion and deoxycorticosterone-salt hypertension. However, mice exhibit higher plasma [Na+] levels and osmolality than other species, including rats and humans. We generated a novel NaX knockout (Scn7a-/-) rat using CRISPR-Cas9 to induce an 8613-bp deletion in exons 2 to 7 and measured cellular and hemodynamic responses to acute NaCl loads and deoxycorticosterone-salt hypertension. Mean ABP, plasma and cerebrospinal fluid electrolyte concentrations, and plasma osmolality did not differ between wild-type and Scn7a-/- rats. However, Scn7a-/- rats had lower baseline heart rate. Acute intracerebroventricular infusion of hypertonic NaCl produced concentration-dependent increases in ABP that did not differ between wild-type and Scn7a-/- rats. In vivo single-unit recordings of neurons in the organum vasculosum of the lamina terminalis revealed that intracarotid infusion of hypertonic NaCl produced concentration-dependent increases in cell discharge of both wild-type and Scn7a-/- rats, but these responses did not differ between groups. Systemic hypernatremia (2 M NaCl IV; 2.5 mL/30 minutes) increased plasma electrolytes and induced Fos immunoreactivity along the lamina terminalis in both strains. Deoxycorticosterone-salt significantly increased ABP in both wild-type and Scn7a-/- rats; however, the magnitude of the hypertension was not different between strains. These findings suggest the Scn7a or NaX channel does not function as the hypothalamic Na+ sensor nor…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "랫드에서 중추성 NaCl 또는 DOCA-염분 고혈압을 매개하지 않는 NaX 채널",
+      "ko_summary": "생쥐와 달리 인간과 유사한 혈장 나트륨 농도를 가진 랫드에서 NaX(Scn7a) 채널의 역할을 규명하기 위해 CRISPR-Cas9으로 8,613bp를 결실시킨 녹아웃 랫드를 제작했습니다. 야생형과 녹아웃 랫드 간에 고장성 NaCl 주입 및 DOCA-염분 고혈압에 따른 동맥 혈압(ABP)과 신경 반응에서 유의미한 차이가 관찰되지 않았습니다. 이는 생쥐에서 확인된 NaX의 나트륨 센서 역할이 랫드에서는 동일하게 작동하지 않음을 보여줍니다.",
+      "why_it_matters": "CRISPR-Cas9 기반 대형 유전자 결실 모델 동물 제작을 통해 종간 생리적 회로 차이를 검증한 사례입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "녹아웃 랫드",
+        "NaX 채널",
+        "고혈압"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s11886-026-02466-1",
+      "kind": "paper",
+      "title": "Gene Therapy in Cardiomyopathy: From Mechanism to Clinical Translation",
+      "url": "https://doi.org/10.1007/s11886-026-02466-1",
+      "source": "Curr Cardiol Rep",
+      "published_date": "2026-12-17",
+      "authors": "Castrichini M, Multinu G, Huynh T, Ackerman MJ et al. (+1)",
+      "doi": "10.1007/s11886-026-02466-1",
+      "abstract": "Inherited cardiomyopathies are a major cause of heart failure, ventricular arrhythmias, and sudden cardiac death, yet current management strategies largely focus on addressing symptoms and complications as they arise rather than correction of the underlying molecular defect. Gene therapy offers the possibility of targeting disease at its pathogenetic source. This review summarizes recent advances in gene therapy and their emerging application to inherited cardiomyopathies. AAV-mediated gene replacement has entered early-phase clinical testing in disorders such as Danon disease, MYBPC3-mediated hypertrophic cardiomyopathy, and PKP2-mediated arrhythmogenic cardiomyopathy. In parallel, pre-clinical genome editing, especially base editing, has shown efficient correction of pathogenic variants in MYH7 models. However, clinical translation remains limited by immune-mediated toxicities, challenges in cardiac-specific delivery, uncertain durability, and unresolved long-term safety concerns. Gene therapy is moving from pre-clinical proof of concept toward early clinical application, but broader adoption will require safer delivery, greater precision, and demonstration of a durable benefit.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "base editing"
+      ],
+      "ko_title": "심근병증의 유전자 치료: 기전에서 임상 적용까지",
+      "ko_summary": "유전성 심근병증 치료를 위해 증상 완화를 넘어 근본적인 분자적 결함을 교정하는 유전자 치료의 최신 동향을 정리한 리뷰입니다. 다논병, MYBPC3 비대성 심근병증 등에서 AAV 기반 유전자 대체 요법이 초기 임상 시험에 진입했으며, 전임상에서는 염기 편집(base editing)을 통한 MYH7 변이 교정 성과가 보고되었습니다. 다만 면역 독성, 심장 특이적 전달 한계, 장기 안전성 확보는 임상 확산을 위해 해결해야 할 과제로 남아 있습니다.",
+      "why_it_matters": "AAV 전달체와 염기 편집 기술이 유전성 심장 질환의 실제 임상 치료제로 전환되는 현주소를 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "유전자 치료",
+        "AAV",
+        "Base Editing",
+        "심근병증"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.langmuir.6c05873",
+      "kind": "paper",
+      "title": "Design and Characterization of Polycaprolactone-Coated Laser-Induced Graphene Based Biosensing Platform for Amyloid-β42",
+      "url": "https://doi.org/10.1021/acs.langmuir.6c05873",
+      "source": "Langmuir",
+      "published_date": "2026-12-17",
+      "authors": "Davidson CED, Beigh FT, Mallick D, Prakash R.",
+      "doi": "10.1021/acs.langmuir.6c05873",
+      "abstract": "Laser-induced graphene (LIG) has been widely explored as an alternative material to cleanroom-processed graphene, reducing manufacturing costs while offering distinct benefits such as ease of polymer layer integration and disposable biosensor fabrication. However, due to the process-dependent variability in its morphology, LIG's implementation as biosensors has been limited. Notable challenges include reliability in printing microsensor architectures, stable surface characteristics, and chemical tunability for deployment as sensor electrodes. This work presents a novel strategy to optimize LIG deposition and its implementation as an electrochemical impedance sensor architecture. The optimized LIG process yielded controlled sensor electrode geometries for the intended interdigitated electrode (IDE) feature (w = g = 300 μm), presenting a mean measured gap of 295.7 ± 6.53 μm with an RSD of 2.21% across ten devices, with repeatable physicochemical and morphological characteristics. Overall, the optimized LIG exhibited a low sheet resistance (∼5 Ω/sq) for the reproducible electrode geometries, which is suitable for biosensing applications. The LIG microelectrodes were coated with polycaprolactone (PCL) using a thermochemical deposition method. The thermoplastic thin film was then modified in two different ways to sense amyloid-β42 (Aβ42), a key protein involved in neurodegenerative diseases like Alzheimer's. One approach included stamp imprinting of the PCL layer using an Aβ42 soft-imprint mask, whereas another incorporated anti-Aβ42 monoclonal antibodies through chemical functionalization of the PCL film. Stamp-imprinted devices showed concentration-dependent Aβ42 responses in saline buffer but were strongly affected by BSA protein background. In contrast,…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "아밀로이드-β42 검출을 위한 폴리카프로락톤 코팅 레이저 유도 그래핀 기반 바이오센싱 플랫폼 설계",
+      "ko_summary": "클린룸 공정 없이 저비용으로 제작 가능한 레이저 유도 그래핀(LIG) 전극의 형태적 불균일성을 개선하여 전기화학 임피던스 바이오센서로 구현한 연구입니다. 최적화된 LIG 공정으로 낮은 면저항(약 5 Ω/sq)과 높은 재현성(RSD 2.21%)을 확보하고, 폴리카프로락톤(PCL) 박막을 열화학적으로 코팅했습니다. 이후 표면 개질을 통해 신경퇴행성 질환의 핵심 바이오마커인 아밀로이드-β42(Aβ42)를 효과적으로 검출하는 일회용 센서 플랫폼을 완성했습니다.",
+      "why_it_matters": "저비용·고재현성 바이오센서 전극 제작 공정은 현장 진단용(POCT) 바이오디바이스 상용화에 기여합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "바이오센서",
+        "레이저 유도 그래핀",
+        "아밀로이드-β42",
+        "진단 플랫폼"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.7554/elife.110525",
+      "kind": "paper",
+      "title": "A developmentally regulated long-range enhancer-promoter contact mediates human neural development",
+      "url": "https://doi.org/10.7554/elife.110525",
+      "source": "Elife",
+      "published_date": "2026-12-17",
+      "authors": "Bready D, Wang S, Ravn-Boess N, Frenster JD et al. (+18)",
+      "doi": "10.7554/elife.110525",
+      "abstract": "SOX2 is a core pluripotency factor in human embryonic stem cells (hESCs), but upon differentiation to the three germ layers, its expression is preserved selectively in neuroectoderm. The mechanisms regulating SOX2 transcription in distinct developmental stages remain incompletely understood. Here, we demonstrate that a distant enhancer 550 kb from the human SOX2 locus is selectively activated in neural stem cells (NSCs) and establishes long-range contact with the SOX2 gene. CRISPR-Cas9 excision of the enhancer has no effect in hESCs but reduces SOX2 transcription in NSCs and impairs neuroectodermal differentiation and forebrain specification in teratomas and cerebral organoids. CRISPR excision of a CTCF recognition motif adjacent to the enhancer does not affect enhancer activation in neuroectoderm but reduces chromatin looping and SOX2 transcription to partially reproduce phenotypes seen with enhancer deletion. Our findings indicate that the development of the human nervous system depends on a developmentally regulated long-range contact between a distant enhancer and the SOX2 locus.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "인간 신경 발달을 매개하는 발달 단계 조절 장거리 인핸서-프로모터 접촉",
+      "ko_summary": "인간 배아줄기세포가 신경외배엽으로 분화할 때 핵심 전사인자 SOX2의 발현이 유지되는 후성유전학적 기전을 규명했습니다. 연구진은 SOX2 유전자좌에서 550kb 떨어진 원거리 인핸서가 신경줄기세포에서 선택적으로 활성화되어 장거리 크로마틴 루핑을 형성함을 밝혔습니다. CRISPR-Cas9으로 해당 인핸서나 인접 CTCF 모티프를 제거하자 신경외배엽 분화와 전뇌 형성이 손상되어, 장거리 유전자 조절이 인간 신경계 발달에 필수적임을 입증했습니다.",
+      "why_it_matters": "CRISPR 유전체 절제를 통해 원거리 인핸서-프로모터 상호작용이 세포 분화 운명을 결정짓는 원리를 규명했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR-Cas9",
+        "SOX2",
+        "인핸서",
+        "신경 발달"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1128/spectrum.03162-26",
+      "kind": "paper",
+      "title": "A knockout screening platform for interferon-stimulated genes in respiratory cells identifies LY6E as an antiviral effector against coronaviruses",
+      "url": "https://doi.org/10.1128/spectrum.03162-26",
+      "source": "Microbiol Spectr",
+      "published_date": "2026-12-17",
+      "authors": "Stoddard CI, Litchford ML, Sung K, Hutcheson RL et al. (+6)",
+      "doi": "10.1128/spectrum.03162-26",
+      "abstract": "Human coronaviruses (HCoVs) cause pathogenic outcomes ranging from mild illness to severe respiratory disease. Determining how respiratory cells coordinate an early antiviral response is necessary to understand successful control of HCoV replication. The type I interferon (IFN) response is a major component of innate viral immunity. IFN signaling leads to the upregulation of hundreds of interferon-stimulated genes (ISGs) that can have antiviral activity, though the individual ISGs that are responsible for restricting mildly pathogenic HCoVs in the respiratory epithelium are not clear. Here, we developed a targeted CRISPR-Cas9 knockout sgRNA library (termed the respISG library), focusing on ISGs that are upregulated across a panel of respiratory cells, to screen for innate host factors that restrict the mildly pathogenic human coronavirus, HCoV-OC43. We executed cell death-based screens in immortalized human small airway epithelial cells and identified lymphocyte antigen 6E (LY6E) as a top hit. We confirmed LY6E activity in validation studies and found it regulates entry of various SARS-CoV-2 Spike-pseudotyped lentiviruses. In addition to demonstrating a key role for LY6E in blocking a variety of HCoVs in small airway epithelial cells, this study establishes a loss-of-function CRISPR-Cas9 screening platform for identification of HCoV antiviral ISGs in respiratory cells. Importance Interferon-stimulated genes (ISGs) are upregulated during the innate immune response and contribute to early antiviral defense. High-throughput genetic screening approaches to identify functional ISGs have revolutionized our understanding of interferon-mediated control of several viruses, including coronaviruses. However, screens that focus on cells most relevant for replication of the target…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "호흡기 세포 내 인터페론 자극 유전자 녹아웃 스크리닝 플랫폼을 통한 코로나바이러스 항바이러스 인자 LY6E 동정",
+      "ko_summary": "호흡기 상피세포에서 인간 코로나바이러스(HCoV) 복제를 억제하는 선천면역 인자를 찾기 위해 표적 CRISPR-Cas9 녹아웃 sgRNA 라이브러리(respISG)를 구축했습니다. 인간 소기도 상피세포에서 세포 사멸 기반 스크리닝을 수행한 결과, LY6E가 주요 항바이러스 효과 인자로 발굴되었습니다. 검증 실험을 통해 LY6E가 다양한 SARS-CoV-2 스파이크 위형 렌티바이러스의 세포 진입을 조절함을 확인했습니다.",
+      "why_it_matters": "특정 조직 맞춤형 CRISPR 녹아웃 스크리닝 플랫폼을 구축하여 숙주-바이러스 상호작용 표적을 신속히 발굴한 사례입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR 스크리닝",
+        "코로나바이러스",
+        "LY6E",
+        "항바이러스"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1039/d6lc01002d",
+      "kind": "paper",
+      "title": "Finger-actuated modular microfluidics platform for versatile point-of-care testing",
+      "url": "https://doi.org/10.1039/d6lc01002d",
+      "source": "Lab Chip",
+      "published_date": "2026-12-17",
+      "authors": "Zhou M, Zhou H, Wu L, Zhang Y et al. (+7)",
+      "doi": "10.1039/d6lc01002d",
+      "abstract": "Point-of-care testing (POCT) in resource-limited settings is constrained by equipment requirements and complex fluid handling procedures. Here, we present a finger-driven, instrument-light (FD-IL) microfluidic platform for protein and nucleic acid detection. The platform integrates puncturable aluminum foil barriers, active valves, and negative pressure generated through repeated press-block-release cycles to enable sequential reagent transfer, mixing, and flow-path switching without external pumps. By tailoring the spatial arrangement and integration of shared fluidic components to assay-specific requirements, we implemented three assay workflows: a magnetic bead-based immunoassay for serum carcinoembryonic antigen (CEA), nucleic acid extraction coupled with loop-mediated isothermal amplification (LAMP) for Escherichia coli ( E. coli ) detection, and recombinase polymerase amplification (RPA) combined with clustered regularly interspaced short palindromic repeats (CRISPR) detection for human papillomavirus (HPV) 16/18 genotyping in cervical swab extracts. The CEA assay achieved 100% sensitivity and 83.3% specificity for 14 clinical serum samples. The lowest E. coli concentration detected was 18.3 CFU mL -1 , with no cross-reactivity observed with the tested nontarget bacteria. HPV screening of 36 clinical samples showed 85.7% sensitivity and 100% specificity for HPV 16, and 87.5% sensitivity and 100% specificity for HPV 18. This shared fluid handling design provides a basis for extending the platform to additional protein and nucleic acid assays for POCT in resource-limited settings.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "e. coli"
+      ],
+      "ko_title": "다목적 현장 진단(POCT)을 위한 손가락 구동 모듈형 미세유체 플랫폼",
+      "ko_summary": "외부 펌프나 복잡한 장비 없이 손가락의 압력만으로 작동하는 모듈형 미세유체(FD-IL) 현장 진단 플랫폼을 개발했습니다. 천공 가능한 알루미늄 호일 장벽과 능동 밸브를 통합해 시약 이송과 혼합을 순차적으로 제어하며, 이를 통해 CEA 면역분석, 대장균 LAMP 검출, 그리고 HPV 16/18 유전자형 분석을 위한 RPA-CRISPR 검출 워크플로우를 구현했습니다. 임상 샘플 테스트에서 높은 민감도와 특이도를 보여 자원이 제한된 환경에서의 활용 가능성을 입증했습니다.",
+      "why_it_matters": "RPA-CRISPR 및 LAMP 등 분자진단 기술을 무전원·저비용 미세유체 칩에 통합한 실용적 POCT 도구입니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "미세유체",
+        "POCT",
+        "RPA-CRISPR",
+        "LAMP"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssensors.6c04715",
+      "kind": "paper",
+      "title": "I-BiOBr@HOF-101 Heterojunction-Engineered Photoelectrochemical Platform for Exosome Profiling toward Machine-Learning-Guided Prostate Cancer Diagnosis",
+      "url": "https://doi.org/10.1021/acssensors.6c04715",
+      "source": "ACS Sens",
+      "published_date": "2026-12-17",
+      "authors": "Liu T, Gao L, Zhao F, Li A et al. (+7)",
+      "doi": "10.1021/acssensors.6c04715",
+      "abstract": "Tumor-derived exosomes provide molecular information beyond serum prostate-specific antigen (PSA), offering opportunities for noninvasive prostate cancer (PCa) diagnosis and benign-malignant differentiation. Herein, we reported a cathodic photoelectrochemical (PEC) biosensing platform built on a newly designed iodine-doped BiOBr/hydrogen-bonded organic framework heterostructure (I-BiOBr@HOF-101) for dual-biomarker recognition of PCa-derived exosomes. Iodine doping and HOF-101 integration cooperatively regulated the electronic structure of BiOBr, promoted charge separation, and enhanced cathodic photocurrent generation. Molecular orbital analysis and theoretical calculations further revealed the interfacial electronic coupling and charge-transfer pathway responsible for the improved PEC performance. On this photoactive interface, Fe3O4@NH2-MIL-88B@Apt was used for magnetic capture of CD81-positive exosomes, while the Au@Ag nanoparticle-engineered DNAzyme probe enabled PSA-specific recognition and catalytic signal amplification, forming a sandwich-type dual-recognition architecture. The resulting biosensor achieved sensitive exosome detection over 10-109 particles/mL with a detection limit of 7.68 particles/mL. Furthermore, elaborate machine-learning analysis of PEC responses enabled effective binary discrimination of serum samples from 35 PCa patients vs a combined non-PCa group comprising patients with benign prostatic hyperplasia and healthy controls, with an apparent AUC of 0.987 and a cross-validated AUC of 0.9818, highlighting the translational potential utility of this material-driven exosome profiling strategy in PCa-related clinical screening after validation in larger multicenter cohorts.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "머신러닝 기반 전립선암 진단을 위한 I-BiOBr@HOF-101 이종접합 광전기화학 엑소좀 프로파일링 플랫폼",
+      "ko_summary": "비침습적 전립선암(PCa) 진단을 위해 요오드 도핑된 BiOBr과 수소결합 유기 골격체(HOF-101) 이종접합 기반의 광전기화학(PEC) 바이오센서를 개발했습니다. 자성 나노입자로 CD81 양성 엑소좀을 포획하고 DNAzyme 프로브로 PSA 특이적 신호를 증폭하는 이중 인식 샌드위치 구조를 구현해 7.68 particles/mL의 검출 한계를 달성했습니다. 또한 PEC 신호에 대한 머신러닝 분석을 적용해 35명의 전립선암 환자와 비암 환자군을 효과적으로 구별했습니다.",
+      "why_it_matters": "DNAzyme 신호 증폭과 머신러닝 기반 데이터 해석을 결합해 액체생검(엑소좀) 진단의 정밀도를 높였습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "바이오센서",
+        "엑소좀",
+        "DNAzyme",
+        "머신러닝"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bios.2026.119519",
+      "kind": "paper",
+      "title": "Dual-amplified ECL biosensing integrating self-enhanced Bi-TBAPy@Au NPs with exonuclease III-driven target recycling for early warning of Ochratoxin A contamination risk",
+      "url": "https://doi.org/10.1016/j.bios.2026.119519",
+      "source": "Biosens Bioelectron",
+      "published_date": "2026-12-16",
+      "authors": "Wei K, Min Y, Ding L, Wang K.",
+      "doi": "10.1016/j.bios.2026.119519",
+      "abstract": "Ochratoxin A (OTA) contamination in agricultural products threatens global food safety, requiring a shift from conventional post-contamination quantification toward proactive early warning. Monitoring nucleic acid sequences associated with OTA biosynthesis can reveal potential toxigenic risks before substantial OTA accumulation. Herein, an ultrasensitive electrochemiluminescence (ECL) biosensor with dual-level synergistic amplification was developed for detecting a characteristic OTA halogenase (OTAhal) gene fragment. It integrates a Bi-TBAPy@Au NPs-based self-enhanced ECL interface with Exonuclease III (Exo III)-driven dual-cycle amplification. At the interfacial level, Au NPs anchored on Bi-TBAPy nanosheets promoted S2O82- activation and interfacial electron transfer, giving an approximately fourfold higher cathodic ECL emission than pristine Bi-TBAPy. At the molecular level, the Exo III dual-cycle reaction enabled efficient target recycling and cascade signal conversion under isothermal conditions, greatly increasing effective signal events triggered by low-abundance targets. By enhancing both the ECL output per recognition event and the signal-conversion efficiency of limited targets, the sensor achieved synergistic amplification from interface to molecule. It showed a linear range of 0.05 fM-10 nM, a detection limit of 0.046 fM, and excellent sequence selectivity. In spiked grain samples, recoveries were 94.52%-98.61%, confirming applicability in complex food matrices. This strategy enables ultrasensitive recognition of an OTA biosynthesis-associated gene, offering a promising molecular approach for early warning of potential OTA contamination and supporting a shift from reactive toxin detection to proactive risk identification.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "오크라톡신 A 오염 조기 경보를 위한 Bi-TBAPy@Au NPs 및 Exonuclease III 기반 이중 증폭 ECL 바이오센서",
+      "ko_summary": "농산물 내 곰팡이 독소인 오크라톡신 A(OTA)의 축적 전 독소 생성 위험을 조기에 감지하기 위해 OTA 할로게나제 유전자(OTAhal) 단편을 표적으로 하는 전기화학발광(ECL) 바이오센서를 개발했습니다. Bi-TBAPy@Au 나노입자의 계면 발광 증폭과 Exonuclease III(Exo III) 기반의 분자 수준 이중 순환 표적 재활용을 결합해 시너지 증폭 효과를 얻었습니다. 이를 통해 0.046 fM 수준의 초고감도 검출 한계와 우수한 서열 선택성을 달성했습니다.",
+      "why_it_matters": "효소 기반 등온 신호 증폭(Exo III)과 나노소재 계면 공학을 결합해 극미량 핵산 조기 진단 성능을 극대화했습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "ECL 바이오센서",
+        "Exonuclease III",
+        "신호 증폭",
+        "식품 안전"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/s00467-026-07654-3",
+      "kind": "paper",
+      "title": "Artificial intelligence in pediatric nephrology: current applications, challenges, and future perspectives",
+      "url": "https://doi.org/10.1007/s00467-026-07654-3",
+      "source": "Pediatr Nephrol",
+      "published_date": "2026-12-16",
+      "authors": "Morello W, Gola C, D'Antoni F, Proverbio E et al. (+1)",
+      "doi": "10.1007/s00467-026-07654-3",
+      "abstract": "Pediatric nephrology encompasses a wide range of rare and clinically complex conditions, often requiring lifelong, multidisciplinary care. Diagnosis and management rely on imaging, pathology, biomarkers, and clinical judgment, yet decision-making is frequently challenged by small cohorts, disease heterogeneity, and limited access to specialized expertise. Artificial intelligence (AI) offers promising solutions to many of these limitations. By leveraging techniques such as machine learning, deep learning, and natural language processing, AI systems can integrate diverse data sources-electronic health records, imaging, genomics, and biosensor data-to improve diagnosis, risk stratification, prognostication, and personalized treatment. While AI has seen growing use in adult nephrology, its application in pediatrics is still emerging and holds unique potential. This educational review provides a disease-oriented overview of AI applications in pediatric nephrology, with particular emphasis on the critical appraisal of the published literature, including methodological quality, validation strategies, clinical relevance and possible implementation challenges of specific AI algorithms. Finally, we outline key challenges and future directions, highlighting the importance of responsible integration of AI into pediatric nephrology.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "소아 신장학에서의 인공지능(AI): 현재 응용, 과제 및 미래 전망",
+      "ko_summary": "희귀하고 임상적으로 복잡한 질환이 많은 소아 신장학 분야에서 인공지능(AI)의 적용 현황과 과제를 조망한 교육용 리뷰입니다. 머신러닝, 딥러닝, 자연어 처리를 활용해 전자의무기록, 영상, 유전체학, 바이오센서 데이터를 통합함으로써 진단, 위험도 계층화, 맞춤형 치료를 개선할 수 있음을 설명합니다. 성인 분야에 비해 초기 단계인 소아 신장학에서 AI 알고리즘의 방법론적 검증과 책임 있는 임상 통합의 중요성을 강조했습니다.",
+      "why_it_matters": "유전체 및 바이오센서 등 다중 오믹스·임상 데이터를 통합하는 의료 AI의 적용 방향성과 검증 기준을 제시합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "의료 AI",
+        "소아 신장학",
+        "유전체학",
+        "바이오센서 데이터"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/nph.71838",
+      "kind": "paper",
+      "title": "The ARID-HMG protein CsFS2 regulates cucumber fruit elongation in association with ethylene and auxin",
+      "url": "https://doi.org/10.1111/nph.71838",
+      "source": "New Phytol",
+      "published_date": "2026-12-16",
+      "authors": "Liu J, Chen Y, Du H, Zhang W et al. (+8)",
+      "doi": "10.1111/nph.71838",
+      "abstract": "Fruit length is a key marketable agronomic trait in cucumber, yet its regulatory mechanisms remain poorly understood. Here, we investigated the role of CsFS2, an AT-rich interaction domain-high mobility group (ARID-HMG) protein, in cucumber fruit elongation. We identified CsaV3_4G037000, previously designated CsFS2 (Few Spines 2), through bulked segregant analysis sequencing and Tnt1-based molecular marker screening. Allelism tests between the Tnt1-insertion mutant fs2-Tnt1 and the ethyl methanesulfonate (EMS)-induced mutant fs2-EMS, together with clustered regularly interspaced short palindromic repeats/CRISPR-associated system 9 (CRISPR/Cas9)-mediated knockout, established its role in fruit elongation and spine density. Transcriptome profiling, phytohormone quantification, and molecular assays were used to investigate its regulatory mechanisms. We show that CsFS2 positively regulates fruit elongation and spine density in cucumber. Loss of CsFS2 function is associated with increased ethylene production and reduced auxin (AUX) levels in developing fruits. Molecular assays indicated that CsFS2 interacts with promoter regions of CsERF1A and CsPIN7 and positively regulates their expression, whereas the csfs2 mutant protein failed to do so. Furthermore, the Tnt1-insertion mutant cserf1a-Tnt1 produced shorter fruits and showed elevated ethylene production, whereas CsERF1A overexpression increased fruit length and reduced ethylene production. Our findings identify CsFS2 as an ARID-HMG regulator of cucumber fruit elongation and provide insights into transcriptional networks associated with ethylene and AUX homeostasis.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "에틸렌 및 옥신과 연계하여 오이 과실 신장을 조절하는 ARID-HMG 단백질 CsFS2",
+      "ko_summary": "오이의 주요 상품성 형질인 과실 길이를 조절하는 ARID-HMG 단백질 CsFS2의 분자적 기능을 규명했습니다. Tnt1 삽입 돌연변이체와 CRISPR/Cas9 녹아웃 계통을 분석한 결과, CsFS2 기능 상실 시 에틸렌 생성이 증가하고 옥신(AUX) 수준이 감소하며 과실 신장과 가시 밀도가 저하되었습니다. 분자 분석을 통해 CsFS2가 CsERF1A 및 CsPIN7 프로모터에 결합해 발현을 양성 조절함으로써 호르몬 균형을 제어함을 입증했습니다.",
+      "why_it_matters": "CRISPR/Cas9을 활용해 작물의 형태적 형질(과실 길이)을 결정하는 호르몬 통합 조절 인자를 규명했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "오이",
+        "식물 호르몬",
+        "전사 조절"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    }
+  ],
+  "news": [
+    {
+      "id": "url:081754e7cc2e05",
+      "kind": "news",
+      "title": "'시스템대사공학 창시' 이상엽 KAIST 교수, 아시아 합성생물학회 초대 업적상",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFAxMTdqODBhdTNHeXhncjFXTm9uejhjUnF4cUxjMU1ZZ2RiX2gzcWF6MEMzSnNwMjhRbWhxU2k0bFZFbE1tdGNXOV9fZmQxczcxODZ1eQ?oc=5",
+      "source": "DongA Science",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 15.0,
+      "matched_keywords": [
+        "합성생물학",
+        "대사공학"
+      ],
+      "ko_title": "이상엽 KAIST 교수, 아시아 합성생물학회 초대 업적상 수상",
+      "ko_summary": "시스템대사공학의 창시자인 이상엽 KAIST 교수가 아시아 합성생물학회(ASBA)에서 제정한 초대 업적상을 수상했습니다. 동아사이언스는 이 교수의 연구 업적이 아시아 합성생물학계에서 공식적으로 인정받았음을 보도했습니다.",
+      "why_it_matters": "한국의 시스템대사공학 및 합성생물학 연구 역량이 아시아 및 글로벌 커뮤니티에서 선도적 위상을 차지하고 있음을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "이상엽",
+        "시스템대사공학",
+        "ASBA",
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:0359be118ce637",
+      "kind": "news",
+      "title": "KAIST 이상엽 특훈교수 아시아합성생물학회 '탁월 연구업적상' 초대 수상.. 시스템대사공학 32년 업적 인정",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB4NUpZSDhZaXpMeEhiSnMtNVZwdElDeFpXYkVRVlFLTnBlTXlLbktqdGd1RGdrRHZDZ29OdHFFakVwUFdCVlQwVTE0QWVMM29MMjFZdTRwUXAzZjQtd1lJTklVai1MNTJVT3N2cg?oc=5",
+      "source": "베리타스알파",
+      "published_date": "2026-12-17",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 15.0,
+      "matched_keywords": [
+        "합성생물학",
+        "대사공학"
+      ],
+      "ko_title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 '탁월 연구업적상' 초대 수상",
+      "ko_summary": "KAIST 이상엽 특훈교수가 지난 32년간 시스템대사공학 분야에서 이룬 연구 업적을 인정받아 아시아합성생물학회(ASBA)의 '탁월 연구업적상' 초대 수상자로 선정되었습니다.",
+      "why_it_matters": "장기간 축적된 대사공학 기반 합성생물학 연구의 학술적·산업적 기여도를 재확인하는 계기입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "이상엽",
+        "시스템대사공학",
+        "ASBA",
+        "KAIST"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:636fbdc0ff3192",
+      "kind": "news",
+      "title": "WPI lands grant to help bring biomanufacturing home",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMXRRVjhtdndmZ0RvVGZCVjAwZnhqdVhKZUt1dklEc2pDemUxZzZqbmZteDRtYkxrZmlEU0UxRlFtdW1NZUJLYWlmS25HS0oxYkIyQ1NfQVhLWkpmU25zNW9jTXFtaFlNTVhnT2Z5ZmZUbzJUUmhGVWtaNy1HazVUSDZSUjl3QjhHRnQxOE1Sb0M?oc=5",
+      "source": "The Worcester Guardian",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "WPI, 바이오제조(Biomanufacturing) 리쇼어링을 위한 연구 지원금 확보",
+      "ko_summary": "우스터 폴리테크닉 대학교(WPI)가 미국의 바이오제조 역량을 자국 내로 회귀(리쇼어링)시키는 데 기여할 연구 지원금을 확보했습니다.",
+      "why_it_matters": "글로벌 공급망 재편 속에서 자국 내 바이오제조 인프라와 인력 양성에 대한 투자가 지속되고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing",
+        "리쇼어링",
+        "연구지원금",
+        "WPI"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:53bc61cb8cbda9",
+      "kind": "news",
+      "title": "Orbital Biomanufacturing and the Space Bioeconomy: Strategy and Roadmap for 2026-2040",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbDFSV1RyM29CSE1MZ0NwdzlKb0ducTlZSFhfYkFTV2pOXzlRVkJKWjBSRDY0LWp2UEpXVlBKbjlyelA1b0dsSGd5aVNUVlI3RTYzbGlVclJjalozYVJybTZqYzU4TW5DQVA4YUQyT0V6aW5fOHJFekVUcTRXTS02SVZrNFlyNWhvUmVmbzIwdU9tMzJrOHE0SVVqTW1CdnhhVVRtNTNBbjkwaE9Hd2Y5UWhYbldWaGhhYzVB?oc=5",
+      "source": "orfonline.org",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "궤도 바이오제조와 우주 바이오경제: 2026-2040 전략 및 로드맵",
+      "ko_summary": "ORF(Observer Research Foundation)가 2026년부터 2040년까지의 궤도 바이오제조(Orbital Biomanufacturing) 및 우주 바이오경제(Space Bioeconomy)에 관한 전략과 로드맵을 다룬 보고서를 공개했습니다.",
+      "why_it_matters": "미세중력 환경을 활용한 우주 기반 바이오제조가 장기적인 합성생물학 응용 분야로 부상하고 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Orbital Biomanufacturing",
+        "Space Bioeconomy",
+        "로드맵"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:45f4ca558df50d",
+      "kind": "news",
+      "title": "Northern District Of California Dismisses Without Prejudice Putative Class Action Against Synthetic Biology Company For Failure To Allege Scienter",
+      "url": "https://news.google.com/rss/articles/CBMixgJBVV95cUxQV3FSU1RGUUROWktuVFZZdmI4aEEyWGhYUVJvMUQ1UlBzTmlQOTBwdzVfOVBMaXFJUWgyRzRRNDM5RXB2RnNoYlZBOVJQN01qX0Eyc0k1bFNxQU9SX0w3am84U05WV3JHaVVtSW9QMWptMVpVWjFhMktsb243aksxNVE2ems0a203UFFCcU1WWngyNDEzU2NiSjBLWlBzTTZXdnFWTkF1V3JTdUpjVjY3NnNwOW41WWNqQmltX1M3MjRyTTJIWERFZWVXazg2R1lvNE5wMlZiUzV0ekY2ZlBYMWNaLWQtTzNBWXk3QzFlRnpYM2EtMWpIYTJPMThiNDk3UnRKZkRTMGt4NGVBVGwyX0lON05PTVJPSzlVcFh1Z2EyYmV6ZzRKcURRVno3SndZd1dZU3ZEN0RWZTZJakFpS043TWJpUQ?oc=5",
+      "source": "Legal 500",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "미 캘리포니아 북부지법, 합성생물학 기업 대상 집단소송 기각",
+      "ko_summary": "미국 캘리포니아 북부지방법원이 원고 측의 고의성(scienter) 입증 실패를 이유로 한 합성생물학 기업을 상대로 제기된 추정 집단소송(putative class action)을 편견 없이 기각(dismissed without prejudice)했습니다.",
+      "why_it_matters": "합성생물학 상장사 및 관련 기업들이 직면한 증권 집단소송 리스크와 법적 판단 기준을 보여주는 사례입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "집단소송",
+        "합성생물학 기업",
+        "법적 리스크"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b62f1cacf0b2da",
+      "kind": "news",
+      "title": "KAIST Professor Lee Sang-yup Receives Asia Synthetic Biology Distinguished Achievement Award",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZVVaVHd2R2FELU1QRTgtMmNtTWljTHRVQzhTV0dGazM5Mk5QYTh0czJ6czJ6Z3BhcExvTFNmak90a0M0ZGYyVkRnOFpqS3JMMXN3YlJNcDdrSW1YbDNNQm5lQ0FBVFQ1MDJoZmVZakFEOGxGeU56eGNvOUhhMldzbmFJcTd3ZnRo?oc=5",
+      "source": "조선일보",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "이상엽 KAIST 교수, 아시아 합성생물학 탁월 연구업적상 수상",
+      "ko_summary": "조선일보는 이상엽 KAIST 교수가 아시아 합성생물학회(ASBA)로부터 탁월 연구업적상을 수상했다고 보도했습니다.",
+      "why_it_matters": "국내 합성생물학 연구자의 국제적 수상이 주요 언론을 통해 조명되며 분야에 대한 대중적·정책적 관심이 높아지고 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "이상엽",
+        "KAIST",
+        "ASBA",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:3d3898149964e2",
+      "kind": "news",
+      "title": "KAIST’s Sang Yup Lee Receives ASBA’s First Asian Synthetic Biology Achievement Award",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5zN2g2NVdBX1QwQmRjWnBEVldHUWI0SlNPd2FnZkdQY0JIQzRJcWV1dDR2NEJQd0lyNGJJRno1NjJkRHI0VGFnSnVuTUxPTTU5djEyZQ?oc=5",
+      "source": "DongA Science",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "KAIST 이상엽 교수, ASBA 초대 아시아 합성생물학 업적상 수상",
+      "ko_summary": "동아사이언스 영문판은 KAIST 이상엽 교수가 아시아합성생물학회(ASBA)의 첫 번째 아시아 합성생물학 업적상을 수상했다고 전했습니다.",
+      "why_it_matters": "한국 연구자의 시스템대사공학 성과가 영문 매체를 통해 글로벌 합성생물학 커뮤니티에 공유되고 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Sang Yup Lee",
+        "ASBA",
+        "KAIST",
+        "Synthetic Biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:4c55cd3ccd6183",
+      "kind": "news",
+      "title": "Biomanufacturing Catalysts Market in Australia: Size, Trends and Forecast to 2035",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWmdwdkF0dFFNTXVabXRVeFBQUURoMC16SUk2cXB3WVd0VTh1ZTJkR0lwZGlvSVd2WEdHSVVUYjhfVGVGNnZHeElvY1NvU2JvLTlJR0xpcG0zMnVtWTNtb0tlRmo0czNYVnFDSXkweXZRdnR5a3lmWWhZeEwwYlNqN2ZrMlQ1LTBpekIwOHRmakR5Y3hORmJURWNXYVNHRUQ3MjMyTTZfWmd1amdkcl9QMDF0dF9KdWc5?oc=5",
+      "source": "IndexBox",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "호주 바이오제조 촉매 시장: 2035년까지의 규모, 동향 및 전망",
+      "ko_summary": "IndexBox가 2035년까지 호주 내 바이오제조 촉매(Biomanufacturing Catalysts) 시장의 규모, 주요 동향 및 성장 전망을 다룬 시장 분석 보고서를 발표했습니다.",
+      "why_it_matters": "아시아태평양 지역 내 바이오제조 공정 및 촉매 시장의 중장기 성장세를 가늠할 수 있는 참고 자료입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "시장전망",
+        "호주",
+        "촉매"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:119476b67c805c",
+      "kind": "news",
+      "title": "ClearMeat and NIFTEM-K take India’s alternative protein biomanufacturing global with APEX",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQYzc0eE1YRXN6UGZtX2ZoZmJpbDZVZWZJWEdVSzVfY2JoSlkwMnFFbHZrWnVEOVJwU0t4bzczZU9zQ3VEYW9TUl8zM1F3V1ROUjByNGRIc255bnNhYm1RdmpQYTlUWGlJYTRQVi15dURDdlk1SlQ1aGVYSnpfRU1oYTY4anlSWTFNQTNUVUNfU1hQWjcwQXRSeFVSd3lfNWg3SXQ5V0NTZjZWeV9HbEhOZHVLa183UmZFVjh4X2pGWG9uOXZGbVJFaGhESnBJY0dnTjhpSE8xaUpNODJx?oc=5",
+      "source": "ANI News",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "ClearMeat와 NIFTEM-K, 'APEX'를 통해 인도의 대체단백질 바이오제조 글로벌화 추진",
+      "ko_summary": "인도의 배양육 기업 ClearMeat와 국립식품기술창업경영연구소(NIFTEM-K)가 APEX 프로젝트를 통해 인도의 대체단백질 바이오제조(alternative protein biomanufacturing) 기술의 글로벌 진출을 추진하고 있습니다.",
+      "why_it_matters": "대체단백질 및 세포배양 식품 분야에서 인도 내 산학연 협력과 상용화 가속화 동향을 보여줍니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "대체단백질",
+        "biomanufacturing",
+        "ClearMeat",
+        "인도"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:40b1d63146522c",
+      "kind": "news",
+      "title": "KAIST professor Lee Sang-yup wins inaugural Asia Synthetic Biology Distinguished Achievement Award",
+      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9tVzVURHBkTGFoQ3gzeEpITUdiaUFfSVBSaGFmeG93Y1Z4Y1dvbHRJbTRUSU82VkU1Qy12U2E1RGRIVHZiRUVJWDVSNTJ2SGE2R3BvalNqVQ?oc=5",
+      "source": "헤럴드경제",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "KAIST 이상엽 교수, 초대 아시아 합성생물학 탁월 연구업적상 수상",
+      "ko_summary": "헤럴드경제 영문판은 KAIST 이상엽 교수가 초대 아시아 합성생물학 탁월 연구업적상을 수상했다고 보도했습니다.",
+      "why_it_matters": "이상엽 교수의 수상이 국내외 주요 경제·종합 매체에서 폭넓게 다뤄지며 합성생물학의 위상을 높이고 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Lee Sang-yup",
+        "KAIST",
+        "ASBA"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:724730a0f630ed",
+      "kind": "news",
+      "title": "KAIST Professor Wins First Asia Synthetic Biology Achievement Award",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPZzJKaTBWZzQteGhZT2pxMzNraWpmcEFoZjg2a2VUWldWT1RVR3dkWVV1bzhJVjFpTkpQS1R1aFNWTjVmT2JaRW1id2JfQzNjMGJEYnBRTlplVzVyX3plMVBqSWwyTDFneUFoOWJuc1ZjNjFDYVlKZGZQSTJ0dC10WkFsbkdGYUkwTVJWMURWS25yWGw5Y3c?oc=5",
+      "source": "Seoul Economic Daily",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "KAIST 교수, 첫 아시아 합성생물학 업적상 수상",
+      "ko_summary": "서울경제 영문판은 KAIST 이상엽 교수가 아시아 합성생물학 업적상의 첫 수상자로 선정되었음을 보도했습니다.",
+      "why_it_matters": "국내 대표 연구자의 국제 학회 수상을 통해 시스템대사공학 분야의 성과가 재조명되고 있습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "KAIST",
+        "ASBA",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:1ebe662b46f117",
+      "kind": "news",
+      "title": "West Africa advances regional biomanufacturing regulation",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObUx2WWtCZm91dTM2UHFhVEljNXNYZmdSYzJDRkVDR21rWlJXUXVzSFJFZmxBZFhqS2JVbzlLX0EyMUVjVk1kZG5YdS1waWl3ZHhFTGwyV1piRjJHNU9rQmlQQVVFbVlpNlpyRmt1ckR6WDZyMlRDeU9Vclg4c3g5SGc1VG9rNGpJbkZuNFRFaDVCX0tfakIyRncxWE9WMUxlaWgtWER2Q0JXVjhZcmlDZnBiVHAtcmhLTkhBaG1B?oc=5",
+      "source": "GhanaWeb",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "서아프리카, 역내 바이오제조 규제 체계 고도화 추진",
+      "ko_summary": "가나웹(GhanaWeb)은 서아프리카 지역이 역내 바이오제조(biomanufacturing) 산업 육성과 안전성 확보를 위한 규제 체계 발전을 추진하고 있다고 보도했습니다.",
+      "why_it_matters": "신흥 시장인 아프리카 지역에서도 바이오제조 인프라와 규제 거버넌스 구축이 본격화되고 있음을 시사합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "biomanufacturing",
+        "규제",
+        "서아프리카"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:1872db221b95e5",
+      "kind": "news",
+      "title": "Filter Caps Market Demand to Rise by 2035 as Biomanufacturing Capacity Expands - News and Statistics",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVml2VGhLVUR3ZmRkckVxSkF0a1h5NE5wd0FWZEw4Sm4wVy0zckJ0LU1LV2pmdHUtSEpmcmJvelprVXU1Sjk1RXFObXdjUXlrZU5NNmlTRko3WEJvaG1VakpLZUxXbmxJeVlOeEJyZzlkajM1dVFuRWIxUEVFellqbE1ySXNma1g2MkRhVHhGejhXYkM4NTNMT0tiX0VlNzZmNjU0bG1mSQ?oc=5",
+      "source": "IndexBox",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "바이오제조 생산능력 확대로 2035년까지 필터 캡 시장 수요 증가 전망",
+      "ko_summary": "IndexBox는 글로벌 바이오제조(Biomanufacturing) 생산능력 확대에 따라 2035년까지 관련 소모품인 필터 캡(Filter Caps) 시장 수요가 증가할 것이라는 통계 및 전망을 내놓았습니다.",
+      "why_it_matters": "바이오의약품 및 바이오소재 생산 규모 확대가 하위 공정(downstream) 부품·소모품 시장 성장으로 이어지고 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Biomanufacturing",
+        "필터 캡",
+        "시장전망"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:2759628990fd04",
+      "kind": "news",
+      "title": "Microbial \"Cell Factories\" Pioneer Lee Sang Yup of KAIST Recognized by Global Synthetic Biology Community",
+      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wak9EYWhUTHJBYVFCU2NkVE1PQ1FhTEtuWGRyLWswRlI0QktvRndXX2dHMUxCWnFzcEZyRzFnRzJUNksyWW1Hd1hieXgzNXN1RVJiWWNpWlh4OUpvYmJ2bTcyeDM?oc=5",
+      "source": "아시아경제",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "미생물 '세포 공장' 개척자 이상엽 KAIST 교수, 글로벌 합성생물학계로부터 인정받아",
+      "ko_summary": "아시아경제 영문판은 미생물 '세포 공장(Cell Factories)' 분야의 개척자인 이상엽 KAIST 교수가 글로벌 합성생물학 커뮤니티로부터 그 공로를 인정받았다고 보도했습니다.",
+      "why_it_matters": "미생물 기반 세포 공장 설계 기술이 합성생물학의 핵심 축으로서 국제적 인정을 받고 있음을 보여줍니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Cell Factories",
+        "Lee Sang Yup",
+        "KAIST",
+        "미생물 대사공학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:aee2ff192551aa",
+      "kind": "news",
+      "title": "이상엽 KAIST 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 수상",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPcHRPVzhscUUyMDgzMjIwaTBaV1EwYy13SEJvcnpneEVKUmRzbnlUcWpTMThXOXJqTjl2T2hUSlFYMzZiMlpzTzFUdE5JMm4wcC1QVnhtdnI1R2lIc1UtcmFKRGtndXNORTY5ZGdlaEMwdXB4Wi1vUGM0MFFvWEkxcmVYTQ?oc=5",
+      "source": "조선일보",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "이상엽 KAIST 특훈교수, 아시아합성생물학회 '탁월 연구업적상' 수상",
+      "ko_summary": "조선일보는 이상엽 KAIST 특훈교수가 아시아합성생물학회(ASBA)에서 '탁월 연구업적상'을 수상한 소식을 전했습니다.",
+      "why_it_matters": "국내 합성생물학 분야의 대표적 연구 성과가 주요 일간지를 통해 널리 소개되었습니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "이상엽",
+        "KAIST",
+        "ASBA",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:02f719b824034e",
+      "kind": "news",
+      "title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 연구업적상 첫 수상자로",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBJaUpZZ3VSOGg5TkJ6MTZOZ3dQWi1uTFVVSGtjOVU4bW9tNVkzbUYxWTB6cFREcVA5c2d4bjA4bnFHQ21rd0JLamswSUFiaXJZejhTZmRlSE9wNmpFY0JncmJUTFhDYnM?oc=5",
+      "source": "교수신문",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 연구업적상 첫 수상자로 선정",
+      "ko_summary": "KAIST 이상엽 특훈교수가 아시아합성생물학회(ASBA)의 연구업적상 첫 수상자로 선정되었습니다. 국내 합성생물학 및 대사공학 분야의 연구 성과가 아시아 학계에서 공식적으로 인정받은 소식입니다.",
+      "why_it_matters": "한국 합성생물학 연구의 국제적 위상과 아시아권 내 리더십을 보여주는 상징적인 수상입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "KAIST",
+        "이상엽",
+        "아시아합성생물학회",
+        "수상"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:52e15112733429",
+      "kind": "news",
+      "title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5vQ1RtZWNKMmJyanFENkVmWFBPRTJYSHZIY2RfaGZnUVhRSnhYM0RFaVR3dkVLYmpwWXNfdUlXWlRTS3BUTnd1NDgzaHNEb05JTTA0UENKbkY3cndFMlRPc3hFMms1T1VTVWk0OA?oc=5",
+      "source": "대학지성 In&Out",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "ko_summary": "KAIST 이상엽 특훈교수가 아시아합성생물학회가 수여하는 ‘탁월 연구업적상’의 초대 수상자로 선정되었습니다. 합성생물학 분야에서의 지속적인 연구 공로를 인정받은 결과입니다.",
+      "why_it_matters": "국내 연구자의 합성생물학 분야 기여도가 아시아 학계 전반에서 높이 평가받고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "KAIST",
+        "이상엽",
+        "탁월 연구업적상",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:924ec08758baa8",
+      "kind": "news",
+      "title": "'미생물 세포공장' 개척한 이상엽 KAIST 교수…세계 합성생물학계가 인정",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE8wMTltQ3hWY2M0dHVfeFN3T2FVeHFwQTJZcU4yLTZCd3p2Y2ZfYm5oc2hHZkpDVTJzdGc4Y3U4VndUbWt4MHYzR2tHdnZwSUdpdS0xbGszSk9WSF9mSTFUUA?oc=5",
+      "source": "아시아경제",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "'미생물 세포공장' 개척한 이상엽 KAIST 교수, 세계 합성생물학계가 인정",
+      "ko_summary": "미생물 세포공장 분야를 개척해 온 이상엽 KAIST 특훈교수가 세계 합성생물학계로부터 연구 성과를 인정받았습니다. 대사공학 기반의 미생물 활용 기술이 국제적으로 주목받고 있음을 전하는 보도입니다.",
+      "why_it_matters": "미생물 세포공장과 대사공학 기술이 글로벌 합성생물학계의 핵심 연구 영역으로 자리 잡았음을 시사합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "미생물 세포공장",
+        "대사공학",
+        "KAIST",
+        "이상엽"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:976706be87ff40",
+      "kind": "news",
+      "title": "이상협 KAIST 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5POTBZS0xJS01CWkpQTW5taW9hdThiLWIySDhxQ0xlcXZXQTk0cGRnZ1dmYVRxYzVyOFRFbkQ1cWNNcmthU3BGR1hSeHRWbWxpaUHSAVNBVV95cUxNc2Q5dExIejcxQlpPcVV6SGQ5RndGNk0zUEdQcXNJSVZoNmZOTzVybmszMnlvZDN2TlVBWUlHQWtCOG1HQ0x3TGlIeVoxVldaQjBUcw?oc=5",
+      "source": "서울경제",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "이상엽 KAIST 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "ko_summary": "KAIST 이상엽 특훈교수가 아시아합성생물학회 ‘탁월 연구업적상’의 초대 수상자로 선정되었습니다. (원문 제목의 '이상협'은 '이상엽'의 오기로 보입니다.)",
+      "why_it_matters": "국내 합성생물학 연구진의 국제 학회 내 영향력과 위상을 확인시켜 주는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "KAIST",
+        "이상엽",
+        "아시아합성생물학회",
+        "수상"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:af3654aa3d6ca9",
+      "kind": "news",
+      "title": "카이스트 이상엽 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1Wb3BmWnRsMW9nVjZibHlidENXeTE3bFVYMjVJQnhPSWM1dHFEVGhGbDc2TUk5dVZveWJaakRjLVYyZmpjVC1oRXZ2NTQ2ZzZuTHdSVnlxTWJKSjdZc3d5ZEJHZTdkeGc3LWJkc29HM1g?oc=5",
+      "source": "한국강사신문",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "카이스트 이상엽 특훈교수, 아시아합성생물학회 ‘탁월 연구업적상’ 초대 수상",
+      "ko_summary": "카이스트 이상엽 특훈교수가 아시아합성생물학회 ‘탁월 연구업적상’의 첫 번째 수상자로 선정되었습니다. 합성생물학 분야의 연구 업적을 기리는 상의 초대 수상이라는 점에서 의미가 있습니다.",
+      "why_it_matters": "국내 합성생물학 생태계의 연구 역량이 아시아 학계에서 선도적 위치에 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "KAIST",
+        "이상엽",
+        "탁월 연구업적상",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    }
+  ]
+}
