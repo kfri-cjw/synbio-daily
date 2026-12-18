@@ -1,27 +1,27 @@
 {
   "date": "2026-12-18",
-  "generated_at": "2026-12-18T09:34:16+09:00",
+  "generated_at": "2026-12-18T09:59:40+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "담배에서 항암제 파클리탁셀의 완전 생합성에 성공한 Cell 논문을 비롯해, 대사 모델(GEM)과 LLM을 결합한 타깃 예측 도구(OptME) 및 AI 기반 효소 활성 예측 연구가 바이오 제조의 한계를 넓히고 있습니다.",
-    "주문형 CRISPR 진단 워크플로우, 원팟(one-pot) 메틸화 검출, 무세포(cell-free) 전사-번역 어레이(TTAS) 등 정밀 진단과 효소 스크리닝을 가속화하는 차세대 툴킷이 다수 발표되었습니다.",
-    "국내에서 「합성생물학 육성법 시행령」 입법예고 및 기본계획 수립이 본격화되는 가운데, 중국 바이오제조 시장의 1조 2,500억 위안 돌파 등 글로벌 바이오제조 산업화가 빠르게 진행되고 있습니다."
+    "대사공학 및 바이오제조의 도약: Cell에 게재된 파클리탁셀 완전 생합성 성공을 비롯해, AI와 대사 모델을 결합한 타깃 예측 웹 서버(OptME) 및 다중 유전자 편집 도구 등 이종 숙주 기반 고부가가치 물질 생산 기술이 한층 고도화되고 있습니다.",
+    "AI 기반 단백질·진단 공학의 정교화: 효소 kcat 예측 모델의 데이터 편향을 극복한 프레임워크(PNAS), 1주일 내 구축 가능한 주문형 CRISPR 진단 워크플로우, AI 설계 바이오센서 라이선싱 등 데이터 기반 설계와 실용적 분석 기술이 빠르게 진전하고 있습니다.",
+    "국내외 정책·임상 생태계 확장: 국내 「합성생물학 육성법 시행령」 입법예고 및 기본계획 수립 착수로 제도적 기반이 구체화되는 가운데, 글로벌 시장에서는 mRNA 암 백신 적응증 확대와 다중암 혈액검사 FDA 승인 등 임상·산업적 성과가 이어지고 있습니다."
   ],
   "top_picks": [
     {
       "item_id": "doi:10.1016/j.cell.2026.11.031",
       "title": "생합성 네트워크 기반 파클리탁셀의 완전 생합성",
-      "reason": "32개 유전자와 20여 개 효소 반응을 담배에서 재구성해 항암제 파클리탁셀의 완전 생합성에 성공함으로써 고부가가치 의약품 바이오 제조의 새로운 전기를 마련한 Cell 게재 연구입니다."
+      "reason": "Cell에 게재된 파클리탁셀 완전 생합성 연구는 32개 유전자 네트워크를 규명하고 이종 숙주에서 고수율 de novo 생산을 달성한 바이오제조 분야의 기념비적 성과입니다."
     },
     {
       "item_id": "url:222fc3891521d9",
-      "title": "합성생물학·생명 공학(바이오) 제조 혁신의 실행 기반 조성을 위한 「합성생물학 육성법 시행령」 입법예고",
-      "reason": "국내 합성생물학 및 바이오 제조 혁신의 법적·제도적 실행 기반을 마련하는 「합성생물학 육성법 시행령」 입법예고 소식으로, 향후 산업계와 연구계에 미칠 파급력이 큽니다."
+      "title": "「합성생물학 육성법 시행령」 입법예고",
+      "reason": "국내 합성생물학 및 바이오제조 혁신의 제도적 실행 기반을 마련하는 「합성생물학 육성법 시행령」 입법예고 소식으로 산업계와 연구계 전반에 미치는 파급력이 큽니다."
     },
     {
       "item_id": "doi:10.1073/pnas.2625112123",
       "title": "체계적 데이터 편향 극복을 통한 계산 단백질 설계용 효소 kcat 배수 변화(fold change)의 정확한 예측",
-      "reason": "기존 효소 전환수(kcat) 예측 AI 모델의 데이터 편향 문제를 규명하고 쌍별 배수 변화 예측 프레임워크를 제시해 계산 단백질 설계의 신뢰도를 높인 PNAS 연구입니다."
+      "reason": "기존 머신러닝 기반 효소 활성 예측 모델의 데이터 편향 문제를 정면으로 규명하고 쌍별 배수 변화 예측이라는 새로운 대안을 제시한 PNAS 논문입니다."
     }
   ],
   "overview_fallback": false,
@@ -855,15 +855,17 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "중국 바이오제조 산업 규모 1조 2,500억 위안 돌파",
+      "ko_summary": "중국 바이오제조 산업의 시장 규모가 1조 2,500억 위안을 넘어섰다는 통계가 발표되었습니다. 글로벌 바이오제조 시장 내 중국의 빠른 성장세를 보여주는 지표입니다.",
+      "why_it_matters": "글로벌 바이오제조 공급망과 시장 경쟁 구도에서 중국의 영향력 확대를 가늠할 수 있는 수치입니다.",
+      "category": "industry-policy",
       "tags": [
-        "biomanufacturing"
+        "Biomanufacturing",
+        "China",
+        "Market Statistics"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "url:3073dda18586a6",
@@ -879,15 +881,17 @@
       "matched_keywords": [
         "synthetic biology"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "Cal Poly 생화학 팀, 세계 최대 합성생물학 경진대회서 금상 수상",
+      "ko_summary": "캘리포니아 폴리테크닉 주립대(Cal Poly) 생화학 팀이 세계 최대 규모의 합성생물학 경진대회(iGEM 등)에서 금상을 수상했습니다.",
+      "why_it_matters": "차세대 합성생물학 인재들의 연구 역량과 학부생 수준의 프로젝트 성과를 확인할 수 있는 소식입니다.",
       "category": "industry-policy",
       "tags": [
-        "synthetic biology"
+        "Synthetic Biology",
+        "Competition",
+        "Education"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:b8ec3ed2a33f5d",
@@ -903,15 +907,17 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "노보네시스(Novonesis), 바이오제조 인재 파이프라인 구축 위해 MCC와 파트너십",
+      "ko_summary": "글로벌 바이오솔루션 기업 노보네시스가 바이오제조 분야의 전문 인력 양성을 위해 MCC와 협력 계약을 체결했습니다.",
+      "why_it_matters": "바이오제조 산업 확장에 따라 필수적인 숙련 인력 확보를 위한 산학 협력 사례입니다.",
+      "category": "industry-policy",
       "tags": [
-        "biomanufacturing"
+        "Novonesis",
+        "Biomanufacturing",
+        "Talent Pipeline"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:1542ddddd6d28d",
@@ -927,15 +933,17 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "리서치 트라이앵글, 미국 내 최고 바이오제조 허브 1위 선정",
+      "ko_summary": "노스캐롤라이나의 리서치 트라이앵글 지역이 미국 내 최고의 바이오제조 허브로 선정되었습니다.",
+      "why_it_matters": "북미 바이오제조 클러스터의 입지와 인프라 집중 현황을 파악할 수 있습니다.",
+      "category": "industry-policy",
       "tags": [
-        "biomanufacturing"
+        "Biomanufacturing Hub",
+        "Research Triangle",
+        "US"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "url:ef8c3495be7316",
@@ -951,15 +959,17 @@
       "matched_keywords": [
         "바이오파운드리"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "프로티나, AI 바이오파운드리 매출 기회…내년 트위스트와 본계약 주목",
+      "ko_summary": "프로티나가 AI 기반 바이오파운드리(biofoundry)를 통한 매출 확대 기회를 모색하고 있으며, 내년 트위스트 바이오사이언스(Twist Bioscience)와의 본계약 체결 여부가 주목받고 있습니다.",
+      "why_it_matters": "국내 기업의 AI 바이오파운드리 기술이 글로벌 DNA 합성 선도 기업과의 협력을 통해 상업화될 가능성을 보여줍니다.",
       "category": "metabolic-eng",
       "tags": [
-        "바이오파운드리"
+        "AI Biofoundry",
+        "Protina",
+        "Twist Bioscience"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:222fc3891521d9",
@@ -975,15 +985,17 @@
       "matched_keywords": [
         "합성생물학"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "「합성생물학 육성법 시행령」 입법예고",
+      "ko_summary": "합성생물학 및 바이오 제조 혁신의 실행 기반을 조성하기 위한 「합성생물학 육성법 시행령」이 입법예고되었습니다.",
+      "why_it_matters": "국내 합성생물학 연구개발과 바이오파운드리 등 인프라 구축을 뒷받침할 구체적인 법적·제도적 틀이 마련되고 있습니다.",
       "category": "industry-policy",
       "tags": [
-        "합성생물학"
+        "합성생물학 육성법",
+        "시행령",
+        "바이오제조 정책"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 5,
+      "summarized_by_llm": true
     },
     {
       "id": "url:130ab701991ba3",
@@ -999,15 +1011,17 @@
       "matched_keywords": [
         "합성생물학"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "'합성생물학 육성 기본계획' 수립 착수",
+      "ko_summary": "합성생물학 및 바이오 제조의 미래 청사진을 담은 '합성생물학 육성 기본계획' 수립이 본격적으로 시작되었습니다.",
+      "why_it_matters": "국가 차원의 중장기 합성생물학 R&D 및 산업화 전략 방향을 결정짓는 중요한 이정표입니다.",
       "category": "industry-policy",
       "tags": [
-        "합성생물학"
+        "합성생물학 기본계획",
+        "국가 전략",
+        "바이오제조"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 5,
+      "summarized_by_llm": true
     },
     {
       "id": "url:d8de3b4fb587be",
@@ -1023,15 +1037,17 @@
       "matched_keywords": [
         "biosensor"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "cell-free-tools",
+      "ko_title": "Intuitive Biosciences, Monod Bio의 AI 설계 LuxSit™ Pro 바이오센서 라이선스 도입",
+      "ko_summary": "Intuitive Biosciences가 자사의 세포외 소포체 정량 플랫폼(EVsure™)에 적용하기 위해 Monod Bio가 AI로 설계한 LuxSit™ Pro 바이오센서 시스템을 라이선스 도입했습니다.",
+      "why_it_matters": "AI 기반 드 노보(de novo) 단백질 설계 기술로 만든 바이오센서가 실제 진단·분석 플랫폼에 상업적으로 적용되는 사례입니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "biosensor"
+        "AI Protein Design",
+        "Biosensor",
+        "LuxSit Pro"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "url:3b288f54342271",
@@ -1047,15 +1063,17 @@
       "matched_keywords": [
         "biotech"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "바이오파마 M&A 활동 증가 속 올바른 거래 전략은?",
+      "ko_summary": "2026년 들어 주요 블록버스터 의약품의 미국 특허 만료가 다가오면서, 바이오텍과 대형 제약사들이 파이프라인을 보충하기 위해 M&A 활동을 활발히 재개하고 있습니다. GEN은 이러한 M&A 증가세 속에서 제약·바이오 기업들이 올바른 거래를 성사시키기 위한 전략을 Q&A 형식으로 다루었습니다.",
+      "why_it_matters": "합성생물학 기반 신약 개발사들의 투자 회수(Exit) 및 대형 제약사와의 파트너십·인수합병 환경 변화를 이해하는 데 유용합니다.",
       "category": "industry-policy",
       "tags": [
-        "biotech"
+        "Biopharma",
+        "M&A",
+        "Patent Cliff"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:4d4fb740c260d4",
@@ -1071,15 +1089,17 @@
       "matched_keywords": [
         "mrna"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "머크·모더나 mRNA 암 백신, 방광암에서도 초기 효능 확인",
+      "ko_summary": "흑색종 임상 3상에서 강력한 결과를 보였던 머크(Merck)와 모더나(Moderna)의 mRNA 암 백신이 방광암의 일종에 대해서도 예비 효능을 나타냈다고 양사가 발표했습니다.",
+      "why_it_matters": "맞춤형 mRNA 치료제 플랫폼이 다양한 암종으로 적응증을 확장하며 임상적 유효성을 입증하고 있습니다.",
       "category": "therapeutics-app",
       "tags": [
-        "mrna"
+        "mRNA Vaccine",
+        "Cancer Immunotherapy",
+        "Bladder Cancer"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "url:3a7076b5d68275",
@@ -1095,15 +1115,17 @@
       "matched_keywords": [
         "biotech"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "FDA, 50종 이상 암을 탐지하는 최초의 혈액 검사 승인…효능에 대한 우려는 여전",
+      "ko_summary": "GRAIL사의 다중암 조기진단 혈액 검사(Galleri)가 증상 발현 전 단 한 번의 채혈로 50종 이상의 암을 선별할 수 있는 최초의 검사로 FDA 승인을 받았습니다. 다만, 실제 임상적 유효성과 위양성 등 한계점에 대한 신중론도 함께 제기되고 있습니다.",
+      "why_it_matters": "액체 생검(Liquid biopsy) 기반 조기 진단 기술의 상용화 이정표이자, 진단 정확도와 규제 기준에 대한 논의를 보여줍니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "biotech"
+        "Liquid Biopsy",
+        "FDA Approval",
+        "Cancer Screening"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "url:fd0b5a8d0b9624",
@@ -1117,15 +1139,17 @@
       "abstract": "",
       "relevance_score": 5.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "Vivici, 정밀발효 유단백질 스케일업을 위해 인도에 투자",
+      "ko_summary": "정밀발효(precision fermentation) 기업 Vivici가 유단백질 생산 규모를 확대하기 위해 인도 시장을 거점으로 선택했습니다.",
+      "why_it_matters": "대체 단백질 및 정밀발효 제품의 상업적 스케일업을 위해 인도의 바이오제조 인프라가 활용되는 추세를 보여줍니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "AgFunderNews"
+        "Precision Fermentation",
+        "Dairy Proteins",
+        "Scale-up"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:31aedf951dc36f",
@@ -1139,15 +1163,17 @@
       "abstract": "",
       "relevance_score": 5.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "Primient, Again으로부터 1,3-부틸렌 글리콜 기술 인수로 바이오솔루션 포트폴리오 확장",
+      "ko_summary": "Primient가 Again사의 1,3-부틸렌 글리콜(1,3-Butylene Glycol) 생산 기술을 인수하며 바이오 기반 화학소재 포트폴리오를 확대했습니다.",
+      "why_it_matters": "바이오 기반 화학물질 및 소재의 상업적 생산 기술 거래 사례로, 화이트 바이오 산업의 성장을 반영합니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "STT Info"
+        "Biosolutions",
+        "1,3-Butylene Glycol",
+        "Biochemicals"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:3d5be39ef7ce96",
@@ -1161,15 +1187,17 @@
       "abstract": "",
       "relevance_score": 5.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "Shine, 방사성의약품 동위원소 등 핵융합 기술 개발에 3억 1,000만 달러 투자 유치",
+      "ko_summary": "Shine이 방사성의약품용 동위원소 생산 등에 활용되는 핵융합 기반 기술 개발을 위해 3억 1,000만 달러 규모의 대규모 투자를 유치했습니다.",
+      "why_it_matters": "표적 방사성 리간드 치료제 등 차세대 의약품 공급망에 필수적인 동위원소 생산 인프라 확충 소식입니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "Fierce Pharma"
+        "Radiopharmaceuticals",
+        "Isotopes",
+        "Funding"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "url:26ea151aa05bc8",
@@ -1183,15 +1211,17 @@
       "abstract": "",
       "relevance_score": 5.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "industry-policy",
+      "ko_title": "Fieldstone Bio·미 육군연구소(DEVCOM ARL), 현장 즉시 투입형 살아있는 센서 개발 협력",
+      "ko_summary": "Fieldstone Bio와 미 육군 전투능력개발사령부 육군연구소(DEVCOM ARL)가 현장에서 즉시 활용 가능한 살아있는 바이오센서(living sensors) 개발을 위해 파트너십을 맺었습니다.",
+      "why_it_matters": "미생물 기반의 살아있는 센서 기술이 국방 및 환경 모니터링 등 실제 현장 응용 분야로 본격 도입되고 있습니다.",
+      "category": "genome-crispr",
       "tags": [
-        "The Manila Times"
+        "Living Sensors",
+        "Biosensor",
+        "Defense Bio"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "url:94a12871afc9a1",
