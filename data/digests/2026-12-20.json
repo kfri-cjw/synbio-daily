@@ -1,0 +1,1228 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T07:33:07+09:00",
+  "model_used": "fallback (gemini-4-hydrogen error)",
+  "executive_summary": [
+    "Gemini API 일시 장애(과부하)로 오늘 수집된 50건(논문 30편 · 뉴스 20건) 중 0건만 한국어로 요약되었습니다.",
+    "요약되지 않은 항목은 원문 제목과 초록으로 표시되며, 이후 예약 실행에서 다시 요약을 시도합니다.",
+    "아래 Top Picks는 키워드 관련도 점수 순으로 임시 선정했습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1016/j.mimet.2026.107824",
+      "title": "Label-free high-throughput flow cytometric detection and sorting of lycopene-producing Saccharomyces cerevisiae strains",
+      "reason": "PubMed · J Microbiol Methods · 키워드 관련도 점수 14.5"
+    },
+    {
+      "item_id": "doi:10.1016/j.tplants.2026.12.001",
+      "title": "Programming plant cell factories with light",
+      "reason": "PubMed · Trends Plant Sci · 키워드 관련도 점수 11.5"
+    },
+    {
+      "item_id": "doi:10.1128/spectrum.02967-26",
+      "title": "Uncoupling phenotype from genotype: a CRISPR editing discrepancy in <i>Pseudomonas aeruginosa</i> PAO1 base editing",
+      "reason": "Microbiol Spectr · 키워드 관련도 점수 11.0"
+    }
+  ],
+  "overview_fallback": true,
+  "papers": [
+    {
+      "id": "doi:10.1016/j.mimet.2026.107824",
+      "kind": "paper",
+      "title": "Label-free high-throughput flow cytometric detection and sorting of lycopene-producing Saccharomyces cerevisiae strains",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211810/",
+      "source": "PubMed · J Microbiol Methods",
+      "published_date": "2026-12-18",
+      "authors": "Tu R, Zheng H, Wang L, Wang L et al. (+1)",
+      "doi": "10.1016/j.mimet.2026.107824",
+      "abstract": "Lycopene is a potent antioxidant carotenoid with broad applications in functional foods and pharmaceuticals. Current analytical methods for lycopene-producing microbial strains, such as spectrophotometry, HPLC, and plate colorimetry, require cell disruption and organic solvent extraction, severely limiting screening throughput in metabolic engineering and directed evolution campaigns. We report here an extraction-free, high-throughput flow cytometric method for direct detection and sorting of lycopene-producing Saccharomyces cerevisiae cells. Using a MoFlo XDP flow cytometer equipped with a 355 nm ultraviolet laser, we systematically screened emission channels and identified the optimal parameter set at excitation 355 nm and emission 575 nm, which produced maximal fluorescence separation between a non-producing control strain and a lycopene-producing strain (signal-to-noise ratio ≈ 7.6:1). Simulated mixed libraries containing the producing strain at low initial abundances were sorted under low- and high-threshold gating strategies. A single high-threshold sorting round enriched the target population from below 0.04% to 29.4%, corresponding to a 735-fold enrichment, at a throughput exceeding 1 × 103 cells per second. HPLC analysis confirmed the accumulation of lycopene in the sorted red and pink colonies, whereas none was detected in the control. This method eliminates cell disruption and organic extraction, enables live-cell sorting, and provides a transformative tool for ultra-high-throughput screening of carotenoid-producing strains in microbial cell factory development.",
+      "relevance_score": 14.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "directed evolution",
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "metabolic engineering",
+        "directed evolution",
+        "saccharomyces cerevisiae"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.tplants.2026.12.001",
+      "kind": "paper",
+      "title": "Programming plant cell factories with light",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212222/",
+      "source": "PubMed · Trends Plant Sci",
+      "published_date": "2026-12-18",
+      "authors": "Sun L, Huang S, Hedrich R, Zhao Q",
+      "doi": "10.1016/j.tplants.2026.12.001",
+      "abstract": "Plant cell factories offer a distinctive platform for producing valuable natural products and engineering traits that depend on the plant chassis. However, production must be coordinated with growth, development, resource allocation, and product burden. Microbial studies have shown that optogenetic regulation can dynamically separate growth from production and redirect metabolic flux. Similar control could benefit plant metabolic engineering, but plants pose a particular challenge because light is both a control signal and a major regulator of photosynthesis and development. We argue that overcoming this optical control paradox could enable programmable plant production through transcriptional, post-translational, enzymatic, and signaling-level regulation. Coupling these systems with metabolic and physiological sensing may ultimately support adaptive production while maintaining long-term plant performance.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "chassis"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "metabolic engineering",
+        "chassis"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1128/spectrum.02967-26",
+      "kind": "paper",
+      "title": "Uncoupling phenotype from genotype: a CRISPR editing discrepancy in <i>Pseudomonas aeruginosa</i> PAO1 base editing",
+      "url": "https://doi.org/10.1128/spectrum.02967-26",
+      "source": "Microbiol Spectr",
+      "published_date": "2026-12-18",
+      "authors": "Acharya S, Rathod M, Gohil J, Gajjar D.",
+      "doi": "10.1128/spectrum.02967-26",
+      "abstract": "Cytosine base editors (CBEs) are increasingly used for gene inactivation in bacteria, and phenotypes of putative edited clones are often taken as evidence of its success. Here, we show that this assumption can fail. Pseudomonas aeruginosa biofilm tolerance is partly shaped by the SagS-BrlR regulatory pathway. Cytosine base editors represent a strategy for precisely knocking out these regulators, but their work in high-GC bacterium P. aeruginosa isn't fully understood. In this study, we used the pnCasPA-BEC base editor to target sagS and brlR in P. aeruginosa PAO1. We assessed resulting transformants with biofilm staining, surface adhesion assays, residual biofilm biomass after ciprofloxacin treatment, ethidium bromide cartwheel efflux assays, and Sanger sequencing of target sites. Five sagS -targeted transformants showed 37%-51% lower biofilm biomass, markedly reduced surface adhesion, and decreased biofilm biomass on ciprofloxacin treatment, tolerating up to 16 µg/mL. Four out of 10 brlR -targeted transformants displayed heightened EtBr fluorescence, indicating weaker efflux pump activity. Sanger sequencing across all transformants with these phenotypes showed no C-to-T base changes in predicted editing windows. This reflects an editing discrepancy: reproducible, site-specific phenotypes occurring without genomic base conversion. Phenotypic analysis suggests that CRISPRi-like transcriptional interference from nCas9(D10A)-sgRNA binding drives these outcomes, with further contributions from poorly positioned target cytosines in editing window and an unfavorable rAPOBEC1 sequence context due to PAO1's high GC content. These results show that phenotypic changes in plasmid-bearing transformants are not, by themselves, evidence of genome editing, and they suggest that CBE…",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "base editing",
+        "crispr"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "base editing",
+        "crispr"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00641",
+      "kind": "paper",
+      "title": "Engineering a Microbial Platform for the Production and Structural Diversification of Oleanolic Acid",
+      "url": "https://doi.org/10.1021/acssynbio.6c00641",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-18",
+      "authors": "Cheng X, Ding J, Lv B.",
+      "doi": "10.1021/acssynbio.6c00641",
+      "abstract": "Oleanolic acid (OA) is a representative pentacyclic triterpenoid with broad biological activities, and its hydroxylated derivatives hold significant value in the pharmaceutical, agricultural, and food industries. Conventional plant extraction and chemical synthesis suffer from low yields, long production cycles, and environmental unfriendliness, while existing microbial synthesis strategies are generally inefficient and limited in versatility. In this study, we engineered a platform strain, 42-OA4, which achieved an OA titer of 385.10 mg/L with minimal genetic manipulations and robust cell fitness. Further validation demonstrated that this platform enables high-level production of OA derivatives, achieving shake-flask titers of 226.24 mg/L for echinocystic acid, 139.16 mg/L for maslinic acid, and 120.68 mg/L for hederagenin, all significantly exceeding previously reported values. Moreover, the platform was employed to expand the substrate scope of GuCYP93E3, and combinatorial expression of different hydroxylases yielded multiple previously unreported polyhydroxylated OA derivatives. Collectively, the strain 42-OA4 platform established in this study not only enables efficient and green production of OA and its derivatives but also serves as a versatile chassis for functional validation of enzymes and novel natural product discovery, providing a modular and potentially generalizable framework for the diversified biosynthesis of triterpenoid natural products.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "chassis"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "chassis"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02400-0",
+      "kind": "paper",
+      "title": "Design of dual-function antibiotics using deep learning",
+      "url": "https://doi.org/10.1038/s41589-026-02400-0",
+      "source": "Nat Chem Biol",
+      "published_date": "2026-12-18",
+      "authors": "Cesaro A, Wan F, Torres MDT, de la Fuente-Nunez C.",
+      "doi": "10.1038/s41589-026-02400-0",
+      "abstract": "The rise of antimicrobial resistance has rendered many treatments ineffective, posing public health challenges. Intracellular infections are particularly difficult to treat because conventional antibiotics fail to neutralize pathogens hidden within human cells. Designing molecules that penetrate human cells while preserving antimicrobial activity has historically been a major challenge. Here we introduce ApexDuo, a deep learning workflow that couples peptide generation with downstream antimicrobial and cell-penetrating prioritization to identify peptides with both properties. From 50 million artificial intelligence-generated peptides, 60 candidates were selected for synthesis and 52 were sufficiently soluble for testing. Of these, 9 and 43 showed antibacterial activity against Staphylococcus aureus and Listeria monocytogenes, respectively. Turingcin-46 penetrated mammalian cells and reduced intracellular S. aureus and L. monocytogenes. In mouse models of skin abscess and peritonitis, Turingcin-46 reduced bacterial loads by up to two orders of magnitude. ApexDuo generated dual-acting peptide antibiotics, opening avenues for designing molecules with more than one function. ApexDuo uses an encoder, latent space, decoder, and property predictors to generate dual-acting peptide candidates. The schematic illustrates intracellular infections caused by Staphylococcus aureus and Listeria monocytogenes and highlights Turingcin-46 as a representative candidate.",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "Nat Chem Biol"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1038/s41563-026-02833-x",
+      "kind": "paper",
+      "title": "Sensitive detection of exosomes with a non-Hermitian MXene optoelectronic biosensor",
+      "url": "https://doi.org/10.1038/s41563-026-02833-x",
+      "source": "Nat Mater",
+      "published_date": "2026-12-18",
+      "authors": "Meng Z, Lou J, Yang Y, Wei H et al. (+8)",
+      "doi": "10.1038/s41563-026-02833-x",
+      "abstract": "Refractive-index sensing and fingerprint spectroscopy have enabled label-free, non-destructive and real-time biodetection. However, both approaches face inherent challenges: refractive-index sensing lacks the specificity and subtlety to discriminate similar analytes in trace-level detection, while fingerprint-based identification largely relies on prior knowledge of spectra and struggles with complex multi-component samples. Exosomes, nanoscale extracellular vesicles that serve as critical biomarkers for early cancer detection, exemplify a class of analytes that still remains challenging under the above optical methods. Here we introduce a biosensing strategy that integrates two-dimensional spray-coated MXene nanosheets with a non-Hermitian platform. We successfully distinguish exosomes derived from human gastric carcinoma and gastric epithelial cells-which exhibit nearly identical optical characteristics-achieving a limit of detection of 103 particles per millilitre, while also highlighting the translational potential of this strategy for clinical application. Our sensitive non-Hermitian biosensor and flexible spray-coated testing strategy demonstrate broad applicability in on-chip diagnostics, quantum-material-based sensors and hybrid optoelectronic systems.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acsnano.6c13908",
+      "kind": "paper",
+      "title": "A Robust Liquid-Liquid Phase Separation-Based RNA Biosensor for Rapid Metabolic Toxicity Assessment of Micro/Nanoplastics",
+      "url": "https://doi.org/10.1021/acsnano.6c13908",
+      "source": "ACS Nano",
+      "published_date": "2026-12-18",
+      "authors": "Zhang X, Yin X, Shi S, Zhang Y et al. (+5)",
+      "doi": "10.1021/acsnano.6c13908",
+      "abstract": "Micro/nanoplastics (MNPs) and their contaminant complexes pose emerging health threats, yet rapid, high-throughput tools for their toxicity evaluation remain limited. Here, we report LPSensor, a liquid-liquid phase separation (LLPS)-based RNA biosensor that enables rapid metabolite-based toxicological assessment of MNPs-associated contaminants. By engineering RNA probes into phase-separated condensates, LPSensor creates a confined and protective microenvironment that enriches analytes, accelerates aptamer recognition, and shields RNA from nuclease degradation. This design achieves 38-fold higher sensitivity and reduces assay time by 40 min compared to nonphase-separated counterparts, enabling robust detection of the metabolic toxicity biomarker S-adenosylmethionine (SAM) directly in crude cell lysates and completing MNPs toxicity evaluation in ∼3 h, far faster than conventional metabolite-based analyses requiring >17 h. Using LPSensor, we reveal that MNPs disrupt SAM metabolism and that nanoscale MNPs may amplify arsenic-induced metabolic stress through a Trojan horse effect, with the combined toxicity governed by particle size, surface polarity, and electronegativity. This platform can facilitate scalable risk assessment of complex environmental contaminants.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/femsle/fnag153",
+      "kind": "paper",
+      "title": "Establishment of a protoplasting mediated transformation and CRISPR/Cas9 genome editing system in the multinucleate basidiomycete fungus Irpex laceratus",
+      "url": "https://doi.org/10.1093/femsle/fnag153",
+      "source": "FEMS Microbiol Lett",
+      "published_date": "2026-12-18",
+      "authors": "Matsui I, Terakawa Y, Koshi D, Kawauchi M et al. (+3)",
+      "doi": "10.1093/femsle/fnag153",
+      "abstract": "Irpex laceratus is a promising candidate for the production of sustainable mycelium-based materials, including composites and leather substitutes. This study aimed to establish a genetic transformation and genome editing system for I. laceratus to facilitate molecular breeding for improved productivity and functionality of mycelium-based materials. Microscopic observations revealed that I. laceratus strain KMCC02967 contained an average of 14.68 nuclei per cell. By modifying the culture conditions, protoplasts with a high (7.60%) regeneration frequency were successfully obtained. Subsequently, the hygromycin-resistant plasmid pPHT1 was introduced into I. laceratus protoplasts using a polyethylene glycol /CaCl2-mediated protocol, and genomic polymerase chain reaction (PCR) confirmed the presence of hph in most hygromycin-resistant regenerated strains, suggesting successful transformation. In CRISPR/Cas9 genome editing experiments, disrupting pyrG conferred 5-fluoroorotic acid (5-FOA) resistance, and multiple 5-FOA-resistant strains were isolated. PCR and Sanger sequencing confirmed the isolation of both homokaryotic and heterokaryotic pyrG-disrupted strains with mutations at the target site. These results indicate that genome editing combined with protoplast transformation is an effective method for obtaining desired mutant strains from a multinucleate heterokaryotic fungus.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acs.analchem.6c05676",
+      "kind": "paper",
+      "title": "An Acoustic Mass Transport-Enhanced IGZO-TFT Biosensor Array for Improved Detection of Low-Concentration Proteins",
+      "url": "https://doi.org/10.1021/acs.analchem.6c05676",
+      "source": "Anal Chem",
+      "published_date": "2026-12-18",
+      "authors": "Zhou Y, Ao X, Feng T, Liu R et al. (+6)",
+      "doi": "10.1021/acs.analchem.6c05676",
+      "abstract": "Transistor-based biosensors have been widely applied in the detection of multiple biomarkers, owing to their advantages of high sensitivity, low sample volume requirements, and fully electrical readout. To address the limitation in target-receptor binding efficiency induced by the Brownian motion of free molecules during low-concentration sample detection, this work proposes an amorphous indium-gallium-zinc oxide (IGZO) thin-film transistor (TFT)-based biosensor array integrated with acoustically enhanced mass transport. Utilizing bulk acoustic wave (BAW)-based microfluidic technology, controllable vortex disturbances are generated to enrich target protein molecules at the sensing region. Meanwhile, the induced acoustic streaming disrupts the random Brownian motion of the protein molecule, significantly enhancing mass transport toward the sensing layer and thereby improving the receptor-target binding efficiency. Furthermore, redundant testing with multiple sensing units was employed to reduce random deviation. Experimental results demonstrate that the integrated biosensor achieves ultrahigh detection sensitivity. For the detection of CA125-protein samples with concentrations of 10-14 g/mL and 10-16 g/mL, the responses increased from 34.73% and 9.57% to 90.35% and 79.10%, respectively, representing 2.60-fold and 8.27-fold improvements. Additionally, the integrated sensor could detect CA125-protein samples at concentrations as low as 10-18 g/mL, highlighting the potential of the proposed method for ultrasensitive biomarker detection. Finally, the practical applicability of the integrated sensor for low-concentration CA125-protein detection was validated using clinical serum samples.",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/alz71969_008760",
+      "kind": "paper",
+      "title": "Abstract Supplement: Drug Development",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212983/",
+      "source": "PubMed · Alzheimers Dement",
+      "published_date": "2026-12-19",
+      "authors": "Scearce-Levie K, Albuja I, Avera J, Braun A et al. (+13)",
+      "doi": "10.1002/alz71969_008760",
+      "abstract": "BACKGROUND: Alzheimer's disease remains challenging to treat due to the blood-brain barrier (BBB), which restricts access of biologic and oligonucleotide therapies to the brain at efficacious concentrations. Receptor-mediated transcytosis (RMT) has been used to deliver anti-amyloid therapies into the brain more efficiently, high expression of those receptors in peripheral tissues can accelerate peripheral clearance of the therapeutic while introducing off-tissue safety and tolerability concerns. The aims of this work are to 1) identify novel BBB portals with greater specificity for the CNS, and 2) create shuttle moieties against them that deliver anti-Aβ antibodies with reduced peripheral exposure and safety liabilities. METHODS: Using AI-guided protein design methods, we designed hundreds of thousands of binders against over 300 potential portal target receptors expressed in brain endothelial cells. We conducted a comprehensive in vivo evaluation of these potential CNS shuttles using novel in vivo multiplexing methods to screen all of these binders in vivo in non human primates or rodents. By assessing tissue distribution of multiplexed shuttle pools in vivo, we identified binders against multiple receptor targets that show enrichment in brain tissue. To confirm efficient shuttling activity, anti-Aβ antibodies were fused to top shuttle hits and further characterized for brain and plasma kinetics, acute tolerability, and target engagement in plaque-bearing mice. RESULTS: Multiplexed in vivo screening identified multiple novel portals with the potential to support shuttling into the brain, and shuttles against these portals to support therapeutic delivery. Shuttles enhanced the delivery of an anti-Aβ antibody versus unshuttled controls, significantly improving target…",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "protein design"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.ijbiomac.2026.155678",
+      "kind": "paper",
+      "title": "Development of a pocket- and reaction-aware enzyme activity prediction model and experimental validation in the lactate dehydrogenase enzyme system",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211961/",
+      "source": "PubMed · Int J Biol Macromol",
+      "published_date": "2026-12-18",
+      "authors": "Qiu Y, He X, Guo B, Bao J et al. (+1)",
+      "doi": "10.1016/j.ijbiomac.2026.155678",
+      "abstract": "Artificial intelligence (AI) is catalyzing a paradigm shift in enzyme engineering by enhancing function annotation, stability optimization, and novel biocatalyst discovery. However, accurately predicting enzyme activity, particularly in an engineering-relevant context, remains a major challenge. Here, we integrate sequence-structure clustering with the P2Rank tool to achieve fine-grained annotation of enzyme reaction pockets, while applying an atom-mapping approach to standardize catalyzed reactions. By combining these mechanistic descriptors with sequence information, we develop a pocket- and reaction-aware enzyme activity prediction model to enhance the accuracy of enzyme activity prediction. Using lactate dehydrogenase (LDH) as a case study, the model demonstrated high predictive accuracy and was further employed to guide single-point mutations surrounding the active site. Among the designed variants, five mutants, including LDH-M L316I and S167N, exhibited markedly improved catalytic activity, with increases ranging from approximately 2.0- to 2.7-fold, as confirmed by experimental assays. This work illustrates a generalizable strategy for coupling mechanistic understanding with AI-driven design, offering a robust framework for accelerating enzyme engineering.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "enzyme engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "enzyme engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.biotechadv.2026.109131",
+      "kind": "paper",
+      "title": "Unusual lipids of heterotrophic microorganisms: Biochemistry and biotechnological potential",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211748/",
+      "source": "PubMed · Biotechnol Adv",
+      "published_date": "2026-12-18",
+      "authors": "Lascu I, Corbu VM, Dritsas P, Tanase AM et al. (+3)",
+      "doi": "10.1016/j.biotechadv.2026.109131",
+      "abstract": "The current review paper deals with the biochemistry and biotechnology of unusual microbial lipids, including neutral and polar glycerolipids of exceptional structure (e.g., those containing polyunsaturated fatty acids, conjugated fatty acids, hydroxy fatty acids, cyclopropane fatty acids, odd chain fatty acids), polyhydroxyalkanoates, ladderane lipids (containing two or more fused cyclobutane rings), lipid derivatives (such as terpenoids), wax esters and oxylipins. The pathways used in lipid biosynthesis are categorized here into three groups, namely the biosynthesis of the lipid building blocks (fatty acids and isoprenoid units), membrane lipids and storage lipids, with emphasis on the most prevalent classes, namely, wax esters, triacylglycerols, polyhydroxyalkanoates and steryl esters. Distinct sections are dedicated to the lipids of anaerobic bacteria and the lipids of endophytic microorganisms due to their infrequent presentation in the literature, despite their high biotechnological interest. Biotechnological applications, as well as future prospects, of unusual lipids in the chemical, pharmaceutical, nutraceutical and cosmetic industries are discussed. One of the main issues in the production and utilization of microbial lipids on an industrial scale is the transition from laboratory-scale experiments to commercial production. This issue is currently being addressed using metabolic engineering strategies focused on enhancing lipid biosynthesis and accumulation and, more recently, using adaptive laboratory evolution strategies, which can improve the physiological and metabolic characteristics of a strain due to environmental stressors applied to modify the expression of multiple genes.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "metabolic engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "metabolic engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.cbpa.2026.102841",
+      "kind": "paper",
+      "title": "From biosynthesis to biocatalysis: Unlocking nitrogen-nitrogen bond-forming enzymes for synthetic application",
+      "url": "https://doi.org/10.1016/j.cbpa.2026.102841",
+      "source": "Curr Opin Chem Biol",
+      "published_date": "2026-12-18",
+      "authors": "Hein A, Hallamaa M, Schmidt S.",
+      "doi": "10.1016/j.cbpa.2026.102841",
+      "abstract": "Nitrogen-nitrogen (N-N) bond-containing natural products and pharmaceuticals encompass remarkable structural and functional diversity, yet their synthesis remains challenging because direct and selective N-N bond formation is difficult to achieve using conventional chemistry. Nature provides an alternative for the de novo construction of this structural motif using N-N bond-forming enzymes (NNzymes), an attractive, underexploited resource for biocatalysis. This review highlights recent structural and mechanistic insights into major NNzyme classes, including piperazate synthases, hydrazine synthetases, diazotases, and N-oxygenases, revealing diverse reaction mechanisms for N-N bond formation. Increasing evidence for substrate promiscuity across these enzyme families further highlights their potential as starting points for protein engineering, although limited activity, side-product formation, and narrow substrate scope remain important challenges. We further discuss enzyme-enabled N-N bond formation by promiscuous biocatalysts and enzymatic tailoring of N-N-containing scaffolds. Together, these advances illustrate the growing potential of biocatalysis to provide selective and tunable access to non-natural N-N bond-containing chemical space.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "protein engineering",
+        "biocatalysis"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "protein engineering",
+        "biocatalysis"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1038/s41467-026-81217-w",
+      "kind": "paper",
+      "title": "A DNA-based autoinhibitory switch enables conditional receptor agonism",
+      "url": "https://www.nature.com/articles/s41467-026-81217-w",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-19",
+      "authors": "Meixia Wang, Fang He, Yangbing Li, Pengfei Liu et al. (+4)",
+      "doi": "10.1038/s41467-026-81217-w",
+      "abstract": "Abstract Natural signaling systems use autoinhibition–derepression mechanisms to couple molecular inputs to protein activity, yet extending this logic to extracellular receptor agonists remains challenging. Here we show a DNA-enabled Allosteric Receptor-targeting Switch (DARS) that gates receptor activity at the cell surface using the principle. A DNA aptamer agonist is held inactive by a regulator strand, and sequence-specific strand displacement by a nucleic-acid input restores receptor-binding activity. Tuning hybridization energetics at the Effector–Regulator and Sensor–Input interfaces enables predictable control over activation thresholds, kinetics, and dynamic range. Using cellular mesenchymal–epithelial transition factor (c-Met) and fibroblast growth factor receptor 1 (FGFR1) as model receptors, we demonstrate input-dependent phosphorylation, orthogonal pathway control, AND-gated logic, and temporal control of signaling in living cells. Reconfigured to sense liver injury-associated microRNA-122, DARS enables liver-predominant c-Met activation and promotes tissue repair in acetaminophen-induced acute liver injury. Our work establishes a modular strategy for biomarker-gated receptor activation.",
+      "relevance_score": 6.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "Nature — Synthetic Biology"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1073/pnas.2615680124",
+      "kind": "paper",
+      "title": "A green leaf volatile reduces caterpillar olfactory-driven dopamine signaling to inhibit escape from parasitoids",
+      "url": "https://doi.org/10.1073/pnas.2615680124",
+      "source": "Proc Natl Acad Sci U S A",
+      "published_date": "2026-12-18",
+      "authors": "Zhang X, Xiong Z, He S, Liu R et al. (+6)",
+      "doi": "10.1073/pnas.2615680124",
+      "abstract": "Herbivore-induced plant volatiles (HIPVs) are widely recognized as indirect plant defense signals that recruit natural enemies of herbivores. However, their role in directly manipulating herbivore defensive behavior is not well understood. Here, we investigated the role of highly conserved, wound-induced green leaf volatiles in the interaction between maize, the pest oriental armyworm (Mythimna separata) and its principal parasitoid Microplitis mediator. Field experiments revealed that (Z)-3-hexen-1-yl acetate (HAC) significantly enhances parasitoid success. Unexpectedly, this benefit did not arise from parasitoid attraction or caterpillar resistance, but from the suppression of caterpillar escape responses from parasitoids. HAC specifically suppressed caterpillar mobility in response to ovipositor stings. CRISPR/Cas9 knockout of the oriental armyworm olfactory coreceptor demonstrated that caterpillar olfactory perception of HAC is required for the suppression of escape responses. Further analyses revealed that HAC perception leads to the suppression of the dopamine pathway, and thereby reduces the escape responses of caterpillars upon parasitoid attack. Our study uncovers that HIPVs can enhance parasitoid success by \"calming\" caterpillars. This finding enhances our understanding of plant-herbivore-parasitoid interactions and offers new opportunities to improve biological control through HIPVs.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136517",
+      "kind": "paper",
+      "title": "Electroactive biofilm assembly enables rapid biochemical oxygen demand monitoring in N-methyl-2-pyrrolidone-containing lithium-battery manufacturing wastewater",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136517",
+      "source": "Bioresour Technol",
+      "published_date": "2026-12-18",
+      "authors": "Sheng H, He J, Wang Y, Wang J et al. (+3)",
+      "doi": "10.1016/j.biortech.2026.136517",
+      "abstract": "Biochemical oxygen demand (BOD) monitoring in toxic industrial wastewater remains challenging because toxic organic pollutants contribute to oxygen demand while inhibiting microbial metabolism and extracellular electron transfer (EET). Here, a functionally assembled electroactive biofilm biosensor was developed by integrating an N-methyl-2-pyrrolidone (NMP)-metabolizing bacterium with electroactive microorganisms for rapid BOD detection in lithium-battery wastewater. The biofilm coupled NMP transformation with anodic electron recovery, enabling stable current responses under NMP-containing conditions. A step-potential strategy enabled total BOD-equivalent estimation within 40 min and operational differentiation of readily biodegradable substrate-associated and NMP-associated BOD contributions. Linear current responses were obtained for acetate, glucose, NMP, and their mixtures. During 30 d monitoring of sulfur-iron autotrophic denitrification filter effluent from a lithium-battery manufacturing facility, comparison with reference BOD values determined using the standard dilution method yielded a mean Bland-Altman difference of 1.8 mg/L O2 and 95% limits of agreement from -0.4 to + 4.1 mg/L O2. Mechanistic analyses suggested that coordinated substrate metabolism, biofilm evolution, and EET-related functions supported sensing reliability, whereas excessive biofilm accumulation impaired signal stability by restricting mass transport and electron transfer. This study provides a functional biofilm assembly strategy for microbial electrochemical BOD sensing in complex wastewater.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.plantsci.2026.113660",
+      "kind": "paper",
+      "title": "Characterization of GA3ox Family and Their Roles in GA Synthesis and Growth Regulation in Poplar",
+      "url": "https://doi.org/10.1016/j.plantsci.2026.113660",
+      "source": "Plant Sci",
+      "published_date": "2026-12-18",
+      "authors": "Jing R, Zhao X, Xin Y, Wang J et al. (+4)",
+      "doi": "10.1016/j.plantsci.2026.113660",
+      "abstract": "Gibberellin 3-oxidases (GA3oxs) catalyze the final steps in the biosynthesis of bioactive gibberellins and play essential roles in plant growth and development. However, the functions of GA3ox genes in woody plants, particularly in secondary growth and cell wall formation, remain poorly understood. In this study, we systematically identified and characterized three GA3ox genes in Populus alba. Phylogenetic and sequence analyses showed that PaGA3ox proteins are highly conserved members of the 2-oxoglutarate-dependent dioxygenase family and that their promoters contain diverse hormone- and stress-responsive cis-elements. Expression analysis revealed tissue-specific expression patterns of PaGA3ox genes, with PaGA3ox2 showing relatively high expression in stems and cambium. Subcellular localization assays showed that GFP-PaGA3ox signals were mainly detected along the cell periphery and showed limited overlap with DAPI-stained nuclei. Meanwhile, to investigate their biological functions, transgenic poplar plants overexpressing PaGA3oxs and CRISPR/Cas9-mediated mutants were generated. Overexpression of PaGA3ox genes promoted plant height, stem growth, leaf development, biomass accumulation, and secondary cell wall deposition to different extents, while CRISPR/Cas9-mediated mutation of PaGA3ox showed the opposite phenotypes. Specifically, PaGA3ox2 overexpression exhibited the strongest positive effects on vegetative growth and wood formation. Endogenous hormone measurements revealed that changes in PaGA3ox expression were associated with significant changes in GA₃ content, whereas differences in GA₁, GA₄, and GA₇ contents were not statistically significant. Transcriptomic analysis further indicated that disruption of PaGA3ox function significantly affected photosynthesis,…",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1152/ajpcell.90205.2026",
+      "kind": "paper",
+      "title": "Deletion of the small GTPase Rab7 in the Nephron causes cystic kidney disease in mice",
+      "url": "https://doi.org/10.1152/ajpcell.90205.2026",
+      "source": "Am J Physiol Cell Physiol",
+      "published_date": "2026-12-18",
+      "authors": "Krausel V, Vöing K, Rogg M, Meng L et al. (+20)",
+      "doi": "10.1152/ajpcell.90205.2026",
+      "abstract": "Polycystic kidney disease (PKD) is a heterogenous group of inherited disorders characterized by the development of fluid-filled cysts that gradually replace normal kidney tissue, causing progressive chronic kidney disease. While most forms of PKD are associated with dysfunction of primary cilia or related proteins, other cellular processes may also be involved. To investigate the role of cellular pathways that control homeostasis, recycling, and degradation of proteins in kidney epithelial cells and in cyst formation, we here studied deficiency of Rab7, a key regulator of late endosomal maturation, autophagy, and lysosomal degradation by combining in vivo and in vitro models. Nephron-specific knockout of Rab7 in mice led to congenital kidney cyst formation and kidney fibrosis that was accompanied by an accumulation of lysosomal vesicles and defects in catabolic and recycling pathways as shown by proteomic profiling of isolated tubules using LC-MS/MS. Histological analyses revealed that cyst formation was accompanied by progressive dedifferentiation and atrophy of tubular epithelial cells. CRISPR/Cas9-engineered Rab7 MDCK-II knockout cells showed lysosomal accumulation, defects in lumen formation, and misorientation of mitotic spindles in 3D culture. The multiluminal phenotype in MDCK-II cells could be recapitulated by pharmacological inhibition of lysosomal processing using Bafilomycin A1. In kidney organoids derived from PKD patients, ML-098, a pharmacological Rab7 activator attenuated cyst formation. Using complementary in vivo and in vitro models, our data indicate an important role of the small GTPase Rab7 in tubular epithelial cell function and link endolysosomal pathways to the formation of kidney cysts and defects in mitotic spindle orientation.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/bbb/zbag192",
+      "kind": "paper",
+      "title": "Expansion of selectable markers for ribonucleoprotein-based genome co-editing in Aspergillus luchuensis mut. kawachii NBRC 4308",
+      "url": "https://doi.org/10.1093/bbb/zbag192",
+      "source": "Biosci Biotechnol Biochem",
+      "published_date": "2026-12-18",
+      "authors": "Karashima T, Takashita H, Hokazono H, Funato K.",
+      "doi": "10.1093/bbb/zbag192",
+      "abstract": "The thiamine transporter-encoding gene thiI was evaluated as a selectable marker for ribonucleoprotein-based clustered regularly interspaced short palindromic repeats (CRISPR)/CRISPR-associated protein 9 genome co-editing in Aspergillus luchuensis mut. kawachii NBRC 4308. Disruption of thiI enabled genome co-editing and supported sequential genome modification in sC/prtR genome co-edited strains. These findings expand the genome engineering toolbox for this industrial fungus.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "genome engineering"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "genome engineering"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1080/17435889.2026.2777878",
+      "kind": "paper",
+      "title": "Lipid nanoparticles-mediated gene delivery in preimplantation embryo and assisted reproduction",
+      "url": "https://doi.org/10.1080/17435889.2026.2777878",
+      "source": "Nanomedicine (Lond)",
+      "published_date": "2026-12-18",
+      "authors": "Ahir R, Thakkar A, Patel R, Patel S et al. (+2)",
+      "doi": "10.1080/17435889.2026.2777878",
+      "abstract": "Global implementation of assisted reproductive technology (ART) has significantly enhanced reproductive outcomes for individuals experiencing infertility. However, preimplantation failure and suboptimal early embryonic development remain persistent challenges. To address these limitations, molecular interventions involving transient gene expression have emerged as promising approaches. Lipid nanoparticles (LNPs) offer potential as non-viral platform for gene delivery and therapeutic molecules in reproductive medicine and embryology. This review examines the optimization, formulation, and potential applications of LNP as non-viral delivery platforms in embryology and ART. It discusses their structure, composition, and physicochemical characterizations, involving surface charge, and discovers their roles in the intracellular delivery of small interfering RNA (siRNA), messenger RNA (mRNA), CRISPR-Cas components and antioxidant molecules. It discusses cellular uptake, endosomal escape, regulation of gene and potential applications in reducing oxidative stress (ROS) helping in animal reproduction systems similar to human reproductive systems. In challenges of lipid-based nanoparticle gene delivery, it provides an ethical concern, safety, and regulatory framework according to human embryology studies. Further, future advancing embryological perspectives allow such as personalized assisted reproductive technology (ART), AI-designed ionizable lipid, and microfluidic techniques to next-generation embryos. However, further studies are required to demonstrate embryo-specific efficiency, long-term reproductive outcomes, and developmental safety before clinical translation.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "mrna"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "mrna"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.talanta.2026.131129",
+      "kind": "paper",
+      "title": "Enzyme-free hybridization chain reaction amplified organic photoelectrochemical transistor aptasensor for ultrasensitive heparin-binding protein detection",
+      "url": "https://doi.org/10.1016/j.talanta.2026.131129",
+      "source": "Talanta",
+      "published_date": "2026-12-17",
+      "authors": "Xie C, Zeng Y, Zhang Y, Qiu B et al. (+2)",
+      "doi": "10.1016/j.talanta.2026.131129",
+      "abstract": "Heparin-binding protein (HBP) is an important biomarker associated with bacterial infection and sepsis, and its sensitive determination is valuable for clinical assessment. Herein, an HBP-triggered hybridization chain reaction (HCR)-amplified organic photoelectrochemical transistor (OPECT) biosensor was developed for ultrasensitive HBP detection. An HBP-specific aptamer was employed for target recognition, while target-induced HCR generated abundant double-stranded DNA structures for enhanced loading of methylene blue (MB). The enriched MB molecules strengthened the photoelectrochemical response of the ZnO-based gate electrode, which was further amplified through transistor-based signal transduction, enabling enzyme-free and dual-amplified HBP detection. The constructed OPECT exhibited stable photoresponsive behavior and a current gain of approximately 1600. Under optimized conditions, the proposed biosensor showed a linear response to HBP over the range of 14 fM - 140 nM with a detection limit of 8.33 fM. Good selectivity and repeatability were also achieved. The applicability of the method was evaluated using serum samples from healthy individuals and patients with sepsis, providing satisfactory recoveries and good agreement with a reference fluorescence immunoassay. This work integrates aptamer recognition, enzyme-free HCR amplification, photoelectrochemical modulation, and transistor amplification, providing a promising strategy for ultrasensitive HBP detection in clinical samples.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biosensor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "biosensor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.bbrc.2026.155058",
+      "kind": "paper",
+      "title": "Serotonin transport and metabolism shape cancer cell resistance to ferroptosis",
+      "url": "https://doi.org/10.1016/j.bbrc.2026.155058",
+      "source": "Biochem Biophys Res Commun",
+      "published_date": "2026-12-15",
+      "authors": "Zhang Q, Han Y, Li H, Liu L et al. (+2)",
+      "doi": "10.1016/j.bbrc.2026.155058",
+      "abstract": "Serotonin (5-hydroxytryptamine, 5-HT) can suppress ferroptosis, but whether this protection requires SLC6A4-mediated uptake in solid tumor cells remains incompletely defined. Here, SLC6A4 protein was detected across a panel of cancer cell lines, and extracellular 5-HT produced a concentration-dependent increase in intracellular 5-HT in HT1080 fibrosarcoma and BxPC3 pancreatic cancer cells. CRISPR/Cas9-mediated SLC6A4 knockout markedly reduced 5-HT accumulation in HT1080 cells and diminished the ability of 5-HT to protect against RSL3-and imidazole ketone erastin-induced loss of viability. Consistently, SLC6A4 knockout prevented 5-HT from effectively suppressing ferroptosis-associated lipid peroxidation and labile Fe 2+ accumulation. Escitalopram reproduced these effects in HT1080 and BxPC3 cells: it inhibited 5-HT uptake, sensitized cells to RSL3, attenuated the anti-ferroptotic effect of 5-HT, and restored RSL3-induced lipid peroxidation and labile Fe 2+ accumulation. Escitalopram also attenuated 5-HT-mediated protection in NB4 and CAOV3 cells. MAOA overexpression reduced intracellular 5-HT accumulation and weakened 5-HT-mediated protection against RSL3 in HT1080 and BxPC3 cells. The anti-ferroptotic effect of extracellular 5-HT therefore depends largely on SLC6A4-mediated uptake and is further modulated by MAOA-mediated 5-HT metabolism.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas9"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/anie.8217962",
+      "kind": "paper",
+      "title": "Site-Specific Introduction of Noncanonical Amino Acids Into Natural and Engineered Non-Ribosomal Peptides",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213237/",
+      "source": "PubMed · Angew Chem Int Ed Engl",
+      "published_date": "2026-12-19",
+      "authors": "Schreiber M, Dehghan M, Kibet S, Tvilum M et al. (+6)",
+      "doi": "10.1002/anie.8217962",
+      "abstract": "The incorporation of noncanonical amino acids (ncAAs) into proteins, developed in the past 20 years, has opened new avenues with respect to protein structure, protein modification, protein-protein interaction, or enzyme catalysis beyond what is possible with the 20 proteinogenic AAs. Here we describe the incorporation of ncAAs into non-ribosomal peptides (NRPs) by natural, non-ribosomal peptide synthetases (NRPSs), at incorporation rates equal to or even much higher than the original AAs. In a systematic screening, nine of 10 tested natural NRPSs were able to incorporate at least one of 18 tested ncAAs. The responsible NRPS parts could be used to engineer novel NRPS systems and allowed the subsequent chemical modification of some of these ncAA-containing peptides in post-enzymatic chemical synthesis reactions directly in bacterial culture extracts.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.actbio.2026.12.048",
+      "kind": "paper",
+      "title": "Nano-Sonogenetic Switches Orchestrate Mitochondrial Fusion to Reprogram Tumor Metabolic Homeostasis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43211861/",
+      "source": "PubMed · Acta Biomater",
+      "published_date": "2026-12-18",
+      "authors": "Li B, Yang R, Zhao F, Chen X et al. (+13)",
+      "doi": "10.1016/j.actbio.2026.12.048",
+      "abstract": "The immunosuppressive tumor microenvironment, maintained by metabolic products of aerobic glycolysis, limits effective antitumor immunity. Here we report an ultrasound-responsive nano-sonogenetic switch based on graphene oxide/Ba0.85Ca0.15Ti0.9Ce0.1O3 (GO/BCT:Ce) that regulates tumor metabolic homeostasis in space and time. Under ultrasound, GO/BCT:Ce separates electrons and holes: holes oxidize NADH and electrons reduce protons, producing a controlled decrease in mitochondrial membrane potential (ΔΨm). The fall in ΔΨm accompanies a shift toward mitochondrial fusion, with increases in inner-membrane OPA1 and outer-membrane Mitofusin 1 and 2 (Mfn1/Mfn2), while Drp1 and Fis1 decline. GO/BCT:Ce plus ultrasound suppressed aerobic glycolysis: lactate decreased in tumors and in spheroids, and transcripts of Hk1, Pfkm, Ldha, and Aldoa decreased. Pyruvate accumulated, and the activities of respiratory-chain complexes I-V decreased. Pyruvate accumulation and lower complex activity, together with NADH oxidation and lower ΔΨm, are consistent with respiratory limitation. The measured metabolic outcome combines reduced lactate output, pyruvate accumulation, and decreased respiratory-chain complex activity. Lactate depletion is associated with remodeling of the tumor immune microenvironment, with fewer myeloid-derived suppressor cells (MDSCs) and regulatory T cells and expansion of antigen-presenting dendritic cells, cytotoxic CD8+ T cells, memory T cells, and M1-like macrophages. In tumor-bearing mice, GO/BCT:Ce plus ultrasound reduced intratumoral lactate, lowered proliferation (Ki67) and angiogenesis (CD31) markers, increased apoptosis (Caspase-3), and inhibited tumor growth. These results show that ultrasound-gated GO/BCT:Ce can couple mitochondrial dynamics to tumor metabolic…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "therapeutics-app",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1126/sciadv.aei4014",
+      "kind": "paper",
+      "title": "A single residue modulates catalytic mode switching between glycosylase and AP-lyase activities in AlkA-like DNA glycosylases",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210897/",
+      "source": "PubMed · Sci Adv",
+      "published_date": "2026-12-18",
+      "authors": "Jia Q, Jiang P, Yu Y, Zeng H et al. (+1)",
+      "doi": "10.1126/sciadv.aei4014",
+      "abstract": "DNA glycosylases excise damaged bases in the base excision repair (BER) pathway and maintain genome integrity. However, the structural basis and catalytic properties of archaeal AlkA enzymes remain poorly understood. Here, we report crystal structures of AlkA from Thermococcus gammatolerans (TgAlkA) that capture distinct catalytic stages and reveal a canonical base-flipping mechanism. TgAlkA primarily functions as a DNA glycosylase with additional weak AP-lyase activity, whereas substitution of a conserved tryptophan residue with lysine (W204K) markedly enhances AP-lyase activity while abolishing base excision. Additionally, cross-linking and mass spectrometry analyses support the formation of a Schiff-base intermediate. Comparative analysis and systematic mutagenesis of AlkA homologs further suggest that variation at this position correlates with distinct catalytic preferences across related enzymes. Together, our results support a model in which a single residue modulates the balance between glycosylase and AP-lyase activities, identifying a switch-like determinant of catalytic mode in AlkA-like enzymes and providing mechanistic insight into their functional diversification during evolution.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acs.jafc.6c13942",
+      "kind": "paper",
+      "title": "Construction of a Chemoenzymatic Cascade with a Coimmobilized Catalase-like Nanozyme, Glucoamylase, and Glucose Oxidase for Efficient Gluconic Acid Production",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210281/",
+      "source": "PubMed · J Agric Food Chem",
+      "published_date": "2026-12-18",
+      "authors": "Yang Z, Yu L, Sun Y",
+      "doi": "10.1021/acs.jafc.6c13942",
+      "abstract": "Multienzyme catalysis with glucoamylase (GA) and glucose oxidase (GOx) is an efficient way to produce gluconic acid from starch. However, accumulation of H2O2 and mass transfer resistance of starch compromise the process efficiency. Thus, constructing a cascade system to degrade H2O2 and fabricating a carrier with low mass transfer resistance are crucial. Herein, we developed a triple chemoenzymatic cascade catalyst (GA&GOx-MFZ@Ca-MOM) by immobilizing GOx onto a catalase-like nanozyme (MFZ) followed by in situ coimmobilization of GOx-MFZ and GA into a calcium-based metal-organic material (Ca-MOM). The trienzyme catalyst achieved a gluconic acid yield of 98.4% in 60 min, higher than that of the system with free enzymes (80.1%), mainly due to efficient H2O2 decomposition and low mass transfer resistance. Besides, GA&GOx-MFZ@Ca-MOM kept over 70% of its initial activity for starch conversion after 10 cycles, demonstrating its stability and recyclability. This work has thus provided a novel chemoenzymatic strategy for the production of gluconic acid from starch.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/jimb/kuag038",
+      "kind": "paper",
+      "title": "Energetic Trade-offs in Acetate Assimilation and Benchmark Valorization Scenarios in a Newly Isolated Stenotrophomonas maltophilia SO-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43210130/",
+      "source": "PubMed · J Ind Microbiol Biotechnol",
+      "published_date": "2026-12-18",
+      "authors": "Song H, Oh S, Kim D, Choi H et al. (+3)",
+      "doi": "10.1093/jimb/kuag038",
+      "abstract": "Acetate is a promising platform chemical for the circular bioeconomy, but its microbial upcycling is often constrained by acetate stress and the associated energetic burden. Here, we isolated Stenotrophomonas maltophilia SO-1 from aged vinegar and characterized its growth in a buffered acetate medium. In biological triplicates, SO-1 reached an OD600 of 2.17 ± 0.15 by 24 h and depleted 140 mM acetate by 32 h, as quantified by HPLC. To interpret the energetic basis of this phenotype, we used iSO1_933, a strain-specific genome-scale metabolic model reconstructed from the SO-1 genome and curated here, and performed flux balance analysis while sweeping non-growth-associated ATP maintenance demand (ATPM) at the measured specific acetate uptake rate of 9.87 mmol gDW-1 h-1. The simulations predicted a maintenance-driven redistribution of acetate-derived carbon toward oxidative TCA decarboxylation, accompanied by suppression of the glyoxylate shunt and reduced allocation to gluconeogenic precursor supply. Biomass formation became infeasible above a model-defined feasibility boundary (ATPM_max = 54 mmol ATP gDW-1 h-1), consistent with a maintenance-dominated regime in which substrate turnover may persist despite limited growth. We then extended the same model to two benchmark acetate-derived products, succinate and polyhydroxybutyrate (PHB). In both cases, the product envelopes and a simple μ × qp proxy identified an intermediate growth regime as a balanced operating point. Benchmarked against Escherichia coli and Pseudomonas putida reconstructions under an identical protocol, SO-1 reached 91% and 103% of their zero-growth product ceilings without a maintenance demand, but only 51% and 58% at its own, indicating an energetic rather than a pathway limitation. Reaction-level…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1128/aem.01110-26",
+      "kind": "paper",
+      "title": "Engineering bacteria to improve microbial community acid tolerance in wastewater biotreatment",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43209810/",
+      "source": "PubMed · Appl Environ Microbiol",
+      "published_date": "2026-12-18",
+      "authors": "Zhou C, Ye Y, Ji Y, Tu X et al. (+4)",
+      "doi": "10.1128/aem.01110-26",
+      "abstract": "Biological wastewater treatment frequently suffers acid shock from volatile fatty acid accumulation, inhibiting microbial activity and undermining biofilm stability. Putrescine biosynthesis involves proton-consuming decarboxylation, thereby coupling metabolite production with cellular protection against acid stress. Among the tested engineering targets, speC overexpression provided the most effective putrescine production with minimal genetic modification; therefore, we constructed Escherichia coli BW-speC for sustained in situ putrescine synthesis. Under optimal conditions (pH 5.0, 37 ℃), BW-speC produced 7.8 g/L putrescine, 4.9-fold higher than BW25113, and accumulated 0.95 g/L extracellular putrescine. In activated sludge microcosms at initial pH 5.0, extracellular putrescine reached approximately 0.070 g/L, while BW-speC increased bulk-liquid pH to 5.98 and achieved the highest standardized dry biofilm biomass (6.07 g/m2). BW-speC also increased both protein and polysaccharide contents in extracellular polymeric substances and exhibited a 68.1% higher ultrasound resistance-to-detachment index than BW25113. Community-level physiological profiling confirmed that BW-speC did not disrupt native metabolism but significantly enhanced functional diversity (DQ index from 24.7 to 27.1, P < 0.01). The results support a framework involving cytoplasmic proton consumption during SpeC-mediated putrescine biosynthesis and subsequent putrescine-associated community acid-resistance responses. This study provides a proof-of-concept for sustained in situ metabolite supply to reduce reliance on repeated external pH adjustment or putrescine dosing.IMPORTANCEAcid shock is a common problem in biological wastewater treatment and can weaken microbial activity, reduce biofilm stability,…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/anie.4142604",
+      "kind": "paper",
+      "title": "An Integrated Low-Overpotential Bioelectrochemical System for NADH and ATP Co-Regeneration Enables Tandem Enzymatic Synthesis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43207104/",
+      "source": "PubMed · Angew Chem Int Ed Engl",
+      "published_date": "2026-12-17",
+      "authors": "Li H, Haroon M, Xie C, Gu T et al. (+8)",
+      "doi": "10.1002/anie.4142604",
+      "abstract": "Electro-enzymatic systems offer a sustainable approach to selective synthesis; however, the high cathodic overpotentials often required for direct abiotic electrocatalytic regeneration of NAD(P)H can compromise product fidelity and cause redox cross-interference in coupled reaction networks. In this study, we present an integrated bioelectrochemical platform that enables efficient concurrent regeneration of NADH at the cathode and ATP at the anode to drive in vitro CO2 fixation. An abiotic rGO-Ag/Cu cathode achieves a 93.2% yield and 97.8% selectivity for bioactive 1,4-NADH regeneration at -0.60 V versus SHE (-0.24 V vs. RHE, pH 6.0). Mechanistic studies support a proposed adsorbed hydrogen atom (Had)-spillover pathway: Had generated on Cu migrates to Ag sites for selective hydrogenation of NAD+. Concurrently, at the bioanode, aminoferrocene (FcNH2) mediates ATP regeneration with reduced interference with the cathodic process. This bioelectrochemical system was successfully coupled with tandem enzymatic cascades to convert CO2 and pyruvate into malate at a CO2 fixation rate of 1.44 µmol h- 1 mg- 1 pyruvate carboxylase, approaching the performance of existing bioelectrochemical systems. By emulating the dual-cofactor economy of natural metabolism, this work bridges heterogeneous electrocatalysis with tandem enzymatic synthesis, providing a proof-of-concept platform for integrating abiotic cofactor regeneration with energy-dependent enzymatic synthesis.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1186/s12870-026-10041-7",
+      "kind": "paper",
+      "title": "Mining genetic changes underlying perennial-to-annual transitions in Oryza with comparative genomics",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206732/",
+      "source": "PubMed · BMC Plant Biol",
+      "published_date": "2026-12-17",
+      "authors": "Lu Z, Zhou Y, Zheng H, Yang G et al. (+3)",
+      "doi": "10.1186/s12870-026-10041-7",
+      "abstract": "BACKGROUND: Perennial rice has shown great potential for alleviating multidimensional sustainability issues that are prevalent in current rice agriculture, prompting widespread interest in its breeding. Currently, one major hurdle for these breeding efforts is our limited knowledge about the evolutionary mechanisms of the perennial-to-annual transition in Oryza. RESULTS: Here, by performing comparative genomics of three annual-perennial pairs of Oryza species (Oryza rufipogon/O. nivara, O. glumaepatula/O. glaberrima, and O. meyeriana/O. brachyantha), we identified 91 gene families that are present in all the perennial species but absent from all the annual species. Annotations and functional predictions of these gene families demonstrated that they may be associated with a battery of physiological components of perenniality, such as phenology, energy allocation, and source-sink dynamics. Furthermore, comparative co-expression analysis revealed that many of these families likely also play important regulatory roles in orchestrating diverse processes that differ between perennial and annual Oryza species, including reproduction, root development, and responses to environmental stimuli. CONCLUSIONS: These results underscore the potential evolutionary complexity involved in the emergence of annuality in Oryza and imply that a wide range of aspects of perenniality need to be considered in a combinatorial manner for improving the overall agronomic performance of perennial rice.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    }
+  ],
+  "news": [
+    {
+      "id": "url:03e806947a0eea",
+      "kind": "news",
+      "title": "China eying for industrial upgrade in biomanufacturing sector",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNM29BUzFJU21idWwyVGpTdkEtZ0xjVW9OYjV0UHpvTFNpSFN5RDY1SUtoc2tQckI3QUVJRl82MkswcjFZa1lMajlTd1I4ekwxVVI3OVZrT1V4aXZleVk2WlRUT0dla3Q5WXNIRTVXbEQxcC1xQlN6ZHZ3b0FyazlfaDhBVnhpN3RCcnZPbHJpV3MweTRFRmZpSUdWaVUxVzN5dWlacUg0V3dManF4RkFGRUJvOA?oc=5",
+      "source": "巴士的報",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:212c90977b22f9",
+      "kind": "news",
+      "title": "Cal Poly Biochemistry team wins gold and Best Measurement Award at world’s largest synthetic biology competition",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1nTUdZQWhHdkRyZnlvUDdiREhubFVETUZaanlYU1VXdmdyR0tQTDVvZFRDZnB2QTkzajYwZnktd2k5MW14OHJwWUZjTGtTb1o5aHpjVEMyc2dRYl9M?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:31330632d24e47",
+      "kind": "news",
+      "title": "바이오기술의 게임 체인저 ‘합성생물학’",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOdUFCZG5PazF3Ym1veTJ2NHFTTXpqUkxTMFhKSkxSV1p0UkY1T1dFcE5MQWdYVGtHYlh0VHNTU09QYl81SGZEcFlSUF9ZTGxheWtpY2NvSGJmeVRXNlpGNjEyWUF4S0dXa29Ub0tKbU5OR3FVNV9UVm94Z2dzamMwMVIwTTNyY2I1cGJoRjVfYw?oc=5",
+      "source": "사이언스타임즈",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:9bb724a03ed78b",
+      "kind": "news",
+      "title": "AI는 ‘기본법’, 합성생물학은 왜 ‘육성법’인가… 5개년 계획과 한국 바이오산업의 승부처",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOTU9DQk1hcEhEQUNXOHM3UHh1b1dEbElRR3N2UzFFZW5xMkdYTXdZRjhsVjNoVzh4aVFaUUJ0ZkVNVE5sVExUS0Zsekd5cXU5Qzg0cVBXR2RDS3VNVjNpYS1TUUdnZGlzT3lhOWxoRE1aY1ZjcmxFMFdsVVBUeFpwN0QyQlY?oc=5",
+      "source": "CEO Economy",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:624a39e02933d4",
+      "kind": "news",
+      "title": "KAIST 이상엽 교수, 아시아 합성생물학 탁월 연구업적상 첫 수상",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9OeGNPM0NkLTlOeDROQ0xHeDV2b1JZMm9xb3BwQWVSMU4zazFHYTlNLTBXMEc5QkRoOWhBV0I4c2huR19CdWpyVjFkZmdZUlJ6ejh1SlhFRFI1eEFTZHAxYmpkOEtxaHJtcDcySA?oc=5",
+      "source": "워크투데이",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:7663408cbca8ea",
+      "kind": "news",
+      "title": "[사이언스 리포트] 이정효 'IEEE AP-S 펠로십'·이상엽 교수 '아시아 합성생물학상'·UNIST '국방AI성과 공개'-'양자캠프'-'기숙사 특식'·POSTECH 'AI핵심기술 개발'·박용근 교수 'NAI 펠로우'",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBHNVROWXBJSnZpb1haSGZ2Y2s1XzJPS0xJOXFQSGxJS0ZIaE82X3REd0xzeDg0WlhjNGVzZFhPcjgyZ1ZFd2tHbUlfT0VLcTJheXBqeUlTSmJ2c0ZTUW5DVUNiUFJoVHVJYlBXbWZ6MNIBc0FVX3lxTE9mVzR3czhrLWo4MzYwWUVMeWJaZ2FEUWpjRXhZUDRKN0dGV1Z3SXpCeXE5RTFDdG02Y2FsQ1h3bEhfWlpPcnZsVV9XcGZBang3T21IVmJFdFRiS2NvY1hvWWhmN2hJN3dBbUFnMEs0Zk5RMms?oc=5",
+      "source": "뉴스웍스",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d6ca7141185ed0",
+      "kind": "news",
+      "title": "KAIST 이상엽 특훈교수, 아시아합성생물학회 탁월 연구업적상 수상",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9VYXd5ckFISUF0eFJ3eE9mczhCMW5LZGgtb013M0x2QmxVc3VxV0Q2SHE4VzhJcWlWSjNKQ3VRWlBOMlBRZUdZVXFuNlRuTmI4dXhfdzA2RmFpOVJaRlJSNA?oc=5",
+      "source": "뉴스1",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d2bc365d1b8684",
+      "kind": "news",
+      "title": "KAIST 이상엽 특훈교수, 亞합성생물학회 ‘탁월 연구업적상’ 수상",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE10NE5uMVpZQ0ZSeFhvT3Z2elhIWElaUmR4cjBVWE1wdVNWaHE0ekxIY1R5eEU3N3FYU2ViakpQVTh2ZkdxQUJ2em9UT0UwUXBwVmN1eXhn?oc=5",
+      "source": "헤럴드경제",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d05daf12e902cf",
+      "kind": "news",
+      "title": "Four MIT students named 2027 Marshall Scholars",
+      "url": "https://news.mit.edu/2026/four-mit-students-named-2027-marshall-scholars-1218",
+      "source": "MIT Biological Engineering",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "Michael Ewing, Deeksha Kumaresh, Annabel Tiong, and Manuel Tsoukatos will begin two years of graduate study in the UK next fall.",
+      "relevance_score": 9.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "MIT Biological Engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:632eb9575a93c4",
+      "kind": "news",
+      "title": "Concerto Biosciences is tapping into the power of microbial communities",
+      "url": "https://news.mit.edu/2026/concerto-biosciences-tapping-into-power-microbial-communities-1218",
+      "source": "MIT Biological Engineering",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "The alumni-founded startup’s phone-sized chip has analyzed 75 million distinct combinations of microbes to help develop treatments and other products.",
+      "relevance_score": 9.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "MIT Biological Engineering"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:3b7171c7e302e8",
+      "kind": "news",
+      "title": "KAIST 이상엽 교수, 아시아합성생물학회 ‘탁월 연구업적상’",
+      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5nYnUza0U5Q0VELU5ob1ZuVm9sTFlVRzN2YUsxbUt4WjluWl8weUpDWUFWb0tmRExJbTVjYlVyRFVLNWs1WUFjOW9DR1RCTWlMWG5iT2x1SFU5WXRXOHJXSmJxd1BQeTZpdklfY3JueTZyTWs?oc=5",
+      "source": "충남일보",
+      "published_date": "2026-12-16",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:3c4567a4363bda",
+      "kind": "news",
+      "title": "Student Team Wins “Gold” in Biotech Competition",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNakpKLVQyR2M0aDR6Yk10RzhnMVVlcG55LXV4RjNNN1oxNHk3NWxtNUhJdmVYZERiVC1aZUJQMzZ1akxIcTFkVHFJTEQ4VEhfUTFuUmZFRmJjMFFSdUpVZWNKUkNybG9UYnpDQlZtYWNMVGlrRUw4QnFZa2N3OV9TSVR0N21qdUM1WGJNNS1xTTVLejZNd2hYMU5SeVVES25VTklQVF9aMXFFUjhuZS1aTkZtWC1UcDA?oc=5",
+      "source": "Goethe University Frankfurt",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f85b10e8f5f33a",
+      "kind": "news",
+      "title": "CAR-T Cell Therapy Market to Reach US$ 25.35 Billion by 2035;",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ1dzM2dNUHhDMV9QdTJVU285X21Oa3FoTkhqNDZFeDBCdU5EZ2x1VGVCZ1BZTVFEemNWRkJXMzN3VmJlRmtOaV9OcU4tVXdmZXEtMjNtd3NkdTNBYmpTcmo0eEd0RTczbHZYUEVnaXZKbThXT0hxZjlKc0JDWWtTMV9HMGVDLWYxb3MwQmFpQVFhak81YnFxbG1YNA?oc=5",
+      "source": "openPR.com",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "car-t",
+        "cell therapy"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "car-t",
+        "cell therapy"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:5fabcaae2d8916",
+      "kind": "news",
+      "title": "The future of biotech: What 2026 means for 2027",
+      "url": "https://www.labiotech.eu/podcast/the-future-of-biotech-what-2026-means-for-2027/",
+      "source": "Labiotech.eu",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "In our final episode of the year with live guests, we're joined by two partners from global strategy consultancy L.E.K. Consulting, who advise pharma, biotech and investors on strategy and dealmaking. The post The future of biotech: What 2026 means for 2027 appeared first on Labiotech.eu . © Labiotech UG and Labiotech.eu. Unauthorized use and/or duplication of this material without express and written permission from this site’s author and/or owner is strictly prohibited. Excerpts and links may be used, provided that full and clear credit is given to Labiotech UG and Labiotech.eu with appropriate and specific direction to the original content.",
+      "relevance_score": 7.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:7d0dea6b5bbe67",
+      "kind": "news",
+      "title": "What to expect in biotech in 2027",
+      "url": "https://www.statnews.com/2026/12/18/readout-loud-podcast-biotech-2027-mrna-cancer-vaccine-grail-blood-test/?utm_campaign=rss",
+      "source": "STAT News",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "What's in store for biotech in 2027? Our hosts give their predictions on this week's episode of the \"Readout LOUD\" podcast.",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:5cfe7687c0a014",
+      "kind": "news",
+      "title": "\"치료법 없던 희귀질환 크라베병, 유전자 편집으로 치료 가능\"",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQNjk2YWdqazd2bGYycndrZUlhQ0VRLUFXbkRhVkQ2X2pHUjZHWk1qUDFpS3Fnb1h5SzJBeGppNzBWajlnU2VyZU9GSGNGckx1cUNFaXc1RVBvOGNPWVNmTTRIRkUzcDJ4M1R1bmdBTzQ1a1BISlc5VG5uRGItaVM3MlJJV0dSbm1mcnFPNC1UQQ?oc=5",
+      "source": "사이언스타임즈",
+      "published_date": "2026-12-17",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "유전자 편집"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "유전자 편집"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:a21f5a18c909d1",
+      "kind": "news",
+      "title": "Genomes reveal the unique history of Norway's ancient brewing yeast",
+      "url": "https://phys.org/news/2026-12-genomes-reveal-unique-history-norway.html",
+      "source": "Phys.org — Biology News",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "For thousands of years, people have relied on the yeast species Saccharomyces cerevisiae to make food and drink. Kveik is a distinctive variety of this yeast that has been used to brew beer in Western Norway for generations.",
+      "relevance_score": 5.5,
+      "matched_keywords": [
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "saccharomyces cerevisiae"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f7975f929d7250",
+      "kind": "news",
+      "title": "Eric Young WPI",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaUZxNTFVU1hXRXNaNGUyekhHVmRKbnFqRDAtY1lGS19jbHNJa3l2bE9aM196bXFMTkwwdzZaTnFtREVQdmRLbjFQMHRIckQxaVRGdUVUWXhOUmdWRjZaNi1aLWpWQzcwRHZsTEdqc3EyR3praWdOSV94cUNRbzFiTXpaTjBXWUdBYmhQc1d4bkRZb0hZZ0MydWxsU0tKZzhib0NLcQ?oc=5",
+      "source": "The Worcester Guardian",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "The Worcester Guardian"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:5faec4e4b32b3d",
+      "kind": "news",
+      "title": "bionexus-award-photo",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNakNDSF8wQXcxQmNQcWdZSUktLUFzd2JQekRtZk9PWXVlcjRNR0E4c1VMTUNBenhza2hKMzJoZVVDeUFXdi02NTd0WFlSZFhhYmEwb3BrVjJsUE9iZVdVZm15aDVYWG5ZdmFzX2Q5QTRXT2dTWFlXOFNDM3VBaFBIczBuU1Nud2FFcWZ6TGRBNG5EZS1tbndKTkRsUXkzSUZ1WEZ1NERNQnFDUlJR?oc=5",
+      "source": "The Worcester Guardian",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "The Worcester Guardian"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:cdd63db3f7c008",
+      "kind": "news",
+      "title": "3 Promising Genomics Stocks to Add to Your Investment Portfolio Now",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQcWpSMDBubkRCLU13dnVMUlRQbi1nb1FVY3g1VEpYZ3piR2pDU1djem9vVDB0dERzRWxTVHZ1X2hzeXE1ZGFBdWZHR0t0ekEyTzJPdW1yMXR2cHM3eTlqRTdLZ0FsSjZFZWdub1llM096YWx3UlhPLUt1aGlUaGRIZy04Tm45NjNKNUdRS0NueU5YLS0wN1p1Wk5nM1Y2M3hRRU02Q1FfbWw1OTRrQ00wZktkVnZndUo5SGRySlEtbERCZWR6dmUtUFNyWXFnM1BKemwzdFFKN2VqNXlXOXNEYlUtMVFySkk?oc=5",
+      "source": "The Globe and Mail",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "The Globe and Mail"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    }
+  ]
+}
