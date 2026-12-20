@@ -1,0 +1,1206 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T07:33:12+09:00",
+  "model_used": "fallback (gemini-4-hydrogen error)",
+  "executive_summary": [
+    "Gemini API 일시 장애(과부하)로 오늘 수집된 50건(논문 30편 · 뉴스 20건) 중 0건만 한국어로 요약되었습니다.",
+    "요약되지 않은 항목은 원문 제목과 초록으로 표시되며, 이후 예약 실행에서 다시 요약을 시도합니다.",
+    "아래 Top Picks는 키워드 관련도 점수 순으로 임시 선정했습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1016/j.bioactmat.2026.09.032",
+      "title": "Chimeric antigen receptor macrophages: Basic mechanisms and cutting-edge advances in multidisease therapy",
+      "reason": "PubMed · Bioact Mater · 키워드 관련도 점수 17.5"
+    },
+    {
+      "item_id": "url:3cb697c1c3bc6d",
+      "title": "'시스템대사공학 창시' 이상엽 KAIST 특훈교수, 아시아합성생물학회 '탁월 연구업적상' 수상",
+      "reason": "전자신문 · 키워드 관련도 점수 15.0"
+    },
+    {
+      "item_id": "doi:10.1016/j.omtn.2026.103080",
+      "title": "The mRNA m7G cap in vaccine development: A descriptive review of cap biology, engineering strategies, and immunological consequences",
+      "reason": "PubMed · Mol Ther Nucleic Acids · 키워드 관련도 점수 14.5"
+    }
+  ],
+  "overview_fallback": true,
+  "papers": [
+    {
+      "id": "doi:10.1016/j.bioactmat.2026.09.032",
+      "kind": "paper",
+      "title": "Chimeric antigen receptor macrophages: Basic mechanisms and cutting-edge advances in multidisease therapy",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214676/",
+      "source": "PubMed · Bioact Mater",
+      "published_date": "2026-12-19",
+      "authors": "Li J, Mao R, Ye Z, Yue L et al. (+3)",
+      "doi": "10.1016/j.bioactmat.2026.09.032",
+      "abstract": "Chimeric Antigen Receptor Macrophages (CAR-Ms) have emerged as a novel class of engineered innate immune cell-based therapeutics. This approach confers upon macrophages the ability to specifically recognize antigens, thereby enhancing their phagocytosis, antigen presentation, and tumor microenvironment (TME) remodeling. Compared with Chimeric Antigen Receptor T (CAR-T) cells, CAR-Ms exhibit superior infiltration into solid tumors and the capacity to activate adaptive immunity. Early-phase clinical trials suggested that CAR-Ms are associated with a lower incidence of severe cytokine release syndrome than CAR-T cells. This article reviews the in vitro preparation strategies for CAR-Ms, encompassing derivation from peripheral blood mononuclear cells (PBMCs) and induced pluripotent stem cells (iPSCs), viral and non-viral gene delivery systems, and CRISPR-Cas9-based functional enhancements. It summarizes the in vivo reprogramming technologies centered on lipid nanoparticles (LNPs), including biomimetic vectors and stimuli-responsive materials. Furthermore, it outlines the therapeutic mechanisms and the preclinical/clinical progress of CAR-Ms in oncology, fibrosis, neurodegenerative diseases, infectious diseases, among others. Additionally, it examines how materials science, synthetic biology, and artificial intelligence facilitate the intelligent and precise development of CAR-Ms therapeutics. Notwithstanding persisting challenges, such as insufficient in vivo persistence and limited target specificity, CAR-Ms, owing to their multifunctionality and platform potential, are expected to emerge as the next transformative cell therapy paradigm after CAR-T.",
+      "relevance_score": 17.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "crispr",
+        "cas9",
+        "car-t",
+        "cell therapy"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology",
+        "crispr",
+        "cas9"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.omtn.2026.103080",
+      "kind": "paper",
+      "title": "The mRNA m7G cap in vaccine development: A descriptive review of cap biology, engineering strategies, and immunological consequences",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217387/",
+      "source": "PubMed · Mol Ther Nucleic Acids",
+      "published_date": "2026-12-20",
+      "authors": "Tang Y, Tian H",
+      "doi": "10.1016/j.omtn.2026.103080",
+      "abstract": "The 7-methylguanosine (m7GpppN) cap at the 5' end of mRNA is an important regulatory feature that contributes to transcript stability, translation initiation, and innate immune recognition. Synthetic biology harnesses these properties through engineered cap chemistries (e.g., anti-reverse cap analogs and enzymatic capping) and refined in vitro transcription to control therapeutic mRNA yield, durability, and immunogenicity. This review integrates current structural and mechanistic insights into m7G cap function with its application in vaccine design, emphasizing how cap chemistry affects eIF4E binding, decapping rates, and IFIT-mediated discrimination. We further discuss how cap chemistry interacts with other mRNA design features, including nucleoside modification, untranslated region architecture, poly(A) tail design, impurity control, and lipid nanoparticle formulation. As an illustrative example, we consider the potential relevance of cap-guided design principles to mRNA vaccine strategies against intracellular bacterial pathogens such as Brucella spp., where antigen expression and Th1-oriented cellular immunity are both important. Rather than presenting original experimental data, this review aims to synthesize current mechanistic and translational knowledge and to identify practical considerations for cap selection in next-generation mRNA vaccine design.",
+      "relevance_score": 14.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "mrna",
+        "lipid nanoparticle"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "therapeutics-app",
+      "tags": [
+        "synthetic biology",
+        "mrna",
+        "lipid nanoparticle"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/jsfa.71305",
+      "kind": "paper",
+      "title": "Biosynthesis of coenzyme Q3 in Pichia pastoris by expression of CoQ2 from Antrodia camphorata",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216128/",
+      "source": "PubMed · J Sci Food Agric",
+      "published_date": "2026-12-19",
+      "authors": "Liu X, Zhao Y, Wang Q, Zhu T et al. (+3)",
+      "doi": "10.1002/jsfa.71305",
+      "abstract": "BACKGROUND: Antrodia camphorata, a medicinal fungus endemic to Taiwan, China, produces ubiquinone derivatives with potent bioactivities. However, sustainable production of these compounds is severely constrained by the extreme host specificity, slow growth, and low natural abundance of the fungus. In this study, we established a synthetic biology platform in Pichia pastoris for the heterologous synthesis of coenzyme Q3 (CoQ3), a short-chain ubiquinone naturally occurring in A. camphorata. RESULTS: A CRISPR/Cas9-mediated site-specific integration strategy, coupled with marker elimination, was developed and significantly outperformed the conventional random integration method, increasing CoQ3 production 3.41-fold relative to the conventional method. Following response surface methodology optimization (pH 5.93, methanol 10.2 mL L-1, CoQ0 190 mg L-1), the engineered strain GSC4 achieved an average titer of 715.19 ± 3.12 mg L-1 under shake-flask conditions. This value is among the highest reported for P. pastoris-based heterologous CoQ3 production. Transcriptomic analysis further delineated a dynamic regulatory network, identifying early activation of precursor/energy metabolism and late-stage enhancement of peroxisomal antioxidant defense as key drivers of high-yield synthesis. CONCLUSIONS: This study provides a high-performance engineered strain and optimized process parameters for the CoQ0-dependent production of CoQ3, and establishes a technical reference for engineering other valuable secondary metabolites from A. camphorata in P. pastoris. Achieving true de novo CoQ3 biosynthesis will require future engineering of the upstream quinone ring pathway. These findings lay a foundation for the future development of CoQ3 and related ubiquinone derivatives. © 2026 Society of…",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology",
+        "crispr",
+        "cas9"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00504",
+      "kind": "paper",
+      "title": "Adenine Base Editing Enables Programmable RBS Diversification for Pathway Balancing in Cyanobacteria",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215237/",
+      "source": "PubMed · ACS Synth Biol",
+      "published_date": "2026-12-19",
+      "authors": "Dong Z, Zhu X, Zhu L, Wang Y et al. (+3)",
+      "doi": "10.1021/acssynbio.6c00504",
+      "abstract": "Cyanobacteria are promising platforms for sustainable bioproduction, but balancing the expression of multiple pathway genes remains challenging. Here, we developed an adenine base editing (ABE)-enabled workflow for programmable ribosome binding site (RBS) diversification and pathway balancing. We first established ABE systems based on TadA-8e and nCas9 in Synechococcus elongatus PCC 7942 and UTEX 2973, enabling efficient A-to-G editing and demonstrating their utility for targeted gene modification. We further explored direct in vivo RBS diversification in PCC 7942, but the resulting library exhibited limited sequence diversity and a biased variant distribution. Alternatively, we developed an Escherichia coli-assisted workflow for RBS library generation, followed by transfer into the cyanobacterial host for functional characterization. The resulting library contained 247 of the 256 theoretical AG-only RBS variants, covering 96% of the accessible sequence space. Transfer of the library into S. elongatus PCC 7942 revealed substantial host-dependent filtering of RBS diversity. We then applied the library to the heterologous ectoine biosynthetic pathway and identified an RBS configuration that maintained wild-type-like growth under non-stress conditions while retaining salt tolerance, despite producing substantially less ectoine than a constitutively overexpressed pathway. Further optimization using a dual-sgRNA strategy expanded the library to all 256 theoretical AG-only variants and improved library uniformity, with sequence diversity largely maintained after transfer into cyanobacteria. Together, these results establish an E. coli-assisted ABE workflow for programmable RBS diversification and demonstrate its utility for exploring multigene expression space and balancing…",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "base editing",
+        "e. coli"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "base editing",
+        "e. coli"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1038/s41467-026-80874-1",
+      "kind": "paper",
+      "title": "Directed evolution of multimeric proteins is enabled by dual-compensatory gene duplication",
+      "url": "https://www.nature.com/articles/s41467-026-80874-1",
+      "source": "Nature — Synthetic Biology",
+      "published_date": "2026-12-20",
+      "authors": "Rezwan Siddiquee, Felicia Lie, Taylor N. Szyszka, Alex Loustau et al. (+3)",
+      "doi": "10.1038/s41467-026-80874-1",
+      "abstract": "",
+      "relevance_score": 12.5,
+      "matched_keywords": [
+        "directed evolution"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "directed evolution"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.64898/2026.12.14.773951",
+      "kind": "paper",
+      "title": "De novo design of high-affinity miniproteins that inhibit α-synuclein fibril formation",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773951v1",
+      "source": "bioRxiv · Bioengineering",
+      "published_date": "2026-12-16",
+      "authors": "Bachas, S., Tran, V. Q. et al. (+23)",
+      "doi": "10.64898/2026.12.14.773951",
+      "abstract": "De novo protein design enables programmable molecular recognition, yet intrinsically disordered proteins (IDPs) remain challenging targets because they lack well-defined structural interfaces. -synuclein (Syn), a protein involved in synaptic vesicle regulation, undergoes pathological aggregation into amyloid fibrils associated with Parkinson's disease and related synucleinopathies. Selective stabilization of local conformational states offers a potential strategy for modulating amyloid assembly. Here, we use {beta}-strand augmentation as a design principle and the Syn segment encompassing the AS69-bound {beta}-hairpin core as a biologically informed template to generate miniproteins that inhibit fibril formation. Combining generative protein design with rapid cell-free expression and biolayer interferometry (BLI), we identified BB-6, a single-domain miniprotein with a dissociation constant (KD) of 60.1 nM for full-length Syn, from an initial panel of 24 designs. Flow-induced dispersion analysis (FIDA) independently supported recognition of full-length monomeric Syn in solution, yielding an apparent KD of 31 nM. Subsequent phage-display screening of 1,000 computationally designed miniproteins expanded the sequence and predicted scaffold diversity of the binder panel. Selected fragment crystallizable (Fc) fusions exhibited apparent single-digit nanomolar binding affinities. BB-6 and HS-31 retained nanomolar binding to the familial Parkinson's disease-associated A53T and E46K variants. Chemical protein footprinting and residue-resolved nuclear magnetic resonance (NMR) measurements supported recognition of the intended Syn region, while circular dichroism (CD) revealed binding-associated gains in ordered secondary structure. BB-6 exhibited low nonspecific binding in a…",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "cell-free expression",
+        "de novo protein",
+        "protein design"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "cell-free expression",
+        "de novo protein",
+        "protein design"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.64898/2026.12.14.773928",
+      "kind": "paper",
+      "title": "ICECAP: A capture-based CRISPR diagnostic platform that decouples target recognition from nuclease activity",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773928v1",
+      "source": "bioRxiv · Synthetic Biology",
+      "published_date": "2026-12-16",
+      "authors": "Smith, C. A., Jarvis, E. et al. (+10)",
+      "doi": "10.64898/2026.12.14.773928",
+      "abstract": "CRISPR diagnostics typically rely on target-activated collateral cleavage and often require nucleic acid amplification to achieve useful sensitivity. Here, we introduce ICECAP (Immobilized CRISPR Enriches Captured Target Pathogens), a capture-based CRISPR diagnostic architecture that decouples target recognition from nuclease activity. By introducing defined mismatches into guide RNAs, Cas13 complexes retain sequence-specific binding while losing catalytic activity, enabling direct target capture without cleavage. Immobilized Cas13-dcrRNA complexes were evaluated against a panel of 25 bacterial, viral, fungal, and antimicrobial resistance targets. Most assays detected as few as one thousand copies per reaction, with selected assays detecting ten copies. Receiver Operating Characteristic (ROC) analysis demonstrated strong target discrimination, while inclusivity and exclusivity studies confirmed broad target coverage with minimal cross-reactivity. We further demonstrate proof-of-concept discrimination of selected SARS-CoV-2 variants. These findings establish target capture as a distinct CRISPR diagnostic paradigm and provide a foundation for future quantitative and multiplexed molecular detection.",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "crispr",
+        "cas13"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr",
+        "cas13"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acs.biomac.6c01700",
+      "kind": "paper",
+      "title": "A Cofactor-Activated Molecular Switch for Condensate Biogenesis and Catalysis in Escherichia coli",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217759/",
+      "source": "PubMed · Biomacromolecules",
+      "published_date": "2026-12-20",
+      "authors": "Rahman MI, Fabry RC, Banerjee A, Ghirlanda G",
+      "doi": "10.1021/acs.biomac.6c01700",
+      "abstract": "Biomolecular condensates formed by liquid-liquid phase separation (LLPS) compartmentalize biochemical reactions without membranes, enabling spatiotemporal control of cellular processes. Engineering genetically encoded proteins that phase separate in response to defined chemical inputs remains a challenge for synthetic biology. Here we report M1, an ABA triblock polymer: two terminal heme-responsive coiled-coil domains joined by an intrinsically disordered linker. The domains are destabilized in the apo state and assemble into a four-helix bundle upon metalloporphyrin coordination. M1 condenses only when cofactor-bound, in vitro and in Escherichia coli, where condensates accumulate at the cell poles in a concentration-dependent manner. Depleting cellular heme biosynthesis suppressed condensate formation, rescued by the heme precursor δ-aminolevulinic acid and iron. The condensates retain peroxidase activity, oxidizing Amplex Red to resorufin in vitro and in cells. Metalloporphyrin binding thus acts as a molecular switch for condensate biogenesis, coupling cofactor coordination, mesoscale assembly and catalytic function in one designed system.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/genetics/iyag351",
+      "kind": "paper",
+      "title": "The BioCyc Genome and Metabolic Pathway Web Portal",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216233/",
+      "source": "PubMed · Genetics",
+      "published_date": "2026-12-19",
+      "authors": "Karp PD, Paley SM, Caspi R, Kothari A et al. (+8)",
+      "doi": "10.1093/genetics/iyag351",
+      "abstract": "BioCyc.org is a rich and extensive web portal that couples thousands of sequenced genomes with predicted metabolic pathways. BioCyc supports a number of biological use cases including searching for information on genes and metabolism, analyzing transcriptomics and metabolomics data, synthetic biology, and comparative analyses. BioCyc integrates additional information for some genomes including regulatory networks, information inferred by computer programs (such as operons and protein complexes), data imported from other databases (DBs), and information curated from the biomedical literature. The 20,098 BioCyc DBs include Homo sapiens and the major eukaryotic model organisms, as well as thousands of bacteria, including highly curated DBs for important species such as Escherichia coli and Bacillus subtilis. The MetaCyc DB contains curated metabolic pathways, enzymes, and reactions from thousands of organisms and is probably the most highly curated metabolic DB. BioCyc curation efforts in the past several years have focused on cyanobacteria, human pathogens, and organisms important for synthetic biology. In addition to its extensive range of online query tools, visualization services, and analysis software, recent advances in BioCyc include an expansion in content in terms of both the number of genomes and the types of information available for each genome; an expansion in the amount of curated content within BioCyc; and new developments in the BioCyc software tools including redesigned information pages, a new high-speed genome browser and circular genome viewer, a quick-start guide for rapid onboarding of new users, a graphical ontology viewer, a tool for interactively exploring metabolic networks, and expansion of our omics-data analysis tools.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/smll.77037",
+      "kind": "paper",
+      "title": "Engineering Life-Like Functionality From Branched Polyamine-Nucleotide Coacervates and Their Waste-Free Regulation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216131/",
+      "source": "PubMed · Small",
+      "published_date": "2026-12-19",
+      "authors": "Dhasaiyan P, Jeon E, Yang G, Lee J et al. (+5)",
+      "doi": "10.1002/smll.77037",
+      "abstract": "Cells, the basic unit of life, regulate their functions via compartmentalization. Compared to the conventional membrane-bound compartments, viz. mitochondria, endoplasmic reticulum, there is growing interest in membrane-less organelles formed by phase separation of biomolecules that regulate metabolic transformations, gene expression, and diseases. Despite tremendous work done on the development of synthetic mimics using linear polyelectrolyte systems, little attention has been paid to their branched counterparts. In the present study, we developed a robust coacervate from branched PEI (bPEI), known for its medical benefits and proton sponge effect with ATP. It forms coacervates with a variety of anionic counterparts. It can effectively package a wide range of small molecules and exhibit a size-dependent encapsulation behavior. Coacervate formation and dissolution are temporally regulated by enzymes and reaction networks that control ATP levels in situ. Waste-free control of coacervate dynamics was achieved through mechanical force, enabling transient, reversible condensate assembly without chemical fuel consumption and byproduct (waste) accumulation akin to natural systems. The droplets aid the in situ formation of AuNP within the compartments. These findings open new avenues for the design of protocells and synthetic organelles, with broad implications for prebiotic chemistry, nanomaterials synthesis, and synthetic biology.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.64898/2026.12.14.773977",
+      "kind": "paper",
+      "title": "Synonymous recoding enables single-transformation assembly and subsequent testing of yeast chromosomes with over 13,000 substitutions",
+      "url": "https://www.biorxiv.org/content/10.64898/2026.12.14.773977v1",
+      "source": "bioRxiv · Synthetic Biology",
+      "published_date": "2026-12-16",
+      "authors": "Hull, C. B., Lusk, D. T. et al. (+4)",
+      "doi": "10.64898/2026.12.14.773977",
+      "abstract": "Synthetic genomics enables direct tests of how chromosome-scale changes affect cellular function and fitness, but de novo assembly of whole chromosomes remains a major bottleneck. The budding yeast Saccharomyces cerevisiae efficiently assembles complete bacterial genomes and large segments of mammalian genomes from overlapping fragments. However, de novo assembly of synthetic versions of its own chromosomes is hindered by the ability of incoming fragments to recombine with homologous sequences in the corresponding native chromosome rather than with one another. Here, we overcome this limitation using chromosome-scale synonymous recoding to introduce substantial nucleotide divergence between the synthetic DNA fragments being assembled and the native chromosome while preserving protein sequences and most intergenic DNA. Across a 30-kb interval spanning approximately one-sixth of Chromosome I, we compared four recoding designs--two based on naturally occurring synonymous variants from related species and two using distinct synthetic schemes--and found that junctions with greater divergence from the native sequence were assembled correctly more often. We then assembled two whole-chromosome designs containing 13,502 and 25,134 substitutions, each from 55 synthetic DNA fragments in single transformations. We recovered multiple complete chromosome assemblies for both designs, but only the less extensively recoded design could replace native Chromosome I. This design used synonymous codons from the distantly related congener S. eubayanus and yielded a euploid strain with no detectable growth impairment under standard laboratory conditions. These results establish a platform for assembling synthetic yeast chromosomes in vivo in the presence of their native counterparts and…",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "saccharomyces cerevisiae"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/bib/bbag690",
+      "kind": "paper",
+      "title": "BioPromptX: automated cell information extraction with large language models",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217710/",
+      "source": "PubMed · Brief Bioinform",
+      "published_date": "2026-12-20",
+      "authors": "Guo Z, Wu K, Li X, Luo J et al. (+8)",
+      "doi": "10.1093/bib/bbag690",
+      "abstract": "Building a digital cell is a central goal at the interface of artificial intelligence (AI) and systems biology, but it critically depends on the continuous integration of diverse and rapidly expanding biological knowledge. Manual extraction and curation of such information are increasingly unsustainable. Here, we developed an automated large language model (LLM)-based framework for biological knowledge extraction, focusing on gene function annotation and enzyme kinetic parameter mining. We systematically benchmarked multiple open-source LLMs, including Large Language Model Meta AI (Llama), Generative Pre-trained Transformer (GPT), Qwen, and DeepSeek. The extracted results were validated against established databases such as Universal Protein Resource (UniProt) and Braunschweig Enzyme Database (BRENDA), demonstrating high information extraction accuracy and strong consistency with curated databases. To further enhance generalizability, we introduced a reinforcement learning-based strategy that automatically generates and optimizes prompts for user-defined tasks, enabling scalable and task-adaptive information automation. Across seven diverse extraction tasks, the framework shows stable performance in three tasks and improved performance in four. As a practical application, we constructed a knowledge database for Escherichia coli and Saccharomyces cerevisiae, integrating 8360 gene function annotations (1153 newly generated and 7207 refined), 26 493 new enzyme kinetic parameters, and key quantitative cellular measurements. This resource substantially expands existing organism-specific knowledge and provides a standardized foundation for data-driven digital cell modeling, accelerating the integration of AI and systems biology.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "saccharomyces cerevisiae"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.isci.2026.118438",
+      "kind": "paper",
+      "title": "Functional and structural characterization of a combination of pan-sarbecovirus antibodies with potent antiviral activity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214617/",
+      "source": "PubMed · iScience",
+      "published_date": "2026-12-19",
+      "authors": "Marden GC, Schmitt KP, Zimmerman MI, Ramos AH et al. (+29)",
+      "doi": "10.1016/j.isci.2026.118438",
+      "abstract": "Sarbecoviruses, a subgenus of coronaviruses, include strains with zoonotic spillover risk as exemplified by recent outbreaks (SARS-CoV-1, SARS-CoV-2). Monoclonal antibodies targeting conserved spike protein regions (receptor-binding domain [RBD] class 4, S2 fusion machinery) exhibit broad sarbecovirus neutralization, but their utility has been impacted by immune selection leading to escape and suboptimal neutralization. Using structure-conditioned machine learning protein design we optimized two broadly neutralizing sarbecovirus antibodies to rescue the activity of a class 4 anti-RBD antibody against Omicron variants and improve the neutralization profile of an anti-S2 stem antibody, resulting in the identification of lead candidates PRO-37587 and GB-0669. Both antibodies displayed remarkable resilience to SARS-CoV-2 evolution. Structural analyses elucidated the mechanistic basis of their broad neutralization profiles. In combination, these antibodies exhibited improved SARS-CoV-2 neutralization in vitro and in vivo and a higher barrier to resistance. These findings support further evaluation of such antibody combination as countermeasure against current and emerging sarbecoviruses.",
+      "relevance_score": 7.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "protein design"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.isci.2026.118489",
+      "kind": "paper",
+      "title": "Engineering phosphorylation-based synthetic receptors for modular control in mammalian cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217366/",
+      "source": "PubMed · iScience",
+      "published_date": "2026-12-20",
+      "authors": "Zhou J, Wang D, Gu W, Tao Y et al. (+1)",
+      "doi": "10.1016/j.isci.2026.118489",
+      "abstract": "Engineered receptors can endow mammalian cells with the ability to sense defined physiological or disease-associated cues and execute user-specified programs. However, many existing platforms either intersect with endogenous signaling or rely on proteolysis-based actuation, which can limit reversibility and elevate basal activity. Here, a phosphorylation-driven synthetic receptor platform (Phos-SynR) is developed based on complementary histidine-kinase modules that convert ligand-dependent receptor association into phosphotransfer and programmable transcriptional outputs. By integrating engineered coiled-coil adaptors, Phos-SynR enables intracellular sensing of protein inputs and oncogenic point-mutation biomarkers, including GFP and KRASG12D. For extracellular sensing, a split transmembrane design combined with multimeric coiled-coil modules mitigates non-specific activation, enabling robust responses to ligands including ALFAGFP, HER2, and PD-L1, by exchanging extracellular recognition elements. Together, these results establish Phos-SynR as a phosphorylation-driven, modular synthetic receptor framework for biomarker-responsive programs with potential applications in cellular diagnostics, immune monitoring, and therapeutic engineering.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1055/a-3036-4242",
+      "kind": "paper",
+      "title": "Desoxyrhaponticin Attenuates Free Fatty Acid-Induced Hepatic Lipid Metabolism Disorders in HepG2 Cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216597/",
+      "source": "PubMed · Planta Med",
+      "published_date": "2026-12-19",
+      "authors": "Liu Y, Duan J, Zhaxi P, Jiang J et al. (+4)",
+      "doi": "10.1055/a-3036-4242",
+      "abstract": "Desoxyrhaponticin (DHP), a stilbene constituent of the traditional Tibetan medicinal herb Yadahuang (Rheum species), exhibits lipid-lowering activity, though its mechanism remains unclear. This study investigated the material basis and molecular mechanism by which DHP ameliorates lipid metabolism disorders. Phytochemical profiling of the available samples revealed notable interspecies variation in anthraquinone and stilbene composition among three Yadahuang species (R. australe, R. nobile, and R. lhasaense). In the tested batch, R. lhasaense exhibited a high DHP content and very low anthraquinone levels. In free fatty acid (FFA)-treated HepG2 cells, DHP attenuated intracellular lipid accumulation, reduced total cholesterol (TC), triglyceride (TG), and low-density lipoprotein cholesterol (LDL-C) levels, elevated high-density lipoprotein cholesterol (HDL-C) levels, and alleviated oxidative stress. Transcriptomic and mechanistic analyses revealed that DHP treatment is associated with increased AMPK phosphorylation and modulation of downstream targets, including the ACC/CPT-1, SREBP-1c/FAS/SCD, and HMGCR axes, which may contribute to the inhibition of fatty acid and cholesterol synthesis and promotion of fatty acid oxidation. These findings indicate that DHP, a bioactive constituent of R. lhasaense, attenuates FFA‑induced lipid metabolism disorders in HepG2 cells.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.ejmech.2026.119632",
+      "kind": "paper",
+      "title": "Aryl-bridged bicyclic derivatives as potent quadruple inhibitors of SERT, NET, DAT, and 5-HT3A receptor with antidepressant and cognitive-enhancing properties",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216343/",
+      "source": "PubMed · Eur J Med Chem",
+      "published_date": "2026-12-19",
+      "authors": "Hu Z, Cheng J, Zheng J, Feng Q et al. (+17)",
+      "doi": "10.1016/j.ejmech.2026.119632",
+      "abstract": "Depression is a common mental disorder often accompanied by cognitive impairment and pain. However, only limited evidence supports the ability of currently available antidepressants to significantly alleviate these symptoms. To address this limitation, we employed a multimodal ligand design strategy and identified a series of aryl-bridged diamine compounds with potent quadruple inhibitory activity against SERT, NET, DAT, and 5-HT3AR. Among them, compound B9 exhibited balanced inhibitory potency across the four targets. Pharmacokinetic evaluation demonstrated that B9 possessed good oral exposure and brain penetration in mice. In behavioral models, B9 produced significant antidepressant-like effects and improved cognitive function. These findings validate our design strategy and provide a promising preclinical candidate for the development of antidepressants with cognitive-enhancing properties.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acsbiomedchemau.6c00159",
+      "kind": "paper",
+      "title": "Engineering Delivery across Plant Barriers: Nano- and Microtechnologies for Plant Bioengineering",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214486/",
+      "source": "PubMed · ACS Bio Med Chem Au",
+      "published_date": "2026-12-19",
+      "authors": "Phummirat P, Tay A",
+      "doi": "10.1021/acsbiomedchemau.6c00159",
+      "abstract": "Plant bioengineering is moving from proof-of-concept genetic modification toward programmable, spatially controlled, and environmentally responsive intervention in living plants. Yet delivery remains the central bottleneck. Plant tissues impose a nested series of barriers, including the cuticle, stomata, trichomes, cell wall, plasma membrane, apoplast, vascular network, organelle membranes, and rhizosphere microbiome, that restrict the transport and functional deployment of nucleic acids, proteins, sensors, agrochemicals, and living microbes. Conventional approaches such as Agrobacterium-mediated transformation, biolistics, viral vectors, foliar spraying, soil drenching, and trunk injections remain valuable, but they are often limited by genotype dependence, tissue damage, low spatial precision, poor environmental stability, or weak translation across plant species and developmental stages. Nano- and microdelivery technologies offer a delivery-science framework for overcoming these constraints. Nanoscale carriers can interface with cells, organelles, and biomolecules, while microscale devices can access tissues and vascular routes with greater spatial control. Surface coatings, nanosensors, and microbial encapsulation platforms further expand delivery beyond intracellular transport to include retention, monitoring, stress protection, and living cargo deployment. In this review, we organize nano- and microdelivery technologies according to the barriers they address, the cargos they support, the biological scales they access, and the time scales over which they function. We emphasize that delivery success should not be inferred from uptake or fluorescence alone, but should be evaluated through linked evidence of localization, cargo release, biological activity, plant…",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "therapeutics-app",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/ismeco/ycag343",
+      "kind": "paper",
+      "title": "Genomic insights into estuarine dimethyl sulfide production via the hydrogen sulfide and methanethiol S-methylation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214440/",
+      "source": "PubMed · ISME Commun",
+      "published_date": "2026-12-19",
+      "authors": "Zou D, Qi Y, Liu L, Feng X et al. (+1)",
+      "doi": "10.1093/ismeco/ycag343",
+      "abstract": "Estuaries are critical for sulfur cycling, yet the microbial basis of dimethyl sulfide (DMS) production remains obscure. Here, we reconstructed 2270 medium-to-high-quality metagenome-assembled genomes from 4 Chinese estuaries and identified 572 genomes encoding the H2S/methanethiol S-methylation (Mdd) pathway via MddA, MddH, and MddM enzymes. Metagenomic profiling indicated that Mdd-encoding microbes span 26 phyla, constituting an average of 15.9% and 45.5% of the reconstructed microbial communities in water and sediment, respectively. Metatranscriptomic data from global estuaries showed mddH abundance rivaled that of dimethylsulfoniopropionate lyase genes dddP, increased with rising salinity, and exceeded mddA in sediments. Co-occurrence networks identified Mdd-encoding microbes as one of the keystone taxa, frequently co-occurring with denitrifying microbes in sediments. Evolutionary analyses revealed purifying selection acting on mdd genes in estuaries, with higher nucleotide diversity and recombination rates observed in sediments. We also discovered MddA-like proteins in Thorarchaeia from estuarine and other diverse habitats worldwide. Collectively, our findings suggest the Mdd pathway may represent a substantial, previously underappreciated contributor to estuarine DMS production.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1038/s41597-026-08224-w",
+      "kind": "paper",
+      "title": "A metadata-managed FAIR end-to-end workflow for microbial community omics data analysis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206458/",
+      "source": "PubMed · Sci Data",
+      "published_date": "2026-12-17",
+      "authors": "Ke C, Koehorst JJ, Nijsse B, Scott WT et al. (+1)",
+      "doi": "10.1038/s41597-026-08224-w",
+      "abstract": "High-throughput omics technologies enable detailed molecular profiling of complex microbial communities, yet FAIRification of the resulting datasets is commonly treated as a secondary step performed after data analysis. This approach overlooks the practical benefits of integrating standardized metadata early in the research process: experimental conditions directly determine how raw data should be processed, so capturing interoperable metadata at the outset creates a machine-actionable basis for driving and documenting the entire analytical workflow. Here, we describe a modular, containerized workflow implemented in Common Workflow Language that follows the single-containment principle and records software provenance, tool versions, and parameter settings at each processing step. Using defined mock metagenomic community datasets as controlled benchmarks, we demonstrate how machine-readable experimental metadata can initiate and parameterize multi-step analyses covering read quality control, assembly, binning, quality assessment, and functional annotation. The resulting provenance chains link experimental context, workflow definitions, and derived data products to support traceability and downstream reuse.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1111/nph.71816",
+      "kind": "paper",
+      "title": "Comparative genomics of orchid mycorrhizal fungi reveals lineage-specific trophic strategies",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206343/",
+      "source": "PubMed · New Phytol",
+      "published_date": "2026-12-17",
+      "authors": "Seifollahi E, Wettewa E, Unruh S, Ahrendt S et al. (+22)",
+      "doi": "10.1111/nph.71816",
+      "abstract": "Rhizoctonia-like orchid mycorrhizal fungi (ORM) are obligate partners for orchid seed germination and seedling establishment; however, the genomic features underlying their symbiotic and trophic strategies remain incompletely characterised across representative lineages. We combined comparative genomics, transcriptomics, and phylogenomics across 65 fungal genomes, including 24 newly sequenced ORM fungal isolates from the Sebacinales and Cantharellales, with ectomycorrhizal (ECM), saprotrophic, and pathogenic fungi as references. ECM fungi showed convergent contraction of plant-cell-wall-degrading enzyme families, whereas ORM fungi retained or expanded these gene families, including polysaccharide lyases and AA9 lytic polysaccharide monooxygenases (LPMO). This contrast is consistent with a trophic strategy based on mobilising soil organic matter during orchid symbiosis rather than a requirement for intracellular cell wall penetration. Lineage-specific patterns emerged, with Serendipita genomes harbouring the most extensive genus-specific gene repertoires, Tulasnella enriched in CBM1 cellulose-binding domains and AA9 LPMO, and Ceratobasidium showing elevated proteases and expansins. A cross-study comparison of published ORM transcriptomes identified a shared set of fungal carbohydrate-active enzyme families upregulated during symbiosis, providing candidate genes for functional studies. These genomes provide a reference dataset for understanding ORM fungal diversity and a starting point for predicting the symbiotic performance and broader organic-matter-degrading capacity of candidate isolates in orchid conservation programs.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.envres.2026.126446",
+      "kind": "paper",
+      "title": "Global food microbiomes reveal community patterns, functional potential, and genomic risk-informed candidate prioritization",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204942/",
+      "source": "PubMed · Environ Res",
+      "published_date": "2026-12-17",
+      "authors": "Xu N, Wang Y, He M, Zhang Q et al. (+3)",
+      "doi": "10.1016/j.envres.2026.126446",
+      "abstract": "Food microbiomes link environmental microbes to the human gut, yet their ecology, assembly and safety remain poorly understood. We analyzed 2236 metagenomes from 13 food types across 48 countries to examine how origin and fermentation shape microbial community structure and function. Non-fermented plant foods showed the highest microbial diversity, while fermentation enriched Firmicutes from 10% to 80% and suppressed Proteobacteria. We identified 3409 predicted biosynthetic gene clusters grouped into 1754 gene cluster families, up to 80% of which were classified as novel, highlighting substantial unexplored biosynthetic potential. Fermented plant-derived foods exhibited lower abundances of predicted high-risk ARGs than their non-fermented foods. Integrating functional traits with safety indicators, we constructed a screening framework that prioritized 4509 candidate microbial genomes across 79 genera with potentially favorable functional profiles and lower predicted risks. These findings provide a high-resolution functional map of global food microbiomes and an operational framework for investigating potential microbial connections and genomic health-related risk across the environment-food-human interface within a One Health context.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1126/science.adz3871",
+      "kind": "paper",
+      "title": "Alkylotrophic methanogenesis imparts a heavy carbon isotope signature on subsurface methane",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43204666/",
+      "source": "PubMed · Science",
+      "published_date": "2026-12-17",
+      "authors": "Li L, Yuan Q, Li J, Huang Y et al. (+13)",
+      "doi": "10.1126/science.adz3871",
+      "abstract": "Methanogenic degradation of crude oil is a common process in subsurface reservoirs, accumulating large volumes of methane and carbon dioxide (CO2) as a secondary microbial gas, which is typically characterized by strongly 13C-depleted methane. However, in situ observations also reveal the anomalously 13C-enriched methane of microbial origin, but its mechanism of formation remains unclear. We cultured the alkylotrophic methanogen Candidatus Methanoliparum on petroleum hydrocarbons and observed minimal carbon isotope fractionation (ɛCH4-hydrocarbon down to -9‰) with δ13C-CH4 values up to -41‰. We further revealed that most methane retains the δ13C signature of oil, with only a stoichiometrically constrained contribution from fractionating CO2 reduction. Our study addresses the long-standing δ13C paradox in secondary microbial gas by revealing a previously unrecognized mechanism for 13C-enriched microbial methane formation in subsurface environments.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1186/s12934-026-03147-y",
+      "kind": "paper",
+      "title": "Metabolic impact of redox perturbations on recombinant protein production in Komagataella phaffii under methanolic growth conditions",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43206931/",
+      "source": "PubMed · Microb Cell Fact",
+      "published_date": "2026-12-17",
+      "authors": "Antón E, Monforte S, Quesada-Ganuza A, Albiol J et al. (+1)",
+      "doi": "10.1186/s12934-026-03147-y",
+      "abstract": "BACKGROUND: Recombinant protein extracellular production is a highly demanding process in terms of energy and redox cofactor regeneration. Yeasts such as Komagataella phaffii (aka. Pichia pastoris) seem to adapt their metabolism by increasing ATP, NADH or NADPH regeneration to compensate for the metabolic burden exerted by such costly process. Earlier studies have proven that increased NADPH regeneration capacity has a positive effect on recombinant protein production when using glucose as sole carbon source, while counteracting increased NADH/NAD+ ratios has also been proven beneficial. RESULTS: To evaluate the metabolic impact of increasing NADPH and/or NAD+ regeneration caused by the introduction of a cytosolic NADH kinase and an alternative NADH oxidase, we initially performed in silico simulations based on the use of a genome-scale model. Next, we investigated the effect of overexpressing the S. cerevisiae's POS5 NADH kinase encoding gene (targeted to the cytosol) and an alternative oxidase (AtOX) in a K. phaffii strain producing extracellularly a Rhizopus oryzae lipase (Rol) under control of the alcohol oxidase 1 (AOX1) promoter (PAOX1), thereby assessing the impact of such engineering strategies on recombinant protein production and cell performance under methanol growth conditions. Small-scale cultures allowed us to conclude that such genetic modifications increase protein production significantly under methanol growth conditions. The redox-engineered strains were further characterized in bioreactor chemostat cultures using a glucose/methanol mix (60/40%, w/w) as a carbon source to corroborate their performance. Thereby, up to a 36% increase in Rol specific productivity was observed when overexpressing two copies of POS5, whereas AtOX overexpression did not…",
+      "relevance_score": 5.5,
+      "matched_keywords": [
+        "bioreactor"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "bioreactor"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1007/s12016-026-09222-x",
+      "kind": "paper",
+      "title": "Lipid Metabolic Remodeling: Implications for Primary Biliary Cholangitis and Autoimmunity",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199684/",
+      "source": "PubMed · Clin Rev Allergy Immunol",
+      "published_date": "2026-12-16",
+      "authors": "Wang C, Dai Y, Wang S, Hua X et al. (+6)",
+      "doi": "10.1007/s12016-026-09222-x",
+      "abstract": "Primary biliary cholangitis (PBC) is a chronic cholestatic disease frequently associated with dyslipidemia and alterations in fatty acids, phospholipids, sphingolipids, bile acids, cholesterol, and microbiome-derived metabolites. However, whether such changes are causes, consequences, or accompanying phenomena of the disease remains largely uncertain. This uncertainty is exacerbated by the complex bidirectional interactions among lipid metabolites, immune responses, and the gut microbiota. This review summarizes the clinical lipid profiles (peripheral, hepatic and gut microbiota-derived lipids) in PBC and their putative roles in adaptive and innate immunity and cholangiocyte lipid metabolism, and the effects of current FDA-approved drugs for PBC on these lipid profiles. Additionally, we discuss potential therapies targeting lipid metabolism in PBC, emphasizing bile acid-based enterohepatic circulation modulation, gut microbiota-focused interventions, statins and metabolic checkpoint modulation as promising strategies. High-throughput metabolomics has generated extensive lipid profiling data. Whether these lipid changes are causally involved in PBC and whether they can be therapeutically targeted remain open questions that require integrated clinical, spatial, and functional studies.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "cell-free-tools",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1093/bioinformatics/btag949",
+      "kind": "paper",
+      "title": "Phi-HDB: a physics-informed heterogeneous dual-branch framework for prokaryotic promoter strength modeling and grammar interpretation",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199359/",
+      "source": "PubMed · Bioinformatics",
+      "published_date": "2026-12-16",
+      "authors": "Lin H, Wang G, Liu L, Deng Z",
+      "doi": "10.1093/bioinformatics/btag949",
+      "abstract": "MOTIVATION: Promoters are key cis-regulatory elements that govern transcriptional activity in prokaryotes. Their strength is jointly shaped by local sequence patterns, functional-region organization, sequence context, and DNA conformation-related properties. However, most existing methods focus on promoter identification or coarse-grained strength classification, and have limited capacity to integrate these regulatory factors for continuous expression-strength prediction. RESULTS: We present Phi-HDB, a physics-informed heterogeneous dual-branch framework for continuous promoter strength prediction. Its sequence branch captures contiguous nucleotide patterns and contextual dependencies, whereas the graph branch models k-mer connectivity, positional relationships, and biophysical information. Phi-HDB further incorporates biophysical supervision and applies sample-level gating to adaptively integrate branch-specific and fused predictions. The model achieved R² values of 0.5161 and 0.7638 on the MBRS-core and trc-variant datasets, respectively. Ablation and representation analyses demonstrated branch complementarity and showed that biophysical supervision and dependence regularization improved representation organization. Multi-level interpretation further localized stable expression-associated sequence grammar signals to the -10 neighborhood. AVAILABILITY: https://github.com/LANNXXX/Phi-HDB. SUPPLEMENTARY INFORMATION: Supplementary data are available at Bioinformatics online.",
+      "relevance_score": 5.5,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "PubMed"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1002/bit.70477",
+      "kind": "paper",
+      "title": "Selectivity as Determinant of Efficiency in CGTase-Catalyzed Transglycosylation: A Case Study With Rutin and Naringin",
+      "url": "https://doi.org/10.1002/bit.70477",
+      "source": "Biotechnol Bioeng",
+      "published_date": "2026-12-18",
+      "authors": "Chen H, Qiao Y, Yang J, Lei Y et al. (+3)",
+      "doi": "10.1002/bit.70477",
+      "abstract": "Cyclodextrin glycosyltransferase (CGTase)-catalyzed intermolecular transglycosylation plays an important role in the glycosylation modification of chemicals. When maltodextrin is used as donor, the process can proceed via either direct disproportionation, or cyclization-coupling cascade. Through kinetics analysis, we found that direct disproportionation is more efficient. Accordingly, we engineered key structures influencing the selectivity between disproportionation and cyclization, including the -3, -6, +1/+2 subsites and the hydrophobic channel. For the quadruple mutant targeting rutin, the disproportionation kinetic parameter k cat /K mB was increased by 3.2-fold, while the cyclization kinetic parameter k cat /K m was decreased by 78%, successfully achieving a reversal of selectivity and an improvement in catalytic efficiency. These beneficial mutations were further applied to the catalysis of naringin, yielding a double mutant with a 2.5-fold increase in enzyme activity. This study further confirms that modulating the selectivity of CGTase is a general strategy for enhancing its intermolecular transglycosylation efficiency.",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "Biotechnol Bioeng"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.biortech.2026.136509",
+      "kind": "paper",
+      "title": "Machine learning-guided engineering of Vitreoscilla hemoglobin enables efficient and scalable indigoid biocatalysis",
+      "url": "https://doi.org/10.1016/j.biortech.2026.136509",
+      "source": "Bioresour Technol",
+      "published_date": "2026-12-18",
+      "authors": "Yu X, Li S, Ran H, Zheng Q et al. (+5)",
+      "doi": "10.1016/j.biortech.2026.136509",
+      "abstract": "Efficient H 2 O 2 -driven biocatalytic production of indigoids requires catalysts that combine high oxidative activity with operationally simple reaction conditions. Vitreoscilla hemoglobin (VHb) offers a simple peroxide-driven route to indole oxidation, but its low catalytic output and the combinatorial sequence space surrounding the heme pocket limit practical use. To address this limitation, we established a closed-loop machine-learning workflow, termed CEAML, that combined pairwise interaction-related features with sequential experimental feedback to navigate the five-site sequence space. Applied to five heme-pocket residues, the initial single-site data identified Y29W as the best single mutant at 5.8% yield, while the eventual pentamutant Y29C/F43T/Q53A/P54C/V98C (VHb-M5) ranked only 25th. As experimentally measured combinations entered the training set, VHb-M5 moved to rank 2 and then rank 1 before validation, ultimately giving 81.0% HPLC yield, 11.65-fold above the WT-corrected additive expectation of 6.95%. Retrospective within-dataset analysis of all 156 variants gave a cross-validated R 2 of 0.801. VHb-M5 converted indole derivatives in 31-82% HPLC yield, enabled direct cotton coloration, and at 2.0 mmol scale (40 mM) afforded 225.4 mg of isolated indigo in 86% yield within 30 min. These results show how sequential model-assisted prioritization can translate sparse enzyme-engineering data into a practically useful H 2 O 2 -driven biocatalytic process.",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biocatalysis"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "protein-bio-ai",
+      "tags": [
+        "biocatalysis"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.015",
+      "kind": "paper",
+      "title": "Research security needs actionable transparency",
+      "url": "https://doi.org/10.1016/j.tibtech.2026.11.015",
+      "source": "Trends Biotechnol",
+      "published_date": "2026-12-17",
+      "authors": "Wang G, Li M.",
+      "doi": "10.1016/j.tibtech.2026.11.015",
+      "abstract": "Research security screening aims to protect biotechnology from misuse. Yet when agencies explain adverse funding decisions only in broad risk categories, applicants may be unable to address the concerns. We propose minimally sufficient disclosure and bounded clarification procedures to improve the effectiveness of screening while protecting confidential information and sustaining responsible international collaboration.",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "Trends Biotechnol"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1016/j.tibtech.2026.11.018",
+      "kind": "paper",
+      "title": "Engineered Lactococcus cremoris as a living probe for multimodal gastrointestinal imaging",
+      "url": "https://doi.org/10.1016/j.tibtech.2026.11.018",
+      "source": "Trends Biotechnol",
+      "published_date": "2026-12-17",
+      "authors": "Ramos MR, Rubio-Infante N, Burris DM, Amos-Landgraf J et al. (+1)",
+      "doi": "10.1016/j.tibtech.2026.11.018",
+      "abstract": "Tracking engineered bacteria within the gastrointestinal tract offers exciting opportunities for understanding their biological behavior and advancing their applications as microbial delivery systems. However, determining where these bacteria travel within the body, how long they can be detected, and whether they remain alive during gastrointestinal passage remains challenging. Here, we investigated Lactococcus cremoris expressing green fluorescent protein, mCherry, or infrared fluorescent protein (iRFP) using fluorescence imaging, bacterial recovery assays, and multispectral optoacoustic tomography (MSOT). iRFP provided the strongest abdominal fluorescence, particularly in BALB/c mice, with signals persisting for 8 h, while live bacteria remained recoverable at 24 h. MSOT further revealed dose-associated optoacoustic contrast and enabled three-dimensional visualization of abdominal signal distribution. By integrating temporal fluorescence, spatial optoacoustic imaging, and bacterial recovery, this study establishes a complementary approach for investigating the gastrointestinal passage of engineered bacteria, expanding the possibilities for their characterization and future development as biomedical delivery platforms.",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "Trends Biotechnol"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "doi:10.1021/acssensors.6c03487",
+      "kind": "paper",
+      "title": "CRISPR Synergy: Bio-Interfacial Engineering and Conformational Dynamics in Precision Biosensors",
+      "url": "https://doi.org/10.1021/acssensors.6c03487",
+      "source": "ACS Sens",
+      "published_date": "2026-12-17",
+      "authors": "Zafar A, Khan MW, Shabbir B, Nilghaz A et al. (+2)",
+      "doi": "10.1021/acssensors.6c03487",
+      "abstract": "The integration of biosensing technologies with clustered regularly interspaced short palindromic repeats (CRISPR) systems is transforming molecular diagnostics by enabling highly specific, sensitive, and multiplexed detection. However, challenges remain in controlling the interfacial chemistry and coordination between CRISPR complexes and transducing substrates, limiting the development of reliable, integrated biosensors. Advances in protein-metal coordination, substrate chemistry and biomaterial engineering are therefore essential for improving system stability and functionality. This review delves into CRISPR-substrate interfaces, focusing on molecular interaction dynamics, protein crosslinking, nucleic-acid processing, Cas conformational changes, and the roles of peptides, proteins, and metal-material interactions in regulating interfacial charge transfer and impedance. Resolving trade-offs between immobilization density, steric accessibility, and retained enzymatic activity requires tailored interfacial architectures. Matching nanoscale probe spacing with target-induced Cas conformational shifts can reduce steric bottlenecks within the electrical double layer and enable dynamic co-transduction for ultrasensitive, robust biosensing. The review further highlights single-guide RNA (sgRNA) engineering, substrate functionalization, and three- and four-dimensional biointerfaces to promote effective biomolecular interactions, reliable signal transmission, and stability. The review provides a comprehensive analysis of the design principles required to advance the precision, reliability, and practical application of next-generation CRISPR diagnostic platforms.",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    }
+  ],
+  "news": [
+    {
+      "id": "url:3cb697c1c3bc6d",
+      "kind": "news",
+      "title": "'시스템대사공학 창시' 이상엽 KAIST 특훈교수, 아시아합성생물학회 '탁월 연구업적상' 수상",
+      "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9BWHRya1YtX0FrMDlHel9IeVBvZ28zanhyOXlSSDI5ODNjWUJTSG52eEp6Q0VyMjFONWRoeGRoNWhlRVpncW92WC1ET1pwUQ?oc=5",
+      "source": "전자신문",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 15.0,
+      "matched_keywords": [
+        "합성생물학",
+        "대사공학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "합성생물학",
+        "대사공학"
+      ],
+      "importance": 5,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:9f86e9d66b1188",
+      "kind": "news",
+      "title": "Pune science festival programme sets out biomanufacturing and public-learning events",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM19lLUl4cS0xMzl0VnZLdU1JWWdhRmdyRnBtM1V0LWo0SGNNcWpoVHlFWTRwVjhmVURJbnhudkxDSEZycUg4V3V4UXRYNTZoTVFMOWtocGVNdWxIZ3BYUGdtRVpTaC16NXZQdEFvVzdndGQwZVZNS1R0RTVNTHpZSmhBR1FMTnNaZzJuRWFfWl83bVNBbEJHOVlya2Y1Tm9ZVDhPTHZHc2h1OGFfaWZkZ1YwY2k?oc=5",
+      "source": "London Daily News",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "metabolic-eng",
+      "tags": [
+        "biomanufacturing"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d80ebf1c99e101",
+      "kind": "news",
+      "title": "[Science Report] Lee Jung-hyo 'IEEE AP-S Fellowship' · Professor Lee Sang-yeop 'Asia Synthetic Biology Award' · UNIST 'Defense AI Achievements Revealed' · 'Quantum Camp' · Special Dormitory Meals · POSTECH 'Development of Core AI Technologies' · Pr",
+      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9iTnducnJyX2w4b2U1MXZzSGRqZDVtMWQ5cFpPS21KaXZOa0l1ci1SVDZ1bF9RZWUtYXI1REZoOUVsRnVUNXpKMFUtQmFGaW1nZXRzZl9zY19sSmlVbG1mZU5EQnlBMzBEc3ZSNw?oc=5",
+      "source": "뉴스웍스",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "synthetic biology"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:8086170a8fe801",
+      "kind": "news",
+      "title": "이상엽 KAIST 교수, 아시아 합성생물학상 첫 수상",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5VdjF1Nkd2aTNfRnpGRUwtSHJxTHhTR09pZk5ZY1hpd2hlMEdHWEt3M2tKMVBTaEVxdklOZUdqWEpVM2c4STMyb19fcHUzQnY2R3gzZzJzNG91QkRlcHlKcmZhYXA2RXFRYlE?oc=5",
+      "source": "금강일보",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "합성생물학"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "합성생물학"
+      ],
+      "importance": 4,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:c919c61b8398a1",
+      "kind": "news",
+      "title": "1만2500년 전 멸종 늑대 되살렸다더니…개 유전자 편집 의혹",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE4xc1VzZkRYS2FoTGI1Q3FTMWp6ZHNNcWVnaEMtQzdrTG5VVHZ4ZUFORUx3Q2lDdmFXWHJlYUVoR1RsTkNZNy01R1RRd1pERkY4QjIzUTFtaFdOa1BFeTEzNVcwWEo1M2dtSWV4QTY1Zw?oc=5",
+      "source": "전남일보|진일보",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "유전자 편집"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "유전자 편집"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:545897080e39b0",
+      "kind": "news",
+      "title": "AI·로봇·유전자 편집 시대…인간은 어떻게 존재하는가",
+      "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBrRVFVSnNBX3FJdGRLNlVBNUNoZGFLb1YxZVZvVkVXdXlHZzhwaktZMWNhakFNVzRhOGRtUHM3U0p1dUdiSG9sQ2lhbHBveFpG?oc=5",
+      "source": "문화일보",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 6.0,
+      "matched_keywords": [
+        "유전자 편집"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "유전자 편집"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:7d09d202e6bd75",
+      "kind": "news",
+      "title": "World DNase I Enzyme Kits - Market Analysis, Forecast, Size, Trends and Insights",
+      "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdFE4RnNhNE85QVF5LXA0c1RjMFZfekRwbEo5bndPZ0FzZEo0V09LQnpNVkkyZHNVUmJfSndvZVkxbk5Ud0xubmo3ZnYtc3NWbUg2N2lKaXpsNzZzRzU5enp6eHk5VnZvbzN2NWZ4Nk5NRDMzazFjZ1lfYmFDUnJKWUZ1dW1kZmlIVjRvU1ZubDEzaHZpVVVSTlN1WEVKazJrTTVsRk9VelJhUXZSWS03X0IwZ0IwT3BsekpDSHBvd0pGY3Nl?oc=5",
+      "source": "IndexBox",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "IndexBox"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:df805af6e1f2f4",
+      "kind": "news",
+      "title": "DoubleRainbow Biosciences",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9mWnlVVWF5OUNQYmdvQjVuc1ZwV3NQc0tacGNOU2IzQktIRjEtZEVOVkpnZ0pSdmZmMUVfaFRsb2JRWm5oQ1dkZGRQb2hYTHFWYWNFeWJ5OUk?oc=5",
+      "source": "yespress.io",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "yespress.io"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:82f282be3da2ac",
+      "kind": "news",
+      "title": "Senator Alex Padilla introduces S. 5969: Biotechnology Workforce Alignment Act of 2026",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWHpBTUZPRWFiZGtaVlY1dHZLakZ1c2NnNGtVOVBOLUNJTXRINWxiOHhvTkVvd1hUN1pKaTJVaUNZenVjQ0ZzbXlTXzRlVEg5eUNSTmg5bUtoS1BXWTVfMENzRllTWUphdEZaNnJ2ZTZmT1BLUkg1aWtYQ050cVVSTHFTcm5QZC1rMG1UanNkMDJJTUpxWXBad0t4ZVQ4XzJXLUJjMWRNNTRETnhGUWNWVThBb1FhYnJtQV8xVmJ3?oc=5",
+      "source": "Quiver Quantitative",
+      "published_date": "2026-12-19",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "Quiver Quantitative"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:229719121ad750",
+      "kind": "news",
+      "title": "FAMU secures $10M military grant for research tied to national defense",
+      "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNeWhWcGdjeWtWX0VNVEluOVFuX3JNZUVoVmY0TzFKVFp3SmZLbTNGZktYa0ktOXlHcWwtX01VcDZoYVltdVR1WGg5Y3ZCdzgwdm1NcTk4WWhHRWxQR204Q1U5Q1Q0YjNSbDJZaDlJeUtyalo5aWtuT1dLS21LZWRENjJlbHRvank4ZGhTX0o3UjdOQk9QaFJOTUIzZTh6ZnhIVDlpSWlOb0l5bzE1Ul9ldy1lbmVFTlJWS2wzNkVMdXY2QXJIOXRYV3ZCYVptcUNMZUJCWEx2OGRBRXlnWEE?oc=5",
+      "source": "Tallahassee Democrat",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "Tallahassee Democrat"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:da8ae2d81fbc8f",
+      "kind": "news",
+      "title": "Non-GMO Project tightens its standards as new butter alternatives challenge traditional farming",
+      "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxOWDVKOXdLcEtoZl9hVTkzY28zWkpnLWY4VlRUMFZMckVjWWxiNnYwY19kR2tkbEIyd1VtR1dMUl8tQnNTSHZLUS1ITDlRWnhla2dCVEpqUGhDQTBxSXNHZVduUkgwVE4wNHlKRlAyOFlZaU5CNzlSMXNGVjVXc05sVTFvSDlONkVlcFg0WVpNN3pwSUliQ1lETXlMVGVnckZsRm9BbnNJTDQ4VGVSQkJsOExWeVdSa2tUcU1WaEVkVlgxSVJqT3A0dmxvZ3dDNHJoN2RUazZqcVFJZ3VYTHduTVJGOGY4azBxaDlWcmdZSER2em9kLURHMlRJSQ?oc=5",
+      "source": "NewsBreak: Local News & Alerts",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "NewsBreak: Local News & Alerts"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f271457737fb79",
+      "kind": "news",
+      "title": "Photo 1 (IMAGE)",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1oY3hJQWhXc29TVV80WDh3NGtXdnZJWHpRY1ZueXJLSUNJR1N3eW1LTU1DZnRCQklPMWI1TnpxQzdrekJuc3JLeUZtX2NkVFRiWG15WFRhTnA?oc=5",
+      "source": "EurekAlert!",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "EurekAlert!"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:26f423b91f9eaa",
+      "kind": "news",
+      "title": "Curtain Raiser for 12th India International Science Festival (IISF 2026) held at JNCASR, Bengaluru",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB4SzRYRDh2R3pmMTQ3dW5yQ0xjMEQzUlR6TU9POTgxc1VBOF8taUpwaE5tRlZBRl9OSDFwME9NZE1adHFhWW80YlhORFdrVTQzemtLdklySW1KZmcwVEZmUjdEYTZjaS1fQk52a1E5RHVGZ21jWFJlVUdB?oc=5",
+      "source": "Press Information Bureau",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "Press Information Bureau"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:d74b2cb263d09f",
+      "kind": "news",
+      "title": "Could a $10,000 Investment in Biotech Stocks Make You a Millionaire? Here's What History Says.",
+      "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOeU13Y0xzSkNMdkkwd0tIdDg0YWJRbFh6YTJySGFxVlp3cG9PTFdZMkNvU2JpZHBjTS1saENxbHZ4d2V6Y1RVVEFuZzhpd1JDM3B6ODZ2ZVExSzk0dHd0aFQ1elNkZ1pucUtEVjNmdm5qd2pMTzN5bURqMU85R1BRQkxVOVROVW9ySGI5N1o1WFRqek1NRVU2MnFOeGNaSU13YVQwWU0zdjBHRXlPajVmdFkzOU53eUNkMS1zUWdvR2lKb19XWjVRLWl4SDh3Vm5BV2xEWE9Zd19qVnFPNjZiX2dxY2E5MzMxdVhHYXQtd0hoN2w4aFd3ZzJ3eE1LZEdQdnh3c3J4VU5Udw?oc=5",
+      "source": "The Globe and Mail",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:2034184d001f8d",
+      "kind": "news",
+      "title": "ARK Invest Bets on Two Gene-Editing Biotech Names",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQSkc0MjJ6Y2Q1S0h0cnJOZVFfNm1heFpQdm5ZVV9XZ2o5SURYMjRXSDIxOW1hMm1FRmhBLVhrcm9hVWlxMXNVb0gtZHdVUWFDRXhPeEo0V3VmSUJsaFhqWW10VDlNcDdBWE9XTTE0am13RWlCOXVDYXFrTF9OQ08yUjd2NF9hTlA5WHc?oc=5",
+      "source": "NAI500",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:33b9c5d672b70a",
+      "kind": "news",
+      "title": "From pathogen detection to pest control, CRISPR offers new tools against biological pollution",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5iVDVCSnJlZXFKS2t3cjJHb0ZSZTNadHgxeE5sWWhkTF8xZG1sLThjdzFnSE9yZjU1cWJuRkJtejhmMHRRV0IxNlJwaFA3YWhqZFN5WDBpTWZ3UjFERUtMUmxkRkNYdw?oc=5",
+      "source": "Nanowerk",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [
+        "crispr"
+      ],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "genome-crispr",
+      "tags": [
+        "crispr"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f0d54a051c62f6",
+      "kind": "news",
+      "title": "Why people aren’t always on board with longevity research",
+      "url": "https://www.technologyreview.com/2026/12/18/1153942/why-people-arent-always-onboard-with-longevity-research/",
+      "source": "MIT Technology Review — Biotech",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "Picture the scene: A woman becomes acutely aware of the toll that aging is taking on her body. She’s losing work because of it. She wants to find a way to slow or potentially reverse some of the physical effects. Can you sympathize? These efforts are usually ill-fated in films and TV shows, as you’ll…",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "MIT Technology Review — Biotech"
+      ],
+      "importance": 3,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:f9b1ddf124ac9f",
+      "kind": "news",
+      "title": "10x Genomics Doubles Down on Clinical Collaborations",
+      "url": "https://www.genengnews.com/topics/omics/10x-genomics-doubles-down-on-clinical-collaborations/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "The partnership with UCSD—San Diego’s only National Cancer Institute (NCI)-designated Comprehensive Cancer Center—is the eighth clinical research collaboration launched by 10x with top-tier institutions in the United States, Europe, or Asia announced in 2026. The post 10x Genomics Doubles Down on Clinical Collaborations appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "GEN (Genetic Engineering & Biotech News)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:22b88f0a6775e6",
+      "kind": "news",
+      "title": "집에서도 이어가는 아이의 보행 활동… 코스모로보틱스, 가정용 로봇 렌탈 사업 확대",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37093",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-20",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 웨어러블 로봇이 병원과 전문기관을 넘어 가정으로 활용 범위를 넓히고 있다. 코스모로보틱스는 어린이 전용 웨어러블 보행 보조 로봇 ‘킨더비엠(KINDER BM)’을 중심으로 국내 가정용 렌탈 사업을 전개하고 있다.지난 8월 공식 출시된 킨더비엠 렌탈 서비스는 보행에 어려움을 겪는 아이들이 익숙한 가정환경에서도 보행 활동을 이어갈 수 있도록 마련됐다. 10월부터 본격적인 홍보 활동을 시작한 이후 제품 체험과 가정 내 보행 활동에 대한 보호자들의 관심 및 상담 문의가 이어지고 있다.코스모로보틱스는 그동안 국내외 병원, 복",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "industry-policy",
+      "tags": [
+        "바이오타임즈 (BioTimes KR)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    },
+    {
+      "id": "url:a2c354c802210c",
+      "kind": "news",
+      "title": "Long-Read RNA Sequencing Platforms Compared in New Benchmark",
+      "url": "https://www.genengnews.com/topics/omics/long-read-rna-sequencing-platforms-compared-in-new-benchmark/",
+      "source": "GEN (Genetic Engineering & Biotech News)",
+      "published_date": "2026-12-18",
+      "authors": "",
+      "doi": "",
+      "abstract": "A new open dataset from ONJCRI and WEHI benchmarks long-read RNA sequencing platforms across eight lung cancer cell lines, showing strong gene-level agreement but less consistent transcript- and isoform-level results. The post Long-Read RNA Sequencing Platforms Compared in New Benchmark appeared first on GEN - Genetic Engineering and Biotechnology News .",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "",
+      "ko_summary": "",
+      "why_it_matters": "",
+      "category": "therapeutics-app",
+      "tags": [
+        "GEN (Genetic Engineering & Biotech News)"
+      ],
+      "importance": 2,
+      "summarized_by_llm": false
+    }
+  ]
+}
