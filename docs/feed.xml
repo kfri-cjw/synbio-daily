@@ -5,125 +5,19 @@
     <link>https://kfri-cjw.github.io/synbio-daily/</link>
     <description>Automated daily synthetic biology paper &amp; industry news digest summarized in Korean by Gemini 4 Hydrogen.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 22:07:11 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 01:24:38 +0000</lastBuildDate>
     <atom:link href="https://kfri-cjw.github.io/synbio-daily/feed.xml" rel="self" type="application/rss+xml" />
     <item>
-      <title>[논문] Beyond the cut: multiplexed base and prime editing as the new frontier for CAR-T fitness in solid tumors</title>
-      <link>https://doi.org/10.1080/1750743x.2026.2780529</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1080/1750743x.2026.2780529</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Immunotherapy (2026-12-21)</p>
-        <p>Chimeric antigen receptor (CAR) T-cell therapy has transformed treatment of hematological malignancies, but efficacy against solid tumors remains limited by genotoxicity, immune rejection, exhaustion, and the tumor microenvironment. Multiplexed genome engineering could address these barriers, but CRISPR/Cas9 nucleases depend on double-strand breaks (DSBs), and genotoxic burden rises with each locus. This review examines how base editing, prime editing, and PASSIGE (prime-editing-assisted site-specific integrase gene editing) circumvent this bottleneck through precise, DSB-independent editing and transgene integration. PubMed, Scopus, and Web of Science were searched from 2016 to 2026. We examine three dimensions of CAR-T fitness: hypoimmunogenicity, checkpoint and exhaustion resistance, and metabolic fitness. We also compare the genotoxicity, delivery, and translational maturity of nuclease-, base-, and prime-editing platforms, including BE-CAR7 and BEAM-201. Combinations demonstrated experimentally are distinguished throughout from base-editing translations proposed by analogy. These platforms reduce rather than eliminate genomic risk: bystander and off-target deamination, locus-dependent prime-editing efficiency with nick-site insertions and deletions (indels), and integrase pseudo-sites each persist. No clinical product yet integrates all three dimensions in one solid-tumor platform, and fitness engineering alone cannot resolve antigen heterogeneity, a parallel constraint. Priorities include multi-locus synergy, scalable manufacturing, genomic safety standards, and clinical validation in solid tumors.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] CRISPR-based gene editing as a therapeutic strategy for cardiovascular diseases: Progress, challenges, and future directions</title>
-      <link>https://doi.org/10.1016/j.jjcc.2026.12.008</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.jjcc.2026.12.008</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> J Cardiol (2026-12-21)</p>
-        <p>Cardiovascular disease remains the leading cause of death worldwide, and no pharmacological therapy has addressed the molecular defects underlying inherited heart diseases to date. Programmable genome editing, particularly clustered regularly interspaced short palindromic repeats (CRISPR)-Cas-derived platforms, including nuclease-mediated disruption, base editing, prime editing, transcriptional modulation, and RNA editing, has advanced from a conceptual approach to clinical application within a decade, expanding the therapeutic possibilities for hereditary cardiomyopathies, channelopathies, Duchenne muscular dystrophy-associated cardiac disease, dyslipidemia, and acquired heart failure associated with pathological signaling. Adenine base editing has been reported to correct myosin heavy chain and RBM20 variants in ventricular cardiomyocytes, thereby preventing hypertrophic and dilated cardiomyopathy in mice, whereas nuclease-based allele silencing remains effective only within a narrow window. Prime editing using optimized dual adeno-associated virus vectors can correct multiple variants in human induced pluripotent stem cell-derived cardiomyocytes. Emerging delivery platforms, including lipid nanoparticles, engineered virus-like particles, and self-assembling protein nanoparticles, enable transient editor delivery with reduced off-target and immunogenic risks from bacteria-derived machinery. Recent work targeting CaMKIIδ and PKCα phosphorylation via base editing has extended CRISPR therapeutics beyond monogenic disease into acquired heart failure. Clinically, single-dose PCSK9 base editing was shown to lower low-density lipoprotein cholesterol levels, and a personalized base-editing therapy was successfully administered to an infant within 6 months of birth. Since…</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43224051/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1038/s44321-026-00562-x</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · EMBO Mol Med (2026-12-21)</p>
-        <p>Genome editing is rapidly transforming biomedical research and advancing towards clinical application. Despite major advances in CRISPR-based technologies, including base editing, prime editing, and epigenome editing, successful clinical translation requires more than technological innovation. Key challenges include improving editing precision and delivery, establishing harmonized safety assessment and regulatory frameworks, developing scalable manufacturing infrastructure, and ensuring equitable patient access. Addressing these challenges requires coordinated multidisciplinary and international efforts. In this Perspective, we draw on the experience of the European Cooperation in Science and Technology (COST) Action GenE-HumDi (CA21113), a multidisciplinary network comprising more than 550 participants spanning scientific, clinical, regulatory, industrial, and patient communities. We identify the major barriers to clinical translation and propose a roadmap encompassing technological innovation, safety and regulatory harmonization, clinical implementation, equitable access and workforce development. We argue that, as the global genome editing landscape evolves, Europe&#39;s competitiveness will increasingly depend on its ability to integrate scientific expertise, shared standards, coordinated infrastructures and international collaboration into a sustainable translational ecosystem that enables the safe, effective and equitable delivery of genome editing therapies.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Engineering probiotics for inflammatory bowel disease: design principles and translational challenges</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43225550/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.3389/fmicb.2026.2016935</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Front Microbiol (2026-12-22)</p>
-        <p>Inflammatory bowel disease (IBD) remains difficult to control. Current therapies do not provide durable disease control for all patients, and some are associated with systemic adverse effects. Synthetic biology offers a route to convert probiotics into programmable living therapeutics that sense local disease signals and release therapeutic molecules in situ. Yet translating these systems into reliable clinical interventions remains a major challenge. Drawing on recent literature, this Review examines how chassis, sensing, and effector modules are integrated, and argues that in vivo performance depends largely on how well these modules function in concert. Advances in CRISPR-based editing and cell-surface engineering are expanding the genetic tractability of chassis strains and enabling new strategies for host interaction and safety assessment, with Escherichia coli Nissle 1917 (EcN) among the most extensively characterized. Studies have explored circuits that sense inflammatory cues and strategies for tuning promoter strength, activation thresholds, and feedback. These approaches may help tailor therapeutic output, although their performance depends on the specific construct and context. Individual effector modules targeting mucosal barrier repair, immune responses, oxidative stress, or the gut microbiota have been investigated, primarily in preclinical studies. Integrating multiple outputs into a single strain remains an emerging research direction. However, sustained in vivo efficacy remains limited by genetic instability, metabolic burden, variable intestinal environments, and uncertain gut persistence. This Review identifies the predictable, contained, and durable operation of engineered strains in patients as a central unmet need. By establishing a…</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling</title>
+      <title>[논문] 리간드 모방 De Novo 단백질 바인더를 통한 천연 면역 수용체 인식 및 신호전달 재현</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43222422/</link>
       <guid isPermaLink="false">2026-12-23:doi:10.1021/acs.nanolett.6c04434</guid>
       <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
       <category>Protein &amp; Bio-AI</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · Nano Lett (2026-12-21)</p>
-        <p>Protein-protein interactions within the immunological synapse govern T-cell activation, providing targets for therapeutic modulation. De novo protein design offers smaller, stable, readily produced alternatives to traditional antibodies in terms of receptor binding. However, whether these rigid, compact proteins can also substitute for recognition typically mediated by flexible protein loops remains unclear. Here, we combine deep learning with rational interface design to generate protein binders with tunable affinities targeting CD28 and LFA-1, key immunological synapse components. The resulting binders engage their cognate receptors and for the CD28 binder, activate them. A CD28 binder exhibited affinity comparable to natural CD28 ligands and induced activation in a reporter-cell assay, while LFA-1 binders engaged the native ICAM-1-binding interface without the Mg2+ required in the natural LFA-1-ICAM-1 interaction. Together, these results show that de novo helical binders can recapitulate functional immune-receptor recognition and provide a rapid, cost-effective alternative to conventional antibody development.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Genomic enzymology for biocatalysis: How sequence, structure, and AI are reshaping enzyme discovery</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43222916/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.cbpa.2026.102843</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Curr Opin Chem Biol (2026-12-21)</p>
-        <p>The gap between predicted protein sequences and experimentally characterised enzymes continues to widen, making function assignment the rate-limiting step in biocatalyst discovery. Here we review the most recent advances in genomic enzymology: the practice of turning sequences and their genome-context into testable functional hypotheses. Sequence similarity networks and genome-neighbourhood analyses remain the backbone, increasingly built upon by artificial intelligence approaches, predominantly machine learning: structure-based clustering and protein language-model embeddings. We trace this &#34;predict, then prove&#34; paradigm across chemical biology, synthetic biology, enzymology and industrial translation, highlighting previously unrealised enzymatic capabilities, new-to-nature reactivities and newly mined workhorse enzymes. Open challenges in validation, pipeline standardisation and academic-to-industrial translation point toward convergence into unified discovery platforms.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Bacterial sensing with hybrid phage systems: merging synthetic biology and nanotechnology for next-generation diagnostics</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43226023/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1039/d6cs01335j</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Chem Soc Rev (2026-12-22)</p>
-        <p>Antimicrobial resistance (AMR) is a growing global public health crisis which urgently needs innovations in diagnostic technologies. Conventional techniques have inherent limitations in terms of analytical sensitivity and portability in the diagnosis of drug-resistant bacteria. The specificity of phages to the host bacteria has been refined over billions of years of arms-race evolution. By endowing phages with the adjustable optical, electrical, and catalytic properties afforded by nanotechnology, hybrid phage sensing systems can achieve exceptionally high specificity and signal amplification. Tools from synthetic biology enable programmable phages to detect pathogens and deliver targeted therapies. Additionally, nanotechnology significantly lowers the detection thresholds while allowing for multiplexed, real-time analysis in complex matrices. The integration of synthetic biology and nanotechnology in hybrid phage sensing systems signifies a major advancement in the battle against AMR, providing scalable and portable diagnostics that render precision healthcare accessible on a global scale. Despite their promise, challenges, including phage-bacterial coevolutionary resistance, persist. This review explores the transformative potential of hybrid phage systems, bioengineered phages empowered with nanotechnology, as next-generation solutions for bacterial sensing, and discusses future directions.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Automated cell-free synthesis of a bacteriocin fold</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43225146/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.3389/fbioe.2026.1989698</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Cell-Free &amp; Tools</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Front Bioeng Biotechnol (2026-12-22)</p>
-        <p>Antimicrobial agents targeting bacterial membranes attract increasing interest as alternatives to conventional antibiotics. Amongst many, single polypeptide chain bacteriocins occupy a particular niche. These are evolutionarily conserved small proteins secreted by bacteria to outcompete other bacteria. Such proteins are ribosome-synthesized but leaderless, which means they mature to elicit folding-dependent antimicrobial effects straight after translation. Despite the potential these bacteriocins demonstrate for antimicrobial treatments their production in living cells remains ineffective. Here we probe the cell-free synthesis of an archetypal bacteriocin fold using an automated transcription-translation system. Cell-free synthesis has no a-priori constraints on protein folding allowing to evaluate the production of this type of bacteriocins against applicable metrics of identity, purity, yield, folding content and antibacterial activity-a characterization feat that remains challenging for cell-based platforms and overlooked for cell-free systems.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] A synthetic REF-like peptide improves the regeneration efficiency for CRISPR/Cas9 multiplex gene editing in perennial ryegrass</title>
-      <link>https://doi.org/10.1093/plphys/kiag944</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1093/plphys/kiag944</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Plant Physiol (2026-12-22)</p>
-        <p></p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Powering cell-free biomanufacturing with light</title>
-      <link>https://doi.org/10.1016/j.tibtech.2026.11.023</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.tibtech.2026.11.023</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Metabolic Engineering</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> Trends Biotechnol (2026-12-21)</p>
-        <p>Cell-free biomanufacturing uses enzymes outside living cells to make useful products but requires reliable supplies of energy and reducing power. Light offers a controllable way to meet these needs. Recent advances have enabled coordinated ATP and NAD(P)H supply, more selective cofactor regeneration, and longer-lasting energy modules that support product synthesis. This review examines when these advances benefit manufacturing, focusing on matching energy supply to pathway needs and weighing product output against material and energy inputs. We compare biological, artificial, and hybrid systems and discuss their practical limitations. This perspective guides choices among light-powered energy supply, combined regeneration strategies, and pathways redesigned to require less energy.</p>
+        <p><em>Ligand-Mimetic De Novo Protein Binders Recapitulate Native Immune Receptor Recognition and Signaling</em></p>
+        <p>면역 시냅스 내 T세포 활성화를 조절하는 CD28 및 LFA-1 수용체를 표적으로, 딥러닝과 합리적 인터페이스 설계를 결합해 친화도 조절이 가능한 de novo 단백질 바인더를 개발한 연구입니다. 개발된 CD28 바인더는 천연 리간드와 유사한 친화도로 리포터 세포를 활성화했으며, LFA-1 바인더는 천연 상호작용에 필수적인 마그네슘 이온(Mg2+) 없이도 ICAM-1 결합 부위에 결합했습니다. 이는 단단하고 작은 de novo 나선형 단백질이 유연한 루프 기반의 기존 항체나 천연 리간드의 기능적 인식을 대체할 수 있음을 입증합니다.</p>
+        <p><strong>Why it matters:</strong> AI 기반 de novo 단백질 설계가 단순 결합을 넘어 복잡한 면역 수용체 신호전달까지 모방할 수 있음을 보여줍니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -142,62 +36,30 @@
       ]]></description>
     </item>
     <item>
-      <title>[논문] Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)</title>
+      <title>[논문] 시험관 내 진정한 방향성 진화를 위한 자기 기반 초고속 스크리닝 플랫폼(GENie)</title>
       <link>https://doi.org/10.1002/anie.2818500</link>
       <guid isPermaLink="false">2026-12-23:doi:10.1002/anie.2818500</guid>
       <pubDate>Sun, 20 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
+      <category>Metabolic Engineering</category>
       <description><![CDATA[
         <p><strong>출처:</strong> Angew Chem Int Ed Engl (2026-12-20)</p>
-        <p>Directed evolution has been constrained by complex screening hardware and labor-intensive workflows. Here, we report a magnetic ultrahigh-throughput screening (uHTS) platform that enables genuine test tube screening using His 6 -tagged peptide-functionalized iron oxide nanoparticles (SPIONs) and Fe 3 + -deposited E. coli cells to establish a phenotype-genotype linkage, thereby decoupling uHTS from specialized instrumentation and democratizing directed evolution. The platform enables parallel screening with a throughput exceeding 10 7 events s -1 via simple magnetic separation. Using galactose oxidase as a model, we identified variants with up to a 26-fold increase in catalytic efficiency. Extensions to D-amino acid oxidase and alcohol oxidase yielded variants with 3.5- and 26-fold improvements over their respective parental enzymes after a single round of screening. By converting enzymatic activity into a magnetically capturable property, this strategy provides a simple and scalable alternative to conventional uHTS platforms, enabling rapid engineering of H 2 O 2 -generating enzymes.</p>
+        <p><em>Magnetic Ultra-High-Throughput Screening for Genuine Directed Evolution in a Test Tube (GENie)</em></p>
+        <p>복잡한 하드웨어 없이 시험관 내에서 방향성 진화를 수행할 수 있는 자기 기반 초고속 스크리닝(uHTS) 플랫폼 &#39;GENie&#39;를 개발한 연구입니다. His6 태그 펩타이드 기능화 산화철 나노입자(SPIONs)와 Fe3+가 침착된 대장균 세포를 이용해 표현형-유전자형 연결을 구축함으로써, 단순 자기 분리만으로 초당 10^7개 이상의 변이체를 병렬 스크리닝할 수 있습니다. 이를 갈락토스 산화효소 등에 적용해 단 1회의 스크리닝만으로 촉매 효율이 최대 26배 향상된 변이체를 발굴했습니다.</p>
+        <p><strong>Why it matters:</strong> 고가 장비 없이도 초고속 효소 진화가 가능해져 방향성 진화 연구의 접근성과 확장성을 크게 높였습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
       ]]></description>
     </item>
     <item>
-      <title>[논문] An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning</title>
+      <title>[논문] 대장균(E. coli)에서 자가 조직화 공간 패턴 형성을 위한 다단계 분화 프로그램 설계</title>
       <link>https://pubmed.ncbi.nlm.nih.gov/43226196/</link>
       <guid isPermaLink="false">2026-12-23:doi:10.7554/elife.110624</guid>
       <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
       <category>Genome &amp; CRISPR</category>
       <description><![CDATA[
         <p><strong>출처:</strong> PubMed · Elife (2026-12-22)</p>
-        <p>In nature, complex multicellular structures originate from individual cells containing all essential information for differentiation, patterning, and morphogenesis. Synthetic biology enables a bottom-up approach to study these processes by engineering and combining individual modules to progressively increase the system&#39;s complexity. Here, we engineered a multi-step program mimicking cell differentiation in the model prokaryote Escherichia coli. Starting from genetically identical cells and without providing any external positional information, we generated autonomous spatial patterns of colonies on a solid surface. We first employed a toggle switch to break population homogeneity (symmetry breaking), stochastically differentiating cells into two subpopulations: senders and receivers. Next, we activated expression of a third reporter in receiver colonies located in close proximity to sender colonies via quorum sensing (QS) based communication (paracrine signalling). Finally, we mimic maturation of the newly emerged population by expressing a fourth reporter via an orthogonal, self-activating, QS signal (autocrine signalling). The diversity of spatial patterns generated by this multi-step program was accurately captured by simulations of a corresponding mathematical model. Together, these results demonstrate that multi-step differentiation programs can be engineered in unicellular bacteria to drive fully self-organized spatial pattern formation.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Programmable MYB Hubs: Engineering Drivers of Plant Adaptability</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43224913/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.xplc.2026.102263</guid>
-      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Genome &amp; CRISPR</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · Plant Commun (2026-12-22)</p>
-        <p>MYB transcription factors are master regulators of plant metabolism and development. Emerging evidence now redefines them as central processing hubs that integrate environmental, hormonal, and developmental signals into coherent adaptive responses. Systems-level analyses reveal their topological prominence within gene regulatory networks, while evolutionary studies show that lineage-specific expansions, particularly of the R2R3-MYB subfamily under positive selection, have furnished plants with versatile adaptation toolkits. This integrative capacity is rooted in a modular protein architecture that enables dynamic, context-dependent interactions with diverse partners, rewiring transcriptional outputs. Critically, we chart a direct path from mechanism to application by embedding the DBTL (Design-Build-Test-Learn) engineering cycle into MYB reprogramming: domain-swapped synthetic MYBs, inducible gene circuits, CRISPRa/i-mediated modulation, base editing, and AI-guided design to collectively supersede simple overexpression strategies, enabling programmable control of complex agronomic traits. By reframing MYBs as programmable cellular hubs within an iterative DBTL framework, we unveil new paradigms for developing climate-resilient and nutritionally enhanced crops, forging a direct link between molecular discovery and transformative biotechnology.</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Advances in recombinant elastin for high-elasticity soft tissue engineering</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43224446/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1186/s12951-026-05131-5</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Therapeutics &amp; Bio-App</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Nanobiotechnology (2026-12-21)</p>
-        <p>Elastin is a vital extracellular matrix protein that plays a central role in maintaining tissue elasticity and function in the skin, blood vessels, lungs, and other connective tissues. Owing to its unique biological properties, elastin has attracted increasing attention for biomedical and regenerative applications. However, the widespread biomedical application of native elastin is severely limited by difficulties in extraction, limited availability, and potential immunogenicity. In recent years, recombinant elastin has been developed through synthetic biology. As a novel biomaterial, recombinant elastin enables tunable structures and properties through sequence design and shows distinct advantages in soft tissue engineering materials. Although previous reviews have discussed recombinant elastin and elastin-like biomaterials, an integrated analysis linking molecular design, fabrication strategies, mechanical performance, and tissue-specific regeneration in highly elastic soft tissues remains limited. This review summarizes the properties, expression systems, and purification methods of recombinant elastin. It also highlights recent advances in the fabrication of multiscale scaffolds using cross-linking, electrospinning, self-assembly, and 3D bioprinting, as well as their applications in cardiovascular tissue engineering, skin repair, and lung tissue engineering. Future research should focus on the coordinated advancement of material design, fabrication processes, and clinical translation to promote the transition of recombinant elastin from experimental materials to applicable systems for complex soft tissue repair. Overall, recombinant elastin provides a promising material basis with tunable properties and good biocompatibility for high-elasticity soft tissue…</p>
-        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
-      ]]></description>
-    </item>
-    <item>
-      <title>[논문] Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA</title>
-      <link>https://pubmed.ncbi.nlm.nih.gov/43222641/</link>
-      <guid isPermaLink="false">2026-12-23:doi:10.1021/jacs.6c04842</guid>
-      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
-      <category>Protein &amp; Bio-AI</category>
-      <description><![CDATA[
-        <p><strong>출처:</strong> PubMed · J Am Chem Soc (2026-12-21)</p>
-        <p>Multidrug efflux pumps transport antibiotics across the cellular membrane resulting in resistance conferred to the host organism. Efflux pump inhibitors (EPIs) potentiate the efficacy of antibiotics by blocking efflux and hold promise as adjuvant therapeutics in the fight against multidrug resistant bacteria. In this work, we aimed to create and identify miniprotein EPIs using computational protein design and an Escherichia coli coexpression assay to screen inhibition in cells. We used Staphylococcus aureus NorA as a model efflux transporter since it confers antibiotic resistance in several pathogenic strains. Starting from a focused library of 86 members, we identified miniproteins that displayed growth inhibition in an E. coli coexpression assay. Our most promising inhibitor I-23 was validated by solving a cryo-EM structure of the miniprotein in complex with NorA, which stabilized the transporter in the outward-open conformation. I-23 has a ferredoxin-like fold with one β-hairpin inserted into the substrate binding pocket of NorA and other parts of the globular fold occupying the shallow pocket and making extensive intermolecular contacts with NorA. An arginine residue on the hairpin loop was positioned near an anionic patch required for NorA antibiotic efflux. While I-23 did not display inhibition as an antibiotic adjuvant in S. aureus, the structural motifs identified in this work can be used to explore the molecular properties of peptidoglycan penetration; full realization of the therapeutic potential of the designed miniprotein inhibitors will require determining the principles for facilitating passage of ∼7 to 8 kDa miniproteins across the peptidoglycan bacterial cell wall.</p>
+        <p><em>An engineered multi-step differentiation program in Escherichia coli for self-organized spatial patterning</em></p>
+        <p>단세포 원핵생물인 대장균에 다단계 세포 분화 프로그램을 공학적으로 도입해 외부 위치 정보 없이도 고체 표면에서 자율적 공간 패턴을 형성하게 한 연구입니다. 토글 스위치를 이용해 유전적으로 동일한 세포 집단을 송신자(sender)와 수신자(receiver)로 대칭 파괴(symmetry breaking)한 뒤, 정족수 감지(QS) 기반의 측분비(paracrine) 및 직교적 자가분비(autocrine) 신호전달을 순차적으로 연결해 4가지 리포터 발현 패턴을 구현했습니다. 수학적 모델 시뮬레이션으로도 이러한 다단계 공간 패턴의 다양성을 정확히 재현했습니다.</p>
+        <p><strong>Why it matters:</strong> 합성생물학적 유전자 회로를 통해 단세포 미생물에서 다세포 발생 과정의 핵심인 자가 조직화 및 분화 패턴을 상향식으로 구현했습니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -286,6 +148,118 @@
       ]]></description>
     </item>
     <item>
+      <title>[논문] 고형암 CAR-T 세포 적합성 향상을 위한 다중 염기·프라임 편집(Multiplexed Base and Prime Editing)의 최신 동향</title>
+      <link>https://doi.org/10.1080/1750743x.2026.2780529</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1080/1750743x.2026.2780529</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Immunotherapy (2026-12-21)</p>
+        <p><em>Beyond the cut: multiplexed base and prime editing as the new frontier for CAR-T fitness in solid tumors</em></p>
+        <p>고형암 대상 CAR-T 세포 치료제의 한계를 극복하기 위해 이중가닥 절단(DSB) 없는 정밀 유전자 편집 기술인 염기 편집(base editing), 프라임 편집(prime editing), PASSIGE 플랫폼의 적용 가능성을 검토한 리뷰 논문입니다. 저면역원성, 면역관문·탈진 저항성, 대사 적합성 등 세 가지 측면에서 유전독성과 전달 효율, 임상 성숙도(BE-CAR7, BEAM-201 등)를 비교 분석했습니다. 다만 탈아미노화 부산물이나 인델(indel) 등 유전적 위험이 완전히 제거되지는 않아, 세 가지 적합성을 모두 통합한 고형암 임상 제품은 아직 부재함을 지적합니다.</p>
+        <p><strong>Why it matters:</strong> 다중 유전자 편집 시 DSB로 인한 유전독성 부담을 줄이면서 차세대 세포 치료제의 기능을 고도화하는 전략적 기준을 제시합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 심혈관 질환 치료 전략으로서의 CRISPR 기반 유전자 편집: 성과, 과제 및 향후 방향</title>
+      <link>https://doi.org/10.1016/j.jjcc.2026.12.008</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.jjcc.2026.12.008</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> J Cardiol (2026-12-21)</p>
+        <p><em>CRISPR-based gene editing as a therapeutic strategy for cardiovascular diseases: Progress, challenges, and future directions</em></p>
+        <p>유전성 심근병증, 채널병증, 이상지질혈증 등 기존 약물로 근본적 치료가 어려웠던 심혈관 질환을 대상으로 한 CRISPR 기반 유전자 편집 기술의 임상적 진전을 다룬 리뷰입니다. 아데닌 염기 편집을 통한 마우스 심근병증 예방과 이중 AAV 벡터 기반 프라임 편집을 활용한 인간 iPSC 유래 심근세포 교정 사례를 조명했습니다. 또한 지질나노입자(LNP), 공학 바이러스유사입자(eVLP) 등 오프타겟 및 면역원성 위험을 낮추는 차세대 전달 플랫폼의 중요성을 강조합니다.</p>
+        <p><strong>Why it matters:</strong> 심혈관 유전 질환 치료를 위한 정밀 편집기와 비바이러스성 전달체의 결합 동향을 파악할 수 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 지속 가능한 유전자 편집 치료제 중개 생태계 구축: 유럽 COST Action GenE-HumDi 관점</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43224051/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1038/s44321-026-00562-x</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Industry &amp; Policy</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · EMBO Mol Med (2026-12-21)</p>
+        <p><em>Building a sustainable translational ecosystem for genome editing therapies: a perspective from the European COST Action GenE-HumDi</em></p>
+        <p>550명 이상의 과학, 임상, 규제, 산업계 전문가가 참여한 유럽 COST Action GenE-HumDi 네트워크의 경험을 바탕으로 유전자 편집 치료제의 임상 중개 장벽과 해결 로드맵을 제시한 전망(Perspective) 논문입니다. 기술적 정밀도와 전달 효율 개선뿐만 아니라 조화된 안전성 평가·규제 프레임워크, 확장 가능한 제조 인프라, 환자의 형평성 있는 접근성 확보가 필수적임을 역설합니다. 국제 협력과 표준 공유를 통한 지속 가능한 중개 생태계 구축이 향후 글로벌 경쟁력의 핵심임을 강조합니다.</p>
+        <p><strong>Why it matters:</strong> 유전자 편집 기술의 상용화를 위해 기술 개발을 넘어 규제·제조·국제 표준화가 어떻게 통합되어야 하는지 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 염증성 장질환(IBD) 치료를 위한 공학 프로바이오틱스: 설계 원리와 임상 중개 과제</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43225550/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.3389/fmicb.2026.2016935</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Front Microbiol (2026-12-22)</p>
+        <p><em>Engineering probiotics for inflammatory bowel disease: design principles and translational challenges</em></p>
+        <p>염증성 장질환(IBD) 치료를 위해 체내 염증 신호를 감지하고 치료 물질을 현장에서 분비하는 프로그램 가능한 생균 치료제(living therapeutics) 설계 원리를 분석한 리뷰입니다. 대표적 섀시 균주인 E. coli Nissle 1917(EcN)을 중심으로 CRISPR 편집과 세포 표면 공학을 통한 섀시, 센싱, 이펙터 모듈의 통합 전략을 다뤘습니다. 생체 내(in vivo) 성능은 모듈 간 조화에 달려 있으며, 프로모터 세기와 피드백 회로를 정밀 튜닝하는 연구가 전임상 단계에서 활발히 진행 중임을 정리했습니다.</p>
+        <p><strong>Why it matters:</strong> 미생물 기반 생균 치료제의 임상 적용을 위한 유전자 회로 설계 및 섀시 최적화의 핵심 과제를 조망합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 생촉매를 위한 유전체 효소학(Genomic Enzymology): 서열, 구조, AI가 바꾸는 효소 발굴</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43222916/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.cbpa.2026.102843</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Curr Opin Chem Biol (2026-12-21)</p>
+        <p><em>Genomic enzymology for biocatalysis: How sequence, structure, and AI are reshaping enzyme discovery</em></p>
+        <p>예측된 단백질 서열과 실험적으로 규명된 효소 간의 격차를 줄이기 위해 서열 유사성 네트워크, 유전체 이웃 분석에 AI(구조 기반 클러스터링, 단백질 언어 모델 임베딩)를 결합한 유전체 효소학의 최신 발전을 리뷰했습니다. &#39;예측 후 검증(predict, then prove)&#39; 패러다임을 통해 기존에 알려지지 않았던 효소 기능과 비천연(new-to-nature) 반응성을 발굴한 사례를 소개합니다. 향후 검증 표준화와 통합 발굴 플랫폼으로의 전환이 산업적 중개의 핵심 과제로 꼽혔습니다.</p>
+        <p><strong>Why it matters:</strong> 단백질 언어 모델과 유전체 맥락 분석의 결합이 산업용 생촉매 발굴 속도를 어떻게 가속화하는지 잘 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 하이브리드 파지 시스템을 이용한 박테리아 센싱: 차세대 진단을 위한 합성생물학과 나노기술의 융합</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43226023/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1039/d6cs01335j</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Chem Soc Rev (2026-12-22)</p>
+        <p><em>Bacterial sensing with hybrid phage systems: merging synthetic biology and nanotechnology for next-generation diagnostics</em></p>
+        <p>항생제 내성(AMR) 위기 대응을 위해 박테리오파지의 높은 숙주 특이성과 나노기술의 광학·전기·촉매적 신호 증폭 특성을 결합한 하이브리드 파지 센싱 시스템을 다룬 리뷰입니다. 합성생물학 도구를 통해 파지를 프로그램하여 병원균을 탐지하고 표적 치료를 전달하며, 나노기술로 복합 시료 내 실시간 다중 분석 및 검출 한계 저감을 달성했습니다. 파지와 박테리아 간의 공진화적 내성이라는 과제가 남아있으나, 휴대 가능하고 확장성 높은 차세대 진단 플랫폼으로 주목받고 있습니다.</p>
+        <p><strong>Why it matters:</strong> 합성생물학과 나노기술의 융합이 항생제 내성균의 신속·정밀 현장 진단에 새로운 해법을 제시합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 박테리오신 폴드(Bacteriocin Fold)의 자동화된 무세포(Cell-Free) 합성</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43225146/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.3389/fbioe.2026.1989698</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cell-Free &amp; Tools</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Front Bioeng Biotechnol (2026-12-22)</p>
+        <p><em>Automated cell-free synthesis of a bacteriocin fold</em></p>
+        <p>기존 항생제의 대안으로 주목받는 단일 폴리펩타이드 사슬 박테리오신(리더 서열 없이 번역 직후 접힘에 의해 항균 활성을 띠는 소형 단백질)은 살아있는 세포 내 생산이 비효율적이라는 한계가 있었습니다. 연구진은 자동화된 전사-번역 무세포(cell-free) 합성 시스템을 이용해 전형적인 박테리오신 폴드를 생산하고, 순도·수율·접힘 상태·항균 활성을 정량적으로 평가했습니다. 세포 기반 플랫폼의 접힘 제약을 우회하여 난발현 항균 단백질의 특성을 규명할 수 있는 유효한 대안을 제시했습니다.</p>
+        <p><strong>Why it matters:</strong> 세포 독성이나 접힘 문제로 생산이 어려운 항균 펩타이드·단백질의 신속한 스크리닝 및 생산에 무세포 시스템이 유용함을 입증했습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 빛으로 구동하는 무세포 바이오제조(Cell-Free Biomanufacturing)</title>
+      <link>https://doi.org/10.1016/j.tibtech.2026.11.023</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.tibtech.2026.11.023</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Cell-Free &amp; Tools</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Trends Biotechnol (2026-12-21)</p>
+        <p><em>Powering cell-free biomanufacturing with light</em></p>
+        <p>살아있는 세포 밖에서 효소를 이용해 유용 물질을 생산하는 무세포 바이오제조에서 필수적인 에너지(ATP)와 환원력(NAD(P)H)을 빛으로 제어해 공급하는 최신 기술을 조망한 리뷰입니다. 선택적 보조인자 재생, 장기 지속형 에너지 모듈의 발전상을 생물학적·인공적·하이브리드 시스템으로 나누어 비교했습니다. 또한 에너지 요구량을 낮추도록 대사 경로를 재설계하는 전략과 물질·에너지 투입 대비 생산 효율을 따지는 실용적 가이드라인을 제시합니다.</p>
+        <p><strong>Why it matters:</strong> 무세포 바이오제조의 최대 병목 중 하나인 고비용 보조인자 재생 문제를 광에너지 기반으로 해결하는 설계 지침을 제공합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
       <title>[뉴스] 유럽 전문가들, 12개월 내 AI 바이오제조 로드맵 수립 촉구</title>
       <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNWnl1YS1XMHdZdF9oOXNsR202eHhURWJrejBzNUdaTHZmUVNhT3Uyck1QM0pwRTJRcGVHdHRpbU5SNVRMa3ZGbVVYZ1ZfcHptbVY3Q1p6MG1pM01QeThnU09EMVBWb2JIWVVRYzJYMW1WNVZScGc5c1NuazhyVU5mWXJXOA?oc=5</link>
       <guid isPermaLink="false">2026-12-23:url:54390dcd3ad27e</guid>
@@ -296,6 +270,48 @@
         <p><em>European Experts Urge AI Biomanufacturing Roadmap in 12 Months</em></p>
         <p>유럽의 전문가들이 향후 12개월 이내에 AI 기반 바이오제조(AI Biomanufacturing) 로드맵을 수립할 것을 촉구했습니다. 바이오 산업의 경쟁력 강화를 위해 인공지능과 바이오제조의 융합 전략이 시급하다는 정책적 제언입니다.</p>
         <p><strong>Why it matters:</strong> 유럽 지역의 AI-바이오 융합 정책 방향과 산업 육성 타임라인을 가늠할 수 있는 소식입니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 프로그램 가능한 MYB 허브: 식물 적응성 공학의 핵심 동력</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43224913/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1016/j.xplc.2026.102263</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · Plant Commun (2026-12-22)</p>
+        <p><em>Programmable MYB Hubs: Engineering Drivers of Plant Adaptability</em></p>
+        <p>식물 대사와 발달의 마스터 조절자인 MYB 전사인자를 환경·호르몬·발달 신호를 통합하는 중앙 처리 허브로 재정의하고, 이를 DBTL(Design-Build-Test-Learn) 공학 주기에 접목한 리뷰입니다. 단순 과발현 전략을 넘어 도메인 치환 합성 MYB, 유도성 유전자 회로, CRISPRa/i 조절, 염기 편집 및 AI 기반 설계를 결합해 복합적인 농업 형질을 정밀 제어하는 로드맵을 제시했습니다. 이를 통해 기후 탄력성 및 영양 강화 작물 개발을 위한 분자적 발견과 생명공학 응용을 직접 연결합니다.</p>
+        <p><strong>Why it matters:</strong> 식물 전사인자 네트워크를 DBTL 기반 합성생물학 프레임워크로 재설계하여 기후 대응 작물을 개발하는 전략을 제시합니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 고탄성 연조직 공학을 위한 재조합 엘라스틴(Recombinant Elastin)의 최신 발전</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43224446/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1186/s12951-026-05131-5</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Therapeutics &amp; Bio-App</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · J Nanobiotechnology (2026-12-21)</p>
+        <p><em>Advances in recombinant elastin for high-elasticity soft tissue engineering</em></p>
+        <p>추출의 어려움과 면역원성으로 한계가 있던 천연 엘라스틴을 대체하기 위해 합성생물학으로 개발된 재조합 엘라스틴의 분자 설계, 발현 시스템, 정제 방법 및 조직공학 응용을 종합적으로 고찰한 리뷰입니다. 서열 설계를 통해 구조와 물성을 정밀하게 제어할 수 있으며, 가교 결합, 전기방사, 자가조립, 3D 바이오프린팅을 통해 다중 스케일 지지체로 제작되고 있습니다. 심혈관, 피부 재생, 폐 조직공학 등 고탄성 연조직 재생 분야에서의 활용 가능성과 향후 과제를 정리했습니다.</p>
+        <p><strong>Why it matters:</strong> 서열 기반 물성 제어가 가능한 재조합 엘라스틴이 차세대 고탄성 바이오소재 및 3D 바이오프린팅 잉크로 주목받고 있음을 보여줍니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 황색포도상구균 유출 수송체 NorA를 표적하는 미니단백질(Miniprotein) 억제제</title>
+      <link>https://pubmed.ncbi.nlm.nih.gov/43222641/</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1021/jacs.6c04842</guid>
+      <pubDate>Mon, 21 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Protein &amp; Bio-AI</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> PubMed · J Am Chem Soc (2026-12-21)</p>
+        <p><em>Miniprotein Inhibitors of the Staphylococcus aureus Efflux Transporter NorA</em></p>
+        <p>다제내성균의 항생제 내성을 유발하는 유출 펌프(NorA)를 차단하기 위해 컴퓨터 단백질 설계와 대장균 공동발현 스크리닝을 결합하여 미니단백질 억제제를 발굴한 연구입니다. 86개 라이브러리에서 선별된 유망 억제제 I-23과 NorA 복합체의 초저온 전자현미경(cryo-EM) 구조를 규명한 결과, I-23이 NorA를 외부 열림(outward-open) 상태로 안정화하며 기질 결합 포켓에 삽입되는 기전을 확인했습니다. 비록 실제 황색포도상구균(S. aureus)에서 항생제 보조제로서의 억제 효능은 나타나지 않았으나, 향후 유출 펌프 억제제 설계에 중요한 구조적 모티프를 제공합니다.</p>
+        <p><strong>Why it matters:</strong> 컴퓨터 단백질 설계와 구조 생물학을 결합해 막단백질 약물 유출 펌프의 특정 입체구조를 포착·차단하는 새로운 항생제 보조제 개발 접근법을 제시합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
       ]]></description>
     </item>
@@ -506,6 +522,20 @@
         <p><em>STAT+: AbbVie licenses obesity drug from Chinese company</em></p>
         <p>글로벌 제약사 애브비(AbbVie)가 중국 광둥 레이노벤트 바이오텍(Guangdong Raynovent Biotech)으로부터 GLP-1/GIP 이중 표적 비만 치료제 후보물질을 도입했습니다. 이는 최근 글로벌 빅파마들이 중국 바이오텍에서 차세대 비만 치료제 파이프라인을 확보하려는 흐름의 일환입니다.</p>
         <p><strong>Why it matters:</strong> GLP-1/GIP 등 펩타이드 기반 대사질환 치료제 시장의 경쟁이 치열해지면서 차세대 단백질·펩타이드 설계 및 생산 기술 수요도 함께 커지고 있습니다.</p>
+        <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
+      ]]></description>
+    </item>
+    <item>
+      <title>[논문] 다년생 라이그래스(Perennial Ryegrass)의 CRISPR/Cas9 다중 유전자 편집에서 재분화 효율을 높이는 합성 REF 유사 펩타이드</title>
+      <link>https://doi.org/10.1093/plphys/kiag944</link>
+      <guid isPermaLink="false">2026-12-23:doi:10.1093/plphys/kiag944</guid>
+      <pubDate>Tue, 22 Dec 2026 00:00:00 +0000</pubDate>
+      <category>Genome &amp; CRISPR</category>
+      <description><![CDATA[
+        <p><strong>출처:</strong> Plant Physiol (2026-12-22)</p>
+        <p><em>A synthetic REF-like peptide improves the regeneration efficiency for CRISPR/Cas9 multiplex gene editing in perennial ryegrass</em></p>
+        <p>Plant Physiology에 게재된 이 연구는 다년생 라이그래스를 대상으로 CRISPR/Cas9 다중 유전자 편집을 수행할 때 합성 REF 유사 펩타이드(synthetic REF-like peptide)를 적용하여 식물체 재분화 효율을 개선한 성과를 보고합니다.</p>
+        <p><strong>Why it matters:</strong> 형질전환과 재분화가 까다로운 화본과 작물의 다중 유전자 편집 효율을 높이는 실용적 도구를 제공합니다.</p>
         <p><a href="https://kfri-cjw.github.io/synbio-daily/archive/2026-12-23.html">SynBio Daily 2026-12-23 브리핑에서 보기</a></p>
       ]]></description>
     </item>

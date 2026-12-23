@@ -1,27 +1,27 @@
 {
   "date": "2026-12-23",
-  "generated_at": "2026-12-23T07:02:52+09:00",
+  "generated_at": "2026-12-23T10:24:02+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "CRISPR 및 유전자 편집 치료제 분야에서는 고형암 CAR-T 효능 개선을 위한 다중 염기·프라임 편집부터 심혈관 질환 치료 전략, 임상 번역을 위한 지속 가능한 생태계 구축까지 임상 적용 확대가 가속화되고 있습니다.",
-    "AI 기반 전원자 단백질 설계(SARP), 삼중 하이브리드 생합성 유전자 클러스터 발굴, 전기촉매 통합 미생물 식품 생산 등 바이오AI와 대사공학의 결합이 지속 가능한 바이오제조의 영역을 넓히고 있습니다.",
-    "산업계에서는 길리어드의 다발성 골수종 CAR-T 치료제 FDA 승인, Antheia의 합성생물학 기반 의약품 원료 생산 완료, Veminsyn의 AI 바이오제조 투자 유치 등 상업화 및 공급망 내재화 성과가 두드러졌습니다."
+    "AI 기반 단백질 설계(SARP, de novo 면역 수용체 바인더)와 초고속 방향성 진화(GENie) 등 차세대 바이오분자 발굴 및 최적화 기술이 빠르게 고도화되고 있습니다.",
+    "길리어드의 다발성 골수종 CAR-T 치료제 'Zenddmya'의 FDA 승인과 고형암 대상 다중 염기·프라임 편집 연구 등 세포·유전자 치료제의 임상적 진전이 두드러집니다.",
+    "Veminsyn의 2,980만 달러 투자 유치, Antheia의 미국 내 의약품 원료(API) 생산 완료, 유럽의 AI 바이오제조 로드맵 촉구 등 합성생물학 기반 바이오제조의 산업화와 정책적 지원이 가속화되고 있습니다."
   ],
   "top_picks": [
     {
-      "item_id": "doi:10.1080/1750743x.2026.2780529",
-      "title": "Beyond the cut: multiplexed base and prime editing as the new frontier for CAR-T fitness in solid tumors",
-      "reason": "고형암 CAR-T 치료의 한계를 극복하기 위해 다중 염기 편집과 프라임 편집을 결합한 차세대 세포치료제 공학 전략을 심도 있게 다룬 핵심 논문입니다."
+      "item_id": "doi:10.1002/anie.2818500",
+      "title": "시험관 내 진정한 방향성 진화를 위한 자기 기반 초고속 스크리닝 플랫폼(GENie)",
+      "reason": "복잡한 장비 없이 단순 자기 분리만으로 초당 1,000만 개 이상의 변이체를 스크리닝해 단 1회 만에 촉매 효율을 최대 26배 높인 혁신적인 시험관 내 방향성 진화 플랫폼을 제시했습니다."
+    },
+    {
+      "item_id": "doi:10.1021/acs.nanolett.6c04434",
+      "title": "리간드 모방 De Novo 단백질 바인더를 통한 천연 면역 수용체 인식 및 신호전달 재현",
+      "reason": "딥러닝 기반 de novo 단백질 설계를 통해 천연 리간드나 항체를 대체하여 T세포 면역 수용체(CD28, LFA-1)의 신호전달을 정밀하게 재현할 수 있음을 입증했습니다."
     },
     {
       "item_id": "url:96935e4634f0dd",
       "title": "FDA, 길리어드 다발성 골수종 세포치료제 'Zenddmya' 승인",
-      "reason": "길리어드의 다발성 골수종 CAR-T 세포치료제 'Zenddmya'가 FDA 승인을 획득하며 세포치료제 시장의 본격적인 경쟁 구도 재편을 알리는 주요 소식입니다."
-    },
-    {
-      "item_id": "url:6d63a781cb731d",
-      "title": "Antheia, 미국 내 핵심 의약품 원료 3종 생산 완료",
-      "reason": "합성생물학 기반 미생물 발효 공정을 통해 미국 내 핵심 의약품 원료 3종 생산을 완료하며 바이오제조의 실질적인 공급망 안정화 가능성을 입증했습니다."
+      "reason": "길리어드의 다발성 골수종 CAR-T 세포치료제 'Zenddmya'가 미국 FDA 승인을 획득하며 세포치료제 시장의 본격적인 경쟁과 상용화 확대를 알렸습니다."
     }
   ],
   "overview_fallback": false,
@@ -47,17 +47,18 @@
         "car-t",
         "cell therapy"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "고형암 CAR-T 세포 적합성 향상을 위한 다중 염기·프라임 편집(Multiplexed Base and Prime Editing)의 최신 동향",
+      "ko_summary": "고형암 대상 CAR-T 세포 치료제의 한계를 극복하기 위해 이중가닥 절단(DSB) 없는 정밀 유전자 편집 기술인 염기 편집(base editing), 프라임 편집(prime editing), PASSIGE 플랫폼의 적용 가능성을 검토한 리뷰 논문입니다. 저면역원성, 면역관문·탈진 저항성, 대사 적합성 등 세 가지 측면에서 유전독성과 전달 효율, 임상 성숙도(BE-CAR7, BEAM-201 등)를 비교 분석했습니다. 다만 탈아미노화 부산물이나 인델(indel) 등 유전적 위험이 완전히 제거되지는 않아, 세 가지 적합성을 모두 통합한 고형암 임상 제품은 아직 부재함을 지적합니다.",
+      "why_it_matters": "다중 유전자 편집 시 DSB로 인한 유전독성 부담을 줄이면서 차세대 세포 치료제의 기능을 고도화하는 전략적 기준을 제시합니다.",
       "category": "genome-crispr",
       "tags": [
-        "base editing",
-        "prime editing",
-        "crispr"
+        "CAR-T",
+        "Base Editing",
+        "Prime Editing",
+        "Multiplexed Editing"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.jjcc.2026.12.008",
@@ -76,17 +77,18 @@
         "crispr",
         "gene editing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "심혈관 질환 치료 전략으로서의 CRISPR 기반 유전자 편집: 성과, 과제 및 향후 방향",
+      "ko_summary": "유전성 심근병증, 채널병증, 이상지질혈증 등 기존 약물로 근본적 치료가 어려웠던 심혈관 질환을 대상으로 한 CRISPR 기반 유전자 편집 기술의 임상적 진전을 다룬 리뷰입니다. 아데닌 염기 편집을 통한 마우스 심근병증 예방과 이중 AAV 벡터 기반 프라임 편집을 활용한 인간 iPSC 유래 심근세포 교정 사례를 조명했습니다. 또한 지질나노입자(LNP), 공학 바이러스유사입자(eVLP) 등 오프타겟 및 면역원성 위험을 낮추는 차세대 전달 플랫폼의 중요성을 강조합니다.",
+      "why_it_matters": "심혈관 유전 질환 치료를 위한 정밀 편집기와 비바이러스성 전달체의 결합 동향을 파악할 수 있습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "base editing",
-        "prime editing",
-        "crispr"
+        "CRISPR",
+        "Cardiovascular Disease",
+        "Base Editing",
+        "Delivery"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1038/s44321-026-00562-x",
@@ -104,17 +106,18 @@
         "prime editing",
         "crispr"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "지속 가능한 유전자 편집 치료제 중개 생태계 구축: 유럽 COST Action GenE-HumDi 관점",
+      "ko_summary": "550명 이상의 과학, 임상, 규제, 산업계 전문가가 참여한 유럽 COST Action GenE-HumDi 네트워크의 경험을 바탕으로 유전자 편집 치료제의 임상 중개 장벽과 해결 로드맵을 제시한 전망(Perspective) 논문입니다. 기술적 정밀도와 전달 효율 개선뿐만 아니라 조화된 안전성 평가·규제 프레임워크, 확장 가능한 제조 인프라, 환자의 형평성 있는 접근성 확보가 필수적임을 역설합니다. 국제 협력과 표준 공유를 통한 지속 가능한 중개 생태계 구축이 향후 글로벌 경쟁력의 핵심임을 강조합니다.",
+      "why_it_matters": "유전자 편집 기술의 상용화를 위해 기술 개발을 넘어 규제·제조·국제 표준화가 어떻게 통합되어야 하는지 보여줍니다.",
+      "category": "industry-policy",
       "tags": [
-        "base editing",
-        "prime editing",
-        "crispr"
+        "Genome Editing",
+        "Translational Ecosystem",
+        "Regulatory",
+        "GenE-HumDi"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.3389/fmicb.2026.2016935",
@@ -132,17 +135,18 @@
         "crispr",
         "chassis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "염증성 장질환(IBD) 치료를 위한 공학 프로바이오틱스: 설계 원리와 임상 중개 과제",
+      "ko_summary": "염증성 장질환(IBD) 치료를 위해 체내 염증 신호를 감지하고 치료 물질을 현장에서 분비하는 프로그램 가능한 생균 치료제(living therapeutics) 설계 원리를 분석한 리뷰입니다. 대표적 섀시 균주인 E. coli Nissle 1917(EcN)을 중심으로 CRISPR 편집과 세포 표면 공학을 통한 섀시, 센싱, 이펙터 모듈의 통합 전략을 다뤘습니다. 생체 내(in vivo) 성능은 모듈 간 조화에 달려 있으며, 프로모터 세기와 피드백 회로를 정밀 튜닝하는 연구가 전임상 단계에서 활발히 진행 중임을 정리했습니다.",
+      "why_it_matters": "미생물 기반 생균 치료제의 임상 적용을 위한 유전자 회로 설계 및 섀시 최적화의 핵심 과제를 조망합니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "synthetic biology",
-        "crispr",
-        "chassis"
+        "Probiotics",
+        "Living Therapeutics",
+        "IBD",
+        "EcN"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acs.nanolett.6c04434",
@@ -159,16 +163,18 @@
         "de novo protein",
         "protein design"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "리간드 모방 De Novo 단백질 바인더를 통한 천연 면역 수용체 인식 및 신호전달 재현",
+      "ko_summary": "면역 시냅스 내 T세포 활성화를 조절하는 CD28 및 LFA-1 수용체를 표적으로, 딥러닝과 합리적 인터페이스 설계를 결합해 친화도 조절이 가능한 de novo 단백질 바인더를 개발한 연구입니다. 개발된 CD28 바인더는 천연 리간드와 유사한 친화도로 리포터 세포를 활성화했으며, LFA-1 바인더는 천연 상호작용에 필수적인 마그네슘 이온(Mg2+) 없이도 ICAM-1 결합 부위에 결합했습니다. 이는 단단하고 작은 de novo 나선형 단백질이 유연한 루프 기반의 기존 항체나 천연 리간드의 기능적 인식을 대체할 수 있음을 입증합니다.",
+      "why_it_matters": "AI 기반 de novo 단백질 설계가 단순 결합을 넘어 복잡한 면역 수용체 신호전달까지 모방할 수 있음을 보여줍니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "de novo protein",
-        "protein design"
+        "De Novo Protein Design",
+        "Deep Learning",
+        "Immune Receptor",
+        "CD28"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.cbpa.2026.102843",
@@ -185,16 +191,18 @@
         "synthetic biology",
         "biocatalysis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "생촉매를 위한 유전체 효소학(Genomic Enzymology): 서열, 구조, AI가 바꾸는 효소 발굴",
+      "ko_summary": "예측된 단백질 서열과 실험적으로 규명된 효소 간의 격차를 줄이기 위해 서열 유사성 네트워크, 유전체 이웃 분석에 AI(구조 기반 클러스터링, 단백질 언어 모델 임베딩)를 결합한 유전체 효소학의 최신 발전을 리뷰했습니다. '예측 후 검증(predict, then prove)' 패러다임을 통해 기존에 알려지지 않았던 효소 기능과 비천연(new-to-nature) 반응성을 발굴한 사례를 소개합니다. 향후 검증 표준화와 통합 발굴 플랫폼으로의 전환이 산업적 중개의 핵심 과제로 꼽혔습니다.",
+      "why_it_matters": "단백질 언어 모델과 유전체 맥락 분석의 결합이 산업용 생촉매 발굴 속도를 어떻게 가속화하는지 잘 보여줍니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "synthetic biology",
-        "biocatalysis"
+        "Genomic Enzymology",
+        "Biocatalysis",
+        "Protein Language Model",
+        "AI"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1039/d6cs01335j",
@@ -210,15 +218,18 @@
       "matched_keywords": [
         "synthetic biology"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "하이브리드 파지 시스템을 이용한 박테리아 센싱: 차세대 진단을 위한 합성생물학과 나노기술의 융합",
+      "ko_summary": "항생제 내성(AMR) 위기 대응을 위해 박테리오파지의 높은 숙주 특이성과 나노기술의 광학·전기·촉매적 신호 증폭 특성을 결합한 하이브리드 파지 센싱 시스템을 다룬 리뷰입니다. 합성생물학 도구를 통해 파지를 프로그램하여 병원균을 탐지하고 표적 치료를 전달하며, 나노기술로 복합 시료 내 실시간 다중 분석 및 검출 한계 저감을 달성했습니다. 파지와 박테리아 간의 공진화적 내성이라는 과제가 남아있으나, 휴대 가능하고 확장성 높은 차세대 진단 플랫폼으로 주목받고 있습니다.",
+      "why_it_matters": "합성생물학과 나노기술의 융합이 항생제 내성균의 신속·정밀 현장 진단에 새로운 해법을 제시합니다.",
       "category": "therapeutics-app",
       "tags": [
-        "synthetic biology"
+        "Hybrid Phage",
+        "Biosensor",
+        "AMR",
+        "Nanotechnology"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.3389/fbioe.2026.1989698",
@@ -234,15 +245,18 @@
       "matched_keywords": [
         "cell-free synthesis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "박테리오신 폴드(Bacteriocin Fold)의 자동화된 무세포(Cell-Free) 합성",
+      "ko_summary": "기존 항생제의 대안으로 주목받는 단일 폴리펩타이드 사슬 박테리오신(리더 서열 없이 번역 직후 접힘에 의해 항균 활성을 띠는 소형 단백질)은 살아있는 세포 내 생산이 비효율적이라는 한계가 있었습니다. 연구진은 자동화된 전사-번역 무세포(cell-free) 합성 시스템을 이용해 전형적인 박테리오신 폴드를 생산하고, 순도·수율·접힘 상태·항균 활성을 정량적으로 평가했습니다. 세포 기반 플랫폼의 접힘 제약을 우회하여 난발현 항균 단백질의 특성을 규명할 수 있는 유효한 대안을 제시했습니다.",
+      "why_it_matters": "세포 독성이나 접힘 문제로 생산이 어려운 항균 펩타이드·단백질의 신속한 스크리닝 및 생산에 무세포 시스템이 유용함을 입증했습니다.",
       "category": "cell-free-tools",
       "tags": [
-        "cell-free synthesis"
+        "Cell-Free Synthesis",
+        "Bacteriocin",
+        "Automation",
+        "Antimicrobial"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1093/plphys/kiag944",
@@ -260,17 +274,18 @@
         "cas9",
         "gene editing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "다년생 라이그래스(Perennial Ryegrass)의 CRISPR/Cas9 다중 유전자 편집에서 재분화 효율을 높이는 합성 REF 유사 펩타이드",
+      "ko_summary": "Plant Physiology에 게재된 이 연구는 다년생 라이그래스를 대상으로 CRISPR/Cas9 다중 유전자 편집을 수행할 때 합성 REF 유사 펩타이드(synthetic REF-like peptide)를 적용하여 식물체 재분화 효율을 개선한 성과를 보고합니다.",
+      "why_it_matters": "형질전환과 재분화가 까다로운 화본과 작물의 다중 유전자 편집 효율을 높이는 실용적 도구를 제공합니다.",
       "category": "genome-crispr",
       "tags": [
-        "crispr",
-        "cas9",
-        "gene editing"
+        "CRISPR/Cas9",
+        "Plant Regeneration",
+        "Multiplex Editing",
+        "Peptide"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.tibtech.2026.11.023",
@@ -286,15 +301,18 @@
       "matched_keywords": [
         "biomanufacturing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "metabolic-eng",
+      "ko_title": "빛으로 구동하는 무세포 바이오제조(Cell-Free Biomanufacturing)",
+      "ko_summary": "살아있는 세포 밖에서 효소를 이용해 유용 물질을 생산하는 무세포 바이오제조에서 필수적인 에너지(ATP)와 환원력(NAD(P)H)을 빛으로 제어해 공급하는 최신 기술을 조망한 리뷰입니다. 선택적 보조인자 재생, 장기 지속형 에너지 모듈의 발전상을 생물학적·인공적·하이브리드 시스템으로 나누어 비교했습니다. 또한 에너지 요구량을 낮추도록 대사 경로를 재설계하는 전략과 물질·에너지 투입 대비 생산 효율을 따지는 실용적 가이드라인을 제시합니다.",
+      "why_it_matters": "무세포 바이오제조의 최대 병목 중 하나인 고비용 보조인자 재생 문제를 광에너지 기반으로 해결하는 설계 지침을 제공합니다.",
+      "category": "cell-free-tools",
       "tags": [
-        "biomanufacturing"
+        "Cell-Free Biomanufacturing",
+        "Light-Powered",
+        "Cofactor Regeneration",
+        "ATP"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1002/anie.2818500",
@@ -311,16 +329,18 @@
         "directed evolution",
         "e. coli"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "protein-bio-ai",
+      "ko_title": "시험관 내 진정한 방향성 진화를 위한 자기 기반 초고속 스크리닝 플랫폼(GENie)",
+      "ko_summary": "복잡한 하드웨어 없이 시험관 내에서 방향성 진화를 수행할 수 있는 자기 기반 초고속 스크리닝(uHTS) 플랫폼 'GENie'를 개발한 연구입니다. His6 태그 펩타이드 기능화 산화철 나노입자(SPIONs)와 Fe3+가 침착된 대장균 세포를 이용해 표현형-유전자형 연결을 구축함으로써, 단순 자기 분리만으로 초당 10^7개 이상의 변이체를 병렬 스크리닝할 수 있습니다. 이를 갈락토스 산화효소 등에 적용해 단 1회의 스크리닝만으로 촉매 효율이 최대 26배 향상된 변이체를 발굴했습니다.",
+      "why_it_matters": "고가 장비 없이도 초고속 효소 진화가 가능해져 방향성 진화 연구의 접근성과 확장성을 크게 높였습니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "directed evolution",
-        "e. coli"
+        "Directed Evolution",
+        "uHTS",
+        "Magnetic Screening",
+        "Enzyme Engineering"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.7554/elife.110624",
@@ -336,15 +356,18 @@
       "matched_keywords": [
         "synthetic biology"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "대장균(E. coli)에서 자가 조직화 공간 패턴 형성을 위한 다단계 분화 프로그램 설계",
+      "ko_summary": "단세포 원핵생물인 대장균에 다단계 세포 분화 프로그램을 공학적으로 도입해 외부 위치 정보 없이도 고체 표면에서 자율적 공간 패턴을 형성하게 한 연구입니다. 토글 스위치를 이용해 유전적으로 동일한 세포 집단을 송신자(sender)와 수신자(receiver)로 대칭 파괴(symmetry breaking)한 뒤, 정족수 감지(QS) 기반의 측분비(paracrine) 및 직교적 자가분비(autocrine) 신호전달을 순차적으로 연결해 4가지 리포터 발현 패턴을 구현했습니다. 수학적 모델 시뮬레이션으로도 이러한 다단계 공간 패턴의 다양성을 정확히 재현했습니다.",
+      "why_it_matters": "합성생물학적 유전자 회로를 통해 단세포 미생물에서 다세포 발생 과정의 핵심인 자가 조직화 및 분화 패턴을 상향식으로 구현했습니다.",
       "category": "genome-crispr",
       "tags": [
-        "synthetic biology"
+        "Spatial Patterning",
+        "Synthetic Circuit",
+        "Quorum Sensing",
+        "Differentiation"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.xplc.2026.102263",
@@ -360,15 +383,18 @@
       "matched_keywords": [
         "base editing"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "프로그램 가능한 MYB 허브: 식물 적응성 공학의 핵심 동력",
+      "ko_summary": "식물 대사와 발달의 마스터 조절자인 MYB 전사인자를 환경·호르몬·발달 신호를 통합하는 중앙 처리 허브로 재정의하고, 이를 DBTL(Design-Build-Test-Learn) 공학 주기에 접목한 리뷰입니다. 단순 과발현 전략을 넘어 도메인 치환 합성 MYB, 유도성 유전자 회로, CRISPRa/i 조절, 염기 편집 및 AI 기반 설계를 결합해 복합적인 농업 형질을 정밀 제어하는 로드맵을 제시했습니다. 이를 통해 기후 탄력성 및 영양 강화 작물 개발을 위한 분자적 발견과 생명공학 응용을 직접 연결합니다.",
+      "why_it_matters": "식물 전사인자 네트워크를 DBTL 기반 합성생물학 프레임워크로 재설계하여 기후 대응 작물을 개발하는 전략을 제시합니다.",
       "category": "genome-crispr",
       "tags": [
-        "base editing"
+        "MYB Transcription Factor",
+        "Plant Synthetic Biology",
+        "DBTL",
+        "CRISPRa/i"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1186/s12951-026-05131-5",
@@ -384,15 +410,18 @@
       "matched_keywords": [
         "synthetic biology"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "고탄성 연조직 공학을 위한 재조합 엘라스틴(Recombinant Elastin)의 최신 발전",
+      "ko_summary": "추출의 어려움과 면역원성으로 한계가 있던 천연 엘라스틴을 대체하기 위해 합성생물학으로 개발된 재조합 엘라스틴의 분자 설계, 발현 시스템, 정제 방법 및 조직공학 응용을 종합적으로 고찰한 리뷰입니다. 서열 설계를 통해 구조와 물성을 정밀하게 제어할 수 있으며, 가교 결합, 전기방사, 자가조립, 3D 바이오프린팅을 통해 다중 스케일 지지체로 제작되고 있습니다. 심혈관, 피부 재생, 폐 조직공학 등 고탄성 연조직 재생 분야에서의 활용 가능성과 향후 과제를 정리했습니다.",
+      "why_it_matters": "서열 기반 물성 제어가 가능한 재조합 엘라스틴이 차세대 고탄성 바이오소재 및 3D 바이오프린팅 잉크로 주목받고 있음을 보여줍니다.",
       "category": "therapeutics-app",
       "tags": [
-        "synthetic biology"
+        "Recombinant Elastin",
+        "Tissue Engineering",
+        "Biomaterials",
+        "3D Bioprinting"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/jacs.6c04842",
@@ -409,16 +438,18 @@
         "protein design",
         "e. coli"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "황색포도상구균 유출 수송체 NorA를 표적하는 미니단백질(Miniprotein) 억제제",
+      "ko_summary": "다제내성균의 항생제 내성을 유발하는 유출 펌프(NorA)를 차단하기 위해 컴퓨터 단백질 설계와 대장균 공동발현 스크리닝을 결합하여 미니단백질 억제제를 발굴한 연구입니다. 86개 라이브러리에서 선별된 유망 억제제 I-23과 NorA 복합체의 초저온 전자현미경(cryo-EM) 구조를 규명한 결과, I-23이 NorA를 외부 열림(outward-open) 상태로 안정화하며 기질 결합 포켓에 삽입되는 기전을 확인했습니다. 비록 실제 황색포도상구균(S. aureus)에서 항생제 보조제로서의 억제 효능은 나타나지 않았으나, 향후 유출 펌프 억제제 설계에 중요한 구조적 모티프를 제공합니다.",
+      "why_it_matters": "컴퓨터 단백질 설계와 구조 생물학을 결합해 막단백질 약물 유출 펌프의 특정 입체구조를 포착·차단하는 새로운 항생제 보조제 개발 접근법을 제시합니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "protein design",
-        "e. coli"
+        "Miniprotein",
+        "Computational Protein Design",
+        "Efflux Pump",
+        "Cryo-EM"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.tibtech.2026.12.005",
