@@ -1,27 +1,27 @@
 {
   "date": "2026-12-27",
-  "generated_at": "2026-12-27T07:02:19+09:00",
+  "generated_at": "2026-12-27T09:46:54+09:00",
   "model_used": "gemini-4-hydrogen",
   "executive_summary": [
-    "PAM 제약 없는 소형 유전체 편집 효소(TIGR-TasR)와 성장·증식하는 합성 세포(SpudCell) 구축 등 차세대 합성생물학 핵심 도구 개발이 이어지고 있습니다.",
-    "추가 학습 없는 맞춤형 DNA·단백질 설계 AI(GIST), 생물학 가상화 전략(BioMap), 자율 실험실 프레임워크(REEF) 등 AI 기반 바이오 설계 및 자동화 기술이 빠르게 고도화되고 있습니다.",
-    "중국의 바이오제조 5개년 계획 발표와 아스트라제네카의 대규모 RNA 치료제 기술도입 등 글로벌 바이오제조 및 치료제 산업의 투자와 정책 지원이 확대되고 있습니다."
+    "단백질·DNA의 신규(de novo) 설계부터 가상 원숭이 기반 약물 안전성 평가, 추가 학습 없는 AI 설계 기법까지 바이오 AI의 적용 범위가 분자에서 생체 모델로 확장되고 있습니다.",
+    "초소형 PAM-free 뉴클레아제(ParTasR) 개발과 스스로 성장·증식하는 합성 세포 'SpudCell' 구축, 자율 실험실 프레임워크(REEF) 등 유전체 편집과 인공 세포·자동화 도구의 혁신이 두드러집니다.",
+    "중국의 2030년 바이오제조 생산량 2배 확대 5개년 계획 발표와 아스트라제네카의 4.4억 달러 규모 RNA 치료제 기술도입 등 글로벌 산업·정책 투자가 가속화되고 있습니다."
   ],
   "top_picks": [
     {
       "item_id": "doi:10.1021/acssynbio.6c00741",
-      "title": "Compact PAM-Free TIGR-TasR Nuclease for Scarless Genome Editing in E. coli and K. pneumoniae",
-      "reason": "PAM 서열 제약이 없는 소형 TIGR-TasR 뉴클레아제를 도입해 대장균과 폐렴막대균에서 플라스미드 부담을 줄이고 흔적 없는 유전체 편집 효율을 크게 높인 연구입니다."
+      "title": "대장균 및 폐렴간균에서 무흉터 유전체 편집을 위한 소형 PAM-free TIGR-TasR 뉴클레아제",
+      "reason": "기존 CRISPR의 PAM 서열 제한과 크기 한계를 극복한 38 kDa 초소형 PAM-free 뉴클레아제 ParTasR을 개발해 대장균과 폐렴간균에서 고효율 무흉터 편집을 입증했습니다."
     },
     {
-      "item_id": "doi:10.1016/j.biotechadv.2026.109146",
-      "title": "Metabolic reprogramming of engineered bacteria for high-level production of flavonoids",
-      "reason": "고부가가치 천연 생리활성 물질인 플라보노이드를 고수율로 생산하기 위한 박테리아 시스템 대사공학 전략을 종합적으로 제시한 논문입니다."
+      "item_id": "url:4cce3fd5d4b1d0",
+      "title": "과학자들, 성장하고 증식하는 합성 세포 'SpudCell' 구축",
+      "reason": "스스로 성장하고 증식할 수 있는 합성 세포 'SpudCell'을 구축해 인공 세포 시스템의 핵심 생명 현상 구현에 한 걸음 더 다가섰습니다."
     },
     {
       "item_id": "url:79797f5204dbb4",
       "title": "중국, 2030년까지 바이오제조 생산량 2배 확대 목표 첫 5개년 계획 발표",
-      "reason": "중국이 2030년까지 바이오제조 생산량을 2배로 확대하는 첫 5개년 계획을 발표하며 글로벌 바이오제조 산업의 주도권 경쟁이 본격화되고 있음을 보여줍니다."
+      "reason": "중국이 2030년까지 바이오제조 생산량을 2배로 늘리는 첫 5개년 계획을 발표하며 국가 차원의 대규모 바이오산업 육성 의지를 공식화했습니다."
     }
   ],
   "overview_fallback": false,
@@ -44,17 +44,18 @@
         "enzyme engineering",
         "chassis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "protein-bio-ai",
+      "ko_title": "고농도 플라보노이드 생산을 위한 공학 박테리아의 대사 재프로그래밍",
+      "ko_summary": "본 리뷰는 박테리아 세포 공장을 이용해 고부가가치 천연물인 플라보노이드를 친환경·고효율로 생합성하기 위한 최신 시스템 대사공학 전략을 정리했다. 전구체 공급 강화, 보조인자 대사 균형, 경쟁 경로 제거, 동적 대사 조절 회로 구축 등 핵심 기법과 함께 효소-숙주 불일치 및 대사 흐름 불균형 같은 병목 현상의 해결책을 제시한다. 또한 당화, 다균주 공배양, 비모델 숙주 활용 및 머신러닝·바이오센서 기반 동적 조절의 통합을 통해 대규모 산업 생산으로 나아갈 방향을 조망한다.",
+      "why_it_matters": "식물 유래 고부가가치 천연물을 미생물 기반 바이오파운드리에서 대량 생산하기 위한 핵심 대사공학 로드맵을 제공합니다.",
+      "category": "metabolic-eng",
       "tags": [
-        "metabolic engineering",
-        "biosensor",
-        "biomanufacturing"
+        "Metabolic Engineering",
+        "Flavonoids",
+        "Bacterial Chassis",
+        "Dynamic Regulation"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acssynbio.6c00741",
@@ -72,17 +73,18 @@
         "cas9",
         "e. coli"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "대장균 및 폐렴간균에서 무흉터 유전체 편집을 위한 소형 PAM-free TIGR-TasR 뉴클레아제",
+      "ko_summary": "기존 CRISPR-Cas 시스템의 PAM 서열 제한과 큰 크기로 인한 플라스미드 부담을 극복하기 위해, 연구진은 약 38 kDa 크기의 소형 PAM-free 뉴클레아제인 ParTasR을 개발했다. ParTasR은 이중 스페이서 tigRNA를 이용해 대장균에서 lacZ, galK, hisD 유전자의 무흉터 결실을 효율적으로 수행했으며, 단일 어레이로 두 유전자의 동시 결실 및 21~34 kb 크기의 프로파지 절단까지 성공했다. 또한 Cas9이나 Cas12a의 표적 부위가 없는 짧은 유전자도 정밀 편집할 수 있으며, 폐렴간균(K. pneumoniae)에도 손쉽게 적용 가능함을 입증했다.",
+      "why_it_matters": "PAM 제약이 없고 크기가 작아 미생물 유전체 편집의 표적 범위를 획기적으로 넓혀주는 차세대 유전자 가위 플랫폼입니다.",
       "category": "genome-crispr",
       "tags": [
-        "crispr",
-        "cas9",
-        "e. coli"
+        "TIGR-TasR",
+        "PAM-free",
+        "Genome Editing",
+        "Microbial Engineering"
       ],
-      "importance": 5,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1002/adma.76255",
@@ -99,16 +101,18 @@
         "synthetic biology",
         "chassis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "살아있는 마이크로로봇 프로그래밍: 지능형 바이오메디컬 마이크로시스템을 위한 합성 유전자 회로와 모듈형 조립",
+      "ko_summary": "본 리뷰는 외부 구동에 의존하던 기존 마이크로로봇의 한계를 넘어, 합성생물학과 마이크로/나노공학을 결합해 생물학적 지능을 내재한 '살아있는 마이크로로봇' 패러다임을 체계적으로 분석한다. 합성 유전자 회로를 '생물학적 프로세서'로 활용해 표준화된 생물학적 모듈을 주문형으로 조립·제어함으로써, 생체 내에서 스스로 감지하고 의사결정을 내려 정밀 치료를 수행하는 시스템을 다룬다. 마지막으로 다양한 생물학적 섀시와 전달 경로에 따른 임상 적용의 위험도를 비교 평가하고, 자율 기능 및 개인 맞춤형 치료제로의 발전 방향을 제시한다.",
+      "why_it_matters": "합성 유전자 회로를 마이크로로봇의 제어기로 활용하여 지능형 생체 내 치료·진단 시스템을 구현하는 융합 전략을 보여줍니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "synthetic biology",
-        "chassis"
+        "Living Microrobots",
+        "Gene Circuits",
+        "Modular Assembly",
+        "Biomedical Microsystems"
       ],
-      "importance": 4,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acschembio.6c00917",
@@ -125,16 +129,18 @@
         "de novo protein",
         "protein design"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "방향족 π 스태킹을 이용한 저분자 결합 단백질 폴드의 De Novo 설계",
+      "ko_summary": "연구진은 기존의 제한된 단백질 스캐폴드 의존성에서 벗어나, 최소한의 방향족 π-스태킹 모티프를 중심으로 항암제 독소루비신(doxorubicin)에 결합하는 단백질을 컴퓨터로 신규(de novo) 설계했다. 12개 후보 중 μM 수준 결합체를 발굴한 뒤 두 차례의 추가 설계를 거쳐 85개 아미노산으로 구성된 85 nM 해리상수의 고친화도 단백질을 확보했으며, X선 결정 구조로 설계된 π-π 상호작용의 정확성을 검증했다. 이 단백질은 자연계에 존재하지 않던 새로운 5-나선 구형 폴드를 형성하며, 배양 세포를 독소루비신 유도 세포독성으로부터 보호하는 기능을 보였다.",
+      "why_it_matters": "자연계에 없는 완전히 새로운 소형 단백질 폴드를 de novo 설계해 복잡한 저분자 약물에 고친화도로 결합시킬 수 있음을 입증했습니다.",
       "category": "protein-bio-ai",
       "tags": [
-        "de novo protein",
-        "protein design"
+        "De Novo Protein Design",
+        "Small-Molecule Binding",
+        "Protein Fold",
+        "Doxorubicin"
       ],
       "importance": 4,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acssynbio.6c00438",
@@ -148,15 +154,18 @@
       "abstract": "The fluorinase, the only enzyme known to catalyze carbon-fluorine bond formation in nature, is a biocatalyst for the synthesis of organofluorine compounds. However, natural fluorinases typically adopt complex trimeric assemblies, with the substrate S-adenosyl-l-methionine (SAM) binding at the subunit interfaces. This structural feature makes it challenging for conventional engineering strategies to simultaneously maintain the trimeric architecture and improve catalytic activity. In this study, we systematically engineered three structural regions of the MA37 fluorinase, including the catalytic core, distal region, and N-terminal region. Region-specific approaches were applied, including core optimization, distal-site engineering, and N-terminal remodeling. In addition, computational analyses were used to guide site selection and assess mutation-induced structural changes. This strategy was applied to the fluorinase FLAMA37, yielding the variant MA37_V1 (A264V/R92G/Δ2-8), which showed approximately fourfold higher product formation under the standard endpoint assay, while its catalytic efficiency increased by approximately twofold and thermal stability was retained (Tm = 54 °C). Structural analysis and molecular dynamics simulations indicated that the A264V core mutation altered the active-site environment and was associated with shorter distances among F-, SAM, and key catalytic residues. The distal R92G mutation was associated with increased substrate-channel opening, and hydrophobicity-guided N-terminal remodeling further improved activity without compromising thermal stability. This multi-shell approach complements conventional catalytic-pocket optimization by extending MA37 engineering to multiple structurally distinct regions.",
       "relevance_score": 8.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "탄소-불소(C-F) 결합 형성 향상을 위한 MA37 플루오리나아제의 다중 껍질 공학",
+      "ko_summary": "자연계에서 유일하게 C-F 결합을 촉매하는 플루오리나아제(fluorinase)는 삼량체 경계면에 기질이 결합하는 특성상 구조 유지와 활성 개선을 동시에 달성하기 어려웠다. 연구진은 MA37 플루오리나아제의 촉매 중심, 원위부, N-말단 세 영역을 컴퓨터 분석 기반으로 체계적으로 공학 설계하여 변이체 MA37_V1(A264V/R92G/Δ2-8)을 도출했다. 이 변이체는 열안정성(Tm = 54 °C)을 유지하면서도 표준 분석에서 생성물 형성량이 약 4배, 촉매 효율이 약 2배 향상되었다.",
+      "why_it_matters": "합성하기 까다로운 유기불소 화합물을 친환경적으로 생산할 수 있는 생체촉매의 성능을 구조 기반 다중 영역 공학으로 개선했습니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "ACS Synth Biol"
+        "Fluorinase",
+        "Enzyme Engineering",
+        "Biocatalysis",
+        "C-F Bond"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acs.analchem.6c07640",
@@ -172,15 +181,18 @@
       "matched_keywords": [
         "biosensor"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "cell-free-tools",
+      "ko_title": "곤충 경화 모방 방오 필름 및 다기능 펩타이드 기반 전기화학 바이오센서: 혈청 Annexin A1의 고효율 검출",
+      "ko_summary": "전기화학 바이오센서의 비특이적 단백질 흡착 문제를 해결하기 위해, 연구진은 곤충의 외골격 경화 과정(페놀-폴리아민 가교)을 모방한 원스텝 가교 전략으로 안정적인 BSA@HCA 방오 코팅을 개발했다. 카르복실기가 풍부한 이 표면에 앵커링, 방오, 표적 인식 기능을 모두 갖춘 다기능 펩타이드(MP)를 공유 결합시켜 인간 혈청 내 Annexin A1(ANXA1)을 특이적으로 검출하는 바이오센서를 구축했다. 제작된 센서는 BSA@HCA의 견고한 고정과 펩타이드의 시너지 효과로 복잡한 혈청 환경에서도 높은 방오 성능과 검출 효율을 나타냈다.",
+      "why_it_matters": "생체 모방 방오 코팅과 다기능 펩타이드를 결합해 임상 혈청 시료에서도 신뢰성 높게 작동하는 바이오센서 인터페이스 설계법을 제시합니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "biosensor"
+        "Electrochemical Biosensor",
+        "Antifouling",
+        "Biomimetic",
+        "Multifunctional Peptides"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1016/j.biortech.2026.136553",
@@ -196,15 +208,18 @@
       "matched_keywords": [
         "cell-free synthesis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "효율적인 글루타티온 합성을 위한 딥러닝 기반 이중 효소 시스템 개발",
+      "ko_summary": "무세포(cell-free) 글루타티온(GSH) 합성의 효율과 ATP 공급 비용 문제를 해결하기 위해, 연구진은 EITLEM-Kinetics 예측과 서열 클러스터링 등을 결합한 효소 스크리닝 기법 'EzMiner'를 제안했다. 이를 통해 선발한 이중기능 글루타티온 합성효소(HpGshF)와 폴리인산 키나아제(PsPPK)를 조합해 ATP 재생이 가능한 캐스케이드 시스템을 구축했으며, 분자 동역학 시뮬레이션으로 높은 활성의 구조적 원인을 규명했다. 최적화된 HpGshF-PsPPK 시스템은 100 mL 반응에서 6시간 만에 108.2 mM의 높은 GSH 수율을 달성했다.",
+      "why_it_matters": "딥러닝 기반 효소 발굴 파이프라인과 ATP 재생 모듈을 결합해 무세포 바이오제조의 경제성과 생산성을 크게 높였습니다.",
       "category": "cell-free-tools",
       "tags": [
-        "cell-free synthesis"
+        "Cell-Free Synthesis",
+        "Deep Learning",
+        "Glutathione",
+        "Enzyme Screening"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1101/2024.06.24.600095",
@@ -218,15 +233,18 @@
       "abstract": "We describe a coupled de novo design and screening approach to identify protein interfaces which guide the mineralization of specific metal-oxides, including technologically relevant materials that are not found in biological systems. We identify two interfaces promoting hematite growth in conditions typically yielding magnetite, and three interfaces promoting heterogeneous ZnO nucleation under conditions where traditional ZnO-binding peptides and control proteins are ineffective. Cryo-electron microscopy analysis of a designed nanocage with ZnO nucleating interfaces lining interior cavities revealed atomic density, likely corresponding to growing ZnO, directly adjacent to the designed interfaces. Our findings suggest that designed proteins can template mineralization through modes beyond electrostatics, likely by ordering ions and water molecules, and provide a route to protein-metal-oxide hybrid materials with tunable structure and function.",
       "relevance_score": 6.0,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "De Novo 설계 단백질 템플릿을 이용한 금속 산화물의 프로그래밍된 광물화",
+      "ko_summary": "연구진은 de novo 단백질 설계와 스크리닝을 결합해 생물학적 시스템에 존재하지 않는 금속 산화물의 광물화를 유도하는 단백질 인터페이스를 발굴했다. 이를 통해 일반적으로 자철석(magnetite)이 생성되는 조건에서 적철석(hematite) 성장을 유도하는 인터페이스 2종과, 기존 펩타이드가 작동하지 않는 조건에서 산화아연(ZnO) 핵 형성을 촉진하는 인터페이스 3종을 확보했다. 극저온 전자현미경(Cryo-EM) 분석 결과 설계된 나노케이지 내부 공동에서 ZnO 성장이 확인되었으며, 이는 정전기적 인력을 넘어 이온과 물 분자의 배열을 제어함으로써 구조와 기능이 조절된 단백질-금속 산화물 하이브리드 소재를 만들 수 있음을 시사한다.",
+      "why_it_matters": "설계된 단백질을 이용해 비생물학적 무기 나노소재의 결정 성장과 구조를 정밀하게 제어하는 새로운 바이오-무기 하이브리드 제조 경로를 열었습니다.",
+      "category": "protein-bio-ai",
       "tags": [
-        "bioRxiv"
+        "De Novo Design",
+        "Biomineralization",
+        "Metal Oxides",
+        "Nanocage"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.64898/2026.12.19.775330",
@@ -243,16 +261,18 @@
         "synthetic biology",
         "chassis"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "플라스미드 서열이 Vibrio natriegens의 자연 형질전환 효율에 미치는 강력한 영향",
+      "ko_summary": "차세대 합성생물학 섀시로 주목받는 Vibrio natriegens에서 플라스미드 서열과 특성이 자연 형질전환(natural transformation) 효율에 미치는 영향을 규명했다. 연구진은 시험관 내 회전환 증폭(RCA)으로 제조한 플라스미드 다량체(multimer)가 단량체보다 훨씬 높은 최대 10^9 CFU/g의 형질전환 효율을 보이며, 플라스미드 종류에 따라 효율이 수십~수백 배 이상 차이 남을 확인했다. 특히 정착 이후에나 작용할 것으로 예상되던 복제수(copy number) 같은 기능적 특성이 초기 형질전환 효율에 영향을 미친다는 의외의 결과를 도출하여, 향후 섀시 공학 설계 규칙 수립의 토대를 마련했다.",
+      "why_it_matters": "초고속 성장 균주인 V. natriegens의 DNA 도입 효율을 극대화하고 예측 가능한 형질전환 설계 규칙을 세우는 데 중요한 기초 데이터를 제공합니다.",
       "category": "genome-crispr",
       "tags": [
-        "synthetic biology",
-        "chassis"
+        "Vibrio natriegens",
+        "Natural Transformation",
+        "Plasmid",
+        "Synthetic Biology Chassis"
       ],
       "importance": 3,
-      "summarized_by_llm": false
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1111/mpp.70392",
@@ -266,15 +286,18 @@
       "abstract": "Mitogen-activated protein kinase (MAPK) cascades are key regulators of plant immunity, but how potato MAPKs (StMPKs) function against Phytophthora infestans remains largely unexplored. Here, we identified 17 StMPK genes in the potato genome and the functional screen revealed that several StMPKs modulate immunity, with StMPK1 acting as a negative regulator of late blight resistance. Stable overexpression of StMPK1 in potato enhanced susceptibility to P. infestans, while silencing it boosted immunity. StMPK1 physically interacts with and stabilizes StpTAC14, a plastid protein that also negatively regulates potato resistance. A phosphorylation-deficient version of StpTAC14 lost the ability to promote plant susceptibility to P. infestans, indicating that phosphorylation is critical for its susceptibility-promotion function. Both StMPK1 and StpTAC14 were downregulated following P. infestans inoculation and suppressed PR1 and PR2 expression. Silencing pTAC14 reduced the susceptibility conferred by StMPK1 overexpression, suggesting that pTAC14 is required for StMPK1-mediated susceptibility and that both proteins likely act in the same signalling pathway. Together, our work uncovers that the StMPK1-StpTAC14 interaction negatively regulates plant immunity to late blight, revealing a susceptibility mechanism that P. infestans may exploit to promote infection.",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "감자 역병균(Phytophthora infestans)에 대한 감수성을 촉진하는 StMPK1의 StpTAC14 인산화 및 안정화 기전",
+      "ko_summary": "연구진은 감자 유전체에서 17개의 StMPK 유전자를 동정하고 기능 스크리닝을 통해 StMPK1이 감자 역병 저항성의 음성 조절자로 작용함을 밝혔다. StMPK1은 색소체 단백질인 StpTAC14와 물리적으로 상호작용하여 인산화를 통해 이를 안정화시키며, 두 단백질 모두 병원균 접종 후 방어 유전자(PR1, PR2) 발현을 억제해 감수성을 높인다. 이 연구는 병원균이 식물의 면역 체계를 회피하기 위해 이용하는 StMPK1-StpTAC14 신호 전달 경로를 규명했다.",
+      "why_it_matters": "식물 면역의 음성 조절 인자를 규명함으로써 향후 유전자 편집을 통한 역병 저항성 작물 개발의 표적을 제공합니다.",
       "category": "genome-crispr",
       "tags": [
-        "PubMed"
+        "Plant Immunity",
+        "MAPK",
+        "Potato",
+        "Phytophthora infestans"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1002/advs.79416",
@@ -288,15 +311,18 @@
       "abstract": "Metastatic dissemination remains the leading cause of mortality in breast cancer. Using integrated bioinformatic analyses of breast cancer patient data, mouse models, and functional experiments, we identified the glycine receptor subunit 3 (GLRA3), a ligand-gated chloride channel, as a previously unrecognized suppressor of breast cancer metastasis. Mechanistically, loss of GLRA3 enhances calcium influx via voltage-gated calcium channels to activate the NF-κB/IL-6/STAT3 signaling cascade. During tumor cell dissemination, this axis drives the mesenchymal transition and confers resistance to hemodynamic shear stress. Concurrently within the primary tumor, GLRA3 deficiency accelerates outgrowth in a T-cell-dependent manner, fostering an immunosuppressive, SPP1-enriched niche that primes the pre-metastatic microenvironment. Crucially, in pre-clinical mouse models, therapeutic targeting of the GLRA3 deficiency-regulated NF-κB/IL-6/STAT3 axis and SPP1- enriched niche enhanced responsiveness to anti-PD-1 therapy, effectively suppressing GLRA3-deficient tumor outgrowth and pulmonary metastasis.",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "칼슘 의존적 신호 전달을 통해 유방암 전이를 억제하는 GLRA3",
+      "ko_summary": "연구진은 생물정보학 분석과 마우스 모델 실험을 통해 리간드 개폐 염화물 채널인 글라이신 수용체 서브유닛 3(GLRA3)가 유방암 전이를 억제하는 새로운 인자임을 규명했다. GLRA3가 소실되면 전압 개폐 칼슘 채널을 통한 칼슘 유입이 증가하여 NF-κB/IL-6/STAT3 신호 경로가 활성화되고, 종양 세포의 간엽 이행과 전이 미세환경(SPP1 풍부) 형성이 촉진된다. 전임상 모델에서 이 경로를 표적 치료한 결과 항-PD-1 면역항암제에 대한 반응성이 향상되어 종양 성장과 폐 전이가 효과적으로 억제되었다.",
+      "why_it_matters": "유방암 전이를 조절하는 새로운 이온 채널-면역 미세환경 축을 밝혀 면역항암제 병용 치료의 새로운 표적을 제시했습니다.",
       "category": "therapeutics-app",
       "tags": [
-        "PubMed"
+        "Breast Cancer",
+        "Metastasis",
+        "GLRA3",
+        "Immunotherapy"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acs.jmedchem.6c02286",
@@ -310,15 +336,18 @@
       "abstract": "Mitochondria-targeted photodynamic therapy (PDT) is a promising cancer treatment because mitochondria can produce reactive oxygen species (ROS) to amplify PDT effects. However, photosensitizers like the IR780 analog suffer from some limitations. Concurrently, ligands targeting mitochondrial DNA G-quadruplexes (mtG4s) can activate antitumor immunity. To integrate these benefits, we chemically conjugated the IR780 analog with our previously identified G4 ligand, QN1, creating QIR1. We investigated QIR1 as a novel mtG4-targeted PDT strategy. In vitro, QIR1 predominantly accumulated in mitochondria and targeted mtG4s. Upon red light irradiation, it generated ROS via a Type I mechanism, disrupting mtDNA and mitochondrial integrity. This induced immune-related regulated cell deaths, particularly ferroptosis and immunogenic cell death (ICD), suppressing 4T1 cell growth more effectively than either precursor or their combination. In vivo, QIR1 exhibited efficient tumor accumulation and, with irradiation, demonstrated potent tumor reduction via immunostimulatory effects, holding great promise for tumor diagnosis and treatment.",
       "relevance_score": 5.5,
       "matched_keywords": [],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "미토콘드리아 DNA G-사중나선(G4) 표적 QIR1을 이용한 페로프토시스 및 면역원성 세포 사멸 유도와 광역학 치료 강화",
+      "ko_summary": "연구진은 광과민제 IR780 유사체와 미토콘드리아 DNA G-사중나선(mtG4) 리간드 QN1을 화학적으로 접합한 새로운 치료제 QIR1을 개발했다. QIR1은 미토콘드리아에 선택적으로 축적되어 mtG4를 표적하며, 적색광 조사 시 Type I 메커니즘으로 활성산소(ROS)를 생성해 mtDNA를 손상시키고 페로프토시스(ferroptosis)와 면역원성 세포 사멸(ICD)을 유도한다. 생체 내 실험에서 QIR1은 광 조사와 함께 강력한 항종양 면역 반응을 일으켜 종양 크기를 효과적으로 감소시켰다.",
+      "why_it_matters": "미토콘드리아 유전체 구조(mtG4) 표적화와 광역학 치료를 결합해 항암 면역 반응을 극대화하는 새로운 저분자 접합체 전략을 보여줍니다.",
       "category": "therapeutics-app",
       "tags": [
-        "PubMed"
+        "Photodynamic Therapy",
+        "mtDNA G-Quadruplex",
+        "Ferroptosis",
+        "Immunogenic Cell Death"
       ],
-      "importance": 3,
-      "summarized_by_llm": false
+      "importance": 2,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acs.analchem.6c06779",
@@ -334,15 +363,18 @@
       "matched_keywords": [
         "crispr"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "초고감도 miR-141 검출을 위한 나노포어 이온 수송의 양방향 조절 기반 신호 판별력 향상",
+      "ko_summary": "극미량 마이크로RNA(miRNA) 검출을 위해, 연구진은 소수성으로 개질된 양극 산화 알루미늄(AAO) 나노포어 위에서 CRISPR-Cas13a와 혼성화 연쇄 반응(HCR)을 결합한 이온트로닉 센서를 개발했다. 표적 miR-141이 존재하면 Cas13a가 활성화되어 표면에 DNA 이중가닥을 대량 생성함으로써 표면 음전하 밀도와 이온 전류 응답을 높이는 반면, 표적이 없을 때는 RCA/4-CD 침전이 나노채널을 막아 배경 전류를 억제한다. 이러한 양방향 조절을 통해 0.019 fM의 검출 한계와 우수한 염기 서열 선택성을 달성했으며 혈청 시료에서도 적용 가능함을 입증했다.",
+      "why_it_matters": "CRISPR-Cas13a 진단 시스템과 나노포어 이온 수송의 양방향 제어를 결합해 극미량 바이오마커를 초고감도로 검출하는 플랫폼을 구현했습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "crispr"
+        "CRISPR-Cas13a",
+        "Nanopore Biosensor",
+        "miRNA Detection",
+        "HCR"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1182/blood.2026033579",
@@ -358,15 +390,18 @@
       "matched_keywords": [
         "crispr"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
+      "ko_title": "기능유전체학을 통한 다발성 골수종에서 글루코코르티코이드 감수성 결정인자인 신규 NF-κB 조절자 규명",
+      "ko_summary": "연구진은 다발성 골수종(MM)에서 덱사메타손(Dex) 약물 반응성을 결정하는 분자 기전을 밝히기 위해 전장 유전체 CRISPR 기능 상실 스크리닝과 전사체·CUT&Tag 프로파일링을 통합 분석했다. 그 결과 GR 보조 샤페론인 FKBP5가 음성 피드백 조절자로 작용하며 FKBP5 억제제가 Dex의 세포독성을 강화함을 확인했고, NF-κB 억제제인 IκBα(NFKBIA)가 Dex 유도 세포 사멸에 필수적임을 밝혔다. 또한 CTLH E3 유비퀴틴 리가아제 복합체의 비활성화가 IκBα 단백질 수준을 높여 Dex 감수성을 증가시킨다는 사실을 규명했다.",
+      "why_it_matters": "전장 유전체 CRISPR 스크리닝을 통해 혈액암 치료제 내성 극복과 병용 요법 개발을 위한 새로운 약물 표적을 발굴했습니다.",
       "category": "genome-crispr",
       "tags": [
-        "crispr"
+        "CRISPR Screening",
+        "Multiple Myeloma",
+        "Glucocorticoid",
+        "NF-κB"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 3,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1128/mbio.02852-26",
@@ -382,15 +417,18 @@
       "matched_keywords": [
         "crispr"
       ],
-      "ko_title": "",
-      "ko_summary": "",
-      "why_it_matters": "",
-      "category": "genome-crispr",
+      "ko_title": "대규모 바이러스-숙주 프로파일링을 통한 인체 병원균 표적 신규 엔지바이오틱(enzybiotic) 후보 발굴",
+      "ko_summary": "항생제 내성균 문제 해결을 위해 연구진은 MetaVR 데이터베이스의 약 20만 개 고품질 파지(phage) 유전체를 CRISPR 스페이서 정보와 결합해 600여 종의 인체 병원성 박테리아와 연결했다. 미배양 파지의 기능적 주석 분석을 통해 WHO 우선순위 병원균을 표적하는 새로운 용해 관련 단백질 구조들을 발굴했으며, 특히 엔도라이신(endolysin) 분석에서 ESKAPE 병원균 전반에 걸친 광범위한 구조적 중첩과 교차 종 용해 활성 후보를 확인했다. 이 연구는 배양 기반 스크리닝의 병목을 넘어 항생제 내성균 치료용 파지 및 용해 효소를 우선순위화할 수 있는 확장 가능한 유전체 프레임워크를 제공한다.",
+      "why_it_matters": "대규모 메타유전체 빅데이터와 CRISPR 스페이서 분석을 결합해 항생제 내성균을 표적하는 차세대 항균 효소(엔지바이오틱) 발굴을 가속화했습니다.",
+      "category": "therapeutics-app",
       "tags": [
-        "crispr"
+        "Enzybiotics",
+        "Metagenomics",
+        "Bacteriophage",
+        "Antibiotic Resistance"
       ],
-      "importance": 2,
-      "summarized_by_llm": false
+      "importance": 4,
+      "summarized_by_llm": true
     },
     {
       "id": "doi:10.1021/acs.jctc.6c01682",
