@@ -1,0 +1,1374 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T07:00:29+09:00",
+  "model_used": "gemini-4-hydrogen",
+  "executive_summary": [
+    "미생물 섀시용 소형 Cas12f 염기 편집기 개발과 효모·식물·줄기세포를 아우르는 프라임 에디팅(PE) 프로토콜 고도화 등 유전체 편집 툴킷의 정밀도와 다중 편집 효율이 크게 향상되고 있습니다.",
+    "단백질 언어 모델(PLM) 앙상블을 활용한 효소 개량부터 단백질 원형 치환 설계에서 특화 모델을 능가한 범용 LLM까지, 바이오 AI 기반 단백질 공학이 실험 데이터 의존도를 낮추며 빠르게 진화하고 있습니다.",
+    "CHO 세포 대사 모델 기반 항체 생산성 향상과 D-HPG 고효율 생합성 등 대사공학 성과가 이어지는 가운데, 중국의 표준 기술위원회 설립 및 인도의 BioE3 정책 등 글로벌 바이오제조 인프라와 표준화 경쟁도 본격화되고 있습니다."
+  ],
+  "top_picks": [
+    {
+      "item_id": "doi:10.1002/advs.79558",
+      "title": "미생물 섀시에서 광범위 윈도우 및 다중 돌연변이 유도를 위한 소형 Cas12f 염기 편집 툴킷",
+      "reason": "소형 Cas12f와 TnpB를 기반으로 최대 65 nt의 넓은 편집 윈도우와 4개 유전자좌 동시 다중 편집을 구현해 미생물 섀시 공학의 한계를 돌파한 연구입니다."
+    },
+    {
+      "item_id": "doi:10.48550/arxiv.2612.48402",
+      "title": "단백질 원형 치환(Circular Permutation) 설계에서 단백질 파운데이션 모델을 능가한 범용 LLM",
+      "reason": "단백질 원형 치환(Circular Permutation) 설계 과제에서 범용 LLM이 특화 단백질 파운데이션 모델들을 제치고 최고 성능을 기록하며 바이오 AI의 새로운 패러다임을 제시했습니다."
+    },
+    {
+      "item_id": "url:b59ff05b8a6888",
+      "title": "단백질 설계로 뼈 광물 형성 위치·크기 제어…합성골 길 열려",
+      "reason": "단백질 설계 기술로 뼈 광물 형성의 위치와 크기를 정밀 제어함으로써 차세대 합성골 및 재생의학 소재 개발의 실마리를 제공한 주목할 만한 소식입니다."
+    }
+  ],
+  "overview_fallback": false,
+  "papers": [
+    {
+      "id": "doi:10.1002/advs.79558",
+      "kind": "paper",
+      "title": "Miniature Cas12f Base Editing Toolkit for Broad-Window and Multiplexed Mutagenesis in Microbial Chassis",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259493/",
+      "source": "PubMed · Adv Sci (Weinh)",
+      "published_date": "2026-12-31",
+      "authors": "Peng Y, Chen S, Zhao Y, Zhou J et al. (+3)",
+      "doi": "10.1002/advs.79558",
+      "abstract": "CRISPR-based base editing has empowered microbial genome engineering, yet most systems are constrained by editing windows and multiplexing capacity. Here, we constructed a series of miniature base editors (CBEs, ABEs, and DBEs) derived from compact Cas12f and its ancestor TnpB. The engineered dAsCas12f-PmCDA-2UGI enables C-to-T transition on two strands within 34 nt. The DBE mediates simultaneous C-to-T and A-to-G editing on both strands of duplex DNA, generating four transition types (C-to-T, A-to-G, G-to-A, and T-to-C) within a maximum detectable window of up to 65 nt. This toolkit enables synchronized multiplexed in situ mutagenesis at up to four genomic loci, achieving 100% single-target and 10% quadruple editing efficiency in Escherichia coli. Using this platform, we obtained spectinomycin‑ and rifampicin‑resistant E. coli strains and enhanced protein secretion efficiency to ten fold. This study offers a compact, versatile, and high-efficiency multiplexed in situ mutagenesis strategy for rewiring metabolic networks and optimizing microbial cell factories.",
+      "relevance_score": 23.5,
+      "matched_keywords": [
+        "base editing",
+        "crispr",
+        "genome engineering",
+        "microbial chassis",
+        "e. coli",
+        "chassis"
+      ],
+      "ko_title": "미생물 섀시에서 광범위 윈도우 및 다중 돌연변이 유도를 위한 소형 Cas12f 염기 편집 툴킷",
+      "ko_summary": "기존 미생물 유전체 공학용 CRISPR 염기 편집기는 편집 윈도우가 좁고 다중 편집 효율에 한계가 있었다. 연구진은 소형 Cas12f와 그 조상 단백질인 TnpB를 기반으로 최대 65 nt의 넓은 윈도우에서 이중 가닥 DNA의 C-to-T 및 A-to-G 동시 편집이 가능한 소형 염기 편집기(CBE, ABE, DBE) 툴킷을 구축했다. 이를 통해 대장균에서 최대 4개 유전자좌의 동시 다중 편집을 달성했으며, 항생제 내성 균주 확보 및 단백질 분비 효율을 10배까지 향상시켰다.",
+      "why_it_matters": "대사 네트워크 재설계와 미생물 세포 공장 최적화를 위한 고효율·광범위 다중 유전자 편집 도구를 제시했다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Cas12f",
+        "Base Editing",
+        "Multiplexed Mutagenesis",
+        "E. coli"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bidere.2026.100113",
+      "kind": "paper",
+      "title": "Bacterial engineered living materials for biosensing: Design principles, biofabrication, functional integration, and emerging applications",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261246/",
+      "source": "PubMed · Biodes Res",
+      "published_date": "2026-12-31",
+      "authors": "Sahin F, Sharifuzzaman M, Adrian L, Altintas Z",
+      "doi": "10.1016/j.bidere.2026.100113",
+      "abstract": "Bacterial engineered living materials (BELMs) are gaining increasing importance as next-generation biosensing platforms by integrating the genetic programmability of synthetic biology with the structural, mechanical, and functional advantages of engineered materials. Unlike conventional biosensors, which rely on static recognition elements and finite operational lifetimes, BELMs enable dynamic signal generation, self-regeneration, and adaptive responses by incorporating metabolically active bacterial systems within rationally designed material environments. These characteristics allow BELMs to operate continuously, respond to fluctuating conditions, and maintain functionality over extended periods. While recent reviews have addressed individual components of engineered living materials such as genetic circuit design, material synthesis, immobilization strategies, or specific sensing mechanisms, a cohesive framework that integrates these elements into a unified biosensing perspective remains lacking. Here, we present a comprehensive review of BELMs for biosensing applications, integrating design principles, biofabrication and immobilization approaches, signal transduction mechanisms, and representative sensing implementations. We discuss critical considerations in bacterial chassis selection, genetic programmability, and biocontainment, as well as material integration strategies that preserve bacterial viability, stability, and sensing performance. In addition, we examine bioelectronic and physicochemical interfaces that translate biological activity into measurable outputs, including electrochemical, optical, and metabolic signal transduction pathways. By bridging synthetic biology, material engineering, and biosensor design, this review provides an integrated and…",
+      "relevance_score": 19.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "genetic circuit",
+        "biosensor",
+        "chassis"
+      ],
+      "ko_title": "바이오센싱을 위한 박테리아 공학 생체 재료(BELMs): 설계 원리, 바이오패브리케이션, 기능적 통합 및 신규 응용",
+      "ko_summary": "박테리아 공학 생체 재료(BELMs)는 합성생물학의 유전적 프로그래밍 가능성과 공학 재료의 구조적·기계적 장점을 결합한 차세대 바이오센싱 플랫폼으로 주목받고 있다. 본 리뷰에서는 BELMs의 설계 원리, 바이오패브리케이션 및 고정화 전략, 신호 전달 메커니즘, 그리고 대표적인 센싱 구현 사례를 포괄적으로 정리했다. 또한 박테리아 섀시 선택, 유전적 프로그래밍, 생물학적 봉쇄(biocontainment) 및 재료 통합 전략에서의 핵심 고려사항을 논의했다.",
+      "why_it_matters": "자가 재생과 동적 신호 생성이 가능한 살아있는 바이오센서 개발을 위한 통합적 설계 프레임워크를 제공한다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "BELMs",
+        "Biosensing",
+        "Engineered Living Materials",
+        "Biocontainment"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.22038/ijbms.2026.96883.20836",
+      "kind": "paper",
+      "title": "Emerging role of CRISPR-Cas9 in precision medicine for retinoblastoma",
+      "url": "https://doi.org/10.22038/ijbms.2026.96883.20836",
+      "source": "Iran J Basic Med Sci",
+      "published_date": "2027-01-01",
+      "authors": "Singh NSS, Farah H, Ibrahim QG, Rajaa YJ et al. (+7)",
+      "doi": "10.22038/ijbms.2026.96883.20836",
+      "abstract": "Loss or mutation of the RB1 tumor suppressor, a crucial regulator of the G1-to-S cell cycle transition, gene expression, cellular differentiation, chromosomal integrity, and apoptosis, is the main cause of retinoblastoma. RB1 inactivation causes genomic instability, poor DNA repair, metabolic reprogramming, and increased metastatic potential. While CDK-mediated phosphorylation of RB1 promotes unchecked proliferation and alters the response to CDK4/6 inhibition, other genetic disruptions such as RBL1/RBL2 loss and MYCN amplification further increase malignancy aggressiveness. Genome-editing technologies such as CRISPR-Cas9 provide an accurate and adaptable toolkit for retinoblastoma mechanistic research and therapeutic exploration. Targeted RB1 correction, gene disruption, base and prime editing, and transcriptional regulation are made possible by developments in the biology of Cas9, its optimized variations, and its delivery methods, which include viral vectors and nonviral nanoparticles. In order to support functional genomics, high-throughput drug screening, and customized treatment discovery, patient-derived iPSC retinal organoids and non-mammalian model systems replicate tumor initiation, secondary genetic processes, and epigenetic remodeling. Base and prime editors provide accurate mutation correction with few off-target effects. At the same time, synthetic lethality screens identify actionable vulnerabilities in RB1-deficient cells, such as disruptions in mitotic regulators and DNA repair machinery. Additionally, CRISPR-mediated epigenome and transcriptome modification enables reversible regulation of gene expression, which may be achieved using RNA-targeting Cas13 or CRISPRi/CRISPRa. Although retinal delivery, safety, scalability, and ethical application remain…",
+      "relevance_score": 16.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "cas9",
+        "cas13",
+        "transcriptional regulation"
+      ],
+      "ko_title": "망막모세포종 정밀의학에서 CRISPR-Cas9의 새로운 역할",
+      "ko_summary": "망막모세포종은 주로 종양 억제 유전자 RB1의 소실이나 돌연변이에 의해 발생하며 유전체 불안정성과 전이 가능성을 높인다. 본 리뷰는 망막모세포종의 기전 연구 및 치료제 개발을 위한 CRISPR-Cas9 기반의 표적 RB1 교정, 염기 및 프라임 편집(prime editing), 전사 조절 기술을 조망했다. 또한 환자 유래 iPSC 망막 오가노이드와 비바이러스성 나노입자 전달체를 활용한 맞춤형 치료 발굴 전략을 소개했다.",
+      "why_it_matters": "오가노이드 모델과 정밀 유전체 편집 기술을 결합해 희귀 안과 종양의 맞춤형 치료제 개발 가능성을 높였다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "CRISPR-Cas9",
+        "Retinoblastoma",
+        "Prime Editing",
+        "Precision Medicine"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/dneu.70072",
+      "kind": "paper",
+      "title": "Integrative Genomic and Stem Cell Frameworks for Variant-to-Function Discovery in Autism Spectrum Disorder: A Narrative Review",
+      "url": "https://doi.org/10.1002/dneu.70072",
+      "source": "Dev Neurobiol",
+      "published_date": "2027-01-01",
+      "authors": "Uddin J, Singh R, Nair C, Rahamathulla M et al. (+6)",
+      "doi": "10.1002/dneu.70072",
+      "abstract": "Autism spectrum disorder (ASD) is a heterogeneous neurodevelopmental condition shaped by de novo protein-truncating variants, inherited missense substitutions, recurrent copy number variations (CNVs), and distributed polygenic risk. These alterations converge on a limited set of neurobiological processes, including synaptic refinement, excitation-to-inhibition balance, chromatin state regulation, and glial-mediated neuroimmune signaling. Experimental paradigms now exist for systematic variant-to-function interrogation through CRISPR-engineered isogenic human pluripotent stem-cell libraries incorporating Cas9 nucleases, programmable transcriptional modulators (dCas9-KRAB and dCas9-VP64), base editors, and prime editing systems. Coupled with single-cell multi-omic platforms such as Perturb-seq, scATAC-seq, and CITE-seq, and with circuit-level phenotyping through multielectrode arrays, calcium imaging, and quantitative morphometry, these systems resolve ASD-relevant cellular states at single-cell and cell-type-specific resolution. In this narrative review, we distinguish deliberately between what these platforms have already established and what remains proposed. To date, a small number of studies constitute the demonstrated evidence base: in vivo Perturb-seq of 35 ASD/neurodevelopmental risk genes in mouse cortex, mosaic knockout of ASD genes in human cortical organoids, the CHOOSE organoid screen of 36 risk genes, assembloid CRISPR screening of 425 neurodevelopmental-disorder risk genes, a 63-line mouse embryonic stem-cell CNV resource, and a CRISPRi screen of 102 ASD risk genes in human induced pluripotent stem-cell (iPSC)-derived microglia implicating ADNP in synaptic pruning. We summarized these in a dedicated comparison table. Against this, integration of polygenic…",
+      "relevance_score": 14.0,
+      "matched_keywords": [
+        "de novo protein",
+        "prime editing",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "자폐 스펙트럼 장애의 변이-기능 규명을 위한 통합 유전체 및 줄기세포 프레임워크: 내러티브 리뷰",
+      "ko_summary": "자폐 스펙트럼 장애(ASD)는 다양한 유전적 변이가 시냅스 형성 및 신경면역 신호 등 특정 신경생물학적 과정에 수렴하여 나타나는 복합 질환이다. 본 리뷰는 CRISPR 기반 인간 만능줄기세포(hPSC) 라이브러리와 Perturb-seq 같은 단일세포 다중오믹스, 다중전극배열(MEA)을 결합한 변이-기능(variant-to-function) 규명 패러다임을 분석했다. 마우스 대뇌 피질에서의 생체 내 Perturb-seq 및 인간 대뇌 피질 오가노이드 모자이크 녹아웃 등 입증된 연구 성과와 향후 과제를 구분하여 제시했다.",
+      "why_it_matters": "CRISPR 스크리닝과 단일세포 오믹스의 결합이 복잡한 신경발달 질환의 유전적 원인 규명에 어떻게 활용되는지 보여준다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR",
+        "Perturb-seq",
+        "ASD",
+        "Organoids"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/1541-4337.70759",
+      "kind": "paper",
+      "title": "Industrial Exploitation of Extremophilic Organisms for Food Applications: A Critical Review of Their Unique Potentials and Future Prospects",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261697/",
+      "source": "PubMed · Compr Rev Food Sci Food Saf",
+      "published_date": "2026-12-31",
+      "authors": "Mathew BB, Arun D, Kaushik V, More SS et al. (+1)",
+      "doi": "10.1111/1541-4337.70759",
+      "abstract": "Extremophilic microorganisms that are widespread in extreme temperature, salinity, pH, and pressure microhabitats have emerged as potential bioresources for a sustainable industrial biotechnology. Although traditional organisms cannot survive under these extreme conditions, their distinct metabolic pathways and powerful enzymatic systems offer them greater flexibility in synthesizing food and various value-added compounds. This review summarizes the latest developments and progress in the large-scale utilization of extremophiles for industrial production of enzymes, bioactive metabolites, pigments, compatible solutes, and nutraceuticals for food applications. In particular, we focus on the thermophiles, halophiles, acidophiles, alkaliphiles, piezophiles, radiophiles, and psychrophiles and their applications in food processes and preservation as well as functional ingredient development. The development of metabolic engineering, synthetic biology, and bioprocess optimization has enabled a new use of extremophiles as cell factories for the production of high-value compounds. However, cultivation challenges, complexity, scalability, and regulatory issues do persist. The review also addresses life cycle assessment, technology readiness levels, regulations, and current limitations by suggesting future perspectives for integrating extremophilic systems into sustainable and circular bioeconomy frameworks. Extremophiles in general are a largely under-exploited resource with great potential to transform industrial food biotechnology and facilitate the production of new, high-value food ingredients.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "metabolic engineering"
+      ],
+      "ko_title": "식품 응용을 위한 극한미생물의 산업적 활용: 고유한 잠재력과 미래 전망에 대한 비평적 리뷰",
+      "ko_summary": "극한 환경에 서식하는 극한미생물(extremophiles)은 기존 미생물이 생존할 수 없는 조건에서도 독특한 대사 경로와 효소 시스템을 통해 고부가가치 물질을 생산할 수 있다. 본 리뷰는 대사공학과 합성생물학, 생물공정 최적화를 통해 호열성·호염성·호산성 미생물 등을 식품용 효소, 색소, 기능성 소재 생산의 세포 공장으로 활용하는 최신 동향을 정리했다. 또한 배양의 어려움, 스케일업, 규제 및 전과정평가(LCA) 등 산업화를 위한 해결 과제를 논의했다.",
+      "why_it_matters": "극한미생물 기반 세포 공장의 식품 산업 적용 가능성과 상용화를 위한 생물공정 과제를 조망한다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Extremophiles",
+        "Cell Factory",
+        "Metabolic Engineering",
+        "Food Applications"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.bioelechem.2026.109552",
+      "kind": "paper",
+      "title": "Biofilm-producing Escherichia coli engineered with Shewanella oneidensis extracellular electron transfer chain exhibits strong current output",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258452/",
+      "source": "PubMed · Bioelectrochemistry",
+      "published_date": "2026-12-30",
+      "authors": "Liang Q, Dong X, Zhong C, Low SS et al. (+1)",
+      "doi": "10.1016/j.bioelechem.2026.109552",
+      "abstract": "Efficient extracellular electron transfer (EET) relies on efficient electron interaction between electricigens bacterial cells and insoluble electron acceptors. While biofilm formation can facilitate bacteria-electrode association, the contribution of biofilm to EET depends on microbial strain, biofilm architecture and the EET machinery. However, most microorganisms are classified as weak electricigens, as they generate insufficient current density for practical applications. To improve the EET efficiency of the weak electricigen Escherichia coli, we selected a biofilm-forming strain, E. coli Nissle 1917, as the chassis to express the Shewanella oneidensis MR-1 cymA-mtrCAB EET module. Introduction of the ccm-ABCDEFGH-cymA-mtrCAB cluster into the biofilm-forming chassis enabled the formation of an electrode-associated, electrochemically active biofilm on carbon cloth electrode. Electrode-grown biofilms polarized at 0.4 V vs. saturated calomel electrode (SCE) yield a current output of 7.40 ± 0.76 μA cm-2, approximately 2.45-fold higher than the corresponding E. coli strains lacking either biofilm formation or functional EET pathways. This study demonstrates that the integration of the natural biofilm-forming capacity with the engineered CymA and MtrCAB EET conduit can support sustained electrochemical activity in E. coli, providing a versatile synthetic biology platform for developing efficient bioelectrochemical systems.",
+      "relevance_score": 13.5,
+      "matched_keywords": [
+        "synthetic biology",
+        "e. coli",
+        "chassis"
+      ],
+      "ko_title": "Shewanella oneidensis 세포외 전자전달 사슬을 도입한 바이오필름 형성 대장균의 높은 전류 출력 구현",
+      "ko_summary": "대부분의 미생물은 세포외 전자전달(EET) 효율이 낮아 실용적인 전류 밀도를 생성하는 데 한계가 있다. 연구진은 바이오필름 형성 능력이 우수한 E. coli Nissle 1917 섀시에 Shewanella oneidensis MR-1의 cymA-mtrCAB EET 모듈을 도입하여 탄소 천 전극 위에 전기화학적으로 활성인 바이오필름을 형성했다. 그 결과 기존 대조군 대비 약 2.45배 높은 7.40 ± 0.76 μA cm-2의 전류 출력을 달성했다.",
+      "why_it_matters": "자연적 바이오필름 형성 능력과 외래 전자전달 경로의 통합이 미생물 전기화학 시스템의 성능을 크게 높일 수 있음을 입증했다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Extracellular Electron Transfer",
+        "Biofilm",
+        "E. coli Nissle 1917",
+        "Bioelectrochemistry"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5735-5_9",
+      "kind": "paper",
+      "title": "Application of the CRISPR/Cas9 Gene Editing in Medicago truncatula",
+      "url": "https://doi.org/10.1007/978-1-0716-5735-5_9",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Carelli M, Moglia A, Ferrero M, Confalonieri M.",
+      "doi": "10.1007/978-1-0716-5735-5_9",
+      "abstract": "This chapter discusses the application of the CRISPR/Cas9-mediated genome editing system in Medicago truncatula, a model plant species for legumes. CRISPR/Cas9 technology can significantly improve important agronomic traits in legumes, including yield, biotic and abiotic stress resistance, quality, and nutritional value. It can also provide important contributions for functional genomics studies, enhance the understanding of transcriptional regulation, and clarify genomic structures and their role in legumes. The critical steps that influence genome editing efficiency were analyzed in order to provide essential information for the research community working on this topic. The focus was on the design and validation of gRNAs, on the Cas9 vectors design and assembly, on tissue culture-based transformation systems with respect to different M. truncatula genotypes and DNA delivery systems, on the detection of edited sequences, and on off-target effects. Finally, the prospects and opportunities that CRISPR/Cas9 tools applied to M. truncatula can offer for future improvement of other important legume crops were discussed.",
+      "relevance_score": 13.0,
+      "matched_keywords": [
+        "crispr",
+        "cas9",
+        "gene editing",
+        "transcriptional regulation"
+      ],
+      "ko_title": "콩과 모델 식물 Medicago truncatula에서의 CRISPR/Cas9 유전자 편집 응용",
+      "ko_summary": "본 챕터는 콩과 작물의 모델 식물인 Medicago truncatula에서 CRISPR/Cas9 기반 유전체 편집 시스템을 적용하는 방법을 다룬다. gRNA 설계 및 검증, Cas9 벡터 조립, 유전자형에 따른 조직배양 기반 형질전환, 편집 서열 검출 및 표적 이탈(off-target) 효과 분석 등 편집 효율에 영향을 미치는 핵심 단계를 상세히 분석했다. 이를 통해 향후 주요 콩과 작물의 농업 형질 개선을 위한 기반을 제공한다.",
+      "why_it_matters": "콩과 모델 식물의 유전체 편집 효율을 높이기 위한 표준화된 CRISPR/Cas9 프로토콜과 고려사항을 제공한다.",
+      "category": "genome-crispr",
+      "tags": [
+        "CRISPR/Cas9",
+        "Medicago truncatula",
+        "Plant Genome Editing",
+        "Protocol"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1111/1541-4337.70698",
+      "kind": "paper",
+      "title": "Non-Conventional Yeasts as Biocatalysts for Craft Beer: From Biodiversity to Low- and No-Alcohol Beers and Precision Fermentation",
+      "url": "https://doi.org/10.1111/1541-4337.70698",
+      "source": "Compr Rev Food Sci Food Saf",
+      "published_date": "2027-01-01",
+      "authors": "Silva SRJ, Rodrigues RC, Freitas R, Araújo SCP et al. (+5)",
+      "doi": "10.1111/1541-4337.70698",
+      "abstract": "The craft beer industry has grown exponentially, driven by demand for differentiated products. India Pale Ale (IPA) stands out for its complex hop-derived aroma. Non-conventional yeasts, including non-Saccharomyces species and wild isolates, have emerged as strategic tools to diversify beer sensory profiles beyond conventional Saccharomyces cerevisiae strains. This review consolidates knowledge on innovative yeast cultures in craft beer production. IPA-style beers were selected as the main case study because of their hop-forward sensory profile, representing the most challenging and commercially relevant application for non-conventional yeasts, especially regarding the biotransformation of thiols and esters, but the metabolic principles and technological strategies described are applicable to other ale and lager styles. The review addresses bioprospection methodologies using natural ecosystems, including fruits, flowers, tree bark, and soils, highlighting advances in metabarcoding, metagenomics, and high-throughput phenotyping. Key non-Saccharomyces genera, including Brettanomyces, Torulaspora, Lachancea, Pichia, Hanseniaspora, and Metschnikowia, are examined for fermentative performance and production of esters, thiols, and organic acids that enhance fruity and tropical IPA notes. Co-fermentation and sequential inoculation strategies are discussed to achieve metabolic complementarity with S. cerevisiae. Recent advances in yeast biotechnology, including CRISPR-Cas systems and genomics-assisted selection, are explored alongside applications in functional and low- or no-alcohol beer (NABLAB) production, with Saccharomycodes ludwigii and Torulaspora delbrueckii producing 0.5%-1.05% ABV beers. Regulatory considerations, including biosafety, biogenic amine monitoring, and…",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "precision fermentation",
+        "crispr",
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "수제 맥주용 생촉매로서의 비전통 효모: 생물다양성에서 저알코올·무알코올 맥주 및 정밀 발효까지",
+      "ko_summary": "수제 맥주 산업에서 차별화된 풍미와 저·무알코올 제품에 대한 수요가 증가하면서 기존 Saccharomyces cerevisiae를 대체할 비전통 효모가 주목받고 있다. 본 리뷰는 IPA 스타일 맥주를 중심으로 Brettanomyces, Torulaspora 등 비전통 효모 속의 생물탐사(bioprospection), 메타게노믹스, 티올 및 에스터 생합성 대사 원리를 정리했다. 또한 대사적 상보성을 달성하기 위한 공동 발효(co-fermentation) 및 순차 접종 전략을 논의했다.",
+      "why_it_matters": "비전통 효모의 대사 다양성을 활용한 정밀 발효 전략이 식품 및 주류 산업의 풍미 혁신을 이끌 수 있음을 보여준다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "Non-Conventional Yeasts",
+        "Precision Fermentation",
+        "Biocatalysts",
+        "Craft Beer"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_18",
+      "kind": "paper",
+      "title": "Plant Prime Editing: Design, Assembly, and Application",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_18",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Gupta A, Yang B.",
+      "doi": "10.1007/978-1-0716-5667-9_18",
+      "abstract": "Prime Editing (PE) is the latest technological advancement in genome editing. With the capabilities of altering the genome with precision and efficiency, PE offers great advantages over conventional CRISPR-Cas9 as well as base editors to achieve all 12 possible base changes and small indels. However, the complicated design and assembly of prime editing constructs is a limiting step in the wider applicability of the technology. In this chapter, we set forth step-by-step protocols aimed at helping the scientific community in designing their constructs as well as assembling them to target up to four genes. With the availability of PE plasmids and design/assembly protocols, PE in plants can be carried out by more labs across the globe to recognize the great potential of PE in their research.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "식물 프라임 에디팅(Prime Editing): 설계, 조립 및 응용",
+      "ko_summary": "프라임 에디팅(PE)은 12가지 모든 염기 치환과 작은 삽입·결실(indel)을 정밀하게 유도할 수 있으나, 컨스트럭트 설계와 조립의 복잡성이 보급의 걸림돌이었다. 본 챕터는 최대 4개 유전자를 동시에 표적할 수 있는 식물용 PE 플라스미드 설계 및 조립을 위한 단계별 프로토콜을 제시했다. 이를 통해 전 세계 더 많은 연구실이 식물 연구에 PE 기술을 손쉽게 도입할 수 있도록 지원한다.",
+      "why_it_matters": "복잡한 식물 프라임 에디팅 벡터의 설계 및 다중 표적 조립 과정을 표준화하여 기술 접근성을 높였다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "Plant Biotechnology",
+        "Vector Assembly",
+        "Protocol"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_10",
+      "kind": "paper",
+      "title": "All-in-One Prime Editing System for Efficient Generation and Isolation of Single Edited hiPSC Clones",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_10",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Theodore K, Tahir S, Costa BLD, Quinn PMJ.",
+      "doi": "10.1007/978-1-0716-5667-9_10",
+      "abstract": "Prime editing has emerged as the preferred gene-editing technique due to its versatility and precision in introducing genetic modifications such as single-base pair substitutions, insertions, and deletions without the need for double-strand breaks (DSBs) and a donor template. Thus, substantially reduces the likelihood of off-target effects that are generally produced when using the traditional CRISPR-Cas9 system. Here, we describe an in-depth protocol for the generation and isolation of prime-edited single human induced pluripotent stem cell (hiPSC) clones. In this example, we transfect a commercial hiPSC line with an all-in-one prime editor plasmid to install a pathogenic PRPH2 mutation using the PE3 approach.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "단일 편집 hiPSC 클론의 효율적 생성 및 분리를 위한 올인원 프라임 에디팅 시스템",
+      "ko_summary": "프라임 에디팅은 이중 가닥 절단(DSB)이나 공여 주형 없이 정밀한 유전자 변형을 도입할 수 있어 표적 이탈 효과를 크게 줄여준다. 본 프로토콜에서는 상용 인간 유도만능줄기세포(hiPSC) 라인에 올인원 프라임 에디터 플라스미드를 형질감염시켜 PE3 방식으로 병원성 PRPH2 돌연변이를 도입하고, 단일 편집 클론을 분리하는 상세한 절차를 소개했다.",
+      "why_it_matters": "줄기세포 기반 질환 모델링에 필수적인 단일 프라임 편집 hiPSC 클론 확보의 실용적 프로토콜을 제공한다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "hiPSC",
+        "All-in-One",
+        "Protocol"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_9",
+      "kind": "paper",
+      "title": "Optimization and Evaluation of Prime Editing Activity in Human iPSCs",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_9",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Matsui K, Niwa R, Endo S, Kayumi S et al. (+1)",
+      "doi": "10.1007/978-1-0716-5667-9_9",
+      "abstract": "Human induced pluripotent stem cells (iPSCs) retain the genetic information of their donors, making them invaluable for modeling genetic diseases and for isogenic controls. Precise genome editing in iPSCs is essential to realizing this potential. However, efficient precision editing of iPSCs remains challenging due to the lack of direct enrichment strategies for edited cells carrying subtle mutations such as small insertions and deletions (indels) or single-nucleotide variants (SNVs). Previously, we demonstrated that fluorescence-activated cell sorting (FACS) can indirectly enrich cells with ssODN-templated edits by selecting those with high plasmid-based co-expression of Cas9 and mCherry. While effective, editing approaches relying on Cas9-induced double-strand breaks (DSBs) increase the risk of on-target byproducts, emphasizing the need for alternative strategies. Prime editing offers DSB-free precision editing by using a Cas9 nickase fused to a reverse transcriptase to install edits encoded in prime editing guide RNAs (pegRNAs). Here, we present both plasmid-based and mRNA-based prime editing protocols to generate precise edits evaluated using a GFP-to-BFP conversion assay. The plasmid method is cost-effective and allows for FACS-based enrichment of edited cells, while the mRNA method minimizes genomic integration risk while improving editing efficiencies without the need for enrichment. Together, these methods provide robust platforms for efficient precision editing in human iPSCs, facilitating downstream functional genomics and therapeutic applications.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "prime editing",
+        "cas9",
+        "mrna"
+      ],
+      "ko_title": "인간 iPSC에서 프라임 에디팅 활성 최적화 및 평가",
+      "ko_summary": "인간 iPSC에서 미세한 유전자 변이를 도입할 때 기존 DSB 기반 편집은 표적 내 부산물(on-target byproducts) 위험이 높다. 본 연구는 GFP-to-BFP 전환 분석법을 활용해 플라스미드 기반(FACS 농축 가능, 비용 효율적) 및 mRNA 기반(유전체 삽입 위험 최소화, 효율 향상) 프라임 에디팅 프로토콜을 제시하고 편집 효율을 평가했다.",
+      "why_it_matters": "iPSC의 정밀 유전자 편집에서 목적에 따라 플라스미드와 mRNA 기반 프라임 에디팅을 선택·최적화할 수 있는 기준을 제공한다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "iPSC",
+        "mRNA Delivery",
+        "Protocol"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_5",
+      "kind": "paper",
+      "title": "Rapid Cell-Free Preparation of Circular Vector DNA for pegRNA Expression in Prime Editing",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_5",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Oliynyk RT, Church GM.",
+      "doi": "10.1007/978-1-0716-5667-9_5",
+      "abstract": "The expression of prime editing guide RNA (pegRNA) is crucial for effective CRISPR-Cas9 prime genome editing, traditionally facilitated by DNA plasmids, which require a time-consuming process of bacterial cloning, validation, and purification. The Circular Vector (CV) protocol represents an efficient, fully synthetic, cell-free method that bypasses these traditional steps, allowing for the preparation of pegRNA expression vectors within 3 h. This approach involves circularizing and purifying linear double-stranded DNA (dsDNA) templates containing a promoter with pegRNA elements into compact, bacterial-backbone-free vectors. These CVs offer significant advantages: absence of a bacterial backbone, absence of endotoxins, and no contamination by bacterial nucleic acids, making them a superior choice for transfection in cell culture experiments, where they have shown performance equal to or better than that of traditional plasmids. The CV protocol not only speeds up the preparation process but also reduces costs and complexity, making it an ideal tool for rapid and efficient pegRNA expression in research settings.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "프라임 에디팅에서 pegRNA 발현을 위한 원형 벡터 DNA의 신속한 무세포(Cell-Free) 제조",
+      "ko_summary": "기존 플라스미드 기반 pegRNA 발현 벡터 제조는 박테리아 클로닝과 정제 등 많은 시간이 소요된다. 본 프로토콜은 프로모터와 pegRNA 요소가 포함된 선형 dsDNA 주형을 3시간 이내에 박테리아 백본이 없는 원형 벡터(Circular Vector)로 합성·정제하는 완전 합성 무세포(cell-free) 방법을 제시했다. 내독소와 박테리아 핵산 오염이 없어 세포 배양 실험에서 기존 플라스미드와 동등하거나 더 우수한 성능을 보였다.",
+      "why_it_matters": "박테리아 클로닝을 생략하고 3시간 만에 고순도 pegRNA 벡터를 제조하는 무세포 공정으로 편집 실험 속도를 획기적으로 높였다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Cell-Free",
+        "pegRNA",
+        "Circular Vector",
+        "Prime Editing"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_2",
+      "kind": "paper",
+      "title": "pegRNA Online Tool Design and Experimental Assembly: Exploring the Practical Use of PE-Designer for Prime Editing",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_2",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Santos Sousa I, Patrício D, Torres M, Marques JP et al. (+2)",
+      "doi": "10.1007/978-1-0716-5667-9_2",
+      "abstract": "Prime editing (PE) is an innovative genome-editing technology that enables precise genetic modifications with greater efficiency compared to traditional CRISPR/Cas9-based systems. The successful application of this method heavily depends on the design of prime editing guide RNAs (pegRNAs). Efficient design of pegRNAs is facilitated by online tools like PE-Designer ( www.rgenome.net/pe-designer/) , which offers a user-friendly interface for designing pegRNA and nicking single-guide RNA (sgRNA) sequences. Notable features of PE-Designer include its flexibility in adjusting the prime binding site (PBS) and reverse transcription template (RTT) lengths of pegRNAs, as well as its ability to assess potential off-target effects across various genomes. This chapter focuses on using PE-Designer for pegRNA design, providing a step-by-step guide to the tool while addressing frequent challenges. Furthermore, using the SnapGene software, we explore the assembly of both the pegRNA and sgRNA construct maps. Finally, the chapter presents the experimental protocol for constructing both the pegRNA and sgRNA vectors, with a detailed explanation of the Golden Gate assembly technique.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "pegRNA 온라인 도구 설계 및 실험적 조립: 프라임 에디팅을 위한 PE-Designer의 실용적 활용",
+      "ko_summary": "프라임 에디팅의 성공은 pegRNA 설계에 크게 좌우되며, PE-Designer 같은 온라인 도구가 이를 지원한다. 본 챕터는 PE-Designer를 활용해 PBS 및 RTT 길이를 조절하고 표적 이탈 효과를 평가하는 단계별 가이드와 함께, SnapGene과 Golden Gate 조립 기법을 이용해 pegRNA 및 sgRNA 벡터를 구축하는 실험 프로토콜을 제공한다.",
+      "why_it_matters": "웹 기반 설계 도구와 표준 분자생물학 조립 기법을 연결하여 프라임 에디팅 입문자의 실험 설계 장벽을 낮춘다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "PE-Designer",
+        "pegRNA",
+        "Golden Gate Assembly",
+        "Prime Editing"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acssynbio.6c00368",
+      "kind": "paper",
+      "title": "AI-Assisted Improvement of Aspergillus oryzae β-Galactosidase Using an Ensemble of Protein Language Models",
+      "url": "https://doi.org/10.1021/acssynbio.6c00368",
+      "source": "ACS Synth Biol",
+      "published_date": "2026-12-30",
+      "authors": "Fernández AT, Fernández A, Méndez-Líter JA, Prieto A et al. (+2)",
+      "doi": "10.1021/acssynbio.6c00368",
+      "abstract": "β-galactosidases (BGs) are essential enzymes widely used in the food industry, particularly in the production of lactose-free products. Among them, the BG from Aspergillus oryzae is of industrial relevance due to its activity at acidic pH and moderate thermal tolerance. However, enhancing its catalytic performance remains a key challenge. Traditional enzyme engineering methods are time-consuming and resource-intensive, limiting their scalability. Recent advances in artificial intelligence (AI), particularly those based on natural language processing, offer a promising alternative by enabling efficient exploration of protein sequence space and prediction of beneficial mutations. In this study, we introduce an ensemble-based, zero-shot protein language model (PLM) pipeline that reconciles predictions from six PLMs (ESM2 and the five ESM-1v variants) combined with a diversity-aware candidate selection strategy. Applied to the BG from A. oryzae, this approach identified beneficial mutations leading to novel enzyme variants with up to a four-fold increase in catalytic efficiency on oNPGal, a two-fold increase on lactose, and, independently, a T338I variant with markedly enhanced thermostability (≈80% residual activity after 24 h at 60 °C), all without requiring supervised fine-tuning on experimental fitness data. Our results demonstrate that consensus across an ensemble of PLMs can efficiently enrich beneficial substitutions in industrially relevant enzymes and substantially reduce the number of wet-lab candidates that need to be screened.",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "enzyme engineering",
+        "protein language model"
+      ],
+      "ko_title": "단백질 언어 모델(PLM) 앙상블을 활용한 Aspergillus oryzae β-갈락토시다아제의 AI 기반 개량",
+      "ko_summary": "유당 분해 효소인 Aspergillus oryzae β-갈락토시다아제(BG)의 촉매 성능을 기존 방법으로 개량하는 데는 많은 시간과 자원이 소요된다. 연구진은 실험 데이터 기반의 지도 학습 미세조정 없이 6개의 단백질 언어 모델(ESM2 및 ESM-1v 변형체 5종) 예측을 통합한 제로샷(zero-shot) 앙상블 파이프라인을 구축했다. 이를 통해 oNPGal에 대한 촉매 효율이 최대 4배, 유당에 대해 2배 향상된 변이체와 60°C에서 24시간 후에도 약 80% 활성을 유지하는 고내열성 T338I 변이체를 발굴했다.",
+      "why_it_matters": "실험적 적합도 데이터 없이도 단백질 언어 모델 앙상블만으로 산업용 효소의 활성과 열안정성을 동시에 크게 향상시킬 수 있음을 입증했다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Protein Language Models",
+        "Zero-Shot",
+        "Enzyme Engineering",
+        "β-Galactosidase"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1016/j.mec.2026.e00291",
+      "kind": "paper",
+      "title": "Bilevel strain design on a genome-scale model nominates BCAT1 as a growth-coupled target in CHO cells",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43260779/",
+      "source": "PubMed · Metab Eng Commun",
+      "published_date": "2026-12-31",
+      "authors": "Antonakoudis A, Marbiah M, Polizzi K, Kiparissides A et al. (+1)",
+      "doi": "10.1016/j.mec.2026.e00291",
+      "abstract": "Bilevel strain design algorithms applied to genome-scale metabolic models (GeMs) have predicted metabolic engineering targets in microbial systems, but the scale and complexity of mammalian GeMs have prevented their application to those systems. We present the first prospective application of a bilevel optimisation framework to a mammalian host, using a CHO-K1 GeM constrained with four published fed-batch datasets to identify interventions coupling growth to specific antibody productivity. Over 1300 optimisation problems yielded 93 unique scenarios, refined using sensitivity analysis to 20 high-producing candidates. One scenario was analysed further; knockout of the LEUTA reaction encoded by Bcat1 was implemented genetically, with the accompanying growth suppression applied as mild hypothermia. Production is predicted as necessary below a threshold growth rate; neither intervention alone forces IgG production. CRISPR/Cas9-mediated BCAT1 knockdown (∼70% protein reduction) with a shift to 32.5 °C in 14-day fed-batch culture gave a peak IgG titre of 2.66 ± 0.09 g/L, 38% above the parental line, predominantly during the stationary and death phases. Specific leucine uptake was comparable across cell lines, which does not discriminate between redistribution of intracellular leucine, residual BCAT1 activity, catabolism by an unmodelled route and altered transport. Our study demonstrates that a framework originally developed for microbial hosts can therefore nominate a productivity-enhancing target in a mammalian one.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "metabolic engineering",
+        "crispr",
+        "cas9"
+      ],
+      "ko_title": "유전체 규모 모델 기반 이중층 균주 설계를 통한 CHO 세포 내 성장 연계 표적 BCAT1 발굴",
+      "ko_summary": "유전체 규모 대사 모델(GeM) 기반의 이중층(bilevel) 균주 설계 알고리즘은 미생물에서는 널리 쓰였으나 포유류 세포의 복잡성으로 인해 적용이 어려웠다. 연구진은 CHO-K1 GeM에 유가식 배양 데이터셋을 결합해 항체 생산성과 성장을 연계하는 20개의 고생산 후보 시나리오를 도출하고, 그중 Bcat1 유전자를 표적으로 선정했다. CRISPR/Cas9으로 BCAT1 발현을 약 70% 억제하고 32.5°C의 저온 배양을 병행한 결과, 14일 유가식 배양에서 모세포 대비 38% 증가한 2.66 ± 0.09 g/L의 최고 IgG 역가를 달성했다.",
+      "why_it_matters": "포유류 세포주인 CHO 세포에 유전체 규모 대사 모델 기반 이중층 최적화 프레임워크를 최초로 전향적 적용하여 항체 생산성을 획기적으로 높였다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "CHO Cells",
+        "Genome-Scale Metabolic Model",
+        "BCAT1",
+        "Antibody Production"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1371/journal.pone.0363895",
+      "kind": "paper",
+      "title": "Public perceptions of microbial factories and their applications in synthetic biology",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257851/",
+      "source": "PubMed · PLoS One",
+      "published_date": "2026-12-30",
+      "authors": "Van Tente I, Gehrmann T, Boon M, Stadlbauer C et al. (+8)",
+      "doi": "10.1371/journal.pone.0363895",
+      "abstract": "Synthetic biology is a rapidly evolving research field where microorganisms are genetically reprogrammed to produce valuable industrial and medical products. However, public perception regarding the development and intended use of these microbial factories remains poorly understood. To address this, we conducted an online questionnaire surveying 503 English-speaking participants from 20 different countries about their general perception of microbial factories and their perceived safety and benefits across four specific applications of microbial factories: mycelium art, bioremediation with engineered soil bacteria, microbial stevia production and living lactobacilli bacteria as a vaccine. Overall, participants expressed generally positive views on the development and application of microbial factories. However, acceptance varied strongly by the application and was mediated by the potential impact of a specific application. Lactobacilli-based vaccines and bioremediation with engineered soil bacteria were generally more supported than microbial production of stevia and mycelium art. These findings highlight the importance of integrating public perception in ethical research. Understanding societal views on safety and benefits can help guide responsible development of microbial factories and shape regulatory frameworks regarding GMOs.",
+      "relevance_score": 11.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "합성생물학 기반 미생물 공장과 그 응용에 대한 대중의 인식 조사",
+      "ko_summary": "20개국 503명의 참여자를 대상으로 미생물 공장(microbial factories)의 안전성과 이점에 대한 설문조사를 실시했습니다. 전반적으로 긍정적인 인식을 보였으나, 유산균 기반 백신이나 토양 정화용 균주에 비해 미생물 스테비아 생산이나 균사체 예술에 대한 수용도는 상대적으로 낮게 나타났습니다. 이는 응용 분야의 잠재적 영향력에 따라 대중의 수용성이 크게 달라지며, 향후 책임 있는 기술 개발과 GMO 규제 프레임워크 수립에 대중 인식을 반영해야 함을 시사합니다.",
+      "why_it_matters": "합성생물학 기술의 상용화와 규제 대응을 위해 응용 분야별 대중 수용성 차이를 이해하는 데 유용한 기초 자료입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "미생물 공장",
+        "대중 인식",
+        "GMO 규제"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_19",
+      "kind": "paper",
+      "title": "Prime Editing-Mediated Genome Modification in Saccharomyces cerevisiae",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_19",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Kaur N, Langley J, Billon P.",
+      "doi": "10.1007/978-1-0716-5667-9_19",
+      "abstract": "Prime editing is a highly versatile genome editing technology that enables precise genetic modifications in eukaryotes. Here, we present a detailed step-by-step protocol for conducting prime editing in Saccharomyces cerevisiae. In particular, we describe the design of prime editing guide RNAs (pegRNAs), yeast transformation with prime editor and pegRNA plasmids, and controlled expression through galactose induction. We demonstrate the protocol by targeting the CAN1 gene and achieving editing efficiencies of 22% and 55% with two different pegRNAs. We provide protocols for genomic DNA extraction, PCR amplification, and editing quantification using both Sanger and next-generation sequencing. Given the important role of yeast in both basic research and biotechnology applications, this protocol provides valuable tools for studying gene function and precise engineering of yeast strains.",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "prime editing",
+        "saccharomyces cerevisiae"
+      ],
+      "ko_title": "효모(Saccharomyces cerevisiae)에서의 Prime Editing 기반 유전체 교정 프로토콜",
+      "ko_summary": "진핵생물에서 정밀한 유전자 변형을 가능하게 하는 Prime Editing(PE)을 효모(Saccharomyces cerevisiae)에 적용하는 단계별 프로토콜을 제시합니다. pegRNA 설계, 플라스미드 형질전환, 갈락토스 유도 발현 조건을 다루며, CAN1 유전자를 표적으로 최대 55%의 교정 효율을 달성했습니다. Sanger 및 NGS 기반의 교정 효율 정량 분석법도 함께 제공하여 효모 균주 공학에 바로 활용할 수 있습니다.",
+      "why_it_matters": "산업용·연구용 핵심 숙주인 효모에서 정밀 유전체 편집을 수행하기 위한 실용적인 표준 프로토콜을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "효모",
+        "pegRNA",
+        "프로토콜"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_7",
+      "kind": "paper",
+      "title": "Protocol for Prime Editing with Engineered PAM-Flexible Cas9 Variants",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_7",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Jang G, Kweon J, Kim Y.",
+      "doi": "10.1007/978-1-0716-5667-9_7",
+      "abstract": "Prime editing (PE) is a precision genome-editing technology that allows all types of editing, such as substitutions, insertions, and deletions, at the target site in the genome of a cell without double-strand breaks (DSBs) or donor DNA. However, the targeting range of existing prime editing systems is limited due to their dependence on the NGG protospacer adjacent motif (PAM) recognized by Streptococcus pyogenes Cas9 (spCas9). To address this limitation, we have engineered prime editor variants incorporating PAM-flexible Cas9 proteins. These variants significantly expand the range of targetable genomic sites, allowing for the introduction of mutations previously inaccessible to standard editing methods. Here, we provide detailed methods for applying these PAM-flexible PE variants in human cell lines.",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "prime editing",
+        "cas9"
+      ],
+      "ko_title": "PAM 유연성 Cas9 변이체를 활용한 Prime Editing 프로토콜",
+      "ko_summary": "기존 spCas9 기반 Prime Editing은 NGG PAM 서열 의존성으로 인해 표적 범위가 제한되는 한계가 있었습니다. 이를 극복하기 위해 PAM-flexible Cas9 변이체를 결합한 Prime Editor를 공학적으로 설계하여 인간 세포주에 적용하는 상세 방법을 소개합니다. 이를 통해 기존 방식으로는 접근이 어려웠던 유전체 부위에도 정밀한 변이를 도입할 수 있습니다.",
+      "why_it_matters": "Prime Editing의 표적 가능 범위를 넓혀 다양한 유전체 부위의 정밀 교정 활용도를 높여줍니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "PAM-flexible Cas9",
+        "유전체 편집"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_17",
+      "kind": "paper",
+      "title": "Protocol for Prime Editing in Human Erythroid Cell Lines Using Lentiviral Delivery",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_17",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "George A, Mohankumar KM.",
+      "doi": "10.1007/978-1-0716-5667-9_17",
+      "abstract": "Prime editing (PE) is a versatile tool for precise genome engineering ranging from substitutions to large insertions and deletions. However, it often requires several optimizations of pegRNA structure and length to obtain optimal editing efficiency. Here we describe the protocol for generating a modular lentiviral PE system in human erythroid cell lines, which can be used for checking prime editing efficiencies. This system enables the generation of stable cell lines that can be used to test variants of either PEs or pegRNAs in a cost-effective manner.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "prime editing",
+        "genome engineering"
+      ],
+      "ko_title": "렌티바이러스 전달을 이용한 인간 적혈구 세포주에서의 Prime Editing 프로토콜",
+      "ko_summary": "Prime Editing의 최적 효율을 얻기 위해서는 pegRNA의 구조와 길이에 대한 반복적인 최적화가 필요합니다. 본 프로토콜은 인간 적혈구 세포주에 모듈형 렌티바이러스 PE 시스템을 도입하여 안정적인 세포주를 구축하는 방법을 설명합니다. 이를 통해 다양한 PE 및 pegRNA 변이체의 교정 효율을 비용 효율적으로 스크리닝할 수 있습니다.",
+      "why_it_matters": "pegRNA 및 Prime Editor 변이체 스크리닝을 위한 안정적인 세포주 기반 평가 플랫폼을 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "렌티바이러스",
+        "적혈구 세포주"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_16",
+      "kind": "paper",
+      "title": "TAPE-seq: A Cell-Based Method for Genome-Wide Off-Target Prediction in Prime Editing",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_16",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Prajogo RC, Han MLB, Lee JK.",
+      "doi": "10.1007/978-1-0716-5667-9_16",
+      "abstract": "Prime editors are powerful genome-editing tools that enables precise sequence modifications without the need for double-strand breaks or donor DNA templates. Given their distinct mechanism of action, evaluating their off-target activities is essential for ensuring safety in ongoing clinical development. Unlike Cas9-based tools that predict off-target effects indirectly, TAPE-seq directly leverages PE activity to map genome-wide off-target sites with high sensitivity and specificity. This detailed protocol provides a robust framework for evaluating the safety of PE-based genome-editing applications.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "prime editing",
+        "cas9"
+      ],
+      "ko_title": "TAPE-seq: Prime Editing의 전장 유전체 오프타겟 예측을 위한 세포 기반 분석법",
+      "ko_summary": "Prime Editor의 임상 개발을 위해서는 이중가닥 절단 없이 작동하는 특성에 맞춘 정확한 오프타겟(off-target) 평가가 필수적입니다. TAPE-seq는 기존 Cas9 기반 간접 예측법과 달리 PE의 실제 활성을 직접 활용해 전장 유전체 수준에서 오프타겟 부위를 높은 민감도와 특이도로 매핑합니다. 이 프로토콜은 PE 기반 유전체 편집의 안전성을 검증하는 체계적인 프레임워크를 제공합니다.",
+      "why_it_matters": "Prime Editing의 임상 및 치료제 적용을 위한 필수 단계인 오프타겟 안전성 검증 도구를 제공합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "TAPE-seq",
+        "Prime Editing",
+        "오프타겟 분석"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_8",
+      "kind": "paper",
+      "title": "Improvement of Genome Editing Efficiency in Mammalian Cells by a Refined Uni-Vector Prime Editing System",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_8",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Liao LZ, Wu KJ.",
+      "doi": "10.1007/978-1-0716-5667-9_8",
+      "abstract": "Prime editing is an advanced technology in the CRISPR/Cas genome editing field. The original multi-vector method utilized in prime editing has less efficiency and precision and is also inherently difficult in generating homozygous mutations in mammalian cells. To overcome these technical difficulties, a Uni-vector prime editing system containing the major components for prime editing has been constructed in two all-in-one plasmids, pPE3-pPuro and pePE5max-pPuro. The Uni-vector prime editing plasmids enhance the editing efficiency of prime editing and improve the generation of homozygous mutated mammalian cell lines. The editing efficiency depends on the transfection efficiency. Remarkably, the Uni-vector ePE5max system can achieve a high editing rate even in cell lines that are traditionally difficult to transfect. This Uni-vector approach simplifies the delivery of all the necessary editing components and greatly improves the editing efficiency. This approach represents an advanced progress in the field of prime editing.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "prime editing",
+        "crispr"
+      ],
+      "ko_title": "개선된 단일 벡터(Uni-Vector) Prime Editing 시스템을 통한 포유류 세포 유전체 교정 효율 향상",
+      "ko_summary": "기존 다중 벡터 기반 Prime Editing은 포유류 세포에서 동형접합(homozygous) 변이 생성이 어렵고 효율이 낮은 문제가 있었습니다. 이를 해결하기 위해 모든 핵심 요소를 하나의 플라스미드에 담은 Uni-vector 시스템(pPE3-pPuro, pePE5max-pPuro)을 구축했습니다. 특히 Uni-vector ePE5max 시스템은 형질전환이 까다로운 세포주에서도 높은 교정 효율을 달성했습니다.",
+      "why_it_matters": "전달 과정을 단순화하고 교정 효율을 높여 포유류 세포주 제작의 실용성을 크게 개선했습니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "Uni-vector",
+        "포유류 세포"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1007/978-1-0716-5667-9_1",
+      "kind": "paper",
+      "title": "Prime Editing: Mechanism and Developments",
+      "url": "https://doi.org/10.1007/978-1-0716-5667-9_1",
+      "source": "Methods Mol Biol",
+      "published_date": "2027-01-01",
+      "authors": "Berry AM, Costa BLD, Quinn PMJ.",
+      "doi": "10.1007/978-1-0716-5667-9_1",
+      "abstract": "Prime editing is a \"search and replace\" based genome editing method that can introduce point mutations, insertions, and deletions into DNA at desired sites, making it the editing technique capable of making the most diverse range of edits. Prime editing utilizes a Cas9 nickase fused to a reverse transcriptase to introduce edits encoded by a specially designed DNA oligonucleotide called a prime editing guide RNA (pegRNA). While prime editing has been shown to achieve robust editing in different genomic loci and in different cell types, this technology still has the potential for further optimization and improvement. Many groups have been successful in improving prime editing outcomes by optimizing the design of prime editors and pegRNAs. Additionally, modulating key cellular pathways has also been an effective tool for achieving high levels of editing. Due to its high efficiency and relative safety, prime editing has the potential to transform disease modeling and genomic medicine.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "prime editing",
+        "cas9"
+      ],
+      "ko_title": "Prime Editing의 작동 메커니즘과 최신 발전 동향",
+      "ko_summary": "Cas9 nickase와 역전사효소(reverse transcriptase)를 융합해 점돌연변이, 삽입, 결실 등 다양한 편집을 수행하는 Prime Editing의 기본 원리를 개관합니다. pegRNA 및 편집기 설계 최적화, 세포 내 경로 조절을 통한 효율 향상 전략을 정리했습니다. 높은 안전성과 다재다능함을 바탕으로 질환 모델링 및 유전체 의학 분야에서의 잠재력을 조망합니다.",
+      "why_it_matters": "Prime Editing 기술의 핵심 원리와 최신 최적화 전략을 빠르게 파악할 수 있는 기초 리뷰입니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "Prime Editing",
+        "유전체 의학",
+        "리뷰"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.48550/arxiv.2612.48402",
+      "kind": "paper",
+      "title": "General-purpose LLMs outperform protein foundation models in designing protein circular permutation",
+      "url": "https://arxiv.org/abs/2612.48402v1",
+      "source": "arXiv · Bio-AI",
+      "published_date": "2026-12-30",
+      "authors": "Yikun Zhang, Kaiyi Jiang",
+      "doi": "10.48550/arxiv.2612.48402",
+      "abstract": "General-purpose large language models (LLMs) have shown emerging capabilities in protein design, yet their utility remains unclear for tasks where specialized protein models already excel. Here, we ask whether general-purpose LLMs can outperform specialized models on a protein design task that remains challenging for existing approaches. We examined a protein circular permutation task, which requires identifying positions at which new termini can be introduced while preserving protein function. Across 527 experimentally characterized sites in nine proteins, we systematically evaluate SplitSeek-Pro, a state-of-the-art customized predictor of circular permutation sites, alongside AlphaFold 3, ESMFold2 and predictors trained on protein language model embeddings. Structure prediction models frequently recover native-like structures for nonfunctional variants, while specialized predictors show substantial variation in performance across proteins and evaluation metrics. We then benchmark 21 configurations of general-purpose LLMs from the Claude, GPT and Gemini families across nine evaluation settings. Among 210 benchmark entries, GPT-6.3-astra achieves the best average rank across four evaluation metrics, outperforming all specialized predictors in the overall ranking. These findings suggest that general-purpose LLMs may offer advantages in protein design tasks that remain challenging for specialized biological models.",
+      "relevance_score": 10.0,
+      "matched_keywords": [
+        "protein design",
+        "protein language model",
+        "alphafold"
+      ],
+      "ko_title": "단백질 원형 치환(Circular Permutation) 설계에서 단백질 파운데이션 모델을 능가한 범용 LLM",
+      "ko_summary": "단백질의 기능을 유지하면서 새로운 말단 위치를 찾는 원형 치환(circular permutation) 설계 과제에서 범용 LLM과 특화 단백질 모델을 비교 평가했습니다. 9개 단백질의 527개 실험 데이터를 대상으로 AlphaFold 3, ESMFold2, SplitSeek-Pro 등과 Claude, GPT, Gemini 계열 21개 LLM 구성을 벤치마킹했습니다. 그 결과 GPT-6.3-astra가 4개 평가 지표 평균 순위에서 모든 특화 모델을 제치고 1위를 기록했습니다.",
+      "why_it_matters": "고난도 단백질 공학 과제에서 특화 모델 대신 범용 LLM을 활용할 수 있는 새로운 가능성을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "단백질 설계",
+        "LLM",
+        "원형 치환",
+        "벤치마크"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1002/bit.70475",
+      "kind": "paper",
+      "title": "Structure-Guided Engineering of Amino Acid Racemase and Acetyltransferase Enables Efficient Synthesis of D-4-Hydroxyphenylglycine",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43261866/",
+      "source": "PubMed · Biotechnol Bioeng",
+      "published_date": "2026-12-31",
+      "authors": "Chen W, Wei W, Hu G, Zhou Y et al. (+2)",
+      "doi": "10.1002/bit.70475",
+      "abstract": "D-p-hydroxyphenylglycine (d-HPG) serves as a key chiral side-chain moiety of β-lactam antibiotics and possesses considerable market potential. Racemization-acetylation cascades derived from natural l-amino acid metabolism provide an attractive route for de novo d-amino acid biosynthesis, yet their extension to d-HPG is restricted by poor racemase activity toward bulky polar aromatic substrates and low acetyltransferase efficiency. Here, we constructed an efficient multienzyme cascade through mechanism-guided engineering of both modules. The PLP-dependent racemase LbAAR from Lentilactobacillus buchneri was reprogrammed by active-site remodeling and catalytic-base substitution, which expanded its substrate spectrum to l-HPG and enhanced its racemization activity by 11.1-fold relative to M1. In parallel, the d-amino acid N-acetyltransferase HPA3 from Saccharomyces cerevisiae was optimized by relieving steric gating and strengthening substrate anchoring, increasing acetylation efficiency to 92%. Co-expression of the engineered enzymes in a single Escherichia coli host, combined with expression and fermentation optimization, enabled efficient production of N-acetyl-d-HPG and subsequent conversion to d-HPG. The optimized cascade achieved 20.14 g·L-1 titer within 21 h, 80.64% molar conversion in a 5-L bioreactor. This work establishes catalytic-base reprogramming and steric-gate modulation as general strategies for expanding racemase-acetyltransferase platforms toward structurally complex substrates.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "saccharomyces cerevisiae",
+        "bioreactor"
+      ],
+      "ko_title": "구조 기반 효소 공학을 통한 D-4-Hydroxyphenylglycine의 고효율 생합성",
+      "ko_summary": "베타-락탐계 항생제의 핵심 키랄 전구체인 D-HPG의 효율적 생산을 위해 아미노산 라세미화효소(LbAAR)와 아세틸전이효소(HPA3)를 구조 기반으로 공학화했습니다. 활성 부위 재설계와 입체 장애 완화를 통해 라세미화 활성을 11.1배 높이고 아세틸화 효율을 92%까지 끌어올렸습니다. 두 효소를 대장균에 동시 발현시켜 5L 발효조에서 21시간 만에 20.14 g/L의 역가(몰 전환율 80.64%)를 달성했습니다.",
+      "why_it_matters": "까다로운 키랄 방향족 아미노산 유도체를 미생물 다중효소 캐스케이드로 고수율 생산한 우수한 대사공학 성과입니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "효소 공학",
+        "대사공학",
+        "D-HPG",
+        "생물전환"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1021/acs.langmuir.6c06081",
+      "kind": "paper",
+      "title": "Hydrogen Bond-Directed Coacervation versus Fibrillation in Minimal Peptides: From Functional Compartments to Near-Superhydrophobic Surfaces",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257919/",
+      "source": "PubMed · Langmuir",
+      "published_date": "2026-12-30",
+      "authors": "Jawla S, Samanta M, Haridas V",
+      "doi": "10.1021/acs.langmuir.6c06081",
+      "abstract": "Coacervates are phase-separated liquid droplets considered as synthetic models of protocells, providing a unique confined microenvironment for biomimetic compartmentalization. We present here the hydrogen bond as a molecular switch that operates between coacervates and fibers. The interplay of intra- and intermolecular hydrogen bonding, π-π stacking, and zipper-like interactions, dictated by the molecular structure and packing arrangement, plays a decisive role in determining whether the peptides undergo liquid condensation or ordered fibrillar assembly. This is illustrated with o-pyridoyl-functionalized dipeptides that show reversible, pH-dependent intramolecular hydrogen bond-driven liquid-liquid phase separation. At pH ≥ 2.0, intramolecular hydrogen bonding drives the system toward coacervate formation. These coacervates function as microreactors, enhancing 1,3-dipolar cycloaddition reaction and hydrazone product formation in aqueous medium. Replacing the o-pyridoyl with a benzoyl group drives fibrillar aggregation. In the benzoyl analogue, a strong parallel β-sheet network along with phenylalanine aromatic zipper drives ordered fibrillar growth making the fiber surface near-superhydrophobic, with a water contact angle approaching 145°. A series of o-pyridoyl and benzoyl-tagged dipeptides was synthesized to investigate the positional role of different amino acids. This work provides an unique paradigm for the strategic design of intramolecular hydrogen bond-driven, switchable peptide coacervates that respond to pH and thermal stimuli, offering a potential candidate for synthetic biology.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "synthetic biology"
+      ],
+      "ko_title": "최소 펩타이드의 수소결합 제어 상분리: 기능성 코아세르베이트에서 초소수성 섬유까지",
+      "ko_summary": "단순 다이펩타이드에서 수소결합을 분자 스위치로 활용하여 액체-액체 상분리(코아세르베이트)와 섬유화(fibrillation)를 제어하는 연구를 보고합니다. o-pyridoyl 기능화된 펩타이드는 pH 2.0 이상에서 분자 내 수소결합을 통해 코아세르베이트를 형성해 수용액 내 화학 반응의 마이크로리액터로 작동합니다. 반면 benzoyl 그룹으로 치환하면 평행 베타-시트 네트워크가 형성되어 물 접촉각 145°에 달하는 초소수성 섬유 표면으로 조립됩니다.",
+      "why_it_matters": "합성 원시세포(protocell) 모델인 코아세르베이트와 기능성 바이오 소재를 단일 펩타이드 스위치로 정밀 제어할 수 있습니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "코아세르베이트",
+        "펩타이드 자기조립",
+        "원시세포",
+        "마이크로리액터"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1073/pnas.2632413124",
+      "kind": "paper",
+      "title": "Molecular basis of human UGCG-mediated glucosylceramide synthesis revealed by protein design and cryo-EM",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258007/",
+      "source": "PubMed · Proc Natl Acad Sci U S A",
+      "published_date": "2026-12-30",
+      "authors": "Li D, Pan AC, Subramaniyan I, Elghobashi-Meinhardt N et al. (+4)",
+      "doi": "10.1073/pnas.2632413124",
+      "abstract": "UDP-glucose ceramide glucosyltransferase (UGCG), a Golgi-resident enzyme, catalyzes the first committed step of glycosphingolipid biosynthesis by generating glucosylceramide. UGCG inhibition is a therapeutic strategy for Gaucher disease, Parkinson's disease, cancer, and inflammatory disorders. Here, we identify cornichon homolog 4 (CNIH4) as a potential UGCG trafficking chaperone and determine cryoelectron microscopy structures of human UGCG in the apo state and in complexes with CNIH4, eliglustat/UDP-glucose, venglustat/UDP-glucose, TP-060, and glucosylceramide using a designed protein binder. UGCG comprises three transmembrane-helices (TMs) and a Rossmann-fold catalytic domain. CNIH4 and UGCG interact via their TMs and disruption of the UGCG-CNIH4 interface abolishes CNIH4 binding and affects the trafficking of UGCG. The TMs of UGCG form a lateral membrane-entry pathway that channels ceramide from the membrane into the catalytic center while the cytosolic domain coordinates UDP-glucose. The structures further reveal distinct inhibitor-binding modes, providing a molecular framework for glycosphingolipid biosynthesis and structure-guided therapeutic development.",
+      "relevance_score": 9.5,
+      "matched_keywords": [
+        "protein design"
+      ],
+      "ko_title": "단백질 설계와 Cryo-EM으로 규명한 인간 UGCG의 글루코실세라마이드 합성 메커니즘",
+      "ko_summary": "당스핑고지질 생합성의 첫 단계를 촉매하는 골지체 효소 UGCG의 구조와 작동 원리를 맞춤형 설계 단백질 바인더와 Cryo-EM을 활용해 규명했습니다. 연구진은 CNIH4가 UGCG의 이동 샤페론(trafficking chaperone)으로 작용함을 밝히고, 기질 및 다양한 저해제(eliglustat, venglustat 등)가 결합한 복합체 구조를 해독했습니다. 막 관통 나선(TM)이 세라마이드를 촉매 중심으로 안내하는 측면 경로와 저해제 결합 양식을 제시해 구조 기반 신약 개발의 토대를 마련했습니다.",
+      "why_it_matters": "인공 설계 단백질 바인더를 구조생물학에 접목해 난치성 질환 표적 효소의 작동 원리와 저해제 결합 구조를 밝혀낸 성과입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "UGCG",
+        "Cryo-EM",
+        "단백질 바인더",
+        "구조 기반 신약개발"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02398-5",
+      "kind": "paper",
+      "title": "Yeast designed to specifically measure cancer proteases",
+      "url": "https://doi.org/10.1038/s41589-026-02398-5",
+      "source": "Nat Chem Biol",
+      "published_date": "2027-01-01",
+      "authors": "Goncalves F, Montoya Mira JL, Fischer JM.",
+      "doi": "10.1038/s41589-026-02398-5",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "암 특이적 프로테아제를 정밀 측정하도록 설계된 효모 센서",
+      "ko_summary": "Nature Chemical Biology에 게재된 논문으로, 암 관련 프로테아제(protease) 활성을 특이적으로 측정할 수 있도록 공학적으로 설계된 효모(yeast) 기반 시스템에 관한 연구입니다.",
+      "why_it_matters": "합성생물학적 세포 센서를 암 진단 및 프로테아제 활성 스크리닝에 응용한 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "효모 센서",
+        "암 프로테아제",
+        "바이오센서"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02344-5",
+      "kind": "paper",
+      "title": "Targeting ribosome biogenesis",
+      "url": "https://doi.org/10.1038/s41589-026-02344-5",
+      "source": "Nat Chem Biol",
+      "published_date": "2027-01-01",
+      "authors": "Prattes M, Bergler H.",
+      "doi": "10.1038/s41589-026-02344-5",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "리보솜 생합성(Ribosome Biogenesis)을 표적으로 하는 새로운 접근법",
+      "ko_summary": "Nature Chemical Biology에 게재된 논문으로, 세포 내 단백질 합성의 핵심인 리보솜 생합성 과정을 표적으로 삼는 화학생물학적 연구를 다룹니다.",
+      "why_it_matters": "리보솜 생합성 조절을 통한 새로운 치료제 또는 세포 기능 제어 전략을 시사합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "리보솜 생합성",
+        "화학생물학",
+        "표적 치료"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02311-0",
+      "kind": "paper",
+      "title": "Macrophages are what they eat",
+      "url": "https://doi.org/10.1038/s41589-026-02311-0",
+      "source": "Nat Chem Biol",
+      "published_date": "2027-01-01",
+      "authors": "Geri J.",
+      "doi": "10.1038/s41589-026-02311-0",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "대식세포의 식세포 작용과 대사적 특성의 연관성",
+      "ko_summary": "Nature Chemical Biology에 게재된 논문으로, 대식세포(macrophage)가 포식하는 대상에 따라 세포의 대사 및 기능이 어떻게 변화하는지를 다룬 연구입니다.",
+      "why_it_matters": "면역세포 치료제 및 대식세포 공학에서 세포 내 대사 재프로그래밍의 중요성을 환기합니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "대식세포",
+        "면역대사",
+        "세포 치료"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "doi:10.1038/s41589-026-02283-1",
+      "kind": "paper",
+      "title": "A dual assault on KRAS",
+      "url": "https://doi.org/10.1038/s41589-026-02283-1",
+      "source": "Nat Chem Biol",
+      "published_date": "2027-01-01",
+      "authors": "Kim D, Lee JI, Kim D.",
+      "doi": "10.1038/s41589-026-02283-1",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [],
+      "ko_title": "KRAS를 겨냥한 이중 표적 공략 전략",
+      "ko_summary": "Nature Chemical Biology에 게재된 논문으로, 대표적인 난치성 암 유발 단백질인 KRAS를 이중으로 공략하는 새로운 치료 전략을 다룹니다.",
+      "why_it_matters": "표적하기 어려운 종양 단백질 KRAS에 대한 최신 화학생물학적·치료적 접근법을 확인할 수 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "KRAS",
+        "이중 표적",
+        "항암제"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    }
+  ],
+  "news": [
+    {
+      "id": "url:143db43a0ed934",
+      "kind": "news",
+      "title": "생성형 AI 기반 유전자 편집 도구 설계 기술 고도화와 합성생물학 가속화 동향",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOSUdQRUlXT04tc0lFOXZiSTBBSWFhWXEteHpqaUpvbTdBdXBUa0F3dmM3MEtleER3X0NNaE4wcGlzYnZCZG1vNzJxZElKMnhVMXh0OFpLZXg0eGt3UHBJU25xeVozZHZkR2ZrUG1Ub1RRYlN3b3lQTnlWR2RLYlJ2eA?oc=5",
+      "source": "BRIC",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 12.0,
+      "matched_keywords": [
+        "합성생물학",
+        "유전자 편집"
+      ],
+      "ko_title": "생성형 AI 기반 유전자 편집 도구 설계 기술 고도화와 합성생물학 가속화 동향",
+      "ko_summary": "BRIC에 게재된 동향 소식으로, 생성형 AI를 활용한 유전자 편집 도구 설계 기술의 고도화와 이에 따른 합성생물학 분야의 가속화 흐름을 다루고 있습니다.",
+      "why_it_matters": "생성형 AI가 유전자 편집 도구 개발 속도를 높이며 합성생물학 연구 패러다임을 어떻게 변화시키는지 파악하는 데 유용합니다.",
+      "category": "genome-crispr",
+      "tags": [
+        "생성형 AI",
+        "유전자 편집",
+        "합성생물학"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:892d5af4477e9b",
+      "kind": "news",
+      "title": "$1.82 million in funding available for biomanufacturing in Iowa and Nebraska",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaDNWX2UydWN5ZjV3cXFJT2d5NVV2alhiSHlvQUpBcDdTS3pmRUwtakVBdVBnUDdhMUhQcUdmenhIMjBBQ3NXZTJKRXJFaWgtWEZhSDN1c2oxVVVEbW5UMkhla2F3NzNiMnVXQ3VzLTdkUFZPbVBfMTlsMGdlR2xnRmc4djBVR1VxZ21ibDJ0d1RyMExMMnpGMVpDbmo4S1ZXUlJjeDJtR2hzNHc?oc=5",
+      "source": "Business Record",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "미국 아이오와·네브래스카주, 바이오제조 분야에 182만 달러 지원금 제공",
+      "ko_summary": "Business Record 보도에 따르면 미국 아이오와주와 네브래스카주에서 바이오제조(biomanufacturing) 분야를 위한 182만 달러 규모의 자금 지원이 추진됩니다.",
+      "why_it_matters": "미국 중서부 지역의 바이오제조 인프라 및 산업 생태계 확장을 보여주는 지역 정책 동향입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "바이오제조",
+        "연구비 지원",
+        "미국"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:766b0ba89548d2",
+      "kind": "news",
+      "title": "11 Adults Graduate Blackstone Valley Tech's First Biomanufacturing Class",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPVURvNnY3VFp6bGlsazlqaHlNT3FxTzVWbUFCb3gxSU1CV1dxRHBsa0NIa0tVTEtnc2hWWnpMR1Y2WllmemdidjdSWXdSbFBjZ2xxMTdpeGVJaWN0Z29rWnRNZ2tuaFlkbzN0WVVNSGJnOHFrRWh2UV9LQzJqb2Q1UDBaS01CSWhHaHBOVWIzaG8tZ3RLMy0zNERFY1JITnlrTzA0WQ?oc=5",
+      "source": "Hoodline",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "블랙스톤 밸리 테크, 첫 바이오제조 과정 성인 교육생 11명 배출",
+      "ko_summary": "Hoodline에 따르면 블랙스톤 밸리 테크(Blackstone Valley Tech)의 첫 번째 바이오제조(biomanufacturing) 교육 과정을 통해 성인 11명이 졸업했습니다.",
+      "why_it_matters": "바이오제조 산업 성장에 발맞춘 현장 실무 인력 양성 사례입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "바이오제조",
+        "인력 양성",
+        "교육"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d55c4e50bd118e",
+      "kind": "news",
+      "title": "Blackstone Valley Tech celebrates first 11 biomanufacturing graduates",
+      "url": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxQeTVzNXpqalYwR0NqRDlYbUx1dzdLTi12T1ktaVJ5ZnJsNGFVeUloUlROZlRUTDNKX2E0NGx1QTh2bld3X1M1Z3AydVl3MVhZeDZmaFBqRUhfckpQaHJuN3VFQUlhTnUwTnVEbk9PeDZTVWdTSGQyY3ZzTXcyWTNJbGlvZDhsZXpVejFDdzJBdHRCVE9CUHZWWmM0VHBZRF9RSGFwRnR5MnZSZEZQNU9qaXZXeDNCSUZWNER3T2ZZd1hYYXBWSWwtdzk1SXRVR2xTQVAzTUYwb2NOYkI3eVd2aUpjZFhDQWpXaDRlbHd4SQ?oc=5",
+      "source": "Milford Daily News",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "블랙스톤 밸리 테크, 첫 바이오제조 과정 졸업생 11명 배출 기념",
+      "ko_summary": "Milford Daily News는 블랙스톤 밸리 테크(Blackstone Valley Tech)가 첫 바이오제조(biomanufacturing) 과정 졸업생 11명의 배출을 기념했다고 보도했습니다.",
+      "why_it_matters": "지역 기반 바이오제조 전문 인력 공급의 초기 성과를 보여주는 소식입니다.",
+      "category": "industry-policy",
+      "tags": [
+        "바이오제조",
+        "인력 양성",
+        "교육"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:1fd5d3b288d425",
+      "kind": "news",
+      "title": "China establishes first technical committee on biomanufacturing standards",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOd2ZwX3A3ZDQ3RXJTXzhUZkg5NDdDc19XMmJFOTA4RzNKNnVwbUU1VW5udVJBTG1ZOHpMOWt4dldyNkJpYlE3dDFDRnVVSkVLOWtKdVNfZF9nbm5Xai1nSEpscWJERVN5amhzTzY0akt0azlNRDBpR0pNZ1FTdjBFZWpBNzlxMXItckRWbm54XzRHMHJLS0F6ODQxNGRmVHhmOWNaaDV5SVNXZV9ubFAySWlvZGlobFVEbjRrMUotWUl2X2M?oc=5",
+      "source": "巴士的報",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "중국, 첫 바이오제조 표준 기술위원회 설립",
+      "ko_summary": "중국이 바이오제조(biomanufacturing) 분야의 표준화를 담당하는 첫 번째 기술위원회를 설립했다고 巴士的報가 보도했습니다.",
+      "why_it_matters": "중국의 바이오제조 산업 표준 제정 및 글로벌 경쟁력 강화 움직임을 주시할 필요가 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "중국",
+        "바이오제조",
+        "표준화"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:0b9788e1506752",
+      "kind": "news",
+      "title": "BioE3 Policy - Biomanufacturing Priorities, Bio-RIDE and India’s Bioeconomy",
+      "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE4zdVhLcHBvR3VuLS1MZHpTdVVSdGFjMWVwRms5SHk5OG9IdU1xR2tpX0FLcU41bkFpN2E5MlpiU1Z5NGxRWVF3OVF6QVk?oc=5",
+      "source": "GK Today",
+      "published_date": "2026-12-30",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "인도 BioE3 정책: 바이오제조 우선순위, Bio-RIDE 및 인도 바이오경제",
+      "ko_summary": "GK Today는 인도의 BioE3 정책을 중심으로 바이오제조(biomanufacturing) 우선순위와 Bio-RIDE 프로그램, 그리고 인도 바이오경제 전략을 조명했습니다.",
+      "why_it_matters": "인도가 국가 차원의 바이오제조 및 바이오경제 육성 정책을 본격화하고 있음을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "인도",
+        "BioE3",
+        "바이오제조",
+        "바이오경제"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:d0af640f6a9072",
+      "kind": "news",
+      "title": "DeeproteoX Debuts AchillesFM: Biological Intelligence In Health, Drug Discovery And Biomanufacturing",
+      "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOb2t3aW1kTTBOVXduWHZQUTlYaXJwMW8xb19ISWg2QnE0Vl8wR1VVeHBsMlNHZTlidy1EZnh1RE9hbUd6cml0cjg0THZPYmRRUGNTNWkxYlV6UmN5WHpNWVcteHdnbFM4bnEyOENQQUJUbkp2dHRIMUc2dWZYa2JUejd4NFZSUjhQUHlONmpzMlpFOUFOTkdHZVdkM1VnbG5uRHB3eG9hMkhSSTdTS0NjdjRUaE1raG1hZlByMTlB?oc=5",
+      "source": "TechRound",
+      "published_date": "2026-12-29",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 11.0,
+      "matched_keywords": [
+        "biomanufacturing"
+      ],
+      "ko_title": "DeeproteoX, 헬스케어·신약 개발·바이오제조용 생물학 AI 'AchillesFM' 공개",
+      "ko_summary": "TechRound에 따르면 DeeproteoX가 헬스케어, 신약 개발, 바이오제조(biomanufacturing) 분야에 활용되는 생물학 지능(Biological Intelligence) 모델 'AchillesFM'을 선보였습니다.",
+      "why_it_matters": "바이오제조와 신약 개발을 아우르는 파운데이션 모델(FM) 기반 Bio-AI 상용화 사례로 주목됩니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "Bio-AI",
+        "신약 개발",
+        "바이오제조",
+        "AchillesFM"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7f2c4d915adfd3",
+      "kind": "news",
+      "title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5UWXZURkFuQWZBcWRGUWpUdWdwMHpYMkJhalNMSzNMdEI5cVY1RVlPNk9VMkpmcXdpZEpnbUFSbUJ1ZjhiYlRFNHJFRnkySG85cE1VeW95LW9CbXdsSnA1dV8ya2VLMEk?oc=5",
+      "source": "인공지능신문",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "단백질 설계"
+      ],
+      "ko_title": "논문 검색부터 신약·단백질 설계까지…문샷 AI, 과학연구 에이전트 공개",
+      "ko_summary": "인공지능신문에 따르면 문샷 AI가 논문 검색부터 신약 및 단백질 설계까지 지원하는 과학연구 에이전트를 공개했습니다.",
+      "why_it_matters": "AI 에이전트가 단백질 설계와 문헌 분석 등 합성생물학 연구 워크플로우 전반을 자동화하는 흐름을 보여줍니다.",
+      "category": "protein-bio-ai",
+      "tags": [
+        "AI 에이전트",
+        "단백질 설계",
+        "신약 개발"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:b59ff05b8a6888",
+      "kind": "news",
+      "title": "단백질 설계로 뼈 광물 형성 위치·크기 제어…합성골 길 열려",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE40a1NEemx5NlRleHZ0amZTb2tQWUN3STlOMVhwN2dRSzJCeS1GVWw2TVpwU3llbXpkMkNuTEFTcmJNN0JTOXRxMTFkdUV6YVJ4THR1UkVR?oc=5",
+      "source": "바이오북미디어",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 9.0,
+      "matched_keywords": [
+        "단백질 설계"
+      ],
+      "ko_title": "단백질 설계로 뼈 광물 형성 위치·크기 제어…합성골 길 열려",
+      "ko_summary": "바이오북미디어는 단백질 설계 기술을 통해 뼈 광물 형성의 위치와 크기를 제어함으로써 합성골 개발의 가능성을 연 연구 소식을 전했습니다.",
+      "why_it_matters": "맞춤형 단백질 설계가 바이오소재 및 재생의학용 합성골 제작으로 확장되는 응용 사례입니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "단백질 설계",
+        "합성골",
+        "바이오소재"
+      ],
+      "importance": 4,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:7cd384e7a8418e",
+      "kind": "news",
+      "title": "Indian Ambassador Seeks U.S. Investment and Partnerships for Biotech Startups",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaFRxMG92eDc0d1NRbnlxV21Ec1pFVlkwQ3FGRW15ektJZzVCcE5UTmtMSW52cXlDQVZIeEFQM0tQbUtINVdrSUZ3SnJLUmhxMEJtRXdsdWVhSjhYdkNHaWszQXFLaENySlQwdTNmTGFueFdkTjJWYWRqaFc5T2tfQjJwZ205UEZkOUhHU285NkVjZzdtQ1pXV25lWlBuMXQwRDA2Y0VrMm4?oc=5",
+      "source": "INDIA New England News",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 8.0,
+      "matched_keywords": [
+        "biotech"
+      ],
+      "ko_title": "주미 인도 대사, 바이오테크 스타트업을 위한 미국 투자 및 파트너십 모색",
+      "ko_summary": "INDIA New England News에 따르면 주미 인도 대사가 인도 바이오테크 스타트업들을 위한 미국의 투자 유치 및 파트너십 구축을 모색하고 있습니다.",
+      "why_it_matters": "미국과 인도 간 바이오테크 스타트업 투자 및 협력 네트워크 확대 동향을 보여줍니다.",
+      "category": "industry-policy",
+      "tags": [
+        "바이오테크",
+        "투자",
+        "인도",
+        "파트너십"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:64b61f02313eea",
+      "kind": "news",
+      "title": "December in review: Regulatory shifts, ingredient innovation and changing food markets",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOMFlzM2hETXJHX3BNTzRBSExielV1WEVLc0RKaHRaNlRNRzJWSzhLNndTWUgtOV9LaW9FdnRCdi1PSTJLM0tQWGxNR2ItbTlScjlzUnhqdkhZS3lzeVd0NzR6Y0FMM0lDdkNlSUZ3UHdGbUhUMzVoUGR5eDRteFZzeDM2eTdjcWs2SW9vLQ?oc=5",
+      "source": "Food Ingredients First",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "12월 결산: 규제 변화, 식품 원료 혁신 및 변화하는 식품 시장",
+      "ko_summary": "Food Ingredients First가 12월 한 달간의 식품 규제 변화, 원료 혁신, 그리고 시장 변화 동향을 종합적으로 정리했습니다.",
+      "why_it_matters": "대체단백질 및 정밀발효 등 합성생물학 기반 식품 원료의 상용화에 영향을 미치는 규제·시장 환경을 파악할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "식품 원료",
+        "규제",
+        "시장 동향"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:3b74a7f0743cd7",
+      "kind": "news",
+      "title": "AFN's top guests posts in 2026 highlight opportunity in agrifoodtech",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOclR0bjFyYy1yeVl6Z2dubVJ2WnFINDJyMjVnRG5aaFVQRVZZSkQxdG11SFpoekFrNUt0aFp3V1ptOV9OYk16X2NPckxDZjlZZC1jaUhtNXcteGxrcXg5YnhwMDYyRmdjcjF2Nk5NTVF5Y3pXaTRZVEI2cENOa1lkYmUwRGhXRGtmaTdDQzREc3RQRG9FTkhmNkJuNnZ2M0RyVDRBVjdjZU9ORzVaOWVYRVdvUm96SVh6MHkza2lidFpyeUdHMGoxQkhPRkliaktEQURlOVRXSWFmY0pJUFJV?oc=5",
+      "source": "AgFunderNews",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "AgFunderNews 2026년 주요 기고문, 농식품테크(Agrifoodtech) 기회 조명",
+      "ko_summary": "AgFunderNews는 2026년에 게재된 주요 외부 기고문들을 통해 농식품테크(agrifoodtech) 분야의 주요 기회 요인을 조명했습니다.",
+      "why_it_matters": "합성생물학이 적용되는 농업 및 식품 기술 분야의 산업적 기회와 트렌드를 가늠할 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "농식품테크",
+        "산업 동향",
+        "투자"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:cbbc3bf4d1a4d3",
+      "kind": "news",
+      "title": "Review Maps Ways to Find Hidden Compounds in Rare Actinomycetes",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOY1lKc1BybGpzeWxfTk1QNGlueS02ckc4Y0NvWG9JSXk2N2hISkdPVWJRNmk1ZXh2M0ZWM0dibHRpWlN4cHNQTl9OM29GT2R2aGJmMDhLVnJsU0lSLS1NenVxY0tOWUhPUEZBZFpfbGZ3ZGwzMG9heHZILVVjQllyczRLdlpuaWU1VVlXYjV3UXladw?oc=5",
+      "source": "Bioengineer.org",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "희귀 방선균(Rare Actinomycetes)에서 숨겨진 화합물을 발굴하는 전략 리뷰",
+      "ko_summary": "Bioengineer.org는 희귀 방선균(rare actinomycetes)으로부터 아직 발견되지 않은 유용 천연물 화합물을 탐색하고 발굴하는 방법론을 정리한 리뷰를 소개했습니다.",
+      "why_it_matters": "신규 생리활성 물질 및 항생제 후보 발굴을 위한 미생물 대사산물 탐색 전략에 참고할 만합니다.",
+      "category": "metabolic-eng",
+      "tags": [
+        "방선균",
+        "천연물",
+        "대사산물"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:a0c7a21a282511",
+      "kind": "news",
+      "title": "AI safety — MS AI CEO Warns of Out-of-Control Accidents Next Year",
+      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE91eV9CQ1Ezd2o4Sl9pbFdjMFJHc0ZQeEplcDAxYW5JczlOTTA3eTdsZnlJVzZkOHZRUk0wNFh4Y0pucFhyeGNoVVctVTJHUHI4UVRibno0RTlYcDFKWk5DWg?oc=5",
+      "source": "The Korea Daily",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "AI 안전성 — MS AI CEO, 내년 통제 불능 사고 가능성 경고",
+      "ko_summary": "The Korea Daily는 마이크로소프트(MS) AI CEO가 내년에 AI와 관련된 통제 불능 사고가 발생할 수 있다고 경고한 AI 안전성 관련 발언을 보도했습니다.",
+      "why_it_matters": "Bio-AI 및 자율 연구 에이전트 활용이 늘어나는 가운데 AI 안전성 및 거버넌스 논의가 중요해지고 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "AI 안전성",
+        "거버넌스",
+        "마이크로소프트"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:a818d054fcab9c",
+      "kind": "news",
+      "title": "Emily Leproust - Co-founder and CEO, Twist Bioscience",
+      "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBNTUZBMGNuVkhQY0dZamRIQXBEUE1ReDRJRnJXY3MxLXBhRUg0LVZELWtyWkZfdTZjc0RWcmNJSDZTX21WZVVrNTF3?oc=5",
+      "source": "yespress.io",
+      "published_date": "2026-12-30",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "에밀리 르프루스트(Emily Leproust) — 트위스트 바이오사이언스 공동창업자 겸 CEO",
+      "ko_summary": "yespress.io가 DNA 합성 기업 트위스트 바이오사이언스(Twist Bioscience)의 공동창업자이자 CEO인 에밀리 르프루스트(Emily Leproust)를 조명했습니다.",
+      "why_it_matters": "합성생물학의 핵심 인프라인 DNA 합성 분야를 이끄는 주요 기업의 리더십을 다룬 소식입니다.",
+      "category": "cell-free-tools",
+      "tags": [
+        "Twist Bioscience",
+        "DNA 합성",
+        "인물"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:ba6577de6e6e34",
+      "kind": "news",
+      "title": "What Did the Chinese Politburo Learn in 2026?",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1xRllwZmtDc1FjaVBUVmdzWVc3RHlMSWtVTDhYcFNRR1hQaG1CTWY5WHU3OFlyQjJlSmVHWGs4TTBaM0ZpbGZldEV2VDdnbzB1djMyb2ZFY2ZVUkdIVDJ5VG0tcGRKdWxheUNBMENiSERrWXZz?oc=5",
+      "source": "Inside China | Fred Gao",
+      "published_date": "2026-12-30",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "2026년 중국 정치국이 학습한 내용은 무엇인가?",
+      "ko_summary": "Inside China가 2026년 중국 정치국의 주요 학습 주제와 정책적 방향성을 다룬 기사입니다. 구체적인 본문이 제공되지 않아 세부 내용은 확인되지 않았습니다.",
+      "why_it_matters": "중국의 거시적 정책 방향은 글로벌 바이오 및 첨단 기술 산업의 규제와 투자 환경에 영향을 미칠 수 있습니다.",
+      "category": "industry-policy",
+      "tags": [
+        "China",
+        "Policy",
+        "Geopolitics"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:c60079a22ee5c0",
+      "kind": "news",
+      "title": "Growing advanced manufacturing pivotal as legacy manufacturing continues to shrink",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOUWo2MkdxRl9PaGZwYnppcHBKalhrV0h0Q19JOFVfVmVJdXhIdGlDRzBuN1RULXZycVRQQWVYRzZCX2JLd2NLRV9RZEtzRW43dGxiNWZTTE0za2h2TTNsYzZnQWFpS0pzcFNISHBheVBjMElydkdMYTUzY21SZ3RudnVkQVYtaElUczN2R2tlUHNNSmJZZVlCcjk3YUVHaEV4cmMyR1Fn?oc=5",
+      "source": "The Business Journals",
+      "published_date": "2026-12-29",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "전통 제조업 축소 속 첨단 제조업 육성의 중요성 부각",
+      "ko_summary": "The Business Journals가 전통 제조업의 지속적인 축소에 대응하여 첨단 제조업(advanced manufacturing)을 육성하는 것이 핵심 과제임을 다룬 기사입니다. 구체적인 세부 산업군이나 수치는 본문 부재로 확인되지 않았습니다.",
+      "why_it_matters": "바이오파운드리 및 바이오제조(biomanufacturing) 역시 첨단 제조업의 핵심 축으로서 산업적 지원과 인프라 투자의 맥락을 공유합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "Advanced Manufacturing",
+        "Industry",
+        "Economy"
+      ],
+      "importance": 2,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:984227e1c759b8",
+      "kind": "news",
+      "title": "Molecules of the Future: Biopharma Pioneers in India Advancing Next-Gen Therapeutics",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQbzJJWlpXT1o1cGt6RzRMMDBzWTl4SnFyeVdDa2pwZWRNZWhQUHppM2dXWEF2UnVCMlJXcE01alUwV0FXcDI2MVltLWJNbE5rSlYwa0VYUjZNQ0VRY2w0ME9rY1FlWGt0dXRYNEt6anlETnpXbU1TSHBCMEJxSGhKZVNCa3BmUGk4VzlFajFtSDRBWVQ0NGd1M1NWOGhaN0JMWXhYYzdB?oc=5",
+      "source": "Voice of Healthcare",
+      "published_date": "2026-12-29",
+      "authors": "",
+      "doi": "",
+      "abstract": "",
+      "relevance_score": 5.0,
+      "matched_keywords": [],
+      "ko_title": "미래의 분자들: 차세대 치료제를 선도하는 인도의 바이오파마 개척자들",
+      "ko_summary": "Voice of Healthcare가 차세대 치료제 개발을 추진하는 인도의 바이오파마(biopharma) 선구 기업들을 조명한 기사입니다. 본문이 제공되지 않아 구체적인 기업명이나 파이프라인 정보는 확인되지 않았습니다.",
+      "why_it_matters": "인도 바이오파마 생태계의 차세대 치료제 역량 강화는 글로벌 바이오의약품 위탁생산 및 신약 개발 경쟁 구도에 변화를 줄 수 있습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Biopharma",
+        "India",
+        "Next-Gen Therapeutics"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:8be3d7f2840757",
+      "kind": "news",
+      "title": "[카드뉴스] 숫자로 돌아본 2026 K-바이오 결산",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37385",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 2026년 K-바이오는 어떤 한 해를 보냈을까. 바이오타임즈가 수출과 신약, 정책, 글로벌 판도, IPO까지 한 해의 주요 흐름을 카드뉴스 9장으로 압축했다.숫자는 커졌지만 기술수출과 상장 문턱은 오히려 좁아지며 엇갈린 성적표를 받아 들었다.올해 허가받은 국산 신약 4종과 바뀐 제도, 디지털 헬스케어의 해외 성과, 기술특례상장 기업의 실적까지 한눈에 볼 수 있도록 정리했다. 숫자로 확인한 2026년의 성과와 한계를 통해 다가오는 2027년의 관전 포인트를 짚어본다.[바이오타임즈=신서경 기자] ssk@biotimes.",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "[카드뉴스] 숫자로 돌아본 2026 K-바이오 결산",
+      "ko_summary": "바이오타임즈가 2026년 한 해 동안의 K-바이오 수출, 국산 신약 4종 허가, 정책 변화, 디지털 헬스케어 해외 성과 및 IPO 현황을 숫자로 정리했습니다. 전체 규모는 커졌으나 기술수출과 기술특례상장 문턱이 높아지며 엇갈린 성적표를 보였고, 이를 바탕으로 2027년의 관전 포인트를 제시합니다.",
+      "why_it_matters": "국내 바이오 산업의 투자, 상장, 신약 허가 동향을 파악하여 합성생물학 기반 기술의 사업화 및 투자 전략을 가늠하는 데 유용합니다.",
+      "category": "industry-policy",
+      "tags": [
+        "K-Bio",
+        "IPO",
+        "Bio-Policy",
+        "2026 결산"
+      ],
+      "importance": 3,
+      "summarized_by_llm": true
+    },
+    {
+      "id": "url:02906f20825d0a",
+      "kind": "news",
+      "title": "계단 내려갈 때 시큰거리는 무릎, 원인은 다양하다",
+      "url": "https://www.biotimes.co.kr/news/articleView.html?idxno=37384",
+      "source": "바이오타임즈 (BioTimes KR)",
+      "published_date": "2026-12-31",
+      "authors": "",
+      "doi": "",
+      "abstract": "[바이오타임즈] 계단을 내려가거나 오래 앉았다 일어설 때 무릎이 시큰거리고 뻑뻑한 느낌이 든다면 단순한 피로로 넘기기 쉽다. 하지만 이런 불편이 며칠씩 이어지거나 걸을 때마다 반복된다면 무릎 관절 내부에서 문제가 진행되고 있을 가능성을 생각해볼 필요가 있다.무릎 관절 통증은 연골 손상과 퇴행성 변화, 힘줄과 인대 손상, 반월상연골 손상 등 다양한 원인으로 나타난다. 관절 사이에서 충격을 흡수하는 연골이 닳으면 뼈끼리 맞닿는 부담이 커져 통증과 부기가 생길 수 있다. 초기에는 움직일 때만 아프다가 점차 쉬어도 불편하거나 관절이 뻣뻣해",
+      "relevance_score": 4.0,
+      "matched_keywords": [],
+      "ko_title": "계단 내려갈 때 시큰거리는 무릎, 원인은 다양하다",
+      "ko_summary": "무릎 관절 통증은 연골 손상, 퇴행성 변화, 힘줄 및 인대 손상, 반월상연골 손상 등 다양한 원인으로 발생할 수 있음을 설명하는 건강 정보 기사입니다. 초기에는 움직일 때만 아프다가 점차 휴식 시에도 불편함이나 뻣뻣함이 나타날 수 있어 주의가 필요합니다.",
+      "why_it_matters": "일반적인 정형외과 건강 정보로 합성생물학 연구나 산업과의 직접적인 연관성은 낮습니다.",
+      "category": "therapeutics-app",
+      "tags": [
+        "Health",
+        "Joint Pain",
+        "Orthopedics"
+      ],
+      "importance": 1,
+      "summarized_by_llm": true
+    }
+  ]
+}
